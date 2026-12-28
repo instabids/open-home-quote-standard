@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 45,
+  "total_packs": 48,
   "packs": [
     {
       "schema_version": "1.0",
@@ -2956,6 +2956,488 @@
           "title": "Minnesota Statutes Section 327A.02: Statutory Residential Warranties (Minnesota Example)",
           "publisher": "",
           "url": "https://www.revisor.mn.gov/statutes/cite/327A.02",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "chimney.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "chimney-repair"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "crown_flashing_and_masonry_tuckpointing",
+          "label": {
+            "en": "Chimney Crown Rebuild, Reglet Flashing & Brick Tuckpointing",
+            "es": "Reconstrucción de corona, tapajuntas empotrados y rejunteo de ladrillo"
+          },
+          "description": {
+            "en": "Pouring a sloped concrete crown with overhang drip edge and expansion gap around flue tile, cutting reglet-mounted metal step/counter flashing into brick mortar, grinding/tuckpointing spalled joints, and applying breathable masonry water repellent.",
+            "es": "Colado de corona de concreto con pendiente y gotero, instalación de tapajuntas escalonados y contrachapas empotradas en juntas, rejunteo de mortero dañado y sellador hidrofugante transpirable."
+          },
+          "key_specs": [
+            "True mechanical step + reglet counter-flashing (never relying on surface roof tar/caulk alone)",
+            "Vapor-permeable siloxane masonry sealer (allows trapped moisture vapor to escape)",
+            "OSHA safe ladder/roof staging & masonry debris haul-away"
+          ],
+          "best_for": {
+            "en": "Chimney roof leaks, cracked mortar crowns, flaking/spalling exterior bricks, and freeze-thaw water damage",
+            "es": "Fugas en chimenea, coronas agrietadas, ladrillo descarapelado y daño por humedad"
+          },
+          "source_ids": [
+            "nps_brief_04_roofing",
+            "osha_ladders_3660",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "stainless_flue_relining_and_smoke_chamber",
+          "label": {
+            "en": "UL-Listed Stainless-Steel Flue Relining & Smoke-Chamber Parging",
+            "es": "Entubado con acero inoxidable listado UL y revestimiento de cámara de humo"
+          },
+          "description": {
+            "en": "Video-scan flue diagnosis, creosote/clay-tile prep, installing correctly sized UL-listed insulated stainless-steel flue liner (matched to wood vs gas exhaust) with top plate and rain cap, plus insulating refractory parging of rough smoke chambers.",
+            "es": "Diagnóstico con cámara, preparación del conducto, instalación de revestimiento de acero inoxidable aislado listado UL (para leña o gas) con placa superior y sombrero, más aplanado refractario en cámara de humo."
+          },
+          "key_specs": [
+            "Exact UL-listed stainless alloy (e.g., 316Ti for multi-fuel/wood vs AL29-4C/aluminum per gas spec) and insulation wrap",
+            "Draft and carbon-monoxide safety verification (USFA & EPA CO guidance)",
+            "Written manufacturer liner warranty vs installation labor warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Cracked clay flue tiles, unlined brick chimneys, wood-stove inserts, and gas furnace/water-heater venting upgrades",
+            "es": "Conductos de barro agrietados, chimeneas sin revestir, insertos de leña y ventilación de equipos a gas"
+          },
+          "source_ids": [
+            "usfa_heating_fire_safety",
+            "epa_co_iaq",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "spark_arrestor_cap_and_top_sealing_damper",
+          "label": {
+            "en": "Spark-Arrestor Chimney Cap, Chase Cover & Top-Sealing Damper Repair",
+            "es": "Sombrero antichispas, cubierta metálica de cajón y compuerta superior hermética"
+          },
+          "description": {
+            "en": "Replacing rusted galvanized chase covers on framed wood chimneys with sloped stainless-steel/copper covers, mounting mesh spark-arrestor rain caps to keep out rain/animals/embers, and replacing seized cast-iron dampers with tight top-sealing dampers.",
+            "es": "Cambio de cubiertas oxidadas en chimeneas de cajón por cubiertas con pendiente de acero inoxidable o cobre, sombrero antichispas con malla contra lluvia/animales y compuerta superior hermética."
+          },
+          "key_specs": [
+            "Stainless-steel or copper chase cover with cross-break pitch and storm collar (no flat water-ponding pans)",
+            "Animal/ember-mesh rain cap & smooth damper cable operation confirmed from firebox",
+            "Written change-order rules for hidden chase-framing rot (e.g., 10 M.R.S. § 1487)"
+          ],
+          "best_for": {
+            "en": "Rust-streaked framed siding chimneys, rain dripping into firebox, animal entry, and cold winter fireplace drafts",
+            "es": "Chimeneas con escurrimiento de óxido, entrada de lluvia o animales y corrientes de aire frío"
+          },
+          "source_ids": [
+            "usfa_heating_fire_safety",
+            "nps_brief_04_roofing",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Staying safely on the ground, film the full exterior chimney from base to cap showing roof steepness and height, then film indoors showing the firebox, mantle, and any ceiling/wall water stains nearby.",
+          "es": "Manteniéndose seguro en el suelo, grabe la chimenea exterior completa desde la base hasta el sombrero mostrando altura y pendiente del techo; luego grabe adentro el hogar y cualquier mancha de humedad."
+        },
+        "why_pro_needs_these": {
+          "en": "Chimney masons never ask homeowners onto roofs; ground photos of stack height, brick condition, roof pitch, and firebox type reveal scaffolding needs and exact repair parts.",
+          "es": "Los especialistas nunca piden subir al techo; fotos desde el suelo de altura, ladrillo, pendiente y tipo de hogar definen el andamiaje y las piezas exactas."
+        }
+      },
+      "photos": [
+        {
+          "id": "exterior_chimney_and_roofline",
+          "label": {
+            "en": "Outside chimney and roofline from ground",
+            "es": "Chimenea exterior y techo desde el suelo"
+          },
+          "ask": {
+            "en": "From the ground, take a photo showing the full chimney stack, top cap, and where it meets the roof.",
+            "es": "Desde el suelo, tome una foto mostrando toda la chimenea, el sombrero superior y su unión con el techo."
+          }
+        },
+        {
+          "id": "damaged_brick_or_flashing",
+          "label": {
+            "en": "Close view of brick or interior stains",
+            "es": "Acercamiento a ladrillo o manchas interiores"
+          },
+          "ask": {
+            "en": "Zoom in from a safe spot on any flaking bricks, missing mortar, or ceiling water stains near the chimney.",
+            "es": "Acerque la toma desde un punto seguro a ladrillos descarapelados, mortero faltante o manchas de agua cerca de la chimenea."
+          }
+        },
+        {
+          "id": "firebox_and_hearth",
+          "label": {
+            "en": "Inside fireplace firebox",
+            "es": "Interior del hogar de la chimenea"
+          },
+          "ask": {
+            "en": "If accessible, take a photo inside the firebox showing firebrick, hearth, and damper condition.",
+            "es": "Si es accesible, tome una foto del interior mostrando ladrillo refractario, hogar y compuerta."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "chimney_height_above_roof_ft",
+          "label": {
+            "en": "Approximate chimney height above roofline",
+            "es": "Altura aproximada de la chimenea sobre el techo"
+          },
+          "unit": "feet",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Estimate from the ground how many feet the chimney rises above the roof (typically 3–8 ft; taller stacks need scaffolding).",
+            "es": "Estime desde el suelo cuántos pies sobresale la chimenea sobre el techo (típicamente 3–8 pies)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "flue_run_length_ft",
+          "label": {
+            "en": "Approximate total chimney height from hearth/basement to cap",
+            "es": "Altura total aproximada desde el hogar/sótano hasta el sombrero"
+          },
+          "unit": "feet",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Estimate based on stories (~15 ft single-story, ~25 ft two-story, ~35 ft with basement) to size stainless flue liners.",
+            "es": "Estime según niveles (~15 pies una planta, ~25 pies dos plantas, ~35 pies con sótano) para dimensionar el entubado."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "flue_inspection_and_ul_liner_spec",
+          "public_text": {
+            "en": "Internal video-scan flue and smoke-chamber inspection verifying creosote/tile crack safety (USFA heating fire safety) and specifying exact UL-listed stainless-steel liner alloy and insulation wrap when relining wood or gas vents",
+            "es": "Inspección interna con cámara del conducto y cámara de humo verificando seguridad ante grietas y creosota (guía USFA) y especificando la aleación exacta de revestimiento de acero inoxidable listado UL y su aislamiento si se requiere entubado"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "chimney_repair_issue",
+          "source_ids": [
+            "usfa_heating_fire_safety",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "crown_flashing_and_masonry_tuckpointing",
+          "public_text": {
+            "en": "Rebuilding cracked concrete chimney crowns with overhang drip edge, replacing step-and-counter roof flashing cut cleanly into mortar reglets (not surface caulk alone), grinding/tuckpointing spalled brick mortar joints, and breathable vapor-permeable masonry water repellent",
+            "es": "Reconstrucción de corona de concreto con gotero volado, reemplazo de tapajuntas escalonados y contrachapas empotradas en la junta de mortero, rejunteo de ladrillo deteriorado y sellador hidrofugante transpirable"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "chimney_structure_and_roof",
+          "source_ids": [
+            "nps_brief_04_roofing",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "cap_damper_roof_staging_and_cleanup",
+          "public_text": {
+            "en": "Installing stainless-steel or copper spark-arrestor rain cap, repairing/replacing throat or top-sealing damper, OSHA-safe roof ladder/staging setup, interior hearth drop-cloth dust containment, and masonry debris haul-away",
+            "es": "Instalación de sombrero antichispas de acero inoxidable o cobre, reparación o cambio de tiro/compuerta, acceso seguro OSHA en techo, protección del hogar contra polvo y retiro de escombro de albañilería"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "fireplace_fuel_type",
+          "source_ids": [
+            "usfa_heating_fire_safety",
+            "osha_ladders_3660",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "permits_change_orders_and_warranty_split",
+          "public_text": {
+            "en": "Local mechanical/masonry permit responsibility (checked against separate place permit records), written change-order terms if hidden flue/framing damage is uncovered (for example, Maine 10 M.R.S. § 1487 above its statutory threshold; other states differ), and separate stainless-liner vs masonry/flashing leak warranties (16 CFR Part 701)",
+            "es": "Responsabilidad por permisos locales de mecánica o albañilería, órdenes de cambio escritas si aparece daño oculto en el conducto o estructura y garantías por separado para revestimiento metálico y mano de obra contra fugas (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chimney_repair_issue",
+          "label": {
+            "en": "Main chimney problem",
+            "es": "Problema principal de la chimenea"
+          },
+          "ask": {
+            "en": "What problem are you seeing with your chimney or fireplace right now?",
+            "es": "¿Qué problema observa actualmente en su chimenea o hogar?"
+          },
+          "why_public": {
+            "en": "Roofline flashing leaks, crumbling exterior mortar, cracked crowns, and damaged interior flue liners require different materials and staging.",
+            "es": "Las fugas en tapajuntas, el mortero desmoronado, las coronas agrietadas y los conductos dañados requieren materiales y andamiaje distintos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Water leaking near ceiling or firebox",
+                "es": "Filtración de agua cerca del techo o firebox"
+              },
+              {
+                "en": "Cracked crumbling brick mortar or crown",
+                "es": "Ladrillo, mortero o corona agrietados"
+              },
+              {
+                "en": "Damaged flue liner cap or stuck damper",
+                "es": "Conducto dañado, sombrero faltante o compuerta trabada"
+              },
+              {
+                "en": "Inspection flagged safety defects",
+                "es": "Inspección señaló defectos de seguridad"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "usfa_heating_fire_safety",
+            "nps_brief_04_roofing"
+          ]
+        },
+        {
+          "id": "chimney_structure_and_roof",
+          "label": {
+            "en": "Chimney type and roof pitch",
+            "es": "Tipo de chimenea y pendiente del techo"
+          },
+          "ask": {
+            "en": "Is the chimney brick or stone masonry, or a framed siding chase, and is the roof low or steep?",
+            "es": "¿La chimenea es de ladrillo/piedra o cajón con revestimiento, y el techo es bajo o alto y empinado?"
+          },
+          "why_public": {
+            "en": "Tall masonry stacks on steep roofs require scaffolding and reglet-cut step-and-counter flashing.",
+            "es": "Las chimeneas altas de mampostería en techos inclinados requieren andamiaje y tapajuntas empotrados en el ladrillo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Brick or stone chimney low roof",
+                "es": "Chimenea de ladrillo o piedra en techo bajo"
+              },
+              {
+                "en": "Brick or stone chimney tall steep roof",
+                "es": "Chimenea de ladrillo o piedra en techo alto/empinado"
+              },
+              {
+                "en": "Framed siding chase with metal flue",
+                "es": "Cajón con revestimiento y ducto metálico"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "nps_brief_04_roofing",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "fireplace_fuel_type",
+          "label": {
+            "en": "What vents up the chimney",
+            "es": "Qué equipo ventila la chimenea"
+          },
+          "ask": {
+            "en": "What fireplace or heating appliance uses this chimney?",
+            "es": "¿Qué chimenea o equipo de calefacción utiliza este conducto?"
+          },
+          "why_public": {
+            "en": "Wood-burning fireplaces, wood stoves, and gas furnaces or water heaters require different UL-listed liner alloys and clearances.",
+            "es": "Las chimeneas de leña, estufas y hornos o calentadores a gas requieren aleaciones y separaciones de conducto distintas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Wood burning open fireplace",
+                "es": "Chimenea abierta de leña"
+              },
+              {
+                "en": "Wood or pellet stove insert",
+                "es": "Estufa o inserto de leña o pellets"
+              },
+              {
+                "en": "Gas fireplace furnace or water heater",
+                "es": "Chimenea, horno o calentador a gas"
+              },
+              {
+                "en": "Unused decorative chimney",
+                "es": "Chimenea decorativa sin uso"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "usfa_heating_fire_safety",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "interior_water_damage",
+          "label": {
+            "en": "Interior stains or odor",
+            "es": "Manchas interiores o humedad"
+          },
+          "ask": {
+            "en": "Have you noticed ceiling water stains, white salt buildup on brick, or smoky odors indoors?",
+            "es": "¿Ha notado manchas de agua en el techo, salitre blanco en el ladrillo u olor a humo dentro de casa?"
+          },
+          "why_public": {
+            "en": "Efflorescence and ceiling stains confirm active water intrusion through the crown, brick face, or roof flashing.",
+            "es": "El salitre y las manchas en el techo confirman filtración activa por la corona, ladrillo o tapajuntas."
+          },
+          "answer": {
+            "type": "yes_no",
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "nps_brief_04_roofing",
+            "epa_co_iaq"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "full_roof_replace_and_interior_drywall",
+          "public_text": {
+            "en": "Replacing surrounding roof slopes beyond chimney flashing tie-in and patching/painting stained interior drywall ceilings unless itemized",
+            "es": "Reemplazo de pendientes de techo fuera del tapajuntas de chimenea y resane/pintura de tablaroca interior manchada, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will step-and-counter flashing be cut into mortar reglets rather than surface-caulked, and is interior ceiling patching excluded?",
+            "es": "¿Los tapajuntas y contrachapas se empotrarán en el mortero en vez de solo sellador, y queda excluido el resane de techo interior?"
+          },
+          "source_ids": [
+            "nps_brief_04_roofing",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "full_chimney_teardown_and_footing_rebuild",
+          "public_text": {
+            "en": "Full chimney demolition/rebuild down to the foundation footing or structural roof-framing rot replacement unless authorized by written change order",
+            "es": "Demolición y reconstrucción total de la chimenea hasta la zapata o cambio de vigas podridas del techo, salvo orden de cambio escrita"
+          },
+          "ask_bidder": {
+            "en": "If partial rebuild exposes deeper brick spalling or rotted roof decking, how is expanded work authorized in writing?",
+            "es": "Si la reparación revela ladrillo más deteriorado o madera de techo podrida, ¿cómo se aprueba el trabajo adicional por escrito?"
+          },
+          "source_ids": [
+            "me_stat_10_1487",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "gas_appliance_burner_servicing",
+          "public_text": {
+            "en": "Internal gas-log valve repair, furnace heat-exchanger work, or running new gas supply lines beyond flue relining/vent connection",
+            "es": "Reparación de válvulas de gas internas, hornos o tendido de líneas nuevas de gas más allá de la conexión del conducto"
+          },
+          "ask_bidder": {
+            "en": "Does relining include reconnecting and draft-testing the existing gas/wood appliance vent collar?",
+            "es": "¿El entubado incluye reconectar y probar el tiro del conducto del equipo existente?"
+          },
+          "source_ids": [
+            "epa_co_iaq",
+            "usfa_heating_fire_safety"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa_heating_fire_safety",
+          "title": "US Fire Administration (FEMA): Heating Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "nps_brief_04_roofing",
+          "title": "National Park Service Preservation Brief 04: Roofing for Historic Buildings",
+          "publisher": "",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-04-roofing.pdf",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide's Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "US OSHA Publication 3660: Falling Off Ladders Can Kill — Safe Ladder Use",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
         }
       ]
@@ -17390,6 +17872,517 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "mold_remediation.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "mold-remediation"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "contained_hepa_porous_drywall_removal",
+          "label": {
+            "en": "Contained Negative-Air HEPA Removal of Moldy Drywall, Carpet & Insulation",
+            "es": "Retiro contenido con presión negativa HEPA de tablaroca, alfombra y aislamiento con moho"
+          },
+          "description": {
+            "en": "Full 6-mil poly containment, HEPA negative-air machine exhausting outdoors, controlled removal and double-bagged disposal of colonized porous drywall/baseboards/insulation (with EPA 40 CFR 745 RRP on pre-1978 painted walls), HEPA vacuuming/damp wiping of exposed framing, and commercial dehumidification.",
+            "es": "Contención plástica calibre 6, presión negativa HEPA hacia exterior, retiro en doble bolsa de tablaroca, zoclos y aislamiento afectado (con manejo EPA 40 CFR 745 en viviendas anteriores a 1978), limpieza HEPA de estructura expuesta y deshumidificación."
+          },
+          "key_specs": [
+            "Physical removal of colonized porous materials per EPA Mold Cleanup guidance (never painting over wet mold)",
+            "HVAC return sealing & negative-air HEPA filtration to prevent cross-contamination",
+            "Post-remediation visual + moisture-meter dryout log (16 CFR Part 701 warranty terms)"
+          ],
+          "best_for": {
+            "en": "Interior bathrooms, basements, kitchens, and water-damaged drywall walls exceeding small surface spots",
+            "es": "Baños interiores, sótanos, cocinas y muros de tablaroca dañados por fugas"
+          },
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_mold_remediation_guide",
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "attic_or_crawlspace_wood_framing_remediation",
+          "label": {
+            "en": "Attic Roof-Sheathing or Crawlspace Wood-Joist HEPA & Abrasive Remediation",
+            "es": "Remediación HEPA y limpieza mecánica en madera de ático o espacio bajo piso"
+          },
+          "description": {
+            "en": "Isolating attic/crawlspace access from living areas under HEPA air scrubbing, physically removing surface fungal growth from bare rafters/sheathing/floor joists (HEPA vacuum, damp wipe, wire-brushing, or media blasting), drying wood, and flagging roof-vent/bath-fan/vapor-barrier moisture root causes.",
+            "es": "Aislamiento del acceso al ático o espacio bajo piso con filtración HEPA, remoción física de moho en vigas y entablado (aspirado HEPA, limpieza húmeda o cepillado), secado de madera y revisión de ventilación o barrera de vapor."
+          },
+          "key_specs": [
+            "Physical root-hyphae cleaning of bare lumber (not merely spraying bleach or clear sealer over heavy growth)",
+            "Identifies moisture drivers such as bath fans venting into attic or missing crawlspace poly vapor barrier",
+            "Written change-order rules for hidden wet insulation removal (e.g., 10 M.R.S. § 1487)"
+          ],
+          "best_for": {
+            "en": "Dark-stained attic roof decking from unvented bath fans and damp crawlspace subfloor joists",
+            "es": "Entablado de ático manchado por humedad de extractores y viguetas húmedas en espacio bajo piso"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_mold_remediation_guide",
+            "epa_indoor_air_paint",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "moisture_dryout_and_clearance_verification",
+          "label": {
+            "en": "Targeted Surface Cleaning, Commercial Dehumidification & Clearance Prep",
+            "es": "Limpieza puntual, deshumidificación comercial y verificación de secado"
+          },
+          "description": {
+            "en": "Small-area localized non-porous/semi-porous cleanup, rapid 24–48 hour drying of recently wetted framing per EPA Brief Guide, moisture-meter mapping to confirm dry baseline, and coordination with independent third-party clearance testing where requested.",
+            "es": "Limpieza puntual en superficies no porosas, secado rápido en 24–48 horas de áreas recién mojadas según la guía EPA, registro de lecturas de humedad y coordinación con pruebas independientes de liberación si se solicitan."
+          },
+          "key_specs": [
+            "Documented pre- and post-drying wood/concrete moisture readings",
+            "Clear separation of remediation contractor from independent third-party clearance lab",
+            "Explicit written remediation scope and exclusions (CSLB written-scope checklist)"
+          ],
+          "best_for": {
+            "en": "Freshly dried plumbing/storm moisture zones and post-remediation clearance documentation",
+            "es": "Zonas húmedas recientes tras fugas y documentación de liberación de humedad"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_mold_cleanup_home",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Without disturbing visible mold spores, film the affected walls, joists, or attic decking from doorway distance, show the total room/zone footprint, and point out any nearby pipes, bath vents, or damp spots.",
+          "es": "Sin remover ni agitar el moho visible, grabe desde el acceso los muros, viguetas o techo del ático afectados, muestre el tamaño del área y señale tuberías o ventilaciones cercanas."
+        },
+        "why_pro_needs_these": {
+          "en": "Remediation estimators measure containment zipper barriers, HEPA air-scrubber sizing, affected porous drywall square footage, and safe exterior exhaust paths.",
+          "es": "Los estimadores calculan tamaño de barreras de contención, capacidad de equipos HEPA, área porosa a retirar y salida segura de escape al exterior."
+        }
+      },
+      "photos": [
+        {
+          "id": "mold_growth_wide",
+          "label": {
+            "en": "Wide view of affected area",
+            "es": "Vista general del área afectada"
+          },
+          "ask": {
+            "en": "Take a wide photo showing the room, basement, attic, or crawlspace where mold is visible.",
+            "es": "Tome una foto amplia mostrando la habitación, sótano, ático o espacio bajo piso con moho visible."
+          }
+        },
+        {
+          "id": "mold_surface_closeup",
+          "label": {
+            "en": "Closeup of stained surfaces",
+            "es": "Acercamiento a superficies afectadas"
+          },
+          "ask": {
+            "en": "Take a close photo showing the affected drywall, wood joists, insulation, or concrete surface.",
+            "es": "Tome una foto cercana mostrando la tablaroca, viguetas de madera, aislamiento o concreto afectado."
+          }
+        },
+        {
+          "id": "moisture_source_area",
+          "label": {
+            "en": "Nearby pipes or vents",
+            "es": "Tuberías o ventilaciones cercanas"
+          },
+          "ask": {
+            "en": "Photograph any nearby plumbing, bath fan vents, windows, or damp spots causing moisture.",
+            "es": "Fotografíe tuberías cercanas, extractores de baño, ventanas o zonas húmedas que causan la humedad."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "affected_mold_area_sqft",
+          "label": {
+            "en": "Approximate affected surface area",
+            "es": "Área aproximada con crecimiento visible"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate visible mold area (EPA notes areas >10 sq ft call for formal containment/professional remediation protocols).",
+            "es": "Estime el área con moho visible (la EPA indica protocolos formales de contención cuando supera 10 pies cuadrados)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "affected_room_or_zone_count",
+          "label": {
+            "en": "Number of affected rooms or zones",
+            "es": "Número de habitaciones o zonas afectadas"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Count each distinct room, closet, crawlspace bay, or attic section requiring containment.",
+            "es": "Cuente cada habitación, clóset, sótano o sección de ático que requiera contención."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "moisture_source_verification_and_mapping",
+          "public_text": {
+            "en": "Pinpointing and verifying correction of the underlying water leak, condensation, or high humidity source using moisture meters before or alongside remediation so mold cannot immediately regrow (EPA Mold Cleanup guidance)",
+            "es": "Localización y verificación de corrección de la fuga de agua, condensación o alta humedad con medidores de humedad antes o junto con la remediación para evitar el rebrote de moho (guía EPA)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "moisture_source_fixed",
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "hepa_containment_negative_air_and_removal",
+          "public_text": {
+            "en": "6-mil polyethylene containment barriers with zippered entry, HEPA negative-air scrubbers vented outdoors, HVAC vent sealing, controlled double-bagged removal of mold-colonized porous drywall/insulation/carpet, EPA 40 CFR Part 745 RRP lead-safe handling on pre-1978 painted drywall, and HEPA vacuuming plus damp wiping/wire-brushing of semi-porous wood framing",
+            "es": "Barreras de polietileno calibre 6 con acceso cerrado, extractores HEPA con presión negativa hacia el exterior, sellado de rejillas HVAC, retiro en doble bolsa de tablaroca/aislamiento/alfombra porosa afectada, manejo EPA 40 CFR Parte 745 en viviendas anteriores a 1978 y aspirado HEPA con limpieza de madera estructural"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "mold_location_and_area",
+          "source_ids": [
+            "epa_mold_remediation_guide",
+            "epa_indoor_air_paint",
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "structural_dryout_and_physical_removal_spec",
+          "public_text": {
+            "en": "Commercial dehumidification drying framing below target wood-moisture thresholds, emphasizing physical mold removal rather than painting or fogging over active mold growth, and naming any EPA-registered antimicrobial wipe if used",
+            "es": "Deshumidificación comercial para secar la estructura por debajo del umbral de humedad de la madera, priorizando el retiro físico del moho (sin solo pintar ni nebulizar encima) y especificando cualquier limpiador antimicrobiano registrado EPA"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "mold_surfaces_affected",
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_mold_remediation_guide"
+          ]
+        },
+        {
+          "id": "clearance_change_orders_and_warranty",
+          "public_text": {
+            "en": "Post-remediation visual and moisture-meter clearance log, explicit boundary on drywall put-back and independent third-party clearance lab testing, written change-order terms for hidden cavity growth (e.g., Maine 10 M.R.S. § 1487 above its threshold; other states differ), and written remediation workmanship warranty (16 CFR Part 701)",
+            "es": "Registro visual y de humedad posterior a la remediación, límite explícito respecto a reconstrucción de tablaroca y pruebas independientes de laboratorio, órdenes de cambio escritas si aparece moho oculto en cavidades y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "epa_mold_remediation_guide",
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "mold_location_and_area",
+          "label": {
+            "en": "Where mold is located",
+            "es": "Ubicación del moho"
+          },
+          "ask": {
+            "en": "Which area of your home has visible mold growth or heavy musty moisture?",
+            "es": "¿Qué área de su vivienda presenta crecimiento visible de moho o fuerte humedad?"
+          },
+          "why_public": {
+            "en": "Living-space drywall, unfinished basements, damp crawlspaces, and attic roof sheathing require different HEPA containment and drying setups.",
+            "es": "La tablaroca en habitaciones, sótanos sin acabar, espacios bajo piso y techos de ático requieren distinta contención HEPA y secado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Basement walls or floor area",
+                "es": "Muros o piso del sótano"
+              },
+              {
+                "en": "Crawlspace joists or subfloor",
+                "es": "Viguetas o subpiso en espacio bajo piso"
+              },
+              {
+                "en": "Attic roof decking or framing",
+                "es": "Entablado o armadura del ático"
+              },
+              {
+                "en": "Bathroom kitchen or interior rooms",
+                "es": "Baño, cocina o habitaciones interiores"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_mold_remediation_guide"
+          ]
+        },
+        {
+          "id": "moisture_source_fixed",
+          "label": {
+            "en": "Water leak status",
+            "es": "Estado de la fuente de humedad"
+          },
+          "ask": {
+            "en": "Has the water leak, roof drip, or high humidity causing the mold already been fixed?",
+            "es": "¿Ya se reparó la fuga de agua, gotera o exceso de humedad que originó el moho?"
+          },
+          "why_public": {
+            "en": "EPA remediation guidance requires stopping the active moisture source before or alongside removal so mold cannot regrow.",
+            "es": "La guía de la EPA exige detener la fuente activa de humedad antes o junto con el retiro para evitar que el moho vuelva a crecer."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes leak or moisture source is repaired",
+                "es": "Sí, la fuga o humedad ya está reparada"
+              },
+              {
+                "en": "No active leak or dampness continues",
+                "es": "No, sigue activa la fuga o humedad"
+              },
+              {
+                "en": "Not sure where moisture comes from",
+                "es": "No estoy seguro del origen de la humedad"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_mold_cleanup_home"
+          ]
+        },
+        {
+          "id": "mold_surfaces_affected",
+          "label": {
+            "en": "Affected materials",
+            "es": "Materiales afectados"
+          },
+          "ask": {
+            "en": "What surfaces have mold growth on them?",
+            "es": "¿Qué superficies presentan crecimiento de moho?"
+          },
+          "why_public": {
+            "en": "Porous drywall, carpet, and insulation usually require controlled bagged removal, whereas bare wood framing and concrete can be HEPA-cleaned and dried.",
+            "es": "La tablaroca, alfombra y aislamiento porosos suelen requerir retiro en bolsa, mientras que la madera estructural y concreto se limpian con HEPA y secado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Drywall baseboards or painted walls",
+                "es": "Tablaroca, zoclos o muros pintados"
+              },
+              {
+                "en": "Bare wood rafters joists or subfloor",
+                "es": "Vigas, viguetas o subpiso de madera"
+              },
+              {
+                "en": "Concrete block carpet or insulation",
+                "es": "Bloque de concreto, alfombra o aislamiento"
+              },
+              {
+                "en": "Multiple surface types",
+                "es": "Varios tipos de superficies"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_mold_remediation_guide"
+          ]
+        },
+        {
+          "id": "rebuild_or_remediation_only",
+          "label": {
+            "en": "Containment and put-back",
+            "es": "Solo remediación o reconstrucción"
+          },
+          "ask": {
+            "en": "Do you want mold removal and drying only, or also drywall and finish put-back afterward?",
+            "es": "¿Desea solo retiro de moho y secado, o también la reconstrucción de tablaroca y acabados después?"
+          },
+          "why_public": {
+            "en": "Many remediation specialists stop at clean dry framing; clarifying put-back prevents scope gaps between bids.",
+            "es": "Muchos especialistas terminan en la estructura limpia y seca; aclarar la reconstrucción evita diferencias entre ofertas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Mold removal containment and drying only",
+                "es": "Solo contención, retiro de moho y secado"
+              },
+              {
+                "en": "Remediation plus drywall and finish put-back",
+                "es": "Remediación más reconstrucción de tablaroca y acabados"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "leak_repair_and_independent_clearance_lab",
+          "public_text": {
+            "en": "Underlying plumbing, roofing, or waterproofing leak repairs and independent conflict-free third-party air/surface clearance lab testing unless itemized",
+            "es": "Reparaciones de plomería, techo o impermeabilización de origen y pruebas independientes de laboratorio de calidad de aire/superficie, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are plastic containment, HEPA negative-air scrubbers, physical porous removal, and final moisture readings included, and is third-party clearance testing separate?",
+            "es": "¿Incluye contención plástica, presión negativa HEPA, retiro físico de material poroso y lecturas de humedad, y las pruebas de laboratorio aparte?"
+          },
+          "source_ids": [
+            "epa_mold_remediation_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "drywall_cabinet_and_flooring_rebuild",
+          "public_text": {
+            "en": "Reinstalling drywall, insulation, cabinets, baseboards, flooring, or interior paint after remediation clearance unless explicitly bundled",
+            "es": "Reinstalación de tablaroca, aislamiento, gabinetes, zoclos, pisos o pintura tras liberar el área, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "Does this bid stop at clean dry framing, or include drywall, insulation, and paint restoration?",
+            "es": "¿Esta oferta termina en la estructura limpia y seca o incluye reposición de tablaroca, aislamiento y pintura?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "hvac_duct_cleaning_and_contents_packout",
+          "public_text": {
+            "en": "Whole-home HVAC duct cleaning, furniture pack-out/storage, or specialized upholstery/contents cleaning unless listed",
+            "es": "Limpieza completa de ductos HVAC, embalaje y resguardo de muebles o limpieza especializada de pertenencias, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "How are nearby HVAC returns sealed during work, and what personal items should be moved out beforehand?",
+            "es": "¿Cómo se sellan los retornos de aire acondicionado durante el trabajo y qué objetos personales deben retirarse antes?"
+          },
+          "source_ids": [
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_mold_cleanup_home",
+          "title": "US EPA: Mold Cleanup in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_mold_remediation_guide",
+          "title": "US EPA: Mold Remediation in Schools and Commercial Buildings Guide",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_rrp_lead",
+          "title": "US EPA: Lead Renovation, Repair and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: EPA Lead-Based Paint Poisoning Prevention in Residential Structures",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "plumbing.repair",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -20665,6 +21658,499 @@
           "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
           "publisher": "",
           "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "septic_system.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "septic-system-replacement"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "tank_baffle_filter_and_riser_repair",
+          "label": {
+            "en": "Tank Pump-Out, Inlet/Outlet Baffle Replacement & Access Riser Upgrade",
+            "es": "Vaciado, reemplazo de mamparas/filtro de salida y elevadores de acceso"
+          },
+          "description": {
+            "en": "Pumping down the tank for visual inspection, replacing corroded concrete or missing PVC inlet/outlet sanitary T-baffles, installing an effluent filter, sealing cracked tank lids, and adding watertight grade-level risers.",
+            "es": "Vaciado para inspección visual, reposición de mamparas sanitarias de entrada/salida, instalación de filtro de efluentes, sellado de tapas agrietadas y elevadores herméticos al nivel del suelo."
+          },
+          "key_specs": [
+            "Tank pump-out and disposal manifest prior to baffle/lid repair (EPA SepticSmart)",
+            "Schedule 40 PVC sanitary tee baffles + removable effluent screen",
+            "Watertight bolted risers to eliminate future digging for routine inspections"
+          ],
+          "best_for": {
+            "en": "Solids escaping into drainfield, missing outlet baffles, cracked concrete lids, and buried access hatches",
+            "es": "Paso de sólidos al campo de absorción, mamparas dañadas, tapas agrietadas y registros enterrados"
+          },
+          "source_ids": [
+            "epa_septic_care",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "distribution_box_and_effluent_pump_repair",
+          "label": {
+            "en": "Distribution Box Leveling/Replacement, Effluent Pump & Float-Alarm Repair",
+            "es": "Nivelación o cambio de caja de distribución, bomba de efluentes y alarma"
+          },
+          "description": {
+            "en": "811 locate, OSHA-safe excavation to replace tipped/deteriorated distribution boxes with speed levelers so all leach trenches share flow evenly, or replacing failed submersible effluent pumps, tethered floats, check valves, and high-water alarms.",
+            "es": "Localización 811, excavación segura OSHA para cambiar cajas de distribución desniveladas con niveladores de flujo, o sustitución de bomba de efluentes, flotadores, válvula check y alarma."
+          },
+          "key_specs": [
+            "Speed levelers confirmed with water-flow test across every drainfield outlet",
+            "Named pump horsepower, switch rating, check valve, and watertight splice kit",
+            "Separate pump/component warranty vs labor warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Uneven drainfield flooding, sounding septic high-water alarms, and failed mound/lift pumps",
+            "es": "Inundación desigual en zanjas, alarmas de nivel alto y bombas de efluentes fallando"
+          },
+          "source_ids": [
+            "epa_septic_overview",
+            "mn_ops_811_dig",
+            "osha_trenching_excavation",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "sewer_pipe_and_drainfield_spot_remediation",
+          "label": {
+            "en": "Crushed House-to-Tank Line Repair & Localized Drainfield Trench Remediation",
+            "es": "Reparación de línea casa-tanque aplastada y remediación puntual de campo de absorción"
+          },
+          "description": {
+            "en": "Replacing root-invaded or belly-sagged Schedule 40 PVC building sewer/effluent piping, clearing roots, repairing localized damaged leach-field chambers/pipes under county health permit where required, and clean backfilling.",
+            "es": "Cambio de tramos aplastados o invadidos por raíces en PVC Cédula 40, despeje de raíces, reparación puntual de cámaras/zanjas con permiso sanitario local si aplica y relleno limpio."
+          },
+          "key_specs": [
+            "Gravity slope verification + cleanout installation between house and tank",
+            "County environmental health repair permit check before altering drainfield trenches",
+            "Written as-built depth diagram & change-order rules (e.g., A.R.S. § 32-1158)"
+          ],
+          "best_for": {
+            "en": "Root-clogged or crushed yard lines between house and tank and localized leach-trench repairs",
+            "es": "Tuberías aplastadas o con raíces entre casa y tanque y fallas puntuales de zanja"
+          },
+          "source_ids": [
+            "epa_septic_care",
+            "osha_trenching_excavation",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk from the driveway/street gate across the yard to the septic tank lids or soggy ground area, showing trees, decks, or fences in the path and any outdoor septic electrical alarm box.",
+          "es": "Camine desde la entrada o portón por el patio hasta las tapas sépticas o zonas húmedas, mostrando árboles, tarimas o cercas en el camino y cualquier caja de alarma exterior."
+        },
+        "why_pro_needs_these": {
+          "en": "Septic technicians check vacuum-truck hose distance, mini-excavator gate clearance, tree-root zones over drainfields, and alarm/pump panel type before dispatching.",
+          "es": "Los técnicos verifican distancia de manguera del camión, ancho de portón para miniexcavadora, raíces cercanas y tipo de tablero de alarma."
+        }
+      },
+      "photos": [
+        {
+          "id": "tank_lid_or_yard_area",
+          "label": {
+            "en": "Yard over septic area",
+            "es": "Patio sobre el área séptica"
+          },
+          "ask": {
+            "en": "Take a wide photo showing the yard over your septic tank, risers, or any soggy spots.",
+            "es": "Tome una foto amplia mostrando el patio sobre su tanque séptico, registros o zonas húmedas."
+          }
+        },
+        {
+          "id": "control_panel_or_alarm",
+          "label": {
+            "en": "Control box if present",
+            "es": "Tablero de control si existe"
+          },
+          "ask": {
+            "en": "If your system has an outdoor electrical box or alarm panel, take a clear photo of it.",
+            "es": "Si su sistema tiene una caja eléctrica o panel de alarma exterior, tome una foto clara."
+          }
+        },
+        {
+          "id": "driveway_truck_access",
+          "label": {
+            "en": "Access path from street",
+            "es": "Ruta de acceso desde la calle"
+          },
+          "ask": {
+            "en": "Photograph the gate, driveway, or yard path a vacuum truck or small excavator will use.",
+            "es": "Fotografíe el portón, entrada o pasillo que usará el camión de vaciado o miniexcavadora."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "tank_capacity_gallons",
+          "label": {
+            "en": "Approximate septic tank size (if known)",
+            "es": "Capacidad aproximada del tanque séptico (si la conoce)"
+          },
+          "unit": "gallons",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Check prior pumping receipts or county septic permit (typically 1,000–1,500 gallons for 3–4 bedroom homes).",
+            "es": "Revise recibos de vaciado previos o el permiso del condado (típicamente 1,000–1,500 galones)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "affected_line_or_trench_lf",
+          "label": {
+            "en": "Approximate distance from house to tank or street access",
+            "es": "Distancia aproximada de la casa al tanque o acceso"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Pace from the driveway/street where a truck can park to the tank area (helps gauge vacuum hose length).",
+            "es": "Mida en pasos desde donde puede estacionar el camión hasta la zona del tanque."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "tank_pumpout_baffle_and_riser_inspection",
+          "public_text": {
+            "en": "Tank pump-out prior to structural inspection, verifying inlet/outlet sanitary T-baffles, effluent filter cleaning or upgrade, tank lid crack sealing, and watertight access riser installation where scoped",
+            "es": "Vaciado del tanque antes de la inspección estructural, verificación de mamparas sanitarias de entrada y salida, limpieza o mejora del filtro de efluentes, sellado de tapas y colocación de elevadores herméticos si se incluye"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "septic_symptom_type",
+          "source_ids": [
+            "epa_septic_care",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "distribution_box_pump_and_line_repair",
+          "public_text": {
+            "en": "811 underground utility locate and OSHA-safe excavation to level or replace corroded distribution boxes with speed levelers, repair crushed Schedule 40 PVC sewer/effluent lines, and test or replace failed effluent pumps, float switches, and high-water alarms",
+            "es": "Localización 811 y excavación segura OSHA para nivelar o reemplazar cajas de distribución corroídas, reparar tuberías PVC Cédula 40 dañadas y probar o cambiar bombas de efluentes, flotadores y alarmas de nivel alto"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "septic_system_style",
+          "source_ids": [
+            "epa_septic_overview",
+            "mn_ops_811_dig",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "drainfield_diagnosis_and_health_permits",
+          "public_text": {
+            "en": "Diagnosing drainfield/leach-field saturation, root intrusion, or failed trenches, handling required county environmental-health repair permits (checked against separate local permit records), and clean backfill over excavated areas",
+            "es": "Diagnóstico de saturación en campo de absorción, invasión de raíces o zanjas dañadas, gestión de permisos sanitarios del condado cuando apliquen y relleno limpio de las áreas excavadas"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "yard_access_and_pump_history",
+          "source_ids": [
+            "epa_septic_care",
+            "epa_septic_overview",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "as_built_diagram_change_orders_and_warranty",
+          "public_text": {
+            "en": "Written as-built repair sketch showing tank/distribution-box depths, written change-order terms if excavation reveals full drainfield failure (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ), and separate pump/parts vs workmanship warranties (16 CFR Part 701)",
+            "es": "Croquis escrito de la reparación mostrando profundidades de tanque y caja de distribución, órdenes de cambio escritas si la excavación revela falla total del campo de absorción y garantías por separado de bombas/piezas y mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "septic_symptom_type",
+          "label": {
+            "en": "Main septic issue",
+            "es": "Problema principal del sistema séptico"
+          },
+          "ask": {
+            "en": "What problem are you noticing with your septic system right now?",
+            "es": "¿Qué problema observa actualmente en su sistema séptico?"
+          },
+          "why_public": {
+            "en": "Slow indoor drains, soggy grass over the drainfield, broken baffles, and sounding pump alarms point to distinct septic repairs.",
+            "es": "Los drenajes lentos, el pasto encharcado sobre el campo de absorción, las mamparas rotas y las alarmas de bomba requieren reparaciones distintas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Slow drains or sewage backing up inside",
+                "es": "Drenajes lentos o retorno dentro de casa"
+              },
+              {
+                "en": "Soggy grass or odors over tank or yard",
+                "es": "Pasto húmedo o malos olores en el patio"
+              },
+              {
+                "en": "Alarm beeping or effluent pump not running",
+                "es": "Alarma sonando o bomba sin funcionar"
+              },
+              {
+                "en": "Failed inspection broken lid or baffle",
+                "es": "Inspección fallida, tapa rota o mampara dañada"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_septic_care"
+          ]
+        },
+        {
+          "id": "septic_system_style",
+          "label": {
+            "en": "Type of septic system",
+            "es": "Tipo de sistema séptico"
+          },
+          "ask": {
+            "en": "Do you know whether your home has a standard gravity septic tank or a pumped mound or aerobic system?",
+            "es": "¿Sabe si su vivienda tiene un tanque séptico por gravedad o un sistema con bomba, montículo o aeróbico?"
+          },
+          "why_public": {
+            "en": "Pumped and aerobic systems include electrical control panels, float switches, and aerators that require specialized parts.",
+            "es": "Los sistemas con bomba o aeróbicos incluyen tableros eléctricos, flotadores y aireadores con refacciones específicas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard gravity tank and drainfield",
+                "es": "Tanque estándar por gravedad y campo de absorción"
+              },
+              {
+                "en": "Pumped mound or aerobic treatment unit",
+                "es": "Sistema con bomba, montículo o unidad aeróbica"
+              },
+              {
+                "en": "Cesspool or older block tank",
+                "es": "Pozo negro o tanque antiguo de bloque"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_septic_overview"
+          ]
+        },
+        {
+          "id": "yard_access_and_pump_history",
+          "label": {
+            "en": "Tank access and yard clearance",
+            "es": "Acceso al tanque y al patio"
+          },
+          "ask": {
+            "en": "Are the septic lids exposed or buried, and can a pump truck or small excavator reach the yard?",
+            "es": "¿Las tapas sépticas están visibles o enterradas y puede entrar un camión de vaciado o miniexcavadora al patio?"
+          },
+          "why_public": {
+            "en": "Digging up buried lids under decks, trees, or narrow fences changes excavation scope and hose reach.",
+            "es": "Excavar tapas enterradas cerca de tarimas, árboles o cercas angostas cambia el alcance de excavación y mangueras."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Lids exposed with clear yard access",
+                "es": "Tapas expuestas con acceso despejado"
+              },
+              {
+                "en": "Buried lids in open lawn",
+                "es": "Tapas enterradas en jardín abierto"
+              },
+              {
+                "en": "Tight gate trees or patio near tank",
+                "es": "Portón angosto, árboles o patio cerca del tanque"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_septic_care",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "recent_tank_pumping",
+          "label": {
+            "en": "Recent tank pumping",
+            "es": "Vaciado reciente del tanque"
+          },
+          "ask": {
+            "en": "Has the septic tank been pumped recently, or will pumping be needed before diagnosing?",
+            "es": "¿El tanque séptico se vació recientemente o requerirá vaciado antes del diagnóstico?"
+          },
+          "why_public": {
+            "en": "Inspecting baffles, cracks, and outlet tees safely requires pumping down the tank before diagnosing.",
+            "es": "Inspeccionar mamparas, grietas y salidas de forma segura requiere vaciar el tanque previamente."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Needs pumping included with repair",
+                "es": "Necesita vaciado incluido en la reparación"
+              },
+              {
+                "en": "Already pumped very recently",
+                "es": "Ya fue vaciado recientemente"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_septic_care"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "full_drainfield_replacement_and_perc_testing",
+          "public_text": {
+            "en": "Full new drainfield engineering, county soil percolation testing, or full septic tank replacement if inspection confirms structural collapse",
+            "es": "Ingeniería de un campo de absorción completamente nuevo, pruebas de percolación del suelo o reemplazo total del tanque si hay colapso estructural"
+          },
+          "ask_bidder": {
+            "en": "If tank pumping reveals drainfield failure or a collapsed tank, how is expanded work documented before proceeding?",
+            "es": "Si el vaciado revela falla del campo de absorción o tanque colapsado, ¿cómo se documenta el trabajo adicional antes de proceder?"
+          },
+          "source_ids": [
+            "epa_septic_overview",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "lawn_sod_trees_and_sprinkler_restoration",
+          "public_text": {
+            "en": "Replacing mature trees, ornamental shrubs, sod, fences, or unmarked private irrigation lines disturbed along excavation paths unless itemized",
+            "es": "Reposición de árboles, arbustos, pasto en rollo, cercas o tuberías privadas de riego sin marcar alteradas al excavar, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does backfill leave rough-graded soil, or are topsoil, seeding, and sprinkler repairs included?",
+            "es": "¿El relleno queda en tierra nivelada o incluye tierra vegetal, resiembra y reparación de riego?"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "indoor_sewage_cleanup_and_electrical_panel",
+          "public_text": {
+            "en": "Interior basement sewage sanitization/drying and main house electrical panel upgrades feeding outdoor pump alarms",
+            "es": "Limpieza sanitaria y secado de retornos en interiores y actualizaciones del tablero eléctrico principal que alimenta alarmas exteriores"
+          },
+          "ask_bidder": {
+            "en": "Are dedicated pump electrical circuits from the main panel included or handled by an electrician?",
+            "es": "¿Los circuitos eléctricos dedicados desde el tablero principal están incluidos o los realiza un electricista aparte?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_septic_care",
+          "title": "US EPA SepticSmart: How to Care for Your Septic System",
+          "publisher": "",
+          "url": "https://www.epa.gov/septic/how-care-your-septic-system",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_septic_overview",
+          "title": "US EPA: Septic Systems (Onsite/Decentralized Wastewater)",
+          "publisher": "",
+          "url": "https://www.epa.gov/septic",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_trenching_excavation",
+          "title": "US OSHA: Trenching and Excavation Safety",
+          "publisher": "",
+          "url": "https://www.osha.gov/trenching-excavation",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Underground Facility Damage Prevention (811 Example)",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
           "checked_on": "2026-12-27"
         },
         {

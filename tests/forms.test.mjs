@@ -13,8 +13,8 @@ import {
 
 test("catalog integrity, unique order, parent links, translations and copies", () => {
   const forms = listForms();
-  assert.equal(forms.length, 47);
-  assert.equal(new Set(forms.map(f => f.pack_id)).size, 47);
+  assert.equal(forms.length, 50);
+  assert.equal(new Set(forms.map(f => f.pack_id)).size, 50);
   let count = 0;
   for (const {pack_id} of forms) {
     const form = getForm(pack_id);
@@ -33,7 +33,7 @@ test("catalog integrity, unique order, parent links, translations and copies", (
     form.questions.length = 0;
     assert.ok(getForm(pack_id).questions.length);
   }
-  assert.equal(count, 152);
+  assert.equal(count, 203);
   assert.equal(getSchema().additionalProperties, false);
   assert.throws(() => getForm("no.pack"), RangeError);
   assert.throws(() => getSchema("other"), RangeError);
@@ -90,8 +90,8 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
 
 test("published 5-module trade packs integrity and defensive copies", () => {
   const packs = listFiveModulePacks();
-  assert.equal(packs.length, 45);
-  assert.equal(new Set(packs.map(p => p.pack_id)).size, 45);
+  assert.equal(packs.length, 48);
+  assert.equal(new Set(packs.map(p => p.pack_id)).size, 48);
   for (const summary of packs) {
     assert.ok(summary.variants_count > 0);
     const pack = getFiveModulePack(summary.pack_id);
