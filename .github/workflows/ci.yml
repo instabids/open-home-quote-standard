@@ -45,7 +45,7 @@ jobs:
           forms = json.loads(Path("ohqs_schema/forms.json").read_text())
           fv = Draft202012Validator(form_schema, format_checker=FormatChecker())
           pv = Draft202012Validator(pack_schema, format_checker=FormatChecker())
-          assert len(forms) == 59
+          assert len(forms) == 75
           for f in forms:
               fv.validate(f)
               pv.validate(f)

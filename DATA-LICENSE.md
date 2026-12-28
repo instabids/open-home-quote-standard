@@ -6,9 +6,9 @@ overlay snapshots in `ohqs_schema/city-overlays.v1.json` are adapted from the
 by InstaBids Labs, Inc., snapshot 2026-12-28, under
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-- `ohqs_schema/forms.json` selects 59 ordered bilingual forms (239 questions), answer types, and branching rules.
-- `ohqs_schema/five-module-packs.v1.json` includes 57 published 5-module residential trade packs with material-system variants, media prompts, measurements, scope items, questions, and exclusions.
-- `ohqs_schema/city-overlays.v1.json` includes 76 published flagship municipal permit overlays across 45 U.S. states + DC (62 cities) grounded in dated official municipal, county, and state `.gov` records, together with their required `public_disclaimer` text.
+- `ohqs_schema/forms.json` selects 75 ordered bilingual forms (303 questions), answer types, and branching rules.
+- `ohqs_schema/five-module-packs.v1.json` includes 73 published 5-module residential trade packs with material-system variants, media prompts, measurements, scope items, questions, and exclusions.
+- `ohqs_schema/city-overlays.v1.json` includes 77 published flagship municipal permit overlays across 45 U.S. states + DC (63 cities) grounded in dated official municipal, county, and state `.gov` records, together with their required `public_disclaimer` text.
 
 Credit the source, link the license, preserve the `public_disclaimer` text when displaying
 municipal permit overlays, and indicate further changes when reusing these data.

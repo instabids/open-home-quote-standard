@@ -15,8 +15,8 @@ from ohqs_schema import (
 class Forms(TestCase):
     def test_snapshot(self):
         records = list_forms()
-        self.assertEqual(len(records), 59)
-        self.assertEqual(len({r["pack_id"] for r in records}), 59)
+        self.assertEqual(len(records), 75)
+        self.assertEqual(len({r["pack_id"] for r in records}), 75)
         count = 0
         for row in records:
             self.assertIn(row["complexity_tier"], {"light", "standard", "heavy"})
@@ -38,7 +38,7 @@ class Forms(TestCase):
                 count += 1
             form["questions"].clear()
             self.assertTrue(get_form(row["pack_id"])["questions"])
-        self.assertEqual(count, 239)
+        self.assertEqual(count, 303)
         self.assertFalse(get_schema()["additionalProperties"])
         with self.assertRaises(KeyError):
             get_form("unknown")
@@ -57,10 +57,10 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 76)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 76)
+        self.assertEqual(len(overlays), 77)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 77)
         self.assertIn("fl-tampa__work-exempt-and-express-permits", {o["overlay_id"] for o in overlays})
-        self.assertNotIn("az-phoenix__work-exempt-from-permit-building-and-electrical", {o["overlay_id"] for o in overlays})
+        self.assertIn("az-phoenix__work-exempt-from-permit-building-and-electrical", {o["overlay_id"] for o in overlays})
         pack_ids = {f["pack_id"] for f in list_forms()}
         allowed_states = {
             "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
@@ -106,8 +106,8 @@ class Forms(TestCase):
 
     def test_five_module_packs(self):
         packs = list_five_module_packs()
-        self.assertEqual(len(packs), 57)
-        self.assertEqual(len({p["pack_id"] for p in packs}), 57)
+        self.assertEqual(len(packs), 73)
+        self.assertEqual(len({p["pack_id"] for p in packs}), 73)
         for row in packs:
             self.assertGreater(row["variants_count"], 0)
             pack = get_five_module_pack(row["pack_id"])
@@ -155,5 +155,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.12.0"', cff)
+        self.assertIn('version: "1.13.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

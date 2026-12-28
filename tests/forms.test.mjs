@@ -13,8 +13,8 @@ import {
 
 test("catalog integrity, unique order, parent links, translations and copies", () => {
   const forms = listForms();
-  assert.equal(forms.length, 59);
-  assert.equal(new Set(forms.map(f => f.pack_id)).size, 59);
+  assert.equal(forms.length, 75);
+  assert.equal(new Set(forms.map(f => f.pack_id)).size, 75);
   let count = 0;
   for (const {pack_id, complexity_tier, permit_relevance} of forms) {
     assert.ok(["light", "standard", "heavy"].includes(complexity_tier), `Invalid complexity_tier on ${pack_id}`);
@@ -37,7 +37,7 @@ test("catalog integrity, unique order, parent links, translations and copies", (
     form.questions.length = 0;
     assert.ok(getForm(pack_id).questions.length);
   }
-  assert.equal(count, 239);
+  assert.equal(count, 303);
   assert.equal(getSchema().additionalProperties, false);
   assert.throws(() => getForm("no.pack"), RangeError);
   assert.throws(() => getSchema("other"), RangeError);
@@ -51,10 +51,10 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 76);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 76);
+  assert.equal(overlays.length, 77);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 77);
   assert.ok(overlays.some(o => o.overlay_id === "fl-tampa__work-exempt-and-express-permits"));
-  assert.ok(!overlays.some(o => o.overlay_id === "az-phoenix__work-exempt-from-permit-building-and-electrical"));
+  assert.ok(overlays.some(o => o.overlay_id === "az-phoenix__work-exempt-from-permit-building-and-electrical"));
   const packIds = new Set(listForms().map(f => f.pack_id));
   const allowedStates = new Set([
     "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
@@ -97,8 +97,8 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
 
 test("published 5-module trade packs integrity and defensive copies", () => {
   const packs = listFiveModulePacks();
-  assert.equal(packs.length, 57);
-  assert.equal(new Set(packs.map(p => p.pack_id)).size, 57);
+  assert.equal(packs.length, 73);
+  assert.equal(new Set(packs.map(p => p.pack_id)).size, 73);
   for (const summary of packs) {
     assert.ok(summary.variants_count > 0);
     const pack = getFiveModulePack(summary.pack_id);
@@ -112,7 +112,7 @@ test("published 5-module trade packs integrity and defensive copies", () => {
   assert.throws(() => getFiveModulePack("no.pack"), RangeError);
 });
 
-test("physical safety (§3.5) across all 59 forms and 57 five-module packs (photos, site_measurements, questions, video)", () => {
+test("physical safety (§3.5) across all 75 forms and 73 five-module packs (photos, site_measurements, questions, video)", () => {
   const unsafe = /(?<!never\s)(?<!not\s)(?<!don't\s)(?:open\s+(?:only\s+)?the\s+(?:hinged\s+)?(?:outer\s+)?(?:hinged\s+)?(?:panel|breaker|door)|open\s+the\s+panel|open\s+the\s+breaker|remove\s+the\s+panel\s+cover)|inside\s+the\s+breaker|(?<!nunca\s)(?<!no\s)(?<!sin\s)(?:abra\s+(?:solo\s+)?la\s+puerta|abrir\s+(?:la\s+puerta\s+del\s+|el\s+)?panel)|dentro\s+del\s+panel|walk\s+slowly\s+from\s+the\s+leak\s+origin\s+through\s+every\s+wet\s+room|recorra\s+lentamente\s+desde\s+el\s+origen\s+de\s+la\s+fuga\s+por\s+cada\s+habitaci|with\s+outer\s+door\s+open|con\s+la\s+puerta\s+abatible\s+abierta|read\s+the\s+(?:rating|number)\s+(?:stamped|printed)\s+on\s+the\s+main\s+(?:breaker|shutoff)|lea\s+el\s+(?:valor|número)\s+(?:grabado|impreso)\s+en\s+(?:la\s+palanca\s+del|el)\s+interruptor\s+principal|count\s+breaker\s+handles\s+visible\s+inside\s+the\s+outer\s+door|cuente\s+los\s+interruptores\s+visibles\s+dentro\s+de\s+la\s+puerta\s+exterior|printed\s+on\s+top\s+switch|if\s+visible\s+on\s+handle|if\s+printed\s+on\s+main\s+breaker|brand\s+on\s+the\s+panel\s+door\s+label/i;
   for (const { pack_id } of listForms()) {
     const ser = JSON.stringify(getForm(pack_id));
