@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 85,
+  "total_packs": 89,
   "packs": [
     {
       "schema_version": "1.0",
@@ -238,7 +238,7 @@
             "es": "Tipo de ADU y estado de planos"
           },
           "ask": {
-            "en": "Are you planning a detached backyard ADU, an attached addition, or an existing garage conversion—and do you already have stamped architectural/permit plans?",
+            "en": "Are you planning a detached backyard ADU, an attached addition, or an existing garage conversion - and do you already have stamped architectural/permit plans?",
             "es": "¿Planea construir una unidad accesoria (ADU) independiente en el patio, una ampliación adosada o conversión de garaje existente, y ya cuenta con planos arquitectónicos autorizados?"
           },
           "why_public": {
@@ -249,11 +249,11 @@
             "type": "choice",
             "options": [
               {
-                "en": "Detached backyard ADU — need design-build plans & permits",
+                "en": "Detached backyard ADU - need design-build plans & permits",
                 "es": "ADU independiente en patio — necesito diseño y permisos"
               },
               {
-                "en": "Detached backyard ADU — already have permit-ready plans",
+                "en": "Detached backyard ADU - already have permit-ready plans",
                 "es": "ADU independiente — ya tengo planos listos para permiso"
               },
               {
@@ -293,15 +293,15 @@
             "type": "choice",
             "options": [
               {
-                "en": "Compact studio — clean functional finishes",
+                "en": "Compact studio - clean functional finishes",
                 "es": "Estudio compacto — acabados funcionales"
               },
               {
-                "en": "Single-bedroom suite — mid-range finishes",
+                "en": "Single-bedroom suite - mid-range finishes",
                 "es": "Suite de recámara sencilla — gama media"
               },
               {
-                "en": "Multi-bedroom layout — full kitchen & laundry",
+                "en": "Multi-bedroom layout - full kitchen & laundry",
                 "es": "Varias recámaras — cocina y lavandería completas"
               },
               {
@@ -326,7 +326,7 @@
             "es": "Terreno, acceso y servicios"
           },
           "ask": {
-            "en": "Is the build area flat with clear truck/crane access, or is it sloped/narrow—and how far is it from your main house electrical panel and sewer/water lines?",
+            "en": "Is the build area flat with clear truck/crane access, or is it sloped/narrow - and how far is it from your main house electrical panel and sewer/water lines?",
             "es": "¿El terreno de obra es plano con buen acceso vehicular o es inclinado/estrecho, y a qué distancia están el tablero eléctrico principal y las líneas de agua y drenaje?"
           },
           "why_public": {
@@ -349,7 +349,7 @@
                 "es": "Terreno inclinado, árboles/bodega por retirar o fosa séptica"
               },
               {
-                "en": "Existing garage structure — utilities already adjacent",
+                "en": "Existing garage structure - utilities already adjacent",
                 "es": "Garaje existente con servicios muy cercanos"
               }
             ],
@@ -9115,7 +9115,7 @@
                 "es": "Hay líneas de riego, piscina o drenaje cerca"
               },
               {
-                "en": "Neither — standard yard/soil settlement",
+                "en": "Neither - standard yard/soil settlement",
                 "es": "Ninguno — asentamiento normal del terreno"
               },
               {
@@ -9151,7 +9151,7 @@
             "type": "choice",
             "options": [
               {
-                "en": "Yes — include joint and crack sealing in bid",
+                "en": "Yes - include joint and crack sealing in bid",
                 "es": "Sí — incluir sellado de juntas y grietas"
               },
               {
@@ -18536,7 +18536,7 @@
             "type": "choice",
             "options": [
               {
-                "en": "Along house foundation — yard slopes away",
+                "en": "Along house foundation - yard slopes away",
                 "es": "Junto a la cimentación — el terreno cae hacia afuera"
               },
               {
@@ -18624,7 +18624,7 @@
             "type": "choice",
             "options": [
               {
-                "en": "Open lawn — restore with topsoil & sod or seed",
+                "en": "Open lawn - restore with topsoil & sod or seed",
                 "es": "Jardín abierto — restaurar con tierra y pasto o semilla"
               },
               {
@@ -18636,7 +18636,7 @@
                 "es": "Cruza líneas de riego, cerca o andador"
               },
               {
-                "en": "Narrow side gate — hand-digging required",
+                "en": "Narrow side gate - hand-digging required",
                 "es": "Puerta lateral angosta — requiere excavación manual"
               }
             ],
@@ -27274,11 +27274,11 @@
             "type": "choice",
             "options": [
               {
-                "en": "Single layer asphalt shingles — full tear-off preferred",
+                "en": "Single layer asphalt shingles - full tear-off preferred",
                 "es": "Una capa de teja asfáltica — prefiero retiro total"
               },
               {
-                "en": "Single layer asphalt shingles — open to code-allowed roof-over",
+                "en": "Single layer asphalt shingles - open to code-allowed roof-over",
                 "es": "Una capa de teja asfáltica — abierto a sobre-techo si se permite"
               },
               {
@@ -27462,6 +27462,485 @@
           "title": "NIST: Buildings and Construction Research",
           "publisher": "",
           "url": "https://www.nist.gov/buildings-construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "mini_split.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "mini-split-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "single_zone_inverter_wall_mini_split",
+          "label": {
+            "en": "Single-Zone Inverter Wall-Mounted Mini-Split Heat Pump (ENERGY STAR)",
+            "es": "Minisplit inverter bomba de calor de una zona en muro (ENERGY STAR)"
+          },
+          "description": {
+            "en": "Dedicated 1-to-1 outdoor inverter condenser paired with a quiet high-efficiency wall-mounted air handler, short insulated lineset in UV line-hide, gravity drain, and dedicated exterior disconnect.",
+            "es": "Condensadora inverter 1 a 1 acoplada a unidad interior silenciosa de muro, línea de cobre aislada con canaleta UV, drenaje por gravedad y desconectador eléctrico exterior."
+          },
+          "key_specs": [
+            "Highest SEER2/HSPF2 efficiency and zero cross-room thermostat conflicts",
+            "Low-GWP EPA AIM compliant refrigerant with nitrogen pressure + micron vacuum commissioning",
+            "Ideal for garages, home offices, sunrooms, ADUs, and master bedrooms"
+          ],
+          "best_for": {
+            "en": "Adding heating & cooling to a single bonus room, garage workshop, sunroom, or ADU",
+            "es": "Climatizar un cuarto adicional, garaje, estudio o ADU independiente"
+          },
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "ecfr_10_430_hvac",
+            "epa_aim_hfc"
+          ]
+        },
+        {
+          "id": "multi_zone_inverter_mini_split_system",
+          "label": {
+            "en": "Multi-Zone Inverter Mini-Split (2–5 Independent Indoor Zones on 1 Outdoor Condenser)",
+            "es": "Sistema minisplit inverter multizona (varias habitaciones con una condensadora)"
+          },
+          "description": {
+            "en": "Single compact outdoor inverter heat pump serving multiple individually controlled rooms via wall mounts, floor consoles, or recessed ceiling cassettes with branch distribution and line-hide covers.",
+            "es": "Una sola condensadora inverter exterior alimentando varias habitaciones con control independiente mediante unidades de muro, consola o casete en techo."
+          },
+          "key_specs": [
+            "Room-by-room Manual J sizing prevents short-cycling in smaller bedrooms",
+            "Specifies exact lineset footage, wall-sleeve sealing, and condensate pump needs per zone",
+            "Separate written factory compressor/parts and installer labor warranties (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Ductless older homes, additions, and multi-room renovations wanting minimal outdoor units",
+            "es": "Casas sin ductos, ampliaciones y remodelaciones multihabitación"
+          },
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "osha_3075_electrical_hazards",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "cold_climate_hyper_heat_mini_split",
+          "label": {
+            "en": "Cold-Climate (Low-Ambient) Inverter Heat Pump Mini-Split + Snow Stand",
+            "es": "Minisplit bomba de calor para clima frío extremo con soporte elevado para nieve"
+          },
+          "description": {
+            "en": "ENERGY STAR Cold-Climate rated vapor-injection inverter heat pump engineered to maintain strong heating output in sub-freezing winter temperatures, mounted on an elevated base-pan heater snow stand.",
+            "es": "Bomba de calor inverter certificada para clima frío que mantiene calefacción eficiente bajo cero, montada en soporte elevado sobre el nivel de nieve con drenaje libre de hielo."
+          },
+          "key_specs": [
+            "Specifies rated heating BTU capacity at 5°F / -15°F rather than mild-weather ratings only",
+            "Elevated heavy-duty snow stand protects defrost drainage from ice buildup",
+            "Verifies whole-home backup heat plan and electrical capacity with local code"
+          ],
+          "best_for": {
+            "en": "Northern/mountain winters replacing baseboard electric, oil, or propane heating",
+            "es": "Inviernos muy fríos sustituyendo calefacción eléctrica resistiva o propano"
+          },
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "ecfr_10_430_hvac",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Film each room and wall where an indoor mini-split head will go, then walk outside to show the condenser pad spot, exterior wall routing path, and the closed exterior of your main electrical panel (never open panel covers).",
+          "es": "Grabe cada habitación y muro donde irá la unidad interior, salga para mostrar la ubicación de la condensadora, la ruta exterior de tuberías y el exterior cerrado del tablero eléctrico principal (nunca abra cubiertas)."
+        },
+        "why_pro_needs_these": {
+          "en": "HVAC pros estimate lineset length, condensate drainage slope, exterior line-hide aesthetics, and electrical conduit distance accurately.",
+          "es": "Los instaladores calculan largo de tuberías, pendiente de drenaje, canaleta exterior y distancia del circuito eléctrico con precisión."
+        }
+      },
+      "photos": [
+        {
+          "id": "interior_wall_mounting_spots",
+          "label": {
+            "en": "Planned indoor unit wall(s)",
+            "es": "Muro interior para la unidad"
+          },
+          "ask": {
+            "en": "Photograph each wall where an indoor mini-split head will mount, showing ceiling clearance and nearby windows or closets.",
+            "es": "Fotografíe cada muro donde irá la unidad interior mostrando espacio libre al techo y ventanas o puertas cercanas."
+          }
+        },
+        {
+          "id": "outdoor_condenser_location",
+          "label": {
+            "en": "Outdoor condenser pad/wall area",
+            "es": "Área exterior para la condensadora"
+          },
+          "ask": {
+            "en": "Show the exterior wall and ground level where the outdoor heat-pump condenser will sit, including routing path up to the rooms.",
+            "es": "Muestre el muro exterior y suelo donde irá la condensadora exterior, incluyendo la ruta hacia las habitaciones."
+          }
+        },
+        {
+          "id": "closed_main_electrical_panel_exterior",
+          "label": {
+            "en": "Closed main electrical panel exterior",
+            "es": "Exterior del tablero eléctrico cerrado"
+          },
+          "ask": {
+            "en": "With the electrical panel cover strictly closed (never open panel doors or touch breakers/wiring), photograph the outside of your main electrical panel to show location and access.",
+            "es": "Con la cubierta del tablero eléctrico estrictamente cerrada (nunca abra puertas ni toque cables), fotografíe el exterior del tablero principal para mostrar su ubicación."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "conditioned_zone_area_sqft",
+          "label": {
+            "en": "Approximate room or total zone area",
+            "es": "Área aproximada de las habitaciones a climatizar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure length × width of each room to be conditioned (plus note vaulted ceilings or large sun-facing glass).",
+            "es": "Mida largo por ancho de cada habitación a climatizar (indicando si hay techos altos o ventanales soleados)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "indoor_zones_count",
+          "label": {
+            "en": "Number of indoor rooms/heads",
+            "es": "Cantidad de habitaciones o unidades interiores"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count how many separate indoor air-handler heads you want installed.",
+            "es": "Cuente cuántas unidades interiores independientes desea instalar."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "manual_j_sizing_and_zone_equipment_spec",
+          "public_text": {
+            "en": "Room-by-room Manual J BTU load sizing naming exact outdoor condenser and indoor air-handler model numbers (wall-mount, ceiling cassette, or slim-duct), ENERGY STAR SEER2/HSPF2 efficiency (10 CFR 430.32), cold-climate low-ambient heating rating if applicable, and EPA AIM Act compliant low-GWP refrigerant",
+            "es": "Cálculo de carga térmica Manual J por habitación especificando modelos exactos de condensadora exterior y unidades interiores, eficiencia SEER2/HSPF2 ENERGY STAR (10 CFR 430.32), capacidad de calefacción en clima frío si aplica y refrigerante de bajo GWP conforme a EPA AIM"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "mini_split_zones_and_head_style",
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "ecfr_10_430_hvac",
+            "epa_aim_hfc"
+          ]
+        },
+        {
+          "id": "lineset_routing_linehide_and_condensate_drain",
+          "public_text": {
+            "en": "Insulated copper refrigerant linesets with flared/torque-wrenched connections, sealed weatherproof exterior wall sleeves, color-matched UV line-hide chase covers, and reliable condensate drainage (sloped gravity drain line or dedicated quiet condensate pump with float safety switch)",
+            "es": "Tuberías de cobre aisladas con conexiones abocardadas y calibradas con torquímetro, pasos de muro sellados contra intemperie, canaleta exterior protectora UV y drenaje de condensado por gravedad o bomba dedicada con interruptor de seguridad"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "condenser_mount_and_drain_route",
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "dedicated_circuit_disconnect_and_pad_mount",
+          "public_text": {
+            "en": "Dedicated electrical circuit from main panel to exterior weatherproof disconnect + surge protector (OSHA Electrical), vibration-isolated level equipment pad or elevated snow/wall bracket, and local mechanical/electrical permit handling",
+            "es": "Circuito eléctrico dedicado desde el tablero principal hasta desconectador exterior hermético y supresor de picos (OSHA), base nivelada antivibración o ménsula elevada para nieve y trámite de permisos locales"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "electrical_panel_and_circuit_readiness",
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "nitrogen_vacuum_commissioning_and_warranties",
+          "public_text": {
+            "en": "Dry-nitrogen pressure leak test, deep micron-gauge vacuum evacuation before releasing refrigerant, full heating/cooling commissioning with temperature-split check, and separate written warranties for manufacturer compressor/parts vs contractor installation labor (16 CFR Part 701)",
+            "es": "Prueba de hermeticidad con nitrógeno seco, vacío profundo medido con vacuómetro antes de liberar refrigerante, puesta en marcha en frío/calor y garantías escritas separadas para compresor/partes de fábrica y mano de obra del instalador (16 CFR Parte 701)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "mini_split_zones_and_head_style",
+          "source_ids": [
+            "epa_aim_hfc",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "mini_split_zones_and_head_style",
+          "label": {
+            "en": "Rooms to condition and head style",
+            "es": "Zonas a climatizar y tipo de unidad"
+          },
+          "ask": {
+            "en": "Are you conditioning a single room (bonus room, garage, sunroom, or studio) or multiple zones - and do you want standard wall-mounted heads, recessed ceiling cassettes, or concealed slim-duct units?",
+            "es": "¿Climatizará un solo espacio (garaje, cuarto adicional o estudio) o varias zonas, y prefiere unidades de muro, casete empotrado en techo o ducto delgado oculto?"
+          },
+          "why_public": {
+            "en": "Multi-zone heat pumps and recessed ceiling cassettes require longer refrigerant linesets, attic/joist framing access, and condensate pumps compared to single-zone exterior-wall mounts.",
+            "es": "Los sistemas multizona y casetes de techo requieren líneas más largas, acceso en vigas/ático y bombas de condensado frente a un equipo sencillo en muro exterior."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Single-zone wall-mounted head (garage, room, or studio)",
+                "es": "Unidad sencilla de muro (garaje, cuarto o estudio)"
+              },
+              {
+                "en": "Multi-zone wall-mounted heads across several rooms",
+                "es": "Sistema multizona de muro en varias habitaciones"
+              },
+              {
+                "en": "Recessed ceiling cassette or floor-console units",
+                "es": "Unidades tipo casete en techo o consola de piso"
+              },
+              {
+                "en": "Cold-climate heat pump for primary winter heating",
+                "es": "Bomba de calor para clima frío como calefacción principal"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "ecfr_10_430_hvac"
+          ]
+        },
+        {
+          "id": "condenser_mount_and_drain_route",
+          "label": {
+            "en": "Outdoor mount and interior wall type",
+            "es": "Ubicación exterior y tipo de muro"
+          },
+          "ask": {
+            "en": "Can each indoor head mount directly on an exterior wall (gravity drain out), or are interior rooms involved - and should the outdoor condenser sit on a ground pad or elevated wall/snow stand?",
+            "es": "¿Cada unidad interior irá en un muro exterior (desagüe directo por gravedad) o en muros interiores, y prefiere la condensadora en base de piso o soporte elevado?"
+          },
+          "why_public": {
+            "en": "Interior walls require condensate pumps and ceiling/attic routing, while snowy climates need elevated condenser stands above snowpack.",
+            "es": "Los muros interiores requieren bomba de condensado y ruteo adicional, mientras climas con nieve exigen soporte elevado para la condensadora."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Exterior wall mount + level ground pad",
+                "es": "Muro exterior + base nivelada en suelo"
+              },
+              {
+                "en": "Exterior wall mount + elevated snow stand or wall bracket",
+                "es": "Muro exterior + soporte elevado para nieve o muro"
+              },
+              {
+                "en": "Interior wall or upper story (longer lineset / pump)",
+                "es": "Muro interior o piso alto (línea larga o bomba)"
+              },
+              {
+                "en": "Open to installer layout recommendation",
+                "es": "Abierto a recomendación de diseño del instalador"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "energystar_ductless_mini_split",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "electrical_panel_and_circuit_readiness",
+          "label": {
+            "en": "Electrical panel and disconnect run",
+            "es": "Tablero eléctrico y circuito"
+          },
+          "ask": {
+            "en": "Do you need the HVAC installer to include the dedicated electrical circuit and exterior disconnect, and is your main electrical panel close to the outdoor condenser spot?",
+            "es": "¿Necesita que el instalador incluya el circuito eléctrico dedicado y desconectador exterior, y el tablero principal está cerca de la condensadora?"
+          },
+          "why_public": {
+            "en": "Many mini-split quotes exclude dedicated electrical work unless requested upfront; long conduit runs or full panels affect scope significantly.",
+            "es": "Muchas cotizaciones excluyen el circuito eléctrico si no se pide desde el inicio; recorridos largos o tableros saturados cambian el alcance."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Include full dedicated electrical circuit & disconnect",
+                "es": "Incluir circuito eléctrico dedicado y desconectador"
+              },
+              {
+                "en": "Existing outdoor disconnect already in place",
+                "es": "Ya existe desconectador exterior en el sitio"
+              },
+              {
+                "en": "Main panel is far from condenser or may be full",
+                "es": "Tablero eléctrico lejos o posiblemente sin espacio"
+              },
+              {
+                "en": "Unsure - will show closed panel exterior photo",
+                "es": "No estoy seguro — subiré foto del tablero cerrado"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "linehide_aesthetics_and_controls",
+          "label": {
+            "en": "Line-hide covers and Wi-Fi controls",
+            "es": "Canaletas protectoras y Wi-Fi"
+          },
+          "ask": {
+            "en": "Do you want rigid paintable UV line-hide covers along exterior walls and Wi-Fi thermostat/app integration?",
+            "es": "¿Desea canaletas rígidas protectoras UV pintables en los muros exteriores e integración Wi-Fi o termostato inteligente?"
+          },
+          "why_public": {
+            "en": "Rigid line-hide protects copper insulation from sun and birds and keeps HOA facades tidy; smart Wi-Fi modules are often optional add-ons.",
+            "es": "Las canaletas rígidas protegen el aislamiento del sol y mantienen fachada ordenada; los módulos Wi-Fi suelen cotizarse como extra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Include rigid UV line-hide covers + standard remotes",
+                "es": "Incluir canaletas protectoras UV + controles estándar"
+              },
+              {
+                "en": "Include UV line-hide + Wi-Fi app/smart controls",
+                "es": "Incluir canaletas UV + control Wi-Fi/inteligente"
+              },
+              {
+                "en": "Standard neat insulated lineset run",
+                "es": "Recorrido estándar ordenado de tubería aislada"
+              },
+              {
+                "en": "HOA exterior color/placement rules apply",
+                "es": "Aplican reglas estéticas de condominio (HOA)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "energystar_ductless_mini_split"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "main_panel_upgrade_and_drywall_finish",
+          "public_text": {
+            "en": "Main electrical service-panel upgrades/subpanels if panel capacity is full, poured concrete equipment pads, and drywall/stucco painting beyond sealed lineset sleeves unless itemized",
+            "es": "Ampliación de tablero eléctrico principal o subtablero si no hay capacidad, losa de concreto colado y resane/pintura de muros fuera del sellado del paso de tubería, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does your bid include dedicated electrical wiring and exterior disconnect, UV line-hide covers, and manufacturer warranty registration?",
+            "es": "¿Su presupuesto incluye el circuito eléctrico dedicado con desconectador exterior, canaletas protectoras UV y el registro de garantía de fábrica?"
+          },
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "condensate_pump_and_annual_coil_cleaning",
+          "public_text": {
+            "en": "Optional condensate lift pumps on interior walls (unless listed) and ongoing annual filter/blower-wheel maintenance cleaning required to preserve manufacturer warranties",
+            "es": "Bombas elevadoras de condensado en muros interiores (salvo desglose) y limpieza periódica de filtros y turbina requerida para mantener la garantía de fábrica"
+          },
+          "ask_bidder": {
+            "en": "Do you perform a dry-nitrogen pressure test and micron-gauge vacuum pull, and what is your labor warranty length separate from factory parts?",
+            "es": "¿Realizan prueba de presión con nitrógeno seco y vacío con vacuómetro, y cuál es la duración de su garantía de mano de obra aparte de fábrica?"
+          },
+          "source_ids": [
+            "epa_aim_hfc",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "energystar_ductless_mini_split",
+          "title": "ENERGY STAR (US EPA): Ductless Heating & Cooling (Mini-Split Heat Pumps)",
+          "publisher": "",
+          "url": "https://www.energystar.gov/products/ductless_heating_cooling",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_10_430_hvac",
+          "title": "10 CFR 430.32: DOE Energy Conservation Standards for Central & Ductless Air Conditioners and Heat Pumps",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-C/section-430.32",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_aim_hfc",
+          "title": "US EPA: Phasedown of Hydrofluorocarbons (AIM Act) & Low-GWP Refrigerant Transition",
+          "publisher": "",
+          "url": "https://www.epa.gov/climate-hfcs-reduction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
           "checked_on": "2026-12-28"
         },
         {
@@ -32180,7 +32659,7 @@
             "type": "choice",
             "options": [
               {
-                "en": "New build on slope — wide machine access",
+                "en": "New build on slope - wide machine access",
                 "es": "Obra nueva en talud — acceso amplio para maquinaria"
               },
               {
@@ -32236,7 +32715,7 @@
                 "es": "Árboles, tocones o cerca requieren retiro temporal"
               },
               {
-                "en": "Unsure of exact boundary — may need survey check",
+                "en": "Unsure of exact boundary - may need survey check",
                 "es": "No estoy seguro del lindero exacto"
               }
             ],
@@ -37210,7 +37689,7 @@
             "es": "Fuente de agua y áreas a regar"
           },
           "ask": {
-            "en": "Will the sprinkler system run off city domestic water, a separate irrigation meter, or a private well—and are you irrigating front yard, backyard, or the full property?",
+            "en": "Will the sprinkler system run off city domestic water, a separate irrigation meter, or a private well - and are you irrigating front yard, backyard, or the full property?",
             "es": "¿El sistema de riego se conectará al agua municipal de la casa, a un medidor independiente de riego o a pozo privado, y cubrirá patio delantero, trasero o toda la propiedad?"
           },
           "why_public": {
@@ -37221,11 +37700,11 @@
             "type": "choice",
             "options": [
               {
-                "en": "City house water — front and backyard",
+                "en": "City house water - front and backyard",
                 "es": "Agua municipal — patio delantero y trasero"
               },
               {
-                "en": "City water — front yard or backyard only",
+                "en": "City water - front yard or backyard only",
                 "es": "Agua municipal — solo frente o solo patio trasero"
               },
               {
@@ -37309,11 +37788,11 @@
             "type": "choice",
             "options": [
               {
-                "en": "Smart Wi-Fi controller in garage — open yard, minimal boring",
+                "en": "Smart Wi-Fi controller in garage - open yard, minimal boring",
                 "es": "Controlador Wi-Fi en garaje — jardín abierto"
               },
               {
-                "en": "Smart Wi-Fi controller — needs driveway/walkway boring",
+                "en": "Smart Wi-Fi controller - needs driveway/walkway boring",
                 "es": "Controlador Wi-Fi — requiere cruce bajo cochera/banqueta"
               },
               {
@@ -37353,7 +37832,7 @@
             "type": "choice",
             "options": [
               {
-                "en": "Established grass lawn — minimize turf disruption",
+                "en": "Established grass lawn - minimize turf disruption",
                 "es": "Césped establecido — minimizar alteración del pasto"
               },
               {
@@ -38668,15 +39147,15 @@
             "type": "choice",
             "options": [
               {
-                "en": "Hard cement stucco — hairline/settlement cracks",
+                "en": "Hard cement stucco - hairline/settlement cracks",
                 "es": "Estuco rígido de cemento — grietas finas o por asentamiento"
               },
               {
-                "en": "Hard stucco — loose chunks, bulging, or water stains",
+                "en": "Hard stucco - loose chunks, bulging, or water stains",
                 "es": "Estuco rígido — desprendimientos, abombamiento o manchas"
               },
               {
-                "en": "Synthetic EIFS (hollow sound) — holes, cracks, or moisture",
+                "en": "Synthetic EIFS (hollow sound) - holes, cracks, or moisture",
                 "es": "EIFS sintético — perforaciones, grietas o humedad"
               },
               {
@@ -38811,7 +39290,7 @@
                 "es": "Exterior pintado antiguo (requiere manejo seguro contra plomo)"
               },
               {
-                "en": "Unsure — want moisture check before patching",
+                "en": "Unsure - want moisture check before patching",
                 "es": "No estoy seguro — deseo revisión de humedad antes"
               }
             ],
@@ -38899,6 +39378,486 @@
           "title": "OSHA Publication 3660: Safe Use of Extension Ladders in Construction",
           "publisher": "",
           "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "sump_pump.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "sump-pump-installation"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "primary_plus_battery_backup_combo_system",
+          "label": {
+            "en": "Cast-Iron Primary Submersible Pump + Deep-Cycle Battery-Backup Combo & Alarm",
+            "es": "Combo bomba principal de hierro fundido + bomba de respaldo con batería y alarma"
+          },
+          "description": {
+            "en": "Pre-plumbed dual-pump assembly combining a heavy-duty cast-iron primary pump with a DC battery-backup pump, smart charger, AGM/deep-cycle battery box, dual silent check valves, and high-water audible/Wi-Fi alarm (FEMA Ready.gov).",
+            "es": "Sistema dual preensamblado combinando bomba principal de hierro fundido con bomba de respaldo a batería, cargador inteligente, doble válvula check silenciosa y alarma de nivel alto."
+          },
+          "key_specs": [
+            "Automatic switchover keeps basement dry during heavy-storm power outages",
+            "Specifies exact pump HP, vertical float switch, silent check valves, and included battery type",
+            "Includes airtight radon-ready gasketed sump lid and live float/battery test"
+          ],
+          "best_for": {
+            "en": "Finished basements, stored valuables, and storm-prone areas with occasional power outages",
+            "es": "Sótanos terminados, áreas con bienes almacenados y zonas propensas a apagones en tormentas"
+          },
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_radon_reduction_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "primary_plus_water_powered_backup_system",
+          "label": {
+            "en": "Primary Submersible Pump + Municipal Water-Powered Backup Pump (No Battery)",
+            "es": "Bomba sumergible principal + respaldo accionado por presión de agua municipal"
+          },
+          "description": {
+            "en": "Cast-iron primary electric pump paired with a municipal-water-pressure venturi backup pump (with code backflow preventer) providing unlimited outage runtime without batteries to maintain.",
+            "es": "Bomba eléctrica principal de hierro acoplada a bomba de respaldo operada por presión de agua municipal (con válvula contraflujo), ofreciendo operación continua sin baterías."
+          },
+          "key_specs": [
+            "Requires pressurized city water supply (will not run on electric private well pumps)",
+            "Requires code-compliant backflow preventer on municipal supply tie-in",
+            "Zero 3–5 year battery replacement cycle"
+          ],
+          "best_for": {
+            "en": "City-water homes with frequent multi-day storm outages wanting battery-free backup",
+            "es": "Casas con agua municipal que sufren apagones prolongados y prefieren respaldo sin baterías"
+          },
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "new_excavated_sump_pit_and_primary_pump",
+          "label": {
+            "en": "New Excavated Sump Basin Liner + Cast-Iron Primary Pump + Exterior PVC Outlet",
+            "es": "Excavación de cárcamo nuevo + cubeta perforada + bomba principal + salida exterior PVC"
+          },
+          "description": {
+            "en": "Cutting concrete slab at the lowest basement point, installing a perforated basin bedded in washed gravel, patching concrete rim, setting a cast-iron submersible pump with silent check valve and sealed lid, and piping rigid PVC safely outdoors.",
+            "es": "Corte de losa en el punto más bajo, colocación de cubeta perforada con cama de grava lavada, resane de concreto, bomba principal con válvula check silenciosa, tapa hermética y salida PVC rígida al exterior."
+          },
+          "key_specs": [
+            "Proper basin diameter (>=18 in) leaves room for a future backup pump upgrade",
+            "Freeze-relief exterior discharge coupling keeps water flowing in sub-freezing weather",
+            "Sealed gasketed lid maintains radon and basement humidity control (EPA)"
+          ],
+          "best_for": {
+            "en": "Older basements or crawlspaces that currently have no sump pit at all",
+            "es": "Sótanos antiguos o espacios bajo piso que aún no cuentan con cárcamo"
+          },
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "epa_mold_brief_guide",
+            "epa_soak_up_rain_home"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From dry, safe footing — never step into standing water near outlets or appliances — film the sump pit or planned corner, tilt up along the discharge pipe and nearby electrical outlet, then walk outside to show the pipe exit and yard slope.",
+          "es": "Desde superficie seca y segura — nunca pise agua estancada cerca de contactos o equipos — grabe el cárcamo o esquina prevista, enfoque la tubería y contacto cercanos, y muestre afuera la salida y pendiente del patio."
+        },
+        "why_pro_needs_these": {
+          "en": "Technicians confirm pit diameter, radon lid seal, PVC check-valve height, power outlet proximity, and freeze-safe exterior routing before quoting.",
+          "es": "Los técnicos confirman diámetro del cárcamo, tapa de radón, altura de tubería PVC, contacto cercano y ruta exterior anticongelante."
+        }
+      },
+      "photos": [
+        {
+          "id": "sump_pit_or_planned_corner_safe",
+          "label": {
+            "en": "Existing sump pit or planned corner",
+            "es": "Cárcamo actual o esquina prevista"
+          },
+          "ask": {
+            "en": "From dry, safe footing (never step into standing water near outlets or appliances), photograph the existing sump pit and lid or the basement corner where a new pit will go.",
+            "es": "Desde superficie seca y segura (nunca pise agua estancada cerca de contactos o equipos), fotografíe el cárcamo actual o la esquina donde irá el nuevo."
+          }
+        },
+        {
+          "id": "existing_discharge_pipe_and_outlet",
+          "label": {
+            "en": "Vertical pipe and nearby wall outlet",
+            "es": "Tubería vertical y contacto cercano"
+          },
+          "ask": {
+            "en": "Show the vertical PVC outlet pipe rising toward the ceiling joists and the nearest electrical wall outlet.",
+            "es": "Muestre la tubería PVC vertical subiendo hacia las vigas del techo y el contacto eléctrico más cercano."
+          }
+        },
+        {
+          "id": "exterior_pipe_exit_and_yard_slope",
+          "label": {
+            "en": "Exterior outlet exit and ground slope",
+            "es": "Salida exterior y pendiente del terreno"
+          },
+          "ask": {
+            "en": "Add an exterior photo showing where the sump pipe exits (or can exit) the foundation wall and how the yard slopes away.",
+            "es": "Agregue una foto exterior mostrando dónde sale (o puede salir) la tubería de descarga y la pendiente del jardín."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "sump_pit_diameter_in",
+          "label": {
+            "en": "Existing sump pit diameter (if pit exists)",
+            "es": "Diámetro del cárcamo actual (si existe)"
+          },
+          "unit": "inches",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Measure across the top cover of an existing pit (typically 18–24 inches) so the installer confirms dual-pump fit.",
+            "es": "Mida el ancho de la tapa del cárcamo actual (normalmente 18–24 pulgadas) para confirmar espacio para bomba de respaldo."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "pit_excavation_basin_gravel_and_sealed_lid",
+          "public_text": {
+            "en": "For new pits: concrete slab cutting/excavation at the lowest basement/crawlspace point, perforated heavy-duty sump basin liner bedded in washed gravel, concrete floor patching around rim, and airtight gasketed bolt-down lid compatible with radon mitigation (EPA Radon Guide)",
+            "es": "En cárcamos nuevos: corte de losa y excavación en el punto más bajo, cubeta perforada de uso rudo asentada en grava lavada, resane de concreto alrededor y tapa hermética atornillada compatible con control de radón (EPA)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "existing_pit_and_basement_space",
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "primary_pump_hp_float_and_backup_system",
+          "public_text": {
+            "en": "Named cast-iron/stainless submersible primary sump pump (exact horsepower, vertical mechanical vs electronic float switch, and head-height GPH rating) plus optional deep-cycle battery-backup or water-powered backup pump + high-water alarm for storm power outages (FEMA Ready.gov Floods)",
+            "es": "Bomba sumergible principal de hierro fundido o acero inoxidable especificada (caballaje exacto, flotador vertical y caudal a altura de bombeo) más opción de bomba de respaldo con batería o presión de agua y alarma de nivel alto ante apagones (FEMA)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "backup_pump_and_water_volume",
+          "source_ids": [
+            "ready_gov_floods",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "silent_check_valve_rigid_pvc_and_safe_outlet",
+          "public_text": {
+            "en": "Rigid Schedule 40 PVC discharge pipe with silent spring-loaded check valve (preventing water hammer), exterior freeze-relief union/gap, and safe exterior outlet sloping runoff well away from the foundation (EPA Soak Up the Rain—never tying into sanitary sewers)",
+            "es": "Tubería rígida PVC Cédula 40 con válvula check silenciosa (evitando golpe de ariete), acople exterior anticongelante y salida segura alejando el agua de la cimentación (EPA—nunca conectada al drenaje sanitario)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "discharge_routing_and_power",
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "flood_float_test_and_pump_warranty",
+          "public_text": {
+            "en": "Live pit-fill float-activation test verifying primary pump cycle, silent check-valve hold, battery-backup switchover (if installed), watertight exterior routing, and written separate pump-manufacturer vs installation labor warranty (16 CFR Part 701)",
+            "es": "Prueba en vivo llenando el cárcamo para verificar arranque por flotador, cierre de válvula check, conmutación de respaldo con batería si aplica y garantía escrita separando bomba de fábrica y mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "backup_pump_and_water_volume",
+          "source_ids": [
+            "ready_gov_floods",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "existing_pit_and_basement_space",
+          "label": {
+            "en": "Existing pit vs brand-new basin",
+            "es": "Cárcamo existente o excavación nueva"
+          },
+          "ask": {
+            "en": "Do you already have a sump pit/crock in your basement or crawlspace, or does the contractor need to jackhammer the concrete floor and excavate a brand-new basin?",
+            "es": "¿Ya cuenta con un cárcamo/fosa en el sótano o espacio bajo piso, o se necesita cortar la losa de concreto y excavar un cárcamo nuevo?"
+          },
+          "why_public": {
+            "en": "Dropping a new pump into an existing pit takes a couple hours, whereas jackhammering slab concrete, installing a gravel-bedded liner, and piping a new exterior outlet is a much bigger job.",
+            "es": "Instalar una bomba en un cárcamo existente toma pocas horas, mientras cortar concreto, colocar cubeta con grava y perforar salida exterior requiere mucha más obra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Existing pit in open unfinished basement",
+                "es": "Cárcamo existente en sótano abierto sin acabar"
+              },
+              {
+                "en": "Existing pit in finished basement or tight utility closet",
+                "es": "Cárcamo existente en sótano terminado o espacio reducido"
+              },
+              {
+                "en": "No pit yet - cut concrete floor & install new sump basin",
+                "es": "Sin cárcamo aún — cortar concreto e instalar cubeta nueva"
+              },
+              {
+                "en": "Crawlspace sump basin installation",
+                "es": "Instalación de cárcamo en espacio bajo piso"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "backup_pump_and_water_volume",
+          "label": {
+            "en": "Primary pump and storm backup",
+            "es": "Bomba principal y respaldo ante apagones"
+          },
+          "ask": {
+            "en": "Do you want a primary submersible pump only, or a combo primary plus battery-backup (or water-powered backup) pump so your basement stays dry if storm power fails?",
+            "es": "¿Desea únicamente bomba sumergible principal, o un combo con bomba de respaldo a batería (o presión de agua) para proteger el sótano durante apagones por tormenta?"
+          },
+          "why_public": {
+            "en": "Power outages happen most often during the exact heavy storms when sump pits fill fastest; FEMA Ready.gov highlights battery backups as key flood protection.",
+            "es": "Los apagones suelen ocurrir justo en las tormentas intensas cuando más agua entra; el respaldo con batería protege cuando falla la luz."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Primary cast-iron pump + deep-cycle battery backup combo",
+                "es": "Bomba principal de hierro + respaldo con batería"
+              },
+              {
+                "en": "Primary pump + water-powered backup (city water supply)",
+                "es": "Bomba principal + respaldo por presión de agua municipal"
+              },
+              {
+                "en": "Primary submersible pump only (with high-water alarm)",
+                "es": "Solo bomba principal sumergible (con alarma de nivel)"
+              },
+              {
+                "en": "Heavy groundwater / high-cycle pit needing dual pumps",
+                "es": "Alto flujo constante de agua — requiere doble bomba"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "ready_gov_floods",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "discharge_routing_and_power",
+          "label": {
+            "en": "Outlet piping, radon lid, and power",
+            "es": "Tubería de salida, tapa de radón y electricidad"
+          },
+          "ask": {
+            "en": "Is there already a dedicated electrical outlet and exterior outlet pipe at the pit, and do you have a radon mitigation system requiring an airtight sealed pit lid?",
+            "es": "¿Ya existe contacto eléctrico dedicado y tubería de salida al exterior junto al cárcamo, y cuenta con sistema de radón que requiera tapa hermética sellada?"
+          },
+          "why_public": {
+            "en": "Radon systems lose suction if sump lids are left open or unsealed; exterior outlets also need freeze protection and legal runoff routing away from foundations.",
+            "es": "Los sistemas de radón pierden succión si la tapa no sella herméticamente; la salida exterior también requiere protección contra congelamiento."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Outlet & exterior pipe already in place",
+                "es": "Ya tengo contacto eléctrico y tubería al exterior"
+              },
+              {
+                "en": "Need new rigid PVC pipe routed out through rim joist",
+                "es": "Necesito nueva tubería PVC rígida hacia el exterior"
+              },
+              {
+                "en": "Have radon system - must re-seal airtight sump cover",
+                "es": "Tengo sistema de radón — requiere tapa hermética sellada"
+              },
+              {
+                "en": "Need exterior underground extension away from house",
+                "es": "Necesito extensión subterránea alejando agua de la casa"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "epa_soak_up_rain_home",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "active_flooding_and_timing",
+          "label": {
+            "en": "Current water status",
+            "es": "Estado actual del agua"
+          },
+          "ask": {
+            "en": "Is the basement floor dry right now for planned installation, or is water currently entering after rain?",
+            "es": "¿El piso del sótano está seco actualmente para instalación programada, o está entrando agua tras la lluvia?"
+          },
+          "why_public": {
+            "en": "Active standing water needs immediate pumping and 24–48 hour drying per EPA mold guidance before finish carpentry or storage returns.",
+            "es": "El agua estancada requiere bombeo inmediato y secado rápido en 24–48 horas según la EPA para prevenir moho."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Dry now - preventive upgrade or planned install",
+                "es": "Seco ahora — mejora preventiva o instalación planeada"
+              },
+              {
+                "en": "Existing pump running constantly or making loud clunk",
+                "es": "Bomba actual encendida sin parar o con golpe fuerte"
+              },
+              {
+                "en": "Dampness or seepage after heavy storms",
+                "es": "Humedad o filtración después de lluvias fuertes"
+              },
+              {
+                "en": "Urgent - failed pump with rising water in pit",
+                "es": "Urgente — bomba detenida con agua subiendo en el cárcamo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "ready_gov_floods"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "perimeter_drain_tile_and_new_circuit",
+          "public_text": {
+            "en": "Jackhammering full-perimeter interior French drain trenches, running a new dedicated electrical circuit from the main panel, and exterior buried yard-drainage trenching unless itemized",
+            "es": "Zanjas perimetrales completas de drenaje interior, tendido de nuevo circuito eléctrico desde el tablero principal y zanjeo exterior de drenaje en jardín, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does your bid include a silent spring check valve, rigid Schedule 40 PVC piping, freeze-relief exterior union, and airtight gasketed lid?",
+            "es": "¿Su presupuesto incluye válvula check silenciosa, tubería PVC rígida Cédula 40, acople anticongelante exterior y tapa hermética con empaque?"
+          },
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "battery_replacement_and_sanitary_ban",
+          "public_text": {
+            "en": "Periodic 3–5 year AGM/deep-cycle backup battery replacement and illegal sanitary-sewer sump connections (prohibited by local plumbing codes)",
+            "es": "Reemplazo periódico de baterías de respaldo cada 3–5 años y conexiones prohibidas al drenaje sanitario municipal"
+          },
+          "ask_bidder": {
+            "en": "Is the deep-cycle marine/AGM battery included with the battery-backup quote, and what are the separate pump and labor warranty terms?",
+            "es": "¿La batería de ciclo profundo está incluida en el respaldo y cuáles son los términos separados de garantía de la bomba y de la mano de obra?"
+          },
+          "source_ids": [
+            "ready_gov_floods",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "ready_gov_floods",
+          "title": "Ready.gov (FEMA): Flood Preparedness and Home Water Intrusion Controls",
+          "publisher": "",
+          "url": "https://www.ready.gov/floods",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_radon_reduction_pdf",
+          "title": "US EPA: Consumer's Guide to Radon Reduction (How to Fix Your Home)",
+          "publisher": "",
+          "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
           "checked_on": "2026-12-28"
         },
         {
@@ -40349,6 +41308,486 @@
           "title": "California CSLB: Contracts and Binding Agreements",
           "publisher": "",
           "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "tankless_water_heater.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "tankless-water-heater-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "condensing_gas_tankless_high_uef",
+          "label": {
+            "en": "High-Efficiency Condensing Gas Tankless Water Heater (ENERGY STAR, ~0.93+ UEF)",
+            "es": "Calentador de paso a gas condensante de alta eficiencia (ENERGY STAR)"
+          },
+          "description": {
+            "en": "Dual stainless-steel heat exchanger condensing natural-gas or propane tankless heater venting through sealed PVC/polypropylene pipe with acidic condensate neutralizer, brass isolation service valves, and optional built-in recirculation.",
+            "es": "Calentador de paso condensante con doble intercambiador de acero inoxidable, ventilación sellada en PVC/polipropileno, neutralizador de condensado, válvulas de servicio y recirculación opcional."
+          },
+          "key_specs": [
+            "Meets ENERGY STAR Version 5.0 UEF efficiency standards with lower exhaust temperatures",
+            "Includes condensate neutralizer + drain, brass flush-valve kit, and gas-line BTU verification",
+            "Sealed direct-vent combustion pulls outdoor air safely (EPA CO IAQ)"
+          ],
+          "best_for": {
+            "en": "Whole-house natural gas or propane conversions seeking top efficiency and endless hot water",
+            "es": "Hogares con gas natural o propano que buscan máxima eficiencia y agua caliente continua"
+          },
+          "source_ids": [
+            "energystar_products_wh",
+            "energystar_wh_v5_spec",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "non_condensing_gas_tankless_outdoor_or_cat3",
+          "label": {
+            "en": "Non-Condensing Gas Tankless (Category III Stainless Vent or Outdoor Wall Mount)",
+            "es": "Calentador de paso a gas no condensante (ducto inoxidable Cat. III o exterior)"
+          },
+          "description": {
+            "en": "Single heat-exchanger gas tankless mounted outdoors (mild non-freezing climates) or indoors with Category III stainless-steel vent piping—requiring no condensate drain line.",
+            "es": "Calentador de paso a gas de un intercambiador montado en exterior (climas sin heladas) o interior con ventilación de acero inoxidable Categoría III, sin requerir drenaje de condensado."
+          },
+          "key_specs": [
+            "Eliminates condensate drain/neutralizer requirement where no floor drain exists",
+            "Indoor installations require higher-cost Category III stainless venting (never reuse old tank flue)",
+            "Verify exact gas-supply pipe sizing and outdoor freeze-protection clearances"
+          ],
+          "best_for": {
+            "en": "Warm-climate exterior wall mounts or spaces lacking any condensate drain path",
+            "es": "Montajes exteriores en climas cálidos o ubicaciones sin desagüe para condensado"
+          },
+          "source_ids": [
+            "ecfr_10_430_wh",
+            "epa_co_iaq",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "electric_tankless_point_of_use_or_whole_home",
+          "label": {
+            "en": "Electric Tankless Water Heater (Point-of-Use Booster or High-Amp Whole-House)",
+            "es": "Calentador de paso eléctrico (punto de uso o alta capacidad para toda la casa)"
+          },
+          "description": {
+            "en": "Zero-venting electric resistance tankless unit—either compact point-of-use for a remote bathroom/ADU sink, or multi-breaker whole-house unit (warm groundwater climates only) paired with confirmed electrical load calculation.",
+            "es": "Equipo eléctrico sin ventilación de gases, ideal en punto de uso para baño remoto/ADU o vivienda completa en climas de agua templada tras verificar capacidad eléctrica total."
+          },
+          "key_specs": [
+            "Mandatory electrical load calculation upfront (whole-house models often require 200A+ service & multiple dedicated double-pole breakers)",
+            "Zero combustion gases or flue penetrations; compact wall footprint",
+            "Honest winter inlet-temperature GPM check before choosing electric whole-house in cold northern states"
+          ],
+          "best_for": {
+            "en": "Remote baths/ADUs (point-of-use) or warm southern homes with ample 200A+ electrical capacity",
+            "es": "Baños remotos o ADU (punto de uso) y climas cálidos con amplia capacidad eléctrica"
+          },
+          "source_ids": [
+            "ecfr_10_430_wh",
+            "osha_3075_electrical_hazards",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From dry footing without touching gas valves, pilot lights, or opening electrical panel covers, film your existing water heater, nearby gas/water pipes, the nearest exterior wall for venting, and the closed exterior of your main panel or gas meter.",
+          "es": "Desde superficie seca sin tocar llaves de gas, pilotos ni abrir el tablero eléctrico, grabe su calentador actual, tuberías cercanas, el muro exterior para ventilación y el medidor de gas o tablero cerrado."
+        },
+        "why_pro_needs_these": {
+          "en": "Plumbers confirm gas-pipe diameter, vent exit clearance from windows, condensate drain proximity, and electrical panel feasibility before quoting.",
+          "es": "Los plomeros confirman diámetro de tubería de gas, salida de ventilación libre de ventanas, drenaje de condensado y factibilidad eléctrica."
+        }
+      },
+      "photos": [
+        {
+          "id": "current_water_heater_and_piping",
+          "label": {
+            "en": "Current water heater and wall space",
+            "es": "Calentador actual y muro disponible"
+          },
+          "ask": {
+            "en": "From dry footing without touching gas valves or pilot lights, step back to photograph your current water heater, overhead venting, gas/water pipes, and adjacent wall mounting space.",
+            "es": "Desde superficie seca sin tocar llaves de gas ni pilotos, retroceda para fotografiar su calentador actual, ducto de ventilación, tuberías y espacio libre en el muro."
+          }
+        },
+        {
+          "id": "exterior_vent_wall_and_drain",
+          "label": {
+            "en": "Nearest exterior wall and drain/outlet",
+            "es": "Muro exterior cercano y desagüe"
+          },
+          "ask": {
+            "en": "Show the exterior wall where new intake/exhaust vents would exit (noting nearby windows or doors) plus the nearest drain and standard power outlet.",
+            "es": "Muestre el muro exterior donde saldría la ventilación (indicando ventanas o puertas cercanas) más el desagüe y contacto eléctrico más próximos."
+          }
+        },
+        {
+          "id": "closed_panel_or_gas_meter_exterior",
+          "label": {
+            "en": "Gas meter or closed electrical panel",
+            "es": "Medidor de gas o tablero eléctrico cerrado"
+          },
+          "ask": {
+            "en": "Photograph your outdoor gas meter (for gas units) or the strictly closed exterior of your main electrical panel (never open panel covers) for electric units.",
+            "es": "Fotografíe su medidor de gas exterior (para equipos a gas) o el exterior estrictamente cerrado del tablero eléctrico principal (nunca abra cubiertas) para equipos eléctricos."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "full_bathrooms_count",
+          "label": {
+            "en": "Number of full bathrooms and showers",
+            "es": "Cantidad de baños completos y regaderas"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count full bathrooms plus how many showers/appliances typically run at the exact same time.",
+            "es": "Cuente los baños completos y cuántas regaderas o equipos suelen usarse al mismo tiempo."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "gpm_sizing_uef_and_fuel_supply_upgrade",
+          "public_text": {
+            "en": "Peak simultaneous GPM & coldest-winter temperature-rise sizing naming exact ENERGY STAR model & UEF rating (10 CFR 430 / Version 5.0), plus explicit fuel/power supply verification—upsizing gas piping to handle ~150K–199K BTU demand or verifying heavy-amperage dedicated electrical panel capacity for electric tankless",
+            "es": "Cálculo de caudal simultáneo (GPM) con temperatura de agua invernal nombrando modelo exacto ENERGY STAR y factor UEF (10 CFR 430), más verificación de suministro: ampliación de línea de gas para alta demanda BTU o capacidad eléctrica dedicada en modelos eléctricos"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "tankless_fuel_and_existing_heater",
+          "source_ids": [
+            "energystar_products_wh",
+            "energystar_wh_v5_spec",
+            "ecfr_10_430_wh"
+          ]
+        },
+        {
+          "id": "category_venting_condensate_and_isolation_kit",
+          "public_text": {
+            "en": "Direct-vent Category III stainless or Category IV PVC/polypropylene sealed-combustion venting with code-required window/grade clearances (EPA CO IAQ), acidic condensate neutralizer + drain line on condensing units, thermal expansion tank, and brass isolation flush-valve service kit for annual descaling (EPA WaterSense)",
+            "es": "Ventilación directa de combustión sellada Categoría III acero inoxidable o Categoría IV PVC/polipropileno con separaciones seguras de ventanas (EPA CO), neutralizador de condensado ácido en unidades condensantes, tanque de expansión y válvulas de aislamiento para mantenimiento"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "vent_path_and_install_location",
+          "source_ids": [
+            "epa_co_iaq",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "old_tank_removal_recirc_and_scale_protection",
+          "public_text": {
+            "en": "Draining and haul-away disposal of old storage tank (when converting), optional hot-water recirculation loop/crossover valve to reduce hot-water wait times, inline scale-reduction filter where hard water exists, watertight/gas-leak testing, and local plumbing/mechanical permit handling",
+            "es": "Vaciado y retiro del tanque anterior (en conversiones), opción de recirculación para agua caliente más rápida, filtro antincrustante si hay agua dura, prueba de hermeticidad de agua/gas y permisos locales"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "demand_scale_and_recirculation",
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "written_scope_and_heat_exchanger_warranty",
+          "public_text": {
+            "en": "Written scope separating gas-line/venting/electrical upgrades from base installation, plus written warranty distinguishing manufacturer heat-exchanger vs parts coverage (including annual descaling maintenance terms) from contractor labor warranty (16 CFR Part 701)",
+            "es": "Alcance escrito separando ampliaciones de gas, ventilación o electricidad de la instalación base, más garantía escrita distinguiendo intercambiador de calor, refacciones y mano de obra del instalador (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "tankless_fuel_and_existing_heater",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "tankless_fuel_and_existing_heater",
+          "label": {
+            "en": "Fuel source and current water heater",
+            "es": "Combustible y calentador actual"
+          },
+          "ask": {
+            "en": "Are you installing a natural-gas, propane, or electric tankless water heater - and is this converting from a traditional storage tank or replacing an existing tankless unit?",
+            "es": "¿Instalará un calentador de paso (tankless) a gas natural, gas propano o eléctrico, y se trata de conversión desde tanque tradicional o reemplazo de un tankless existente?"
+          },
+          "why_public": {
+            "en": "Tank-to-tankless conversions require new Category III/IV venting and often larger gas piping or dedicated heavy-amperage electrical circuits, unlike like-for-like tankless swaps.",
+            "es": "Convertir de tanque a calentador de paso requiere nueva ventilación y a menudo mayor diámetro de tubería de gas o capacidad eléctrica adicional."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Natural gas - converting from storage tank",
+                "es": "Gas natural — conversión desde tanque tradicional"
+              },
+              {
+                "en": "Propane - converting from storage tank",
+                "es": "Gas propano — conversión desde tanque tradicional"
+              },
+              {
+                "en": "Electric whole-house or point-of-use tankless",
+                "es": "Eléctrico para toda la casa o punto de uso"
+              },
+              {
+                "en": "Replacing an existing tankless water heater",
+                "es": "Reemplazo de un calentador de paso existente"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "energystar_products_wh",
+            "ecfr_10_430_wh"
+          ]
+        },
+        {
+          "id": "vent_path_and_install_location",
+          "label": {
+            "en": "Install spot and exterior venting path",
+            "es": "Ubicación y salida de ventilación"
+          },
+          "ask": {
+            "en": "Where will the tankless unit mount (exterior wall, garage, basement, or interior closet), and is an exterior wall or roof vent path close by with a nearby drain and power outlet?",
+            "es": "¿Dónde se montará el equipo (muro exterior, garaje, sótano o clóset interior) y hay salida cercana al exterior para ventilación, desagüe de condensado y contacto eléctrico?"
+          },
+          "why_public": {
+            "en": "Condensing gas tankless heaters need new sealed PVC/polypropylene intake & exhaust vents out an exterior wall or roof plus a condensate drain and standard power outlet.",
+            "es": "Los equipos condensantes a gas requieren nueva ventilación sellada al exterior, desagüe de condensado y contacto eléctrico."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Garage or basement on/near an exterior wall",
+                "es": "Garaje o sótano junto a muro exterior"
+              },
+              {
+                "en": "Outdoor exterior-wall mount (mild non-freeze climate)",
+                "es": "Montaje en muro exterior (clima sin heladas)"
+              },
+              {
+                "en": "Interior utility closet or attic (longer vent run)",
+                "es": "Clóset interior o ático (recorrido largo de ventilación)"
+              },
+              {
+                "en": "Unsure of vent path - will show photos",
+                "es": "No estoy seguro de la ruta — subiré fotos"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_co_iaq",
+            "energystar_wh_v5_spec"
+          ]
+        },
+        {
+          "id": "demand_scale_and_recirculation",
+          "label": {
+            "en": "Household demand, hard water, and recirc",
+            "es": "Demanda simultánea, sarro y recirculación"
+          },
+          "ask": {
+            "en": "How heavy is peak simultaneous hot-water use (multiple showers plus laundry at once), do you have hard water, and do you want a built-in recirculation pump for faster hot water?",
+            "es": "¿Qué tanta demanda simultánea tiene su hogar (varias regaderas y lavadora a la vez), tiene agua dura con sarro y desea bomba de recirculación integrada?"
+          },
+          "why_public": {
+            "en": "Cold winter inlet water cuts rated GPM output; matching unit BTU/GPM, adding a scale filter in hard-water areas, and clarifying recirculation prevents lukewarm showers.",
+            "es": "El agua fría de invierno reduce el caudal efectivo; dimensionar bien, proteger contra sarro y definir recirculación evita bajas de temperatura."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Moderate household demand - standard tankless",
+                "es": "Demanda moderada — equipo estándar"
+              },
+              {
+                "en": "High simultaneous demand (multi-bath / large tub)",
+                "es": "Alta demanda simultánea (varios baños o tina amplia)"
+              },
+              {
+                "en": "Want built-in recirculation for faster hot water",
+                "es": "Deseo recirculación integrada para agua caliente rápida"
+              },
+              {
+                "en": "Hard water area - include inline scale filter",
+                "es": "Zona de agua dura — incluir filtro antincrustante"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "energystar_products_wh",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "gas_or_electrical_capacity_status",
+          "label": {
+            "en": "Gas line size or electrical panel capacity",
+            "es": "Línea de gas o capacidad eléctrica"
+          },
+          "ask": {
+            "en": "Do you know whether your existing gas line can supply high-BTU tankless demand (or if considering electric tankless, whether your electrical service has heavy spare capacity)?",
+            "es": "¿Sabe si su línea actual de gas soporta la alta demanda de un calentador de paso (o si es eléctrico, si su servicio eléctrico tiene amplia capacidad disponible)?"
+          },
+          "why_public": {
+            "en": "Under-sized gas piping causes flameout error codes, and whole-house electric tankless heaters often trigger major main-panel service upgrades.",
+            "es": "Una tubería de gas insuficiente provoca apagados por error, y los equipos eléctricos para toda la casa suelen exigir ampliación del tablero principal."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Need installer to verify gas pipe sizing & pressure",
+                "es": "Necesito que el instalador verifique tubería de gas"
+              },
+              {
+                "en": "Gas line is already upsized from prior tankless",
+                "es": "Línea de gas ya adecuada por equipo anterior"
+              },
+              {
+                "en": "Considering electric - need closed-panel load check",
+                "es": "Evaluando eléctrico — revisar capacidad del tablero"
+              },
+              {
+                "en": "Open to comparing condensing gas vs heat-pump tank",
+                "es": "Abierto a comparar gas condensante vs bomba de calor"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "epa_co_iaq"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "utility_gas_meter_and_main_panel_upgrade",
+          "public_text": {
+            "en": "Utility-company gas-meter upsizing, whole-house electrical service-panel upgrades (especially for high-amperage electric tankless), and drywall/siding painting around new vent terminations unless itemized",
+            "es": "Cambio de medidor de gas por la compañía de servicios, ampliación del tablero eléctrico principal (especialmente en tankless eléctricos) y resane/pintura alrededor de la salida de ventilación, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does your bid include gas-line upsizing to the manifold, brass isolation flush valves, condensate neutralizer, and hauling away my old tank?",
+            "es": "¿Su presupuesto incluye ampliación de tubería de gas si hace falta, válvulas de servicio para descalcificar, neutralizador de condensado y retiro del tanque viejo?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "dedicated_recirc_return_pipe_and_descaling",
+          "public_text": {
+            "en": "Running a new dedicated copper/PEX return pipe through finished walls for recirculation (unless itemized) and annual descaling flush service required to preserve heat-exchanger warranties",
+            "es": "Tendido de tubería nueva de retorno por muros terminados para recirculación (salvo desglose) y servicio anual de descalcificación requerido por la garantía del fabricante"
+          },
+          "ask_bidder": {
+            "en": "What are the separate warranty years for the heat exchanger, internal parts, and installation labor—and what annual maintenance keeps it valid?",
+            "es": "¿Cuáles son los años de garantía separados para intercambiador de calor, refacciones y mano de obra, y qué mantenimiento anual la mantiene vigente?"
+          },
+          "source_ids": [
+            "ecfr_16_701_warranty",
+            "energystar_wh_v5_spec"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "energystar_products_wh",
+          "title": "ENERGY STAR (US EPA): Certified Residential Water Heaters",
+          "publisher": "",
+          "url": "https://www.energystar.gov/products/water_heaters",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "energystar_wh_v5_spec",
+          "title": "ENERGY STAR Program Requirements for Residential Water Heaters (Version 5.0)",
+          "publisher": "",
+          "url": "https://www.energystar.gov/products/spec/residential_water_heaters_specification_version_5_0_pd",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_10_430_wh",
+          "title": "10 CFR Part 430: DOE Energy Conservation Standards for Residential Water Heaters",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide's Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-28"
         }
       ]
@@ -42065,15 +43504,15 @@
             "type": "choice",
             "options": [
               {
-                "en": "City water — salt-based ion-exchange softener",
+                "en": "City water - salt-based ion-exchange softener",
                 "es": "Agua municipal — suavizador tradicional con sal"
               },
               {
-                "en": "City water — softener plus whole-house carbon filter",
+                "en": "City water - softener plus whole-house carbon filter",
                 "es": "Agua municipal — suavizador más filtro de carbón"
               },
               {
-                "en": "Private well — softener plus sediment/iron pre-filter",
+                "en": "Private well - softener plus sediment/iron pre-filter",
                 "es": "Pozo privado — suavizador más prefiltro sedimento/hierro"
               },
               {
@@ -42121,7 +43560,7 @@
                 "es": "Línea detrás de muro o clóset reducido"
               },
               {
-                "en": "Unsure — will show photos",
+                "en": "Unsure - will show photos",
                 "es": "No estoy seguro — subiré fotos"
               }
             ],
@@ -42153,11 +43592,11 @@
             "type": "choice",
             "options": [
               {
-                "en": "New install — contractor supplies & installs unit",
+                "en": "New install - contractor supplies & installs unit",
                 "es": "Instalación nueva — contratista provee e instala"
               },
               {
-                "en": "Replacing old softener — supply, install & haul away",
+                "en": "Replacing old softener - supply, install & haul away",
                 "es": "Reemplazo — proveer, instalar y retirar equipo viejo"
               },
               {
@@ -42276,6 +43715,494 @@
           "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
           "publisher": "",
           "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "whole_house_rewire.replacement",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "whole-house-rewire"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "full_whole_house_copper_rewire_plus_panel",
+          "label": {
+            "en": "Complete Whole-House Grounded Copper Rewire + New 200A Panel + AFCI/GFCI & Smoke Alarms",
+            "es": "Recableado completo de la casa en cobre + tablero nuevo 200 A + AFCI/GFCI y detectores"
+          },
+          "description": {
+            "en": "Complete decommissioning of all legacy knob-and-tube, cloth, or aluminum branch circuits, installation of a new 200A grounded service panel with AFCI/GFCI breakers (CPSC Pub. 5133), grounded copper branch circuits across all rooms, dedicated kitchen/bath/laundry circuits, and hardwired smoke/CO alarms (USFA).",
+            "es": "Desconexión total de cableado antiguo de perilla/tubo, tela o aluminio, tablero nuevo de 200 A con interruptores AFCI/GFCI (CPSC), circuitos nuevos de cobre con tierra en toda la casa, circuitos dedicados de cocina/baño/lavandería y detectores cableados de humo/CO."
+          },
+          "key_specs": [
+            "Eliminates legacy fire/insurance hazards permanently (CPSC Pub. 516 & 5133)",
+            "Includes mandatory electrical permits, rough-in inspection, final inspection, and circuit map",
+            "EPA RRP lead-safe containment for pre-1978 wall/ceiling chases (40 CFR Part 745)"
+          ],
+          "best_for": {
+            "en": "Pre-1975 homes with knob-and-tube, cloth two-wire, or aluminum branch wiring needing total modernization",
+            "es": "Casas antiguas con perilla/tubo, cable de tela sin tierra o aluminio que requieren modernización total"
+          },
+          "source_ids": [
+            "cpsc_aluminum_wiring_pdf",
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "usfa_smoke_alarms_home",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "branch_circuit_copper_rewire_existing_panel",
+          "label": {
+            "en": "Whole-House Copper Branch-Circuit Rewire Tied Into Existing Modern Panel",
+            "es": "Recableado total de circuitos en cobre conectado al tablero moderno existente"
+          },
+          "description": {
+            "en": "When the home already has a modern, properly grounded 150A–200A main breaker panel with spare spaces: replacing all legacy branch runs with grounded copper wiring, AFCI/GFCI breakers, and new tamper-resistant devices.",
+            "es": "Cuando la casa ya cuenta con tablero moderno de 150–200 A con espacio suficiente: reemplazo de todos los ramales antiguos por cobre con tierra, pastillas AFCI/GFCI y dispositivos nuevos."
+          },
+          "key_specs": [
+            "Verifies existing panel grounding-electrode system and busbar health before tie-in",
+            "Confirms zero live knob-and-tube or ungrounded circuits remain anywhere in attic or basement",
+            "Written scope clarifies wall-access patching ownership upfront"
+          ],
+          "best_for": {
+            "en": "Older homes whose main panel was already replaced but legacy knob-and-tube/cloth circuits remain",
+            "es": "Casas antiguas donde el tablero ya se actualizó pero persiste cableado viejo en habitaciones"
+          },
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "phased_priority_rewire_kitchen_baths_and_legacy",
+          "label": {
+            "en": "Phased Priority Rewire (Active Knob-and-Tube / Aluminum Removal + Kitchen & Bath Circuits)",
+            "es": "Recableado prioritario por fases (retiro de perilla/tubo o aluminio + cocina y baños)"
+          },
+          "description": {
+            "en": "Targeted multi-phase rewiring prioritizing removal of all active knob-and-tube or unsafe aluminum branch circuits and bringing high-load kitchen, bath, and laundry rooms to grounded copper + GFCI/AFCI protection.",
+            "es": "Recableado por etapas priorizando eliminar por completo circuitos activos de perilla/tubo o aluminio y modernizar cocina, baños y lavandería con cobre, tierra física y protección GFCI/AFCI."
+          },
+          "key_specs": [
+            "Maps exact circuits replaced vs untouched existing grounded copper circuits in writing",
+            "Avoids piecemeal unpermitted splices between legacy wiring and new copper",
+            "Written workmanship warranty and permit inspection sign-off on all rewired circuits (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Partially updated homes where only specific floors or rooms retain legacy wiring",
+            "es": "Viviendas parcialmente actualizadas donde solo ciertos pisos o áreas conservan cableado antiguo"
+          },
+          "source_ids": [
+            "cpsc_aluminum_wiring_pdf",
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "With all electrical panel covers strictly closed (never open covers or touch exposed antique wiring), walk through your home filming the outside of the main panel, kitchen/bath outlets, typical plaster or drywall walls, and open basement ceiling joists from solid floor.",
+          "es": "Con todas las cubiertas de tableros estrictamente cerradas (nunca abra tapas ni toque cables expuestos), recorra la casa grabando el exterior del tablero principal, contactos de cocina/baño, muros y vigas abiertas del sótano desde piso firme."
+        },
+        "why_pro_needs_these": {
+          "en": "Electricians judge story count, plaster vs drywall fishing difficulty, attic/basement wire paths, and panel/meter setup before planning crew days and cutouts.",
+          "es": "Los electricistas evalúan niveles, dificultad de cableado en aplanado vs tablaroca, rutas en sótano/ático y configuración de tablero y medidor."
+        }
+      },
+      "photos": [
+        {
+          "id": "closed_main_panel_and_meter_safe",
+          "label": {
+            "en": "Closed main panel and exterior meter",
+            "es": "Tablero principal cerrado y medidor"
+          },
+          "ask": {
+            "en": "With the electrical panel cover strictly closed (never open covers or touch exposed wiring), photograph the outside of your main electrical panel and exterior utility meter.",
+            "es": "Con la cubierta del tablero eléctrico estrictamente cerrada (nunca abra puertas ni toque cableado expuesto), fotografíe el exterior del tablero principal y el medidor exterior."
+          }
+        },
+        {
+          "id": "typical_rooms_and_wall_finishes",
+          "label": {
+            "en": "Representative rooms and wall finishes",
+            "es": "Habitaciones representativas y muros"
+          },
+          "ask": {
+            "en": "Photograph your kitchen, main living area, and a typical bedroom showing existing outlets, wall finish (plaster vs drywall), and ceiling access.",
+            "es": "Fotografíe su cocina, sala y una recámara típica mostrando contactos existentes, tipo de muro y techos."
+          }
+        },
+        {
+          "id": "basement_joists_or_attic_hatch_safe",
+          "label": {
+            "en": "Basement ceiling or attic hatch (safe view)",
+            "es": "Techo de sótano o acceso al ático"
+          },
+          "ask": {
+            "en": "From solid floor without touching any exposed antique wires or crawling into unfloored attics, photograph open basement ceiling joists or the view from the attic hatch.",
+            "es": "Desde piso firme sin tocar cables antiguos expuestos ni entrar a áticos sin piso, fotografíe las vigas del sótano o la vista desde el acceso al ático."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "home_living_area_sqft",
+          "label": {
+            "en": "Approximate home living area to rewire",
+            "es": "Área habitable aproximada a recablear"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Share total conditioned square footage across all floors being rewired (plus finished basement/attic if included).",
+            "es": "Indique los pies cuadrados totales de todos los niveles a recablear (incluyendo sótano terminado si aplica)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "home_stories_count",
+          "label": {
+            "en": "Number of stories",
+            "es": "Número de pisos"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count total above-ground stories (plus note if there is a basement or crawlspace).",
+            "es": "Cuente los pisos sobre nivel del terreno (indicando si existe sótano o espacio bajo piso)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "legacy_wiring_removal_and_copper_branch_runs",
+          "public_text": {
+            "en": "Full decommissioning/removal of legacy knob-and-tube, brittle cloth-insulated two-wire, or 1960s–70s branch aluminum wiring (CPSC Pub. 516) and replacement with grounded copper NM-B/MC branch circuits, modern dedicated kitchen/bath/laundry/appliance circuits, and tamper-resistant grounded receptacles & switches",
+            "es": "Retiro o desconexión completa de cableado antiguo de perilla y tubo, tela sin tierra física o aluminio ramal de los años 60–70 (CPSC Pub. 516) y reemplazo por circuitos de cobre con tierra física, circuitos dedicados de cocina/baño/lavandería y contactos y apagadores modernos"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "legacy_wiring_and_wall_material",
+          "source_ids": [
+            "cpsc_aluminum_wiring_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "panel_afci_gfci_grounding_and_smoke_alarms",
+          "public_text": {
+            "en": "Main panel tie-in or 200A service upgrade (when included), code-required AFCI arc-fault fire protection and GFCI shock protection across living/wet zones (CPSC Pub. 5133), continuous grounding-electrode & water/gas bonding, and hardwired interconnected smoke/CO alarms (USFA)",
+            "es": "Conexión al tablero principal o actualización de servicio a 200 A (cuando se incluya), protección contra arcos eléctricos AFCI y fallas a tierra GFCI (CPSC Pub. 5133), sistema completo de puesta a tierra y detectores cableados interconectados de humo y monóxido (USFA)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "panel_status_and_occupancy",
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "usfa_smoke_alarms_home",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "wall_access_openings_rrp_and_patch_ownership",
+          "public_text": {
+            "en": "Explicit written ownership of wall/ceiling access holes needed to fish new cable (rough drywall/plaster patch-back vs homeowner/separate painter finishing), plus EPA RRP lead-safe dust containment whenever disturbing painted walls or ceilings in pre-1978 homes (40 CFR Part 745)",
+            "es": "Definición explícita por escrito sobre quién repara los cortes en muros o plafones necesarios para pasar cableado (resane básico vs acabado y pintura aparte), más contención segura contra polvo de plomo EPA RRP en viviendas anteriores a 1978 (40 CFR Parte 745)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "legacy_wiring_and_wall_material",
+          "source_ids": [
+            "ecfr_40_745_rrp",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "permits_rough_final_inspections_and_warranty",
+          "public_text": {
+            "en": "Mandatory local electrical permit, rough-in and final municipal electrical inspections with utility disconnect/reconnect coordination if upgrading service, labeled circuit directory, and written workmanship warranty (16 CFR Part 701)",
+            "es": "Permiso eléctrico municipal obligatorio, inspecciones de obra gris y final con coordinación de corte/reconexión de compañía eléctrica si hay cambio de servicio, directorio etiquetado de circuitos y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "rewire_scope_and_devices",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "legacy_wiring_and_wall_material",
+          "label": {
+            "en": "Existing wiring type and wall finish",
+            "es": "Cableado actual y tipo de muros"
+          },
+          "ask": {
+            "en": "What legacy wiring is being replaced (knob-and-tube, ungrounded cloth wiring, or branch aluminum wiring), and are the interior walls drywall or historic lath-and-plaster?",
+            "es": "¿Qué cableado antiguo se va a reemplazar (perilla y tubo, tela sin tierra o cableado de aluminio) y los muros interiores son de tablaroca o aplanado antiguo sobre listón de madera?"
+          },
+          "why_public": {
+            "en": "Historic lath-and-plaster walls, brick exteriors, and tight attic/basement chases require far more fishing labor and patch planning than open drywall framing.",
+            "es": "Los muros antiguos de aplanado sobre listón, ladrillo y espacios sin acceso en ático o sótano requieren mucho más trabajo de cableado y resane que la tablaroca abierta."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Knob-and-tube or ungrounded cloth wiring - lath & plaster walls",
+                "es": "Perilla y tubo o tela sin tierra — muros de aplanado antiguo"
+              },
+              {
+                "en": "Knob-and-tube or cloth wiring - standard drywall walls",
+                "es": "Perilla y tubo o tela sin tierra — muros de tablaroca"
+              },
+              {
+                "en": "Legacy branch aluminum wiring - full copper rewire",
+                "es": "Cableado ramal antiguo de aluminio — recableado total a cobre"
+              },
+              {
+                "en": "Open gutted remodel framing (no wall patching needed)",
+                "es": "Remodelación con estructura expuesta (sin resanes)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "cpsc_aluminum_wiring_pdf",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "panel_status_and_occupancy",
+          "label": {
+            "en": "Main panel upgrade and home occupancy",
+            "es": "Tablero principal y ocupación"
+          },
+          "ask": {
+            "en": "Does the main electrical panel also need replacement/upgrade along with the rewire, and will the home be vacant or occupied during work?",
+            "es": "¿También se requiere cambiar o actualizar el tablero eléctrico principal junto con el recableado, y la casa estará deshabitada o habitada durante los trabajos?"
+          },
+          "why_public": {
+            "en": "Occupied homes require daily end-of-shift temporary power restoration, room-by-room furniture dust protection, and careful scheduling compared to vacant renovations.",
+            "es": "Las viviendas habitadas requieren restablecer energía temporal al final de cada jornada, protección diaria contra polvo y programación por habitaciones."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Rewire + new main panel upgrade - vacant home",
+                "es": "Recableado + cambio de tablero — casa vacía"
+              },
+              {
+                "en": "Rewire + new main panel upgrade - occupied home",
+                "es": "Recableado + cambio de tablero — casa habitada"
+              },
+              {
+                "en": "Keep modern main panel - rewire branch circuits only",
+                "es": "Conservar tablero moderno — solo recableado de circuitos"
+              },
+              {
+                "en": "Unsure if panel needs replacement",
+                "es": "No estoy seguro si el tablero requiere cambio"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "cpsc_pub_5133_afci_gfci_pdf"
+          ]
+        },
+        {
+          "id": "rewire_scope_and_devices",
+          "label": {
+            "en": "Wall patching, fixtures, and extras",
+            "es": "Resanes, luminarias y circuitos extra"
+          },
+          "ask": {
+            "en": "Should the electrical scope include basic drywall/plaster patching or electrical-only - and do you want recessed lights, ceiling fans, electric-vehicle outlet prep, or hardwired smoke alarms added?",
+            "es": "¿El alcance debe incluir resane básico de muros o solo electricidad, y desea agregar luminarias empotradas, ventiladores, preparación para vehículo eléctrico o detectores cableados?"
+          },
+          "why_public": {
+            "en": "Most electrical contractors leave access holes ready for a drywall/plaster finisher unless explicitly bundled; adding modern dedicated circuits is easiest while walls are open.",
+            "es": "La mayoría de los electricistas dejan los accesos listos para que un especialista resane y pinte salvo acuerdo expreso; agregar circuitos nuevos conviene hacerlo durante el recableado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Electrical only (I will hire drywall/paint separately)",
+                "es": "Solo electricidad (contrataré resane y pintura aparte)"
+              },
+              {
+                "en": "Electrical + rough drywall/plaster patch-back included",
+                "es": "Electricidad + resane básico de muros incluido"
+              },
+              {
+                "en": "Add recessed lights, kitchen circuits, or garage power circuit",
+                "es": "Agregar luminarias, circuitos de cocina o circuito en garaje"
+              },
+              {
+                "en": "Full code upgrade incl. interconnected smoke/CO alarms",
+                "es": "Actualización completa incl. detectores interconectados"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "usfa_smoke_alarms_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "attic_and_basement_access",
+          "label": {
+            "en": "Attic and basement wiring access",
+            "es": "Acceso en ático y sótano"
+          },
+          "ask": {
+            "en": "Does the home have an open accessible basement/crawlspace below and an accessible attic above, or is it built on a concrete slab with finished ceilings?",
+            "es": "¿La vivienda tiene sótano o espacio bajo piso accesible abajo y ático accesible arriba, o está sobre losa de concreto con techos cerrados?"
+          },
+          "why_public": {
+            "en": "Open basements and accessible attics drastically cut the number of wall/ceiling cutouts needed to pull new grounded copper cables.",
+            "es": "Contar con sótano y ático abiertos reduce drásticamente la cantidad de cortes necesarios en muros y plafones para tender el cableado nuevo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Open unfinished basement + accessible attic",
+                "es": "Sótano abierto sin acabar + ático accesible"
+              },
+              {
+                "en": "Crawlspace below + accessible attic above",
+                "es": "Espacio bajo piso + ático accesible"
+              },
+              {
+                "en": "Finished basement or multi-story with closed ceilings",
+                "es": "Sótano terminado o varios pisos con techos cerrados"
+              },
+              {
+                "en": "Concrete slab foundation with limited/no attic",
+                "es": "Losa de concreto con ático limitado o sin ático"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "finish_plaster_paint_and_decorative_fixtures",
+          "public_text": {
+            "en": "Finish-grade plaster skimming, texture matching, full-room painting, decorative chandeliers/ceiling-fan hardware purchase, and third-party asbestos/lead abatement (beyond standard EPA RRP containment) unless itemized",
+            "es": "Aplanado fino, igualación de textura, pintura completa de habitaciones, compra de lámparas decorativas y remediación especializada de asbesto (fuera de contención EPA RRP), salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Approximately how many wall/ceiling access cutouts do you expect, do you use EPA RRP lead-safe containment on pre-1978 walls, and are daily temporary power restorations included if occupied?",
+            "es": "¿Cuántos cortes aproximados en muros prevén, aplican contención segura EPA RRP en muros anteriores a 1978 e incluyen energía temporal diaria si vivimos ahí?"
+          },
+          "source_ids": [
+            "ecfr_40_745_rrp",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "utility_trenching_and_old_attic_insulation",
+          "public_text": {
+            "en": "Utility-company underground service lateral trenching, replacing insulation buried over old attic knob-and-tube wiring, and low-voltage home-theater/alarm cabling unless separately listed",
+            "es": "Zanjeo de acometida subterránea de la compañía eléctrica, cambio de aislante de ático sobre cableado viejo y cableado de bajo voltaje/alarma, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will all legacy knob-and-tube or aluminum branch circuits be completely disconnected (not spliced into new copper), and are rough and final city inspections included?",
+            "es": "¿Quedará desconectado al 100 % todo el cableado antiguo de perilla/tubo o aluminio (sin empalmes ocultos) e incluye inspecciones municipales de obra gris y final?"
+          },
+          "source_ids": [
+            "cpsc_aluminum_wiring_pdf",
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "cpsc_pub_5133_afci_gfci_pdf",
+          "title": "US Consumer Product Safety Commission (CPSC Pub. 5133): Preventing Home Fires — Arc Fault Circuit Interrupters (AFCIs) & GFCIs",
+          "publisher": "",
+          "url": "https://www.cpsc.gov/s3fs-public/5133.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cpsc_aluminum_wiring_pdf",
+          "title": "US Consumer Product Safety Commission (CPSC Pub. 516): Repairing Aluminum Wiring",
+          "publisher": "",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "usfa_smoke_alarms_home",
+          "title": "US Fire Administration (FEMA): Smoke Alarms & Residential Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: EPA Lead Renovation, Repair, and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
           "checked_on": "2026-12-28"
         },
         {
