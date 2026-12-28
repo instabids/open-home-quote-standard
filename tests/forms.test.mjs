@@ -47,16 +47,16 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 53);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 53);
+  assert.equal(overlays.length, 57);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 57);
   const packIds = new Set(listForms().map(f => f.pack_id));
   const allowedStates = new Set([
-    "AL", "AR", "AZ", "CA", "CO", "FL", "GA", "HI", "IL", "KS",
-    "LA", "MA", "MD", "MI", "MN", "MO", "MS", "MT", "NC", "ND",
-    "NM", "NV", "NY", "OH", "OK", "OR", "PA", "SC", "TX", "VA",
-    "WA", "WI",
+    "AL", "AR", "AZ", "CA", "CO", "DC", "FL", "GA", "HI", "IL",
+    "IN", "KS", "KY", "LA", "MA", "MD", "MI", "MN", "MO", "MS",
+    "MT", "NC", "ND", "NM", "NV", "NY", "OH", "OK", "OR", "PA",
+    "SC", "TX", "VA", "VT", "WA", "WI",
   ]);
-  assert.equal(new Set(overlays.map(o => o.state)).size, 32);
+  assert.equal(new Set(overlays.map(o => o.state)).size, 36);
   const lhpCount = overlays.filter(o => o.city === "Lighthouse Point" && o.state === "FL").length;
   const austinCount = overlays.filter(o => o.city === "Austin" && o.state === "TX").length;
   const seattleCount = overlays.filter(o => o.city === "Seattle" && o.state === "WA").length;

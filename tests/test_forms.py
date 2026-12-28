@@ -53,16 +53,16 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 53)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 53)
+        self.assertEqual(len(overlays), 57)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 57)
         pack_ids = {f["pack_id"] for f in list_forms()}
         allowed_states = {
-            "AL", "AR", "AZ", "CA", "CO", "FL", "GA", "HI", "IL", "KS",
-            "LA", "MA", "MD", "MI", "MN", "MO", "MS", "MT", "NC", "ND",
-            "NM", "NV", "NY", "OH", "OK", "OR", "PA", "SC", "TX", "VA",
-            "WA", "WI",
+            "AL", "AR", "AZ", "CA", "CO", "DC", "FL", "GA", "HI", "IL",
+            "IN", "KS", "KY", "LA", "MA", "MD", "MI", "MN", "MO", "MS",
+            "MT", "NC", "ND", "NM", "NV", "NY", "OH", "OK", "OR", "PA",
+            "SC", "TX", "VA", "VT", "WA", "WI",
         }
-        self.assertEqual(len({o["state"] for o in overlays}), 32)
+        self.assertEqual(len({o["state"] for o in overlays}), 36)
         lhp_count = sum(1 for o in overlays if o["city"] == "Lighthouse Point" and o["state"] == "FL")
         austin_count = sum(1 for o in overlays if o["city"] == "Austin" and o["state"] == "TX")
         seattle_count = sum(1 for o in overlays if o["city"] == "Seattle" and o["state"] == "WA")
@@ -117,5 +117,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.6.0"', cff)
+        self.assertIn('version: "1.7.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

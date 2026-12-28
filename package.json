@@ -1,6 +1,6 @@
 {
   "name": "@ohqs/schema",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Local English and Spanish home project form definitions and JSON Schemas for the Open Home Quote Standard v1.",
   "author": "InstaBids Labs, Inc.",
   "license": "MIT AND CC-BY-4.0",
