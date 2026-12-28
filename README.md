@@ -2,17 +2,18 @@
 
 An open, offline-first specification for structured bilingual (English and Spanish) residential home-project scope forms and dated municipal `.gov` permit overlays. Founded and maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
-Use the same bilingual questions in a web form, a local planning tool, an AI coding-agent workflow, or a printed project brief. This `v1.2.0` snapshot contains:
+Use the same bilingual questions in a web form, a local planning tool, an AI coding-agent workflow, or a printed project brief. This `v1.3.0` snapshot contains:
 - **47 trade × job-mode form definitions and 152 bilingual questions** across five canonical job modes (`repair`, `replacement`, `installation`, `renovation`, `maintenance`), paired with Draft 2020-12 JSON Schemas for both closed form exchange and compatible source-pack reading.
-- **22 published flagship municipal permit overlays** (`ohqs_schema/city-overlays.v1.json`) sourced from official municipal, county, and state `.gov` records: all 8 trades in Lighthouse Point, FL (artificial turf, roof, HVAC, water heater, fence, driveway, pool, solar), 3 in Austin, TX, 4 in Seattle, WA, plus 7 U.S. metros (Fairfax County, VA; Hayward, CA; Chandler, AZ; Richmond, VA; Odessa, TX; Bloomington, MN; Abilene, TX).
-- **16 published 5-module trade packs** (`ohqs_schema/five-module-packs.v1.json`) expanding core trades with bilingual material-system variants, media/photo guidance, site measurements, scope items, conditional questions, and explicit exclusions.
+- **28 published flagship municipal permit overlays** (`ohqs_schema/city-overlays.v1.json`) sourced from official municipal, county, and state `.gov` records: all 8 trades in Lighthouse Point, FL (artificial turf, roof, HVAC, water heater, fence, driveway, pool, solar), 3 in Austin, TX, 4 in Seattle, WA, 2 in Las Vegas, NV, plus 11 U.S. metros (Fairfax County, VA; Hayward, CA; Chandler, AZ; Richmond, VA; Odessa, TX; Bloomington, MN; Abilene, TX; Portland, OR; San Diego, CA; San Antonio, TX; Savannah, GA).
+- **22 published 5-module trade packs** (`ohqs_schema/five-module-packs.v1.json`) expanding core trades with bilingual material-system variants, media/photo guidance, site measurements, scope items, conditional questions, and explicit exclusions.
 
-- **Live Reference Implementation:** [InstaBids Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder)
+- **Live Scope Checklists Hub & Coverage Matrix:** [instabids.ai/us/scope-checklists](https://instabids.ai/us/scope-checklists) · [Coverage Matrix](https://instabids.ai/us/scope-checklists/coverage)
+- **Live Reference Implementations:** [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) · [Contractor Written Scope & Change-Order Builder](https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder)
 - **Interactive GitHub Pages Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
 - **Specification:** [RFC 0001 — OHQS v1 Form Exchange](docs/RFC-0001.md)
 - **Citation Metadata (CFF 1.2.0):** [`CITATION.cff`](CITATION.cff)
 - **Example Pack:** [`examples/roof.replacement.json`](examples/roof.replacement.json)
-- **Hosted Public Feed:** [`data.json`](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json) *(has its own release cycle; match `pack_id` and `pack_version` before linking a specific hosted form)*
+- **Hosted Public Feed & Atom Updates:** [`data.json`](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json) · [`feed.xml`](https://instabids.ai/us/feed.xml) *(hosted feeds have their own release cycle; match `pack_id` and `pack_version` before linking a specific hosted form)*
 
 The bundled snapshot works completely offline with zero API keys, zero network requests, and zero telemetry.
 
@@ -20,7 +21,7 @@ The bundled snapshot works completely offline with zero API keys, zero network r
 
 ### JavaScript / TypeScript (`@ohqs/schema`)
 
-Install from the [GitHub Release `v1.2.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.2.0) tarball (or run directly from this repository):
+Install from the [GitHub Release `v1.3.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.3.0) tarball (or run directly from this repository):
 
 ```js
 import {
@@ -51,7 +52,7 @@ console.log(overlays.length, fiveMod.length, lhpRoof.local_building_department);
 
 ### Python (`ohqs-schema`)
 
-Install the wheel (`ohqs_schema-1.2.0-py3-none-any.whl`) or source distribution from the [GitHub Release `v1.2.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.2.0), or run directly from this checkout:
+Install the wheel (`ohqs_schema-1.3.0-py3-none-any.whl`) or source distribution from the [GitHub Release `v1.3.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.3.0), or run directly from this checkout:
 
 ```python
 from ohqs_schema import (
@@ -86,9 +87,9 @@ Both packages read the same UTF-8 snapshot in `ohqs_schema/` and return a fresh 
 | `getForm(packId)` | `get_form(pack_id)` | Returns a single bilingual form (`RangeError` / `KeyError` on unknown `pack_id`). |
 | `getSchema(kind = "form")` | `get_schema(kind="form")` | Returns Draft 2020-12 JSON Schema (`"form"` closed profile or `"pack"` compatibility profile). |
 | `visibleQuestions(packId, answers)` | `visible_questions(pack_id, answers)` | Resolves conditional `when` branching in memory across English or Spanish answers. |
-| `listCityOverlays()` | `list_city_overlays()` | Returns catalog metadata for all 22 published flagship municipal permit overlays. |
+| `listCityOverlays()` | `list_city_overlays()` | Returns catalog metadata for all 28 published flagship municipal permit overlays. |
 | `getCityOverlay(overlayId)` | `get_city_overlay(overlay_id)` | Returns one municipal permit overlay with primary `.gov` links, verbatim quotes, and its required public disclaimer (`RangeError` / `KeyError` on unknown `overlay_id`). |
-| `listFiveModulePacks()` | `list_five_module_packs()` | Returns summary metadata for all 16 published 5-module trade packs. |
+| `listFiveModulePacks()` | `list_five_module_packs()` | Returns summary metadata for all 22 published 5-module trade packs. |
 | `getFiveModulePack(packId)` | `get_five_module_pack(pack_id)` | Returns one published 5-module trade pack with material-system variants, photo/media guidance, site measurements, scope items, questions, and exclusions (`RangeError` / `KeyError` on unknown `pack_id`). |
 
 ## Municipal Permit Overlay Notice

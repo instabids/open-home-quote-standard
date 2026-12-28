@@ -53,16 +53,18 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 22)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 22)
+        self.assertEqual(len(overlays), 28)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 28)
         pack_ids = {f["pack_id"] for f in list_forms()}
-        allowed_states = {"FL", "VA", "CA", "AZ", "TX", "MN", "WA"}
+        allowed_states = {"FL", "VA", "CA", "AZ", "TX", "MN", "WA", "OR", "NV", "GA"}
         lhp_count = sum(1 for o in overlays if o["city"] == "Lighthouse Point" and o["state"] == "FL")
         austin_count = sum(1 for o in overlays if o["city"] == "Austin" and o["state"] == "TX")
         seattle_count = sum(1 for o in overlays if o["city"] == "Seattle" and o["state"] == "WA")
+        vegas_count = sum(1 for o in overlays if o["city"] == "Las Vegas" and o["state"] == "NV")
         self.assertEqual(lhp_count, 8)
         self.assertEqual(austin_count, 3)
         self.assertEqual(seattle_count, 4)
+        self.assertEqual(vegas_count, 2)
 
         for row in overlays:
             self.assertIn(row["state"], allowed_states)
@@ -89,8 +91,8 @@ class Forms(TestCase):
 
     def test_five_module_packs(self):
         packs = list_five_module_packs()
-        self.assertEqual(len(packs), 16)
-        self.assertEqual(len({p["pack_id"] for p in packs}), 16)
+        self.assertEqual(len(packs), 22)
+        self.assertEqual(len({p["pack_id"] for p in packs}), 22)
         for row in packs:
             self.assertGreater(row["variants_count"], 0)
             pack = get_five_module_pack(row["pack_id"])
@@ -107,5 +109,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.2.0"', cff)
+        self.assertIn('version: "1.3.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

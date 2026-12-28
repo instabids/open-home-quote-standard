@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 22,
+  "total_overlays": 28,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -1104,6 +1104,338 @@
         "seattle_wa_sdci_mechanical": "0f7a434edae6c57798bb6037a58dd41f5fab7d944c416404399c313469440807"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Seattle Department of Construction & Inspections (SDCI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "or-portland__mep-trade-permits",
+      "city": "Portland",
+      "state": "OR",
+      "county": "Multnomah",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "electrical_panel.replacement",
+        "ev_charger.installation",
+        "plumbing.replacement",
+        "bathroom.renovation"
+      ],
+      "local_building_department": "Portland Permitting & Development (PP&D)",
+      "ordinance_or_packet": "Portland Permitting & Development (PP&D): Trade Permits Guide (Electrical, Mechanical & Plumbing)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Portland requires residential Electrical permits to add an outlet, replace a service panel, or install an air conditioner (which also requires a Mechanical permit); Mechanical permits to install an air conditioner or replace a furnace; and Plumbing permits to replace plumbing fixtures in the same location, replace water lines, or add a bathroom (which also requires Building and Electrical permits).",
+        "es": "Portland exige permisos eléctricos residenciales para agregar un contacto, reemplazar un tablero de servicio o instalar aire acondicionado (que además requiere permiso mecánico); permisos mecánicos para aire acondicionado o cambio de horno; y permisos de plomería para reemplazar muebles sanitarios en el mismo sitio, cambiar líneas de agua o agregar un baño (con permisos de construcción y electricidad)."
+      },
+      "submittal_checklist": [
+        "Apply online via Development Hub PDX using the Electrical, Mechanical, or Plumbing Permit Application",
+        "For air conditioner installations: pull BOTH a Mechanical permit and an Electrical permit",
+        "For adding a bathroom: pull Building, Plumbing, and Electrical permits together (septic decommissioning requires a separate septic evaluation permit)"
+      ],
+      "technical_rules": [
+        "Electrical permit required to add an outlet, replace a service panel, or install an air conditioner",
+        "Mechanical permit required to install an air conditioner (with Electrical permit) or replace a furnace; residential oil-tank decommissioning coordinates with the Fire Marshal and Oregon DEQ",
+        "Plumbing permit required even when replacing plumbing fixtures in the same location, replacing water lines, or adding a bathroom"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "portland_or_trade_permits",
+          "quote": "An electrical permit is required for these home repair projects"
+        },
+        {
+          "source_id": "portland_or_trade_permits",
+          "quote": "Air conditioner (you also need a mechanical permit for this project)"
+        },
+        {
+          "source_id": "portland_or_trade_permits",
+          "quote": "Add a bathroom to a house. You'll also need a building permit and an electrical permit for this project."
+        }
+      ],
+      "source_urls": [
+        "https://www.portland.gov/ppd/do-you-need-permit/trade-permits"
+      ],
+      "capture_sha256s": {
+        "portland_or_trade_permits": "473d494f08857f4b0ed2008c6550bd2a1680fa00632431d5d89015ad6342a97f"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Portland Permitting & Development (PP&D). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ca-san-diego__roof-renewal",
+      "city": "San Diego",
+      "state": "CA",
+      "county": "San Diego",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair"
+      ],
+      "local_building_department": "City of San Diego Development Services Department",
+      "ordinance_or_packet": "City of San Diego Development Services: Information Bulletin 123 — Minimum Standards for Renewal of Roof Covering (Sept. 2026)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "San Diego Information Bulletin 123 (Sept. 2026) exempts non-structural roof covering renewal on CBC/CRC buildings where the existing roof structure/diaphragm is unaltered (SDMC Sec. 129.0203) and allows 1–2 family/townhouse in-kind sheathing replacement up to 25% of roof area without a permit; permits (with structural plans/calcs) are required when >25% sheathing or framing is altered, when upgrading shakes/shingles to roofing weighing >6 lbs/sq ft, or when removing skip sheathing, and permits plus historic review are always required for a designated historical resource or adopted historic district (buildings >=45 years old trigger ~10-business-day historic review unless in-kind exempt under SDMC Sec. 143.0212).",
+        "es": "El Boletín 123 de San Diego (sept. 2026) exime la renovación no estructural de cubiertas sin alterar la estructura del techo (SDMC Sec. 129.0203) y permite reemplazar en vivienda unifamiliar/dúplex hasta el 25% del entablado dañado sin permiso; exige permiso y cálculos estructurales al superar 25%, al cambiar a materiales >6 libras por pie cuadrado o al retirar entablado espaciado, y siempre exige permiso y revisión histórica en recursos históricos designados o distritos históricos adoptados (inmuebles >=45 años requieren ~10 días hábiles de revisión salvo reemplazo idéntico bajo SDMC Sec. 143.0212)."
+      },
+      "submittal_checklist": [
+        "Verify parcel historic designation or building age (>=45 years triggers ~10-business-day historic review unless exempted in-kind repair/replacement under SDMC Sec. 143.0212)",
+        "Submit structural framing plans & calculations if replacing wood/asphalt shingles with roofing >6 lbs/sq ft, removing spaced skip sheathing, or altering structural roof members",
+        "Confirm cumulative damaged sheathing replacement stays <=25% of total roof area (with code-compliant nailing) if relying on the single-family in-kind exemption"
+      ],
+      "technical_rules": [
+        "Single-family/duplex/townhouse in-kind sheathing replacement up to 25% of total roof surface area is permit-exempt when nailing meets governing code or existing spacing (whichever is more restrictive)",
+        "Replacing wood shakes/shingles or asphalt shingles with new roofing weighing >6 lbs/sq ft requires a building permit plus structural framing plans and load calculations",
+        "Overlaying plywood/OSB over intact skip sheathing is exempt only if combined weight of new roofing plus plywood/OSB does not exceed 6 lbs/sq ft"
+      ],
+      "prohibited_areas": [
+        "Designated historical resources and adopted historic districts always require a permit for renewal of roof coverings"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "sandiego_ca_ib123_html",
+          "quote": "For single-family homes, duplexes and townhouses only, damaged roof sheathing/decking may be removed and replaced in-kind without a permit provided the accumulative surface area of sheathing/decking replaced does not exceed twenty-five percent (25%) of the entire roof surface area."
+        },
+        {
+          "source_id": "sandiego_ca_ib123_html",
+          "quote": "Where the existing wood shakes, wood shingles, or asphalt shingles are removed and replaced with a new roofing material weighing more than six (6) pounds per square foot. Structural framing plans and structural calculations to verify adequacy of roof framing system are required."
+        },
+        {
+          "source_id": "sandiego_ca_ib123_html",
+          "quote": "Where the project site contains a designated historical resource or is located within the boundaries of an adopted historic district, a permit is always required for renewal of roof coverings."
+        }
+      ],
+      "source_urls": [
+        "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/123"
+      ],
+      "capture_sha256s": {
+        "sandiego_ca_ib123_html": "ed640392dc21d8497a295fa592309a5f11cf8be614e027af3f473a0253f22aa6"
+      },
+      "public_disclaimer": "State statute, agency rule, and local permit examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local permit office or consult a qualified local professional. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "nv-las-vegas__residential-roof-fence-and-exterior",
+      "city": "Las Vegas",
+      "state": "NV",
+      "county": "Clark",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "fence.installation",
+        "deck.installation",
+        "concrete.installation",
+        "gutter.replacement",
+        "insulation.installation",
+        "flooring.installation",
+        "drywall.repair"
+      ],
+      "local_building_department": "City of Las Vegas Building Department",
+      "ordinance_or_packet": "City of Las Vegas Building Department: When Do I Need a Permit? (A Homeowner's Guide)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Las Vegas requires building permits for roof sheathing/covering work over 64 sq ft or installing tile roofing over/in lieu of existing roofing, decks or retaining/block walls over 30 inches high, ornamental iron/wood fences over 7 feet (or front-setback/pool-barrier fences), and patio structures. Non-tile roof covering swaps with <=64 sq ft sheathing, private concrete slabs/driveways <=30 in outside public right-of-way, gutters/downspouts, flooring, cabinets, and single-family insulation (where no other permit applies) are exempt.",
+        "es": "Las Vegas exige permiso de construcción para techado o entablado mayor de 64 pies cuadrados o instalación de teja, tarimas o muros de contención/bloque >30 pulgadas, cercas >7 pies (o en retiro frontal/barrera de alberca) y patios cubiertos. Están exentos cambios de techo sin teja con <=64 pies cuadrados de entablado, concreto privado <=30 pulgadas fuera de vía pública, canaletas, pisos, gabinetes y aislamiento unifamiliar sin otros permisos."
+      },
+      "submittal_checklist": [
+        "Submit building plans & permits online via LasVegasNevada.gov/Dashboard whenever work adds structure, opens walls, or exceeds exemption caps",
+        "Obtain an offsite permit if ANY portion of a concrete driveway extends into the public right-of-way",
+        "Confirm zoning setbacks and pool-barrier rules with Planning before assuming a <=7-ft fence exemption"
+      ],
+      "technical_rules": [
+        "Roofing: non-tile roof covering replacement with no structural repair and <=64 sq ft sheathing replaced is exempt; >64 sq ft sheathing or tile roofing requires a permit",
+        "Exterior walls/decks/fences: permits required for decks >30 in above grade, retaining/block walls >30 in high, or ornamental iron/wood fences >7 ft (or in front setbacks / pool-spa barriers)",
+        "Exempt residential items include gutters and downspouts, floor covering, cabinets/countertops, insulation on existing single-family homes (where no other permit is required), and non-fire-rated interior drywall repair with no framing work"
+      ],
+      "prohibited_areas": [
+        "Public right-of-way driveway aprons require an offsite permit",
+        "Front-setback fences and swimming pool/spa barrier fences are excluded from the <=7-ft fence exemption"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "lasvegas_nv_when_permit_pdf",
+          "quote": "Replacement of roof covering materials, other than tile roofing, provided no structural components are repaired or replaced and provided no more than 64 square feet of roof sheathing is replaced."
+        },
+        {
+          "source_id": "lasvegas_nv_when_permit_pdf",
+          "quote": "Fences (ornamental iron or wood) not over 7 feet high except for those fences within the front setback of a single-family dwelling and those that are not a part of a pool or spa barrier."
+        },
+        {
+          "source_id": "lasvegas_nv_when_permit_pdf",
+          "quote": "Private concrete sidewalks, slabs, and driveways not more than 30 inches above adjacent grade and not over any basement or story below; an offsite permit is needed if the ANY portion of the driveway is in the public right-of-way;"
+        }
+      ],
+      "source_urls": [
+        "https://files.lasvegasnevada.gov/building-safety/Forms/General/WHEN-DO-I-NEED-A-PERMIT.pdf"
+      ],
+      "capture_sha256s": {
+        "lasvegas_nv_when_permit_pdf": "0d8219210bb21682878cee2b99a6c45c81b8e049aaf5df00ed0891ae14fd4553"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Las Vegas Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "nv-las-vegas__mep-panel-hvac-water-heater-solar",
+      "city": "Las Vegas",
+      "state": "NV",
+      "county": "Clark",
+      "trade_slug": "electrical-panel-upgrade",
+      "pack_ids": [
+        "electrical_panel.replacement",
+        "ev_charger.installation",
+        "residential_solar.installation",
+        "water_heater.replacement",
+        "hvac.replacement",
+        "plumbing.replacement"
+      ],
+      "local_building_department": "City of Las Vegas Building Department",
+      "ordinance_or_packet": "City of Las Vegas Building Department: Electrical, Plumbing & Mechanical Permit Triggers",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Las Vegas requires Electrical permits for permanent wiring, new outlets/fixtures, main electrical panel change-outs/upgrades/relocations, GFCI-required outlet upgrades, and solar photovoltaic systems; Plumbing permits for water heaters, water softeners, concealed piping, gas piping, and solar hot water; and Mechanical permits to install or change any part of a heating/cooling system or bath/dryer/kitchen exhaust vents.",
+        "es": "Las Vegas exige permisos eléctricos para cableado permanente, nuevos contactos, cambio/ampliación de tablero principal, contactos GFCI requeridos por código y sistemas solares fotovoltaicos; permisos de plomería para calentadores de agua, suavizantes, tuberías ocultas y líneas de gas; y permisos mecánicos para instalar o modificar calefacción, aire acondicionado o extractores."
+      },
+      "submittal_checklist": [
+        "Submit Electrical, Plumbing, or Mechanical permits online via LasVegasNevada.gov/Dashboard before altering permanent home systems",
+        "Pull Plumbing permit for water heaters, water softeners, concealed piping repairs, or any indoor/outdoor gas piping from meter to appliance",
+        "Pull Electrical permit for main panel upgrades, new dedicated branch circuits, GFCI-required outlets, or rooftop solar PV"
+      ],
+      "technical_rules": [
+        "Electrical: like-for-like broken outlet or defective breaker swaps are exempt, EXCEPT permits are required for decorative changes or wherever GFCI protection is required by code",
+        "Plumbing: same-location sink, toilet, or exposed faucet swaps without concealed piping or fire-rated slab penetration are exempt; water heaters, softeners, and gas lines always require permits",
+        "Mechanical: installing or changing any heating/cooling unit or vented bath/dryer/range exhaust requires a permit; portable appliances and furnace filters are exempt"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lasvegas_nv_when_permit_pdf",
+          "quote": "Change out, upgrade, or relocate the existing main electrical panel;"
+        },
+        {
+          "source_id": "lasvegas_nv_when_permit_pdf",
+          "quote": "Install or replace a water heater or water softener;"
+        },
+        {
+          "source_id": "lasvegas_nv_when_permit_pdf",
+          "quote": "Install or change any part of a heating or cooling system;"
+        }
+      ],
+      "source_urls": [
+        "https://files.lasvegasnevada.gov/building-safety/Forms/General/WHEN-DO-I-NEED-A-PERMIT.pdf"
+      ],
+      "capture_sha256s": {
+        "lasvegas_nv_when_permit_pdf": "0d8219210bb21682878cee2b99a6c45c81b8e049aaf5df00ed0891ae14fd4553"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Las Vegas Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-san-antonio__remodel-roof-fence-foundation-mep",
+      "city": "San Antonio",
+      "state": "TX",
+      "county": "Bexar",
+      "trade_slug": "foundation-repair",
+      "pack_ids": [
+        "foundation.repair",
+        "roof.replacement",
+        "fence.installation",
+        "water_heater.replacement",
+        "hvac.replacement",
+        "electrical_panel.replacement",
+        "insulation.replacement"
+      ],
+      "local_building_department": "City of San Antonio Development Services Department (DSD)",
+      "ordinance_or_packet": "City of San Antonio Development Services Department (DSD): Home Remodeling Permit FAQ",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "San Antonio requires permits for any roof replacement/installation (engineer inspection report if pitch or material changes), any new fence or replacing >25% of fencing, any foundation repair (with a third-party engineering Design and Assumption Letter), removing insulation, structural wall alterations (third-party engineering report), and plumbing/water heaters/electrical/HVAC (Limited Service Repair allows filing within 3 days for urgent water heater repairs). Cabinets, countertops, flooring, painting, sheetrock repair, siding, and sheds <300 sq ft are exempt.",
+        "es": "San Antonio exige permiso para cualquier reemplazo o instalación de techo (con informe de ingeniero si cambia inclinación o material), cerca nueva o reemplazo >25%, cualquier reparación de cimentación (con carta de diseño y asunción de ingeniero de terceros), retiro de aislamiento, muros estructurales y plomería/calentadores/electricidad/HVAC (permiso de reparación de servicio limitado permite tramitar en 3 días para calentadores). Gabinetes, encimeras, pisos, pintura, resane de tablaroca, revestimiento y cobertizos <300 pies cuadrados están exentos."
+      },
+      "submittal_checklist": [
+        "Check Historic District, Neighborhood Conservation District, and Flood Zone overlays via San Antonio GIS before applying (extra division review applies)",
+        "For foundation repairs: bring a third-party engineering Design and Assumption Letter; for roof pitch/material changes or structural walls: submit third-party engineering report",
+        "Permits are typically issued same day, valid 6 months, and extendable 6 months with ongoing construction progress"
+      ],
+      "technical_rules": [
+        "Roofing: permit required anytime replacing or installing a roof; pitch or material changes require an engineer's inspection report",
+        "Fencing: permit required for any brand-new fence or replacing more than 25% of existing fencing",
+        "Foundation: permit + third-party engineering Design and Assumption Letter required whenever installing, repairing, or altering footings, beams, floor joists, or foundation components",
+        "Urgent water heater or softener repairs qualify for a Limited Service Repair permit allowing filing within 3 days"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "sanantonio_tx_home_remodeling_pdf",
+          "quote": "Anytime you're installing a brand new fence or replacing more than 25% of your fencing, a permit is needed"
+        },
+        {
+          "source_id": "sanantonio_tx_home_remodeling_pdf",
+          "quote": "A permit is required whenever you install, repair or alter any of the footings, beams, floor joists, or any other component of your foundation. You'll also need to bring with you a third party engineering Design and Assumption Letter to get the permit."
+        },
+        {
+          "source_id": "sanantonio_tx_home_remodeling_pdf",
+          "quote": "If you need to make immediate repairs to water heaters or softeners, a Limited Service Repair permit is available. It allows you to file for the permit within 3 days."
+        }
+      ],
+      "source_urls": [
+        "https://docsonline.sanantonio.gov/DSDUploads/HomeRemodeling.pdf"
+      ],
+      "capture_sha256s": {
+        "sanantonio_tx_home_remodeling_pdf": "9c6c38ebef85365f43c98089faba0786df1824a7f795d02716ac4d452e93e0f0"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of San Antonio Development Services Department (DSD). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ga-savannah__residential-permits-and-plans",
+      "city": "Savannah",
+      "state": "GA",
+      "county": "Chatham",
+      "trade_slug": "bathroom-remodeler",
+      "pack_ids": [
+        "bathroom.renovation",
+        "kitchen.renovation",
+        "foundation.repair",
+        "plumbing.replacement",
+        "electrical_panel.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Savannah Development Services",
+      "ordinance_or_packet": "City of Savannah Development Services: When Is a Permit Required? (Rev. 09/18/2025)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Savannah requires permits from the Building Official prior to constructing, enlarging, altering, repairing, moving, or demolishing a building, or installing/altering/replacing any regulated electrical, gas, mechanical, or plumbing system. Scaled drawings and site plans showing all structures and water/sewer lateral tie-ins are required when requested, while single-family dwellings regardless of size are exempt from the state-registered architect/engineer seal mandate (unless specific structural calculations are requested by the Building Official).",
+        "es": "Savannah exige permiso del funcionario de construcción antes de construir, ampliar, alterar, reparar o demoler una edificación, o instalar/reemplazar cualquier sistema regulado eléctrico, de gas, mecánico o de plomería. Se exigen planos a escala y ubicación de tomas de agua y drenaje cuando proceda, mientras que las viviendas unifamiliares están exentas del sello obligatorio de arquitecto o ingeniero (salvo cálculos estructurales solicitados específicamente)."
+      },
+      "submittal_checklist": [
+        "Obtain required building and electrical/gas/mechanical/plumbing permits prior to starting regulated work",
+        "When drawings are required: submit 2+ copies of scaled drawings & specific material specifications (do not rely on generic 'code-compliant' notes) plus site drawings showing existing/proposed structures and water/sewer laterals",
+        "Confirm public right-of-way boundaries (permits are barred for exterior wall/balcony encroachments into streets, alleys, or public lanes)"
+      ],
+      "technical_rules": [
+        "Permits apply before constructing, altering, repairing, or replacing regulated building, electrical, gas, mechanical, or plumbing systems",
+        "Single-family dwellings, regardless of size, do not require a registered architect or engineer seal under the general 2-story / 5,000 sq ft rule (unless the Building Official specifically requests engineered computations)",
+        "Building Official may issue a discretionary Special Foundation Permit while a full building application is pending (proceeding at applicant's risk)"
+      ],
+      "prohibited_areas": [
+        "Exterior walls, bays, balconies, or projections encroaching onto any street, alley, or public lane"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "savannah_ga_when_permit_pdf",
+          "quote": "EXCEPTION: Single family dwellings, regardless of size, shall require neither a registered architect or engineer, nor a certification that an architect or engineer is not required."
+        },
+        {
+          "source_id": "savannah_ga_when_permit_pdf",
+          "quote": "Drawings shall readily identify and definitively locate the proposed building or structure and every existing building or structure on the site or lot. Must illustrate water and sewer laterals, tie-ins and confirm corresponding utility lines in the right-of-way."
+        }
+      ],
+      "source_urls": [
+        "https://www.savannahga.gov/DocumentCenter/View/66/When-is-a-Permit-Required"
+      ],
+      "capture_sha256s": {
+        "savannah_ga_when_permit_pdf": "646500eded69d97bb6751b6dc92ab67b9100c8decc95a38804f7db456e5a1a1d"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Savannah Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]
