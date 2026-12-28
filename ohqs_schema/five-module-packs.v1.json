@@ -2,8 +2,511 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 73,
+  "total_packs": 81,
   "packs": [
+    {
+      "schema_version": "1.0",
+      "pack_id": "adu.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "adu-builder"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "detached_stick_built_backyard_adu",
+          "label": {
+            "en": "Detached Site-Built (Stick-Built) Backyard ADU / Casita",
+            "es": "ADU / Casita independiente construida en sitio (tradicional)"
+          },
+          "description": {
+            "en": "Ground-up custom or semi-custom wood-framed dwelling on an engineered concrete slab or crawlspace foundation, matching main-home architecture with dedicated kitchen, bath, HVAC, and full site utility tie-ins.",
+            "es": "Vivienda independiente construida desde cimentación en concreto o plataforma, con estructura de madera a medida que armoniza con la casa principal, cocina, baño, HVAC y servicios completos."
+          },
+          "key_specs": [
+            "Full layout flexibility for tight setbacks, odd lot shapes, and matching home exterior",
+            "Itemizes design/engineering, foundation, framing, MEP utility trenching, and finish allowances",
+            "Includes full municipal permit set, energy compliance, and final certificate of occupancy"
+          ],
+          "best_for": {
+            "en": "Custom backyard footprints, narrow crane-restricted lots, and maximum long-term equity match",
+            "es": "Patios con forma irregular, accesos sin grúa y máxima integración arquitectónica con la casa"
+          },
+          "source_ids": [
+            "huduser_portal_home",
+            "doe_energy_codes",
+            "energystar_seal_insulate"
+          ]
+        },
+        {
+          "id": "garage_conversion_adu",
+          "label": {
+            "en": "Existing Attached or Detached Garage Conversion ADU",
+            "es": "Conversión de garaje existente (adosado o independiente) en ADU"
+          },
+          "description": {
+            "en": "Converting an existing garage into a legal habitable dwelling by upgrading slab vapor barrier/leveling, framing and insulating walls/ceiling, infilling the garage door with framed wall/windows, adding fire separation, and tying in kitchen/bath plumbing and electrical.",
+            "es": "Conversión de garaje existente en vivienda legal añadiendo barrera de humedad/nivelación de losa, aislamiento, cierre del portón con muro y ventanas, separación cortafuego y redes completas de plomería y electricidad."
+          },
+          "key_specs": [
+            "Verifies existing garage footing/slab structural adequacy and moisture-barrier upgrade",
+            "Includes required fire-rated separation wall/door for attached garages (USFA / local code)",
+            "Shorter utility runs and lower foundation cost than ground-up detached construction"
+          ],
+          "best_for": {
+            "en": "Budget-focused ADUs where an existing 2-car garage can yield a 400–550 sq ft legal unit",
+            "es": "Proyectos con presupuesto eficiente aprovechando un garaje existente de 2 autos"
+          },
+          "source_ids": [
+            "huduser_portal_home",
+            "usfa_smoke_alarms_home",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "prefab_or_modular_crane_set_adu",
+          "label": {
+            "en": "Factory-Built Prefabricated / Modular ADU (Site Prep + Crane Placement)",
+            "es": "ADU prefabricado / modular de fábrica (obra civil + colocación con grúa)"
+          },
+          "description": {
+            "en": "Pre-engineered living module built indoors in a factory while site foundation and utility trenches are prepared concurrently, then craned onto the lot and connected for final inspection.",
+            "es": "Módulo habitacional pre-ingenierizado fabricado en planta en paralelo con la cimentación y zanjas de servicios en sitio, colocado con grúa y conectado para inspección final."
+          },
+          "key_specs": [
+            "Separates factory unit price from site work (foundation, utility trenching, crane rental, permits)",
+            "Requires confirmed crane path, street width, and overhead power-line clearance upfront",
+            "Shorter onsite construction disruption with predictable standardized floor plans"
+          ],
+          "best_for": {
+            "en": "Flat accessible lots seeking faster onsite timelines and standardized factory finishes",
+            "es": "Terrenos planos con buen acceso para grúa que buscan menor tiempo de obra en sitio"
+          },
+          "source_ids": [
+            "huduser_portal_home",
+            "mn_ops_811_dig",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk from the street along the driveway/side-yard access to the planned ADU pad or garage, pan 360 degrees showing property fences, trees, slope, and overhead wires, and show the closed exterior of your main electrical panel (never open panel covers).",
+          "es": "Camine desde la calle por el acceso lateral hasta el espacio del ADU o garaje, gire 360 grados mostrando cercas, árboles, pendiente y cables aéreos, y enfoque el exterior cerrado del tablero eléctrico principal (nunca abra cubiertas)."
+        },
+        "why_pro_needs_these": {
+          "en": "ADU builders evaluate zoning setback feasibility, crane/equipment clearance, utility trench distance, and whether an existing garage structure can be converted cleanly.",
+          "es": "Los constructores de ADU evalúan factibilidad de remetimientos, paso de maquinaria o grúa, distancia de servicios y viabilidad de convertir un garaje."
+        }
+      },
+      "photos": [
+        {
+          "id": "adu_site_footprint_and_setbacks",
+          "label": {
+            "en": "Planned ADU footprint or garage",
+            "es": "Área prevista para el ADU o garaje"
+          },
+          "ask": {
+            "en": "Photograph the backyard build area (showing neighboring fences/trees/slope) or the interior and exterior of the garage being converted.",
+            "es": "Fotografíe el espacio del patio donde irá el ADU (mostrando cercas, árboles y pendiente) o el interior y exterior del garaje a convertir."
+          }
+        },
+        {
+          "id": "side_yard_access_for_equipment",
+          "label": {
+            "en": "Side-yard or alley access",
+            "es": "Acceso lateral o callejón"
+          },
+          "ask": {
+            "en": "Show the driveway, side-yard gate, overhead utility lines, and street access for material deliveries or equipment.",
+            "es": "Muestre la entrada vehicular, paso lateral, cables aéreos y acceso desde la calle para materiales o maquinaria."
+          }
+        },
+        {
+          "id": "closed_main_electrical_panel_and_sewer",
+          "label": {
+            "en": "Closed main electrical panel & cleanout",
+            "es": "Tablero eléctrico cerrado y registro"
+          },
+          "ask": {
+            "en": "With the electrical panel cover strictly closed (never open panel covers or touch wiring), photograph the outside of your main electrical panel/meter and any visible sewer cleanout.",
+            "es": "Con la cubierta del tablero eléctrico estrictamente cerrada (nunca abra puertas ni toque cables), fotografíe el exterior del tablero/medidor principal y cualquier registro sanitario visible."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "planned_adu_area_sqft",
+          "label": {
+            "en": "Target ADU living area",
+            "es": "Área habitable prevista del ADU"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate the target interior footprint (e.g., 400 sq ft studio, 600–750 sq ft 1-bed, or 800–1,200 sq ft 2-bed).",
+            "es": "Estime los pies cuadrados interiores deseados (p. ej., 400 pies² estudio, 600–750 pies² 1 recámara o 800–1,200 pies² 2 recámaras)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "distance_to_main_utilities_ft",
+          "label": {
+            "en": "Approximate distance from main house utilities",
+            "es": "Distancia aproximada a servicios de la casa principal"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Pace from the planned ADU pad to your main house electrical panel and nearest plumbing/sewer cleanout.",
+            "es": "Estime en pies lineales la distancia desde la ubicación del ADU hasta el tablero eléctrico y registro sanitario principal."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "architectural_plans_zoning_and_permit_set",
+          "public_text": {
+            "en": "Explicit ownership of architectural/structural drawings, Title/energy-code calculations (DOE Energy Codes), zoning setback/height/lot-coverage verification (HUD User ADU planning), municipal permit submittal, and city inspection sign-offs—separating design/engineering fees from construction scope",
+            "es": "Responsabilidad explícita sobre planos arquitectónicos y estructurales, cálculo de código energético (DOE), verificación de zonificación/remetimientos (HUD User), trámite de permisos municipales e inspecciones, separando diseño/ingeniería de la obra"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "adu_type_and_plans_status",
+          "source_ids": [
+            "huduser_portal_home",
+            "doe_energy_codes",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "foundation_envelope_fire_and_life_safety",
+          "public_text": {
+            "en": "Site grading, engineered foundation/slab or garage-slab moisture upgrade, insulated framing envelope (ENERGY STAR), required fire-rated walls/egress windows for close lot lines or attached/garage conversions, and interconnected smoke + carbon-monoxide alarms (USFA / EPA CO)",
+            "es": "Nivelación del terreno, cimentación/losa estructural o mejora antihumedad en conversión de garaje, envolvente aislada (ENERGY STAR), muros cortafuego y ventanas de escape requeridas por código local y detectores interconectados de humo y monóxido de carbono (USFA / EPA)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "adu_size_and_finish_level",
+          "source_ids": [
+            "energystar_seal_insulate",
+            "usfa_smoke_alarms_home",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "utility_trenching_sewer_water_and_electrical",
+          "public_text": {
+            "en": "811 underground locate (MN DPS 811) plus exact scope of utility trenching and tie-ins: sewer lateral (or sewage ejector pump if below grade), domestic water supply, main electrical panel capacity/subpanel upgrade (OSHA Electrical), and HVAC/heat-pump system",
+            "es": "Localización subterránea 811 y alcance exacto de zanjas y conexiones de servicios: drenaje sanitario (o cárcamo de bombeo si aplica), toma de agua potable, capacidad del tablero eléctrico principal/subtablero (OSHA) y climatización HVAC"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "utility_trenching_and_site_access",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "draw_schedule_allowances_and_warranty",
+          "public_text": {
+            "en": "Itemized finish-allowance schedule (kitchen cabinets, countertops, flooring, bath fixtures, appliances), milestone progress-payment schedule tied to passed municipal inspections, written change-order rules, and structural/workmanship warranty (16 CFR Part 701)",
+            "es": "Tabla detallada de asignaciones de acabados (cocina, cubiertas, pisos, muebles de baño, electrodomésticos), calendario de pagos por hitos vinculados a inspecciones aprobadas, reglas de órdenes de cambio y garantía escrita estructural/mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "adu_size_and_finish_level",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "adu_type_and_plans_status",
+          "label": {
+            "en": "ADU build type and plans status",
+            "es": "Tipo de ADU y estado de planos"
+          },
+          "ask": {
+            "en": "Are you planning a detached backyard ADU, an attached addition, or an existing garage conversion—and do you already have stamped architectural/permit plans?",
+            "es": "¿Planea construir una unidad accesoria (ADU) independiente en el patio, una ampliación adosada o conversión de garaje existente, y ya cuenta con planos arquitectónicos autorizados?"
+          },
+          "why_public": {
+            "en": "Garage conversions reuse existing structure/slab (with fire-separation and moisture checks) while detached new builds add foundation, full roof, and longer utility trenching.",
+            "es": "Convertir un garaje aprovecha estructura existente (con revisión de humedad y cortafuego), mientras una unidad independiente añade cimentación, techo completo y zanjas de servicios."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Detached backyard ADU — need design-build plans & permits",
+                "es": "ADU independiente en patio — necesito diseño y permisos"
+              },
+              {
+                "en": "Detached backyard ADU — already have permit-ready plans",
+                "es": "ADU independiente — ya tengo planos listos para permiso"
+              },
+              {
+                "en": "Existing garage or basement conversion ADU",
+                "es": "Conversión de garaje o sótano existente en ADU"
+              },
+              {
+                "en": "Attached ADU addition or prefab/modular ADU",
+                "es": "ADU adosada a la casa o unidad prefabricada/modular"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "huduser_portal_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "adu_size_and_finish_level",
+          "label": {
+            "en": "Bedrooms, size, and finish tier",
+            "es": "Recámaras, tamaño y nivel de acabado"
+          },
+          "ask": {
+            "en": "What layout are you targeting (studio, single-bedroom, or multi-bedroom) and what finish tier (functional rental-grade, mid-range custom, or high-end architectural)?",
+            "es": "¿Qué distribución busca (estudio, recámara sencilla o varias recámaras) y qué nivel de acabados (funcional, gama media o arquitectónico de lujo)?"
+          },
+          "why_public": {
+            "en": "Bedroom/bathroom count, laundry hookups, full kitchen appliances, and finish allowances drive the biggest variance across ADU bids.",
+            "es": "La cantidad de recámaras y baños, lavandería, cocina completa y calidad de acabados explican las mayores diferencias entre presupuestos de ADU."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Compact studio — clean functional finishes",
+                "es": "Estudio compacto — acabados funcionales"
+              },
+              {
+                "en": "Single-bedroom suite — mid-range finishes",
+                "es": "Suite de recámara sencilla — gama media"
+              },
+              {
+                "en": "Multi-bedroom layout — full kitchen & laundry",
+                "es": "Varias recámaras — cocina y lavandería completas"
+              },
+              {
+                "en": "Custom architectural finishes (open to design options)",
+                "es": "Acabados arquitectónicos a medida"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "energystar_seal_insulate",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "utility_trenching_and_site_access",
+          "label": {
+            "en": "Site slope, access, and utilities",
+            "es": "Terreno, acceso y servicios"
+          },
+          "ask": {
+            "en": "Is the build area flat with clear truck/crane access, or is it sloped/narrow—and how far is it from your main house electrical panel and sewer/water lines?",
+            "es": "¿El terreno de obra es plano con buen acceso vehicular o es inclinado/estrecho, y a qué distancia están el tablero eléctrico principal y las líneas de agua y drenaje?"
+          },
+          "why_public": {
+            "en": "Long utility trenches, main-panel upgrades, sloped retaining foundations, and tight side-yard access (preventing prefab cranes) can dramatically change site-work scope.",
+            "es": "Zanjas largas de servicios, ampliación del tablero eléctrico, terrenos inclinados y accesos estrechos modifican significativamente el alcance de obra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Flat yard, clear side/alley access, utilities close by",
+                "es": "Terreno plano, buen acceso y servicios cercanos"
+              },
+              {
+                "en": "Flat yard with narrow access or long utility run",
+                "es": "Terreno plano con acceso estrecho o servicios lejanos"
+              },
+              {
+                "en": "Sloped lot, trees/shed to clear, or septic system",
+                "es": "Terreno inclinado, árboles/bodega por retirar o fosa séptica"
+              },
+              {
+                "en": "Existing garage structure — utilities already adjacent",
+                "es": "Garaje existente con servicios muy cercanos"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "turnkey_vs_shell_and_city_fees",
+          "label": {
+            "en": "Turnkey vs construction-only scope",
+            "es": "Llave en mano vs solo construcción"
+          },
+          "ask": {
+            "en": "Do you want a full turnkey design-build scope (plans, permits, site utilities, and move-in finishes) or construction-only from existing stamped plans?",
+            "es": "¿Desea alcance completo llave en mano (planos, permisos, servicios y acabados listos para habitar) o solo construcción con planos ya autorizados?"
+          },
+          "why_public": {
+            "en": "Municipal permit, school/impact, and separate utility-meter fees are typically paid directly to the city/utility and should be explicitly separated so bids compare apples-to-apples.",
+            "es": "Los derechos municipales, cuotas de impacto y medidores de servicios suelen pagarse directo al municipio y deben separarse para comparar presupuestos justamente."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full turnkey design-build (city permits itemized separately)",
+                "es": "Llave en mano completo (permisos municipales aparte)"
+              },
+              {
+                "en": "Construction-only from my stamped plans",
+                "es": "Solo construcción con mis planos aprobados"
+              },
+              {
+                "en": "Compare stick-built vs prefab/modular turnkey",
+                "es": "Comparar construcción tradicional vs prefabricada/modular"
+              },
+              {
+                "en": "Need feasibility & zoning check first",
+                "es": "Necesito estudio de factibilidad y zonificación primero"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "huduser_portal_home",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "municipal_impact_fees_and_utility_meters",
+          "public_text": {
+            "en": "Municipal permit/plan-check fees, local impact/school fees, new separate utility meters/transformer upgrades charged by electric/water utilities, and property-line boundary surveys unless itemized",
+            "es": "Derechos municipales de permiso y revisión de planos, cuotas locales de impacto, nuevos medidores o transformadores cobrados por compañías de servicios y levantamientos topográficos, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are architectural/structural engineering plans, energy calculations, and utility trenching up to the main house tie-in included in your fixed bid or billed as allowances?",
+            "es": "¿Su presupuesto incluye planos arquitectónicos/estructurales, cálculos energéticos y zanjas de servicios hasta la casa principal, o van como asignaciones aparte?"
+          },
+          "source_ids": [
+            "huduser_portal_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "solar_mandates_fire_sprinklers_and_landscaping",
+          "public_text": {
+            "en": "Rooftop solar arrays (where locally mandated for new detached ADUs), fire-sprinkler systems (if triggered by main-house rules), septic-system upgrades, and exterior fencing/landscaping unless explicitly listed",
+            "es": "Paneles solares en techo (donde el código local los exija para ADU nuevas), rociadores contra incendio, ampliación de fosa séptica y jardinería/cercas exteriores, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "Does my lot or existing main panel trigger solar, fire-sprinkler, or 200A panel-upgrade requirements—and are appliances included in your finish allowances?",
+            "es": "¿Mi terreno o tablero actual activa requisitos de paneles solares, rociadores o ampliación eléctrica a 200 A, e incluye electrodomésticos en sus asignaciones?"
+          },
+          "source_ids": [
+            "doe_energy_codes",
+            "osha_3075_electrical_hazards",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "huduser_portal_home",
+          "title": "US HUD Office of Policy Development and Research (HUD User): Housing & ADU Policy Research",
+          "publisher": "",
+          "url": "https://www.huduser.gov/portal/home.html",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "doe_energy_codes",
+          "title": "US DOE Building Energy Codes Program",
+          "publisher": "",
+          "url": "https://www.energycodes.gov/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "energystar_seal_insulate",
+          "title": "ENERGY STAR (US EPA): Seal and Insulate with ENERGY STAR",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/seal_insulate",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "usfa_smoke_alarms_home",
+          "title": "US Fire Administration (FEMA): Smoke Alarms & Residential Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide's Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
     {
       "schema_version": "1.0",
       "pack_id": "air_duct_cleaning.maintenance",
@@ -8278,6 +8781,482 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "concrete_leveling.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
+      "trade": {
+        "public_slug": "concrete-leveling-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "hydrophobic_polyurethane_foam_polyjacking",
+          "label": {
+            "en": "High-Density Hydrophobic Polyurethane Foam Injection (Polyjacking)",
+            "es": "Inyección de espuma de poliuretano hidrofóbica de alta densidad (Polyjacking)"
+          },
+          "description": {
+            "en": "Drilling small 5/8-inch ports and injecting two-part hydrophobic structural polyurethane foam that expands into voids, compacts loose soil, and lifts sunken slabs with minimal added weight and 15–30 minute cure time.",
+            "es": "Perforaciones discretas de 5/8 pulg. e inyección de poliuretano estructural hidrofóbico que llena huecos, estabiliza el suelo y levanta la losa con mínimo peso y curado rápido de 15–30 minutos."
+          },
+          "key_specs": [
+            "Lightweight waterproof foam does not wash out or overload weak soils",
+            "Tiny 5/8-inch patched ports stay far less visible than 2-inch slurry cores",
+            "Ready for foot and vehicle traffic typically within 30 minutes"
+          ],
+          "best_for": {
+            "en": "Driveways, sidewalks, pool decks, patios, and weak/wet subsoils",
+            "es": "Cocheras, banquetas, andadores de piscina, patios y suelos húmedos o blandos"
+          },
+          "source_ids": [
+            "usgs_land_subsidence",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "cementitious_slurry_mudjacking",
+          "label": {
+            "en": "Cementitious Grout / Limestone Slurry Injection (Traditional Mudjacking)",
+            "es": "Inyección de mortero cementoso / lechada mineral (Mudjacking tradicional)"
+          },
+          "description": {
+            "en": "Core-drilling 1.5-to-2-inch ports and pumping a thick cement-and-soil/limestone grout under hydraulic pressure to fill deep washout voids and raise heavy concrete slabs, followed by mortar patching and 24-hour cure.",
+            "es": "Perforaciones de 1.5 a 2 pulgadas y bombeo hidráulico de mortero cementoso para rellenar cavidades grandes y levantar losas pesadas, con resane y curado de 24 horas."
+          },
+          "key_specs": [
+            "High-volume slurry fills very deep washout cavities economically",
+            "Requires 24–48 hour vehicle cure time and leaves larger 1.5–2 inch patched holes",
+            "Confirm sub-soil load tolerance and joint caulking to prevent future washout"
+          ],
+          "best_for": {
+            "en": "Large deep voids under heavy exterior driveways and porches",
+            "es": "Cavidades profundas bajo losas exteriores pesadas y porches"
+          },
+          "source_ids": [
+            "usgs_land_subsidence",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "void_fill_stabilization_and_joint_seal",
+          "label": {
+            "en": "Preventive Sub-Slab Void Fill & Polyurethane Joint/Crack Sealing",
+            "es": "Relleno preventivo de huecos bajo losa y sellado flexible de juntas"
+          },
+          "description": {
+            "en": "Injecting stabilizing polyurethane foam under hollow-sounding but still-level slabs to fill erosion cavities before cracking occurs, paired with full-perimeter flexible joint caulking.",
+            "es": "Inyección de espuma estabilizadora bajo losas que suenan huecas pero aún están niveladas para rellenar cavidades antes de que se fracturen, más sellado flexible de juntas."
+          },
+          "key_specs": [
+            "Stops progressive slab cracking around porch steps, pool decks, and garage aprons",
+            "Includes cleaning out old weeds/debris from joints and installing backer rod + sealant",
+            "Written warranty states covered void-fill and sealant terms clearly"
+          ],
+          "best_for": {
+            "en": "Slabs with visible edge washout or hollow sound before major sinking",
+            "es": "Losas con deslave visible en bordes o sonido hueco antes de hundirse"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk slowly along the sunken sidewalk, driveway, or patio showing every uneven seam, hold a ruler or your foot next to the deepest drop, and pan to nearby downspouts or open joints.",
+          "es": "Camine despacio junto a la banqueta, cochera o patio hundido mostrando cada desnivel, coloque una referencia junto a la caída mayor y enfoque los bajantes o juntas abiertas."
+        },
+        "why_pro_needs_these": {
+          "en": "Concrete lifters count exact panels, spot crumbled edges that cannot be lifted, and estimate foam pounds or slurry volume without surprises.",
+          "es": "Los técnicos cuentan las secciones exactas, detectan bordes desmoronados no nivelables y estiman el volumen de espuma o mortero."
+        }
+      },
+      "photos": [
+        {
+          "id": "sunken_slab_edge_and_drop",
+          "label": {
+            "en": "Sunken edge showing drop height",
+            "es": "Borde hundido mostrando desnivel"
+          },
+          "ask": {
+            "en": "Place a ruler or shoe beside the sunken concrete lip and photograph the vertical drop from a low angle.",
+            "es": "Coloque una regla o referencia junto al escalón de la losa hundida y fotografíe el desnivel desde un ángulo bajo."
+          }
+        },
+        {
+          "id": "full_affected_slab_panels",
+          "label": {
+            "en": "Full slab area and joints",
+            "es": "Vista completa de las losas afectadas"
+          },
+          "ask": {
+            "en": "Step back to capture every sunken section, adjacent house foundation or garage apron, and surrounding cracks.",
+            "es": "Retroceda para mostrar todas las secciones hundidas, la unión con la casa o garaje y las grietas cercanas."
+          }
+        },
+        {
+          "id": "nearby_downspouts_and_voids",
+          "label": {
+            "en": "Nearby downspouts or washed-out edges",
+            "es": "Bajantes cercanos o bordes lavados"
+          },
+          "ask": {
+            "en": "Photograph any roof downspouts emptying nearby and any visible gap or erosion pocket along the slab edge.",
+            "es": "Fotografíe bajantes de lluvia cercanos y cualquier hueco o deslave visible en el borde de la losa."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "affected_slab_panel_count",
+          "label": {
+            "en": "Number of sunken concrete panels or sections",
+            "es": "Cantidad de losas o secciones hundidas"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count each concrete square separated by expansion or saw-cut joints that needs lifting.",
+            "es": "Cuente cada cuadro o sección de concreto separada por juntas que requiere nivelación."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "max_vertical_drop_in",
+          "label": {
+            "en": "Deepest vertical drop",
+            "es": "Desnivel vertical máximo"
+          },
+          "unit": "inches",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure the tallest step-down lip in inches where the sunken slab meets the adjacent slab or threshold.",
+            "es": "Mida en pulgadas la caída más alta donde la losa hundida se une con la losa fija o el umbral."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "lifting_method_and_void_stabilization",
+          "public_text": {
+            "en": "Exact slab-lifting method specified upfront—high-density hydrophobic polyurethane foam injection (5/8-inch ports) vs cementitious slurry mudjacking (1.5-to-2-inch ports)—with targeted lift height, void filling, and controlled monitoring to prevent slab cracking",
+            "es": "Método exacto de nivelación definido desde el inicio: inyección de espuma de poliuretano hidrofóbica de alta densidad (orificios de 5/8 pulg.) o inyección de mortero/lodo (mudjacking, 1.5–2 pulg.) con relleno de huecos y control de elevación"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "lifting_method_and_slab_location",
+          "source_ids": [
+            "usgs_land_subsidence",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "utility_811_check_and_drainage_cause_review",
+          "public_text": {
+            "en": "Pre-drilling 811 underground-utility clearance check (plus private irrigation/pool-line awareness) and visual review of downspout/washout drainage driving sub-slab soil voids (EPA Soak Up the Rain)",
+            "es": "Verificación previa de líneas subterráneas 811 (y tuberías privadas de riego o piscina) antes de perforar, además de revisión de bajantes o escurrimientos que provocan deslave bajo la losa (EPA)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "drainage_and_utility_proximity",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "port_patching_and_control_joint_caulking",
+          "public_text": {
+            "en": "Non-shrink mortar patching of every injection port flush with concrete, flexible polyurethane caulking of open expansion/control joints and lifted cracks to block water washout, and broom/washdown cleanup",
+            "es": "Resane al ras de cada perforación con mortero sin contracción, sellado flexible de juntas de expansión y grietas para impedir infiltración de agua y limpieza completa del área"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "slab_cracking_and_settlement_depth",
+          "source_ids": [
+            "nist_buildings_construction",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "written_scope_and_resettlement_warranty",
+          "public_text": {
+            "en": "Written panel-by-panel lift map stating estimated pounds of foam or cubic yards of slurry and written re-settlement warranty stating exact settlement threshold (e.g., inches), duration, and drainage-maintenance conditions (16 CFR Part 701)",
+            "es": "Mapa escrito por sección de losa indicando material estimado y garantía escrita contra re-hundimiento detallando tolerancia exacta, duración y condiciones de drenaje (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "lifting_method_and_slab_location",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "lifting_method_and_slab_location",
+          "label": {
+            "en": "Sunken concrete area and method",
+            "es": "Zona hundida y método"
+          },
+          "ask": {
+            "en": "Which concrete slab has settled (driveway, sidewalk, porch steps, patio, pool deck, or garage floor), and do you prefer polyurethane foam injection or mudjacking?",
+            "es": "¿Qué losa de concreto se hundió (cochera, banqueta, escalones, patio, borde de piscina o piso de garaje) y prefiere espuma de poliuretano o inyección de mortero (mudjacking)?"
+          },
+          "why_public": {
+            "en": "Pool decks, garage floors, and narrow sidewalks often favor tiny 5/8-inch polyurethane foam ports and lightweight cure, while heavy driveways can compare foam vs slurry.",
+            "es": "Bordes de piscina, garajes y banquetas suelen beneficiarse de perforaciones pequeñas y espuma ligera, mientras accesos vehiculares permiten comparar ambos métodos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Driveway apron or driveway panels",
+                "es": "Acceso vehicular o secciones de cochera"
+              },
+              {
+                "en": "Front sidewalk, walkway, or porch steps",
+                "es": "Banqueta, andador o escalones de entrada"
+              },
+              {
+                "en": "Backyard patio or pool deck",
+                "es": "Patio trasero o andador de piscina"
+              },
+              {
+                "en": "Interior garage or basement slab",
+                "es": "Piso interior de garaje o sótano"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "usgs_land_subsidence",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "slab_cracking_and_settlement_depth",
+          "label": {
+            "en": "Drop height and slab condition",
+            "es": "Desnivel y estado de la losa"
+          },
+          "ask": {
+            "en": "Roughly how many inches has the slab dropped, and are the concrete panels mostly intact or broken into small crumbling pieces?",
+            "es": "¿Aproximadamente cuántas pulgadas se hundió la losa y las secciones están enteras o fracturadas en pedazos pequeños?"
+          },
+          "why_public": {
+            "en": "Intact or cleanly cracked panels lift smoothly, whereas severely crumbled or tree-root-heaved concrete may need selective replacement instead of lifting.",
+            "es": "Las secciones enteras o con grieta limpia se nivelan bien, mientras el concreto desmoronado o levantado por raíces puede requerir reemplazo puntual."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Minor trip lip, panels intact",
+                "es": "Desnivel leve, losa entera"
+              },
+              {
+                "en": "Moderate drop, intact or a few clean cracks",
+                "es": "Hundimiento moderado, losa entera o con pocas grietas"
+              },
+              {
+                "en": "Deep settlement or visible void under slab",
+                "es": "Hundimiento profundo o hueco visible bajo la losa"
+              },
+              {
+                "en": "Heavily crumbled or lifted by tree roots",
+                "es": "Muy fracturada o levantada por raíces de árbol"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "usgs_land_subsidence",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "drainage_and_utility_proximity",
+          "label": {
+            "en": "Downspouts and buried lines",
+            "es": "Bajantes y tuberías enterradas"
+          },
+          "ask": {
+            "en": "Does a roof downspout empty next to the sunken slab, or do sprinkler pipes, pool plumbing, or drains run underneath it?",
+            "es": "¿Descarga algún bajante de lluvia junto a la losa hundida o pasan tuberías de riego, piscina o drenaje por debajo?"
+          },
+          "why_public": {
+            "en": "Knowing where downspouts and private lines run prevents hitting pipes during drilling and stops water washout from re-settling the lifted slab.",
+            "es": "Ubicar bajantes y tuberías privadas evita perforar líneas y permite corregir el escurrimiento que causó el hundimiento."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Downspout or roof runoff empties right next to slab",
+                "es": "Bajante o agua de lluvia cae junto a la losa"
+              },
+              {
+                "en": "Sprinkler, pool, or drain pipes run nearby",
+                "es": "Hay líneas de riego, piscina o drenaje cerca"
+              },
+              {
+                "en": "Neither — standard yard/soil settlement",
+                "es": "Ninguno — asentamiento normal del terreno"
+              },
+              {
+                "en": "Unsure what is underneath",
+                "es": "No estoy seguro qué pasa debajo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "joint_caulking_and_crack_sealing",
+          "label": {
+            "en": "Joint caulking and crack sealing",
+            "es": "Sellado de juntas y grietas"
+          },
+          "ask": {
+            "en": "Do you want flexible polyurethane joint caulking and crack sealing included after the lift to keep rainwater out of the soil beneath?",
+            "es": "¿Desea incluir sellado flexible con poliuretano en juntas y grietas después de nivelar para evitar que vuelva a entrar agua bajo la losa?"
+          },
+          "why_public": {
+            "en": "Open expansion joints are the #1 entry point for rainwater washout; some contractors bundle joint sealing while others quote it separately.",
+            "es": "Las juntas abiertas son la causa principal de deslave por lluvia; algunos contratistas incluyen el sellado y otros lo cotizan aparte."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes — include joint and crack sealing in bid",
+                "es": "Sí — incluir sellado de juntas y grietas"
+              },
+              {
+                "en": "List joint sealing as an optional add-on",
+                "es": "Incluir sellado de juntas como opción separada"
+              },
+              {
+                "en": "Lift and void stabilization only",
+                "es": "Solo nivelación y relleno de huecos"
+              },
+              {
+                "en": "Open to contractor advice",
+                "es": "Abierto a recomendación del contratista"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "full_slab_replacement_and_color_matching",
+          "public_text": {
+            "en": "Demolishing and repouring shattered panels, matching exact aged-concrete color on drilled port patches, and repairing tree-root heave unless itemized",
+            "es": "Demolición y colado nuevo de secciones destrozadas, igualación exacta de color del concreto viejo en los resanes y retiro de raíces, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are any of my panels too cracked to lift safely, and how noticeable are the patched injection holes once dry?",
+            "es": "¿Alguna de mis losas está demasiado fracturada para nivelarse y qué tan visibles quedan los orificios resanados al secar?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "downspout_rerouting_and_private_line_locates",
+          "public_text": {
+            "en": "Installing underground downspout extensions, regrading soil, or fixing buried private sprinkler/drain pipes unless separately quoted",
+            "es": "Instalación de bajantes subterráneos, renivelación de jardín o reparación de líneas privadas de riego o drenaje, salvo cotización aparte"
+          },
+          "ask_bidder": {
+            "en": "Does your warranty stay valid if I redirect my downspout myself, and how do you check for buried drains or voids before pumping?",
+            "es": "¿Sigue vigente la garantía si redirijo mi bajante por mi cuenta y cómo verifican drenajes enterrados antes de inyectar?"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usgs_land_subsidence",
+          "title": "US Geological Survey (USGS): Land Subsidence & Soil Settlement Science",
+          "publisher": "",
+          "url": "https://www.usgs.gov/mission-areas/water-resources/science/land-subsidence",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "nist_buildings_construction",
+          "title": "NIST: Buildings and Construction Research",
+          "publisher": "",
+          "url": "https://www.nist.gov/buildings-construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "countertop.installation",
       "pack_version": 1,
       "blueprint_version": "5-module",
@@ -12774,6 +13753,475 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "epoxy_garage_floor.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
+      "trade": {
+        "public_slug": "epoxy-garage-floor-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "full_broadcast_polyurea_polyaspartic_flake",
+          "label": {
+            "en": "Full-Broadcast Vinyl Flake with Polyurea Base & UV Polyaspartic Topcoat",
+            "es": "Hojuela cobertura total con base de poliurea y sello poliaspártico UV"
+          },
+          "description": {
+            "en": "Diamond-ground slab coated with a deep-penetrating polyurea or moisture-tolerant basecoat, 100% full-rejection decorative flake broadcast, scraped flat, and sealed with a UV-stable aliphatic polyaspartic topcoat.",
+            "es": "Losa desbastada con diamante, capa base de poliurea o primario contra humedad, sembrado total de hojuela decorativa, raspado y capa final poliaspártica resistente a rayos UV."
+          },
+          "key_specs": [
+            "Mechanical CSP 2–3 diamond grinding (never acid-etching alone)",
+            "UV-stable polyaspartic topcoat resists sunlight yellowing at open garage doors",
+            "Fast return to foot and vehicle traffic with slip-resistant texture"
+          ],
+          "best_for": {
+            "en": "Homeowners wanting maximum UV durability, texture, and fast turnaround",
+            "es": "Hogares que buscan máxima durabilidad UV, textura antiderrapante y entrega rápida"
+          },
+          "source_ids": [
+            "osha_silica_construction",
+            "nist_buildings_construction",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "moisture_vapor_epoxy_hybrid_system",
+          "label": {
+            "en": "2-Day Moisture-Vapor Barrier Epoxy Primer + Full Flake + Polyaspartic Topcoat",
+            "es": "Sistema híbrido 2 días: primario epóxico barrera de vapor + hojuela + poliaspártico"
+          },
+          "description": {
+            "en": "Slow-curing 100%-solids moisture-vapor-barrier epoxy primer that locks deeply into damp or older slabs, followed by full flake broadcast and a chemical- and UV-resistant polyaspartic topcoat.",
+            "es": "Primario epóxico 100 % sólidos con barrera contra vapor de humedad de curado lento para losas húmedas o antiguas, sembrado total de hojuela y sello poliaspártico."
+          },
+          "key_specs": [
+            "High moisture-vapor mitigation reduces blistering on unvapor-barriered older slabs",
+            "100%-solids epoxy builds thicker protective film over pitted concrete",
+            "Names exact cure hours before parking hot tires"
+          ],
+          "best_for": {
+            "en": "Older garages, humid climates, or slabs with elevated moisture test readings",
+            "es": "Garajes antiguos, climas húmedos o losas con lectura elevada de humedad"
+          },
+          "source_ids": [
+            "nist_buildings_construction",
+            "epa_iaq_vocs",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "solid_or_partial_flake_100pct_epoxy",
+          "label": {
+            "en": "100%-Solids Epoxy Basecoat (Solid Color or Partial Flake) + Urethane Topcoat",
+            "es": "Epóxico 100 % sólidos (color sólido o hojuela parcial) + sellador de uretano"
+          },
+          "description": {
+            "en": "Diamond-ground slab primed and rolled with commercial 100%-solids pigmented epoxy (optional light/medium flake scatter) and protected by a clear chemical-resistant urethane or polyaspartic wear coat.",
+            "es": "Losa desbastada con diamante, epóxico pigmentado 100 % sólidos (con o sin hojuela ligera) y capa protectora transparente de uretano o poliaspártico."
+          },
+          "key_specs": [
+            "Distinguishes commercial 100%-solids epoxy from thin water-based DIY paint kits",
+            "Specifies anti-slip aggregate added to topcoat to reduce wet-floor slipping",
+            "Written warranty states hot-tire and chemical-stain coverage clearly"
+          ],
+          "best_for": {
+            "en": "Clean workshop floors and smooth easy-sweep finishes",
+            "es": "Talleres limpios y acabados lisos fáciles de barrer"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk around the open garage showing the full floor slab, zoom toward any cracks, salt pitting, or oil stains, and pan along the concrete stem walls and garage-door apron.",
+          "es": "Recorra el garaje abierto mostrando toda la losa, acerque la toma a grietas, picaduras o manchas de aceite y muestre los zoclos de concreto y el borde del portón."
+        },
+        "why_pro_needs_these": {
+          "en": "Coating pros verify concrete condition, old paint removal needs, saw-cut joints, and vertical stem-wall footage before bringing diamond tooling and patching resin.",
+          "es": "Los instaladores confirman el estado del concreto, retiro de pintura vieja, juntas y metros de zoclo antes de llevar discos de diamante y resanadores."
+        }
+      },
+      "photos": [
+        {
+          "id": "full_garage_floor_overview",
+          "label": {
+            "en": "Full garage floor wide view",
+            "es": "Vista amplia del piso del garaje"
+          },
+          "ask": {
+            "en": "Stand at the open garage door looking inward to capture the full slab, wall edges, and any steps or stem walls.",
+            "es": "Colóquese desde la entrada del garaje hacia adentro para mostrar toda la losa, bordes de muro y escalones o zoclos."
+          }
+        },
+        {
+          "id": "cracks_pitting_or_old_paint",
+          "label": {
+            "en": "Cracks, pitting, or old coating",
+            "es": "Grietas, picaduras o pintura vieja"
+          },
+          "ask": {
+            "en": "Photograph any hairline cracks, salt-pitted concrete, oil spots, or peeling paint showing exact texture.",
+            "es": "Fotografíe grietas, concreto picado, manchas de aceite o pintura descarapelada mostrando la textura real."
+          }
+        },
+        {
+          "id": "door_apron_and_expansion_joints",
+          "label": {
+            "en": "Garage door threshold and joints",
+            "es": "Umbral del portón y juntas"
+          },
+          "ask": {
+            "en": "Show where the garage door seal meets the concrete apron and any saw-cut control joints across the floor.",
+            "es": "Muestre dónde cierra el portón sobre la losa y las juntas de control cortadas en el piso."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "garage_floor_area_sqft",
+          "label": {
+            "en": "Approximate garage floor area",
+            "es": "Área aproximada del piso del garaje"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure garage width × depth in feet (a typical 2-car garage is roughly 400–550 sq ft; 3-car is 650–900 sq ft).",
+            "es": "Mida el ancho por el fondo del garaje en pies (un garaje típico de 2 autos mide cerca de 400–550 pies cuadrados)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "stem_wall_perimeter_lf",
+          "label": {
+            "en": "Concrete stem-wall or curb length",
+            "es": "Longitud de zoclos o sardinel de concreto"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Pace along the interior garage walls that have exposed concrete curbs or steps you want coated.",
+            "es": "Mida el perímetro interior donde hay zoclo de concreto expuesto o escalones que desea recubrir."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "diamond_grinding_hepa_dust_and_moisture_test",
+          "public_text": {
+            "en": "Mechanical diamond grinding of the entire slab to concrete surface profile CSP 2–3 with HEPA-shrouded dust capture (OSHA silica controls), oil-stain/old-coating removal, crack/spall patching, and pre-coat slab moisture vapor test",
+            "es": "Desbaste mecánico con diamante de toda la losa a perfil CSP 2–3 con aspiración HEPA para polvo de sílice, retiro de pintura vieja o manchas de aceite, resane de grietas y prueba previa de humedad del concreto"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "slab_condition_and_old_coating",
+          "source_ids": [
+            "osha_silica_construction",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "coating_chemistry_mil_thickness_and_broadcast",
+          "public_text": {
+            "en": "Named multi-coat system specifying exact resin chemistry (moisture-vapor epoxy primer, 100%-solids epoxy or polyurea basecoat, UV-stable polyaspartic topcoat), dry-film mil thickness per coat, vinyl-flake coverage (partial vs full broadcast), and anti-slip additive",
+            "es": "Sistema multicapa con química exacta especificada (primario contra humedad, capa base epóxica 100 % sólidos o poliurea y sello poliaspártico resistente a UV), espesor en milésimas por capa, cobertura de hojuela y aditivo antiderrapante"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "coating_system_and_finish",
+          "source_ids": [
+            "nist_buildings_construction",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "voc_ventilation_masking_and_cure_reentry",
+          "public_text": {
+            "en": "Masking garage door tracks, drywall edges, and expansion stems, active cross-ventilation for VOC/odor control during application (EPA IAQ), and written foot-traffic vs vehicle-parking cure hours",
+            "es": "Enmascarado de rieles de portón y zoclos, ventilación cruzada para control de vapores VOC durante la aplicación (EPA IAQ) y tiempos escritos de curado para paso peatonal y estacionamiento de vehículos"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "garage_size_and_stem_walls",
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "written_scope_and_hot_tire_warranty",
+          "public_text": {
+            "en": "Written coating specification naming product manufacturer, prep method, vertical stem-wall/step inclusions, and written warranty stating exact years covered for hot-tire pickup, peeling, yellowing, and moisture-vapor exclusions (16 CFR Part 701)",
+            "es": "Alcance escrito indicando fabricante del recubrimiento, método de preparación, inclusión de zoclos o escalones y garantía escrita detallando cobertura contra levantamiento por llanta caliente, desprendimiento, amarilleo y exclusiones por humedad (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "coating_system_and_finish",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "slab_condition_and_old_coating",
+          "label": {
+            "en": "Current garage slab condition",
+            "es": "Estado actual del piso"
+          },
+          "ask": {
+            "en": "Is your garage floor bare concrete, or does it have old paint, peeling epoxy, heavy oil stains, or spalling/pitting?",
+            "es": "¿El piso de su garaje es concreto desnudo o tiene pintura vieja, epóxico descarapelado, manchas fuertes de aceite o concreto picado?"
+          },
+          "why_public": {
+            "en": "Removing failed coatings, deep salt pitting, or oil saturation adds grinding passes and specialized moisture/oil-tolerant primers.",
+            "es": "Retirar recubrimientos dañados, picaduras por sal o manchas de aceite requiere pasadas adicionales de desbaste y primarios especiales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Bare concrete in good shape",
+                "es": "Concreto desnudo en buen estado"
+              },
+              {
+                "en": "Bare concrete with cracks, pitting, or stains",
+                "es": "Concreto con grietas, picaduras o manchas"
+              },
+              {
+                "en": "Old paint, sealer, or peeling coating",
+                "es": "Pintura vieja, sellador o recubrimiento dañado"
+              },
+              {
+                "en": "Freshly poured concrete (recently cured)",
+                "es": "Concreto recién colado (curado reciente)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "osha_silica_construction",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "coating_system_and_finish",
+          "label": {
+            "en": "Coating system and look",
+            "es": "Tipo de recubrimiento y acabado"
+          },
+          "ask": {
+            "en": "Which garage floor finish do you want: full-broadcast decorative flake, partial flake, solid-color epoxy, or clear concrete sealer?",
+            "es": "¿Qué acabado desea para el piso: hojuela decorativa de cobertura total, hojuela parcial, epóxico de color sólido o sellador transparente?"
+          },
+          "why_public": {
+            "en": "Full-broadcast polyurea/polyaspartic flake systems require heavier material coverage, scraping, and UV-resistant topcoats than partial-flake or solid epoxy.",
+            "es": "Los sistemas de hojuela total con poliaspártico requieren mayor material, raspado y capa final resistente a UV que un acabado parcial o sólido."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full-broadcast flake with UV polyaspartic topcoat",
+                "es": "Hojuela cobertura total con sello poliaspártico UV"
+              },
+              {
+                "en": "Partial flake over commercial-solids epoxy",
+                "es": "Hojuela parcial sobre epóxico comercial"
+              },
+              {
+                "en": "Solid color or metallic epoxy",
+                "es": "Epóxico color sólido o metálico"
+              },
+              {
+                "en": "Open to installer recommendation",
+                "es": "Abierto a recomendación del instalador"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "nist_buildings_construction",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "garage_size_and_stem_walls",
+          "label": {
+            "en": "Garage size and vertical surfaces",
+            "es": "Tamaño del garaje y zoclos"
+          },
+          "ask": {
+            "en": "How large is the garage, and should vertical concrete stem walls, steps, or the exterior apron strip be coated too?",
+            "es": "¿De qué tamaño es el garaje y desea recubrir también los zoclos de concreto, escalones o el borde exterior de la entrada?"
+          },
+          "why_public": {
+            "en": "Coating vertical stem walls, concrete steps, and exterior sun-exposed aprons adds hand-grinding labor and UV-stable topcoat requirements.",
+            "es": "Recubrir zoclos verticales, escalones y franjas exteriores expuestas al sol añade trabajo manual y requiere sellador resistente a UV."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard single-car or double-car floor only",
+                "es": "Garaje sencillo o doble solo piso"
+              },
+              {
+                "en": "Double-car floor plus stem walls or steps",
+                "es": "Garaje doble más zoclos o escalones"
+              },
+              {
+                "en": "Large multi-bay or oversized workshop garage",
+                "es": "Garaje amplio multi-auto o taller"
+              },
+              {
+                "en": "Include exterior door apron strip",
+                "es": "Incluir franja exterior bajo el portón"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "contents_clearing_and_downtime",
+          "label": {
+            "en": "Clearing items and cure timing",
+            "es": "Despeje y tiempo de curado"
+          },
+          "ask": {
+            "en": "Will the garage be completely emptied before install day, and do you need quick single-day turnaround or is a multi-day moisture-primer cure fine?",
+            "es": "¿Estará el garaje completamente vacío antes de la instalación y necesita entrega rápida en un día o puede esperar un curado de varios días?"
+          },
+          "why_public": {
+            "en": "Multi-day moisture-mitigating epoxy primers offer extra vapor protection on damp slabs, while polyaspartic systems shorten vehicle downtime.",
+            "es": "Los primarios epóxicos de varios días ofrecen mayor barrera contra humedad, mientras los sistemas poliaspárticos reducen el tiempo sin usar el garaje."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "I will empty garage; single-day fast cure preferred",
+                "es": "Vaciaré el garaje; prefiero sistema rápido en un día"
+              },
+              {
+                "en": "I will empty garage; multi-day moisture cure is fine",
+                "es": "Vaciaré el garaje; curado de varios días está bien"
+              },
+              {
+                "en": "Need help moving heavy shelving or appliances",
+                "es": "Necesito apoyo para mover anaqueles o equipos pesados"
+              },
+              {
+                "en": "Flexible on cure schedule",
+                "es": "Flexible en el calendario de curado"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "garage_contents_removal_and_storage",
+          "public_text": {
+            "en": "Moving stored boxes, shelving, refrigerators, or workbenches out of the garage and providing temporary storage containers unless itemized",
+            "es": "Retiro de cajas, anaqueles, refrigeradores o bancos de trabajo y renta de contenedores temporales, salvo que se desglose"
+          },
+          "ask_bidder": {
+            "en": "Must the entire garage be 100% cleared before crew arrival, and do you coat underneath built-in cabinets?",
+            "es": "¿Debe quedar el garaje 100 % vacío antes de llegar la cuadrilla y recubren debajo de gabinetes fijos?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "structural_slab_heaving_and_extreme_moisture",
+          "public_text": {
+            "en": "Structural slab lifting/replacement for severe settlement or specialized high-MVER moisture-vapor remediation membranes if pre-coat testing exceeds standard limits",
+            "es": "Nivelación o reemplazo estructural de losa hundida y membranas especiales contra presión extrema de vapor si la prueba previa rebasa límites estándar"
+          },
+          "ask_bidder": {
+            "en": "Do you test concrete moisture before grinding, and how is a moisture-vapor barrier upgrade handled if readings are high?",
+            "es": "¿Realizan prueba de humedad antes de desbastar y cómo manejan un primario barrera de vapor si la lectura resulta alta?"
+          },
+          "source_ids": [
+            "nist_buildings_construction",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "nist_buildings_construction",
+          "title": "NIST: Buildings and Construction Research",
+          "publisher": "",
+          "url": "https://www.nist.gov/buildings-construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "ev_charger.installation",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -16848,6 +18296,498 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "french_drain.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "french-drain-installation"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "traditional_gravel_geotextile_rigid_french_drain",
+          "label": {
+            "en": "Classic Geotextile-Wrapped Washed #57 Stone + Rigid Perforated Pipe French Drain",
+            "es": "Drenaje francés clásico: geotextil + grava lavada #57 + tubería rígida perforada"
+          },
+          "description": {
+            "en": "Laser-sloped trench lined with non-woven needle-punched geotextile fabric, bedded and backfilled with clean washed #57 crushed stone around 4-inch rigid perforated PVC or heavy dual-wall HDPE pipe (holes down), pinned shut with fabric and finished with sod or river rock.",
+            "es": "Zanja nivelada con láser forrada con tela geotextil no tejida, grava triturada lavada #57 alrededor de tubería rígida perforada de 4 pulg. (PVC o HDPE doble pared), envuelta con geotextil y terminada con pasto o piedra."
+          },
+          "key_specs": [
+            "Non-woven geotextile prevents surrounding clay/silt from clogging gravel voids",
+            "Rigid PVC or dual-wall HDPE resists crushing and allows future snaking/jetting via cleanout",
+            "Laser-confirmed >=1% slope to daylight outlet or pop-up emitter"
+          ],
+          "best_for": {
+            "en": "Soggy yards, hillside seepage interception, and foundation perimeter water control",
+            "es": "Patios encharcados, intercepción de escurrimientos en pendiente y protección de cimientos"
+          },
+          "source_ids": [
+            "epa_soak_up_rain",
+            "epa_soak_up_rain_gardens",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "dual_pipe_french_drain_and_solid_downspout",
+          "label": {
+            "en": "Dual-Pipe System: Perforated French Drain + Dedicated Solid Roof-Downspout Line",
+            "es": "Sistema de doble tubería: drenaje francés perforado + línea sólida para bajantes"
+          },
+          "description": {
+            "en": "Running a solid-wall PVC/HDPE pipe for roof downspouts and surface catch basins side-by-side in the same trench as a geotextile/gravel French drain so roof runoff never floods or silts up the subsurface drainage envelope.",
+            "es": "Instalación paralela en la misma zanja de tubería sólida para bajantes y rejillas junto al drenaje francés perforado con grava y geotextil, evitando que el agua de techo azolve la zanja."
+          },
+          "key_specs": [
+            "Prevents roof leaves, shingle grit, and surge volumes from back-pressuring foundation soil",
+            "Includes debris cleanouts at downspout risers and critter guard at daylight exit",
+            "Maximizes single-trench excavation efficiency"
+          ],
+          "best_for": {
+            "en": "Homes with both damp foundation/yard soil and heavy roof downspout discharge",
+            "es": "Casas con suelo húmedo junto a cimientos y descarga abundante de bajantes de techo"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "dry_well_or_rain_garden_infiltration_drain",
+          "label": {
+            "en": "French Drain to Underground Dry Well, Rain Garden, or Outdoor Sump Basin",
+            "es": "Drenaje francés hacia pozo de absorción, jardín de lluvia o cárcamo exterior"
+          },
+          "description": {
+            "en": "For flat yards lacking gravity slope to daylight: directing perforated collector trenches into a geotextile-wrapped subsurface dry well/infiltration chamber, contoured rain garden (EPA Soak Up the Rain), or outdoor sump basin pumping to a legal discharge point.",
+            "es": "Para patios planos sin caída natural: conducción del drenaje hacia un pozo de absorción envuelto en geotextil, jardín de lluvia (EPA) o cárcamo exterior con bomba hacia salida permitida."
+          },
+          "key_specs": [
+            "Solves flat-lot drainage without illegally dumping runoff onto neighboring lots",
+            "Checks soil percolation rate (sandy vs heavy clay) before sizing dry well vs pump",
+            "Names pump/electrical exclusions clearly if outdoor sump basin is chosen"
+          ],
+          "best_for": {
+            "en": "Flat yards, walled courtyards, and lots without downhill daylight exit",
+            "es": "Patios planos, patios cercados y terrenos sin salida natural cuesta abajo"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_gardens",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From dry footing, start at the wettest area or foundation edge, walk slowly along the path toward where water could drain downhill, and show gate access, downspouts, and any walkways or trees along the route.",
+          "es": "Desde superficie seca, comience en la zona más húmeda o borde de la casa, camine despacio por la ruta cuesta abajo hacia la posible salida y muestre puertas de acceso, bajantes y árboles."
+        },
+        "why_pro_needs_these": {
+          "en": "Drainage contractors assess yard grade, mini-excavator gate clearance, soil/turf restoration, and legal discharge options before quoting.",
+          "es": "Los contratistas evalúan la pendiente del patio, acceso para miniexcavadora, restauración de pasto y salida permitida antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "standing_water_or_soggy_zone",
+          "label": {
+            "en": "Pooling or soggy yard area",
+            "es": "Zona con encharcamiento o humedad"
+          },
+          "ask": {
+            "en": "From dry footing, photograph the soggy lawn, foundation wall edge, or standing-water zone (ideally after rain if visible).",
+            "es": "Desde superficie seca, fotografíe el área de pasto encharcado o borde de cimentación donde se acumula el agua."
+          }
+        },
+        {
+          "id": "drainage_path_toward_outlet",
+          "label": {
+            "en": "Path toward planned outlet",
+            "es": "Ruta hacia el punto de salida"
+          },
+          "ask": {
+            "en": "Stand at the wet zone looking downhill along the planned trench path toward where water can exit.",
+            "es": "Ubíquese en la zona húmeda mirando hacia abajo por la ruta de la zanja hasta donde podría salir el agua."
+          }
+        },
+        {
+          "id": "gate_access_and_downspouts",
+          "label": {
+            "en": "Gate width and nearby downspouts",
+            "es": "Acceso de puerta y bajantes cercanos"
+          },
+          "ask": {
+            "en": "Show the side-yard gate width (for mini-excavator vs hand-dig planning) and any roof downspouts along that wall.",
+            "es": "Muestre el ancho de la puerta lateral (para maquinaria o excavación manual) y los bajantes de techo cercanos."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "estimated_trench_length_lf",
+          "label": {
+            "en": "Approximate drainage trench length",
+            "es": "Longitud aproximada de la zanja"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Pace from the wettest collection area all the way to the planned discharge outlet (1 adult pace ≈ 3 ft).",
+            "es": "Mida caminando desde la zona encharcada hasta el punto previsto de descarga en pies lineales."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "downspouts_to_tie_in_count",
+          "label": {
+            "en": "Number of downspouts to connect",
+            "es": "Cantidad de bajantes a conectar"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Count how many roof downspouts along the path should tie into a dedicated solid line.",
+            "es": "Cuente cuántos bajantes de techo a lo largo de la ruta desea conectar a tubería sólida."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "utility_locate_trench_and_laser_slope",
+          "public_text": {
+            "en": "Mandatory 811 public utility locate prior to digging (MN DPS 811), safe trenching practices (OSHA), specified trench width & depth, and laser-leveled continuous positive slope (typically >=1% fall) away from foundations toward a legal discharge point",
+            "es": "Localización obligatoria 811 de líneas subterráneas antes de excavar, zanjeo seguro (OSHA), ancho y profundidad exactos de zanja y pendiente positiva continua medida con láser (>=1 %) alejando el agua de la cimentación"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "drainage_zone_and_outlet_path",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "pipe_spec_geotextile_and_washed_gravel",
+          "public_text": {
+            "en": "Named pipe material and diameter (4-inch Schedule 35/40 rigid perforated PVC vs heavy-duty dual-wall HDPE—avoiding flimsy thin single-wall corrugated tubing), non-woven needle-punched geotextile filter fabric fully wrapping the gravel envelope, and clean washed #57 crushed stone (never dusty limestone screenings)",
+            "es": "Tubería especificada (PVC rígido perforado de 4 pulg. o HDPE doble pared de uso rudo, evitando manguera corrugada delgada), tela geotextil no tejida envolviendo la grava y piedra triturada lavada #57 sin finos"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "pipe_type_and_downspout_tieins",
+          "source_ids": [
+            "epa_soak_up_rain",
+            "epa_soak_up_rain_gardens"
+          ]
+        },
+        {
+          "id": "separate_downspout_pipe_cleanout_and_outlet",
+          "public_text": {
+            "en": "Dedicated solid-wall pipe for roof downspout extensions (so roof grit does not clog the perforated French drain), surface catch basins where standing water pools, flushable cleanout port, and critters-mesh-fitted daylight outlet, pop-up emitter, or dry well keeping runoff off neighbor lots (EPA Soak Up the Rain)",
+            "es": "Tubería sólida separada para bajantes de techo (evitando azolvar el drenaje perforado), cajas colectoras en zonas de encharcamiento, registro de limpieza y descarga final con rejilla a cielo abierto, emisor pop-up o pozo de absorción sin invadir vecinos (EPA)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "pipe_type_and_downspout_tieins",
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_soak_up_rain_gardens"
+          ]
+        },
+        {
+          "id": "surface_restoration_and_drainage_warranty",
+          "public_text": {
+            "en": "Trench backfill compaction, topsoil and sod/seed/mulch/gravel restoration clearly specified, haul-away of excavated clay spoils, and written drainage flow/workmanship warranty stating root and extreme-storm exclusions (16 CFR Part 701)",
+            "es": "Compactación de relleno, restauración especificada de tierra vegetal, pasto/semilla o grava, retiro de tierra sobrante y garantía escrita de flujo y mano de obra aclarando exclusiones por raíces o tormentas extremas (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "restoration_and_site_obstacles",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "drainage_zone_and_outlet_path",
+          "label": {
+            "en": "Water problem and yard slope",
+            "es": "Zona con agua y pendiente del terreno"
+          },
+          "ask": {
+            "en": "Where is water pooling (along the house foundation, low backyard lawn, side-yard swale, or behind a retaining wall), and does your yard slope downhill to a daylight outlet or is it flat?",
+            "es": "¿Dónde se acumula el agua (junto a la cimentación, en el patio trasero, pasillo lateral o tras un muro de contención) y su terreno tiene caída natural hacia una salida o es plano?"
+          },
+          "why_public": {
+            "en": "Gravity French drains need continuous downhill slope to daylight; flat lots without fall require a dry well or outdoor sump basin + pump.",
+            "es": "Los drenajes franceses por gravedad requieren pendiente continua; los terrenos planos sin caída necesitan pozo de absorción o cárcamo exterior con bomba."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Along house foundation — yard slopes away",
+                "es": "Junto a la cimentación — el terreno cae hacia afuera"
+              },
+              {
+                "en": "Soggy backyard or side-yard swale with natural slope",
+                "es": "Patio o pasillo encharcado con pendiente natural"
+              },
+              {
+                "en": "Flat yard with no obvious downhill exit (may need dry well/pump)",
+                "es": "Terreno plano sin salida natural (posible pozo o bomba)"
+              },
+              {
+                "en": "Behind retaining wall or patio",
+                "es": "Detrás de muro de contención o patio"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_soak_up_rain",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "pipe_type_and_downspout_tieins",
+          "label": {
+            "en": "Downspouts and catch basins",
+            "es": "Bajantes y cajas colectoras"
+          },
+          "ask": {
+            "en": "Do you also want roof downspouts piped underground in a separate solid line or surface catch basins added for fast-draining puddles?",
+            "es": "¿Desea entubar también bajantes de techo en una línea sólida aparte o agregar rejillas colectoras para desalojar charcos rápidos?"
+          },
+          "why_public": {
+            "en": "Routing roof downspouts through a separate solid pipe in the same trench prevents roof leaves and shingle grit from silting up the perforated French drain.",
+            "es": "Llevar bajantes de techo en tubería sólida separada dentro de la misma zanja evita que hojas y arenilla tapen el tubo perforado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Subsurface French drain only (groundwater/seepage)",
+                "es": "Solo drenaje francés subterráneo (humedad del suelo)"
+              },
+              {
+                "en": "French drain + separate solid pipe for roof downspouts",
+                "es": "Drenaje francés + tubería sólida separada para bajantes"
+              },
+              {
+                "en": "French drain + surface catch basins for pooling water",
+                "es": "Drenaje francés + cajas colectoras para charcos"
+              },
+              {
+                "en": "Full combo: French drain + downspouts + catch basins",
+                "es": "Combo completo: drenaje francés + bajantes + rejillas"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_soak_up_rain_gardens"
+          ]
+        },
+        {
+          "id": "restoration_and_site_obstacles",
+          "label": {
+            "en": "Obstacles and lawn restoration",
+            "es": "Obstáculos y restauración del jardín"
+          },
+          "ask": {
+            "en": "Does the drain path cross any walkways, sprinkler lines, fences, or mature tree roots, and do you want sod replacement, grass seed, or decorative river rock on top?",
+            "es": "¿La ruta cruza andadores, líneas de riego, cercas o raíces de árboles grandes, y desea restaurar con pasto en rollo, semilla o grava decorativa?"
+          },
+          "why_public": {
+            "en": "Tunneling under walkways, working around irrigation lines, hauling away clay spoils, and laying sod vs seed materially affect labor and cleanup scope.",
+            "es": "Cruzar bajo andadores, rodear tuberías de riego, retirar tierra sobrante y colocar pasto en rollo vs semilla cambian mucho el alcance."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Open lawn — restore with topsoil & sod or seed",
+                "es": "Jardín abierto — restaurar con tierra y pasto o semilla"
+              },
+              {
+                "en": "Leave gravel/river-rock surface swale on top",
+                "es": "Dejar acabado superior con grava o piedra decorativa"
+              },
+              {
+                "en": "Crosses irrigation lines, fence, or walkway",
+                "es": "Cruza líneas de riego, cerca o andador"
+              },
+              {
+                "en": "Narrow side gate — hand-digging required",
+                "es": "Puerta lateral angosta — requiere excavación manual"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "discharge_point_and_neighbor_rules",
+          "label": {
+            "en": "Where water will exit",
+            "es": "Punto de salida del agua"
+          },
+          "ask": {
+            "en": "Where can the collected water safely exit on your property (sloped rear yard/woodline, dry well/rain garden, or permitted street storm inlet)?",
+            "es": "¿Dónde puede salir el agua de forma segura dentro de su terreno (zona baja o arbolada, pozo de absorción/jardín de lluvia o desagüe pluvial autorizado)?"
+          },
+          "why_public": {
+            "en": "Discharging concentrated water onto a neighbor's lot or tapping a public street curb without city permission can violate local drainage ordinances.",
+            "es": "Descargar agua concentrada hacia el terreno de un vecino o perforar la banqueta/guarnición sin permiso puede infringir ordenanzas locales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Daylight open outlet on my sloped yard/woodline",
+                "es": "Salida a cielo abierto en pendiente de mi propio patio"
+              },
+              {
+                "en": "Pop-up emitter on lower lawn",
+                "es": "Emisor emergente (pop-up) en parte baja del pasto"
+              },
+              {
+                "en": "Underground dry well or rain-garden infiltration zone",
+                "es": "Pozo de absorción subterráneo o jardín de lluvia"
+              },
+              {
+                "en": "Need contractor to evaluate legal outlet option",
+                "es": "Necesito que el contratista evalúe la salida legal"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_soak_up_rain_gardens",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "curb_cut_permits_and_private_irrigation_repairs",
+          "public_text": {
+            "en": "Municipal street curb-cutting/right-of-way permits, relocating unmarked private sprinkler/invisible-fence/pool lines, and cutting concrete driveways/sidewalks unless itemized",
+            "es": "Permisos municipales para perforar guarnición de calle, reubicación de líneas privadas no marcadas (riego, cerco eléctrico, piscina) y corte de concreto, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Do you use non-woven geotextile fabric and washed #57 stone around rigid PVC/dual-wall pipe, and is clay-spoil haul-away included?",
+            "es": "¿Usan tela geotextil no tejida y grava lavada #57 con tubería rígida PVC o HDPE doble pared, e incluyen el retiro de tierra excavada?"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "interior_basement_and_sanitary_tiein",
+          "public_text": {
+            "en": "Interior basement perimeter waterproofing systems, electrical circuits for exterior sump pumps, and illegal tie-ins into municipal sanitary sewer lines (strictly prohibited)",
+            "es": "Sistemas interiores de impermeabilización de sótano, circuitos eléctricos para bombas exteriores y conexiones ilegales al drenaje sanitario municipal (estrictamente prohibidas)"
+          },
+          "ask_bidder": {
+            "en": "Will roof downspouts run in a separate solid pipe from the perforated French drain, and how will the trench surface be restored?",
+            "es": "¿Los bajantes de techo irán en tubería sólida separada del drenaje perforado y cómo quedará restaurada la superficie de la zanja?"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_soak_up_rain",
+          "title": "US EPA: Soak Up the Rain Stormwater Management Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_gardens",
+          "title": "US EPA Soak Up the Rain: Rain Gardens & Subsurface Yard Infiltration",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-gardens",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_trenching_excavation",
+          "title": "OSHA: Trenching and Excavation Safety",
+          "publisher": "",
+          "url": "https://www.osha.gov/trenching-excavation",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "garage_door.repair",
       "pack_version": 1,
       "blueprint_version": "5-module",
@@ -18740,6 +20680,467 @@
           "publisher": "",
           "url": "https://www.bloomingtonmn.gov/bldg/frequently-asked-questions",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "gutter_guard.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
+      "trade": {
+        "public_slug": "gutter-guard-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "stainless_steel_micro_mesh_aluminum_frame",
+          "label": {
+            "en": "Surgical-Grade Stainless-Steel Micro-Mesh in Extruded Aluminum Frame",
+            "es": "Micromalla de acero inoxidable con marco de aluminio extruido"
+          },
+          "description": {
+            "en": "Fine stainless-steel mesh bonded to a rigid aluminum body fastened cleanly to the gutter lip, blocking leaves, pine needles, roof grit, and wildfire embers while handling heavy rainfall.",
+            "es": "Malla fina de acero inoxidable montada en marco rígido de aluminio fijado al borde de la canaleta, bloqueando hojas, agujas de pino, arenilla y brasas con alto flujo de lluvia."
+          },
+          "key_specs": [
+            "All-metal noncombustible assembly supports wildfire ember defense (USFA WUI)",
+            "Blocks fine pine needles and oak tassels that penetrate wider perforated screens",
+            "Mounts to gutter lip without lifting shingles or voiding roof warranties"
+          ],
+          "best_for": {
+            "en": "Homes near pines, oaks, heavy tree canopy, or wildfire zones",
+            "es": "Casas cerca de pinos, encinos, árboles frondosos o zonas de incendio"
+          },
+          "source_ids": [
+            "usfa_wui_fire",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "perforated_aluminum_gutter_cover",
+          "label": {
+            "en": "Heavy-Gauge Perforated Aluminum Gutter Screen (Clip or Lip-Screw Mount)",
+            "es": "Cubierta de aluminio perforado de calibre grueso"
+          },
+          "description": {
+            "en": "Rigid powder-coated or mill-finish perforated aluminum panels snapped or screwed to the front gutter lip, keeping large deciduous leaves and twigs out while staying serviceable.",
+            "es": "Paneles rígidos de aluminio perforado fijados al borde frontal de la canaleta, bloqueando hojas grandes y ramas con fácil mantenimiento."
+          },
+          "key_specs": [
+            "All-metal durability resists sun warping compared to plastic snap-in screens",
+            "High water-intake capacity during heavy downpours with low wind-lift risk",
+            "Discloses clearly that fine pine needles or shingle grit may still require occasional rinsing"
+          ],
+          "best_for": {
+            "en": "Homes with mainly broad-leaf trees (maple, oak, elm) seeking durable value",
+            "es": "Hogares con árboles de hoja ancha que buscan durabilidad metálica a buen valor"
+          },
+          "source_ids": [
+            "usfa_wui_fire",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "reverse_curve_surface_tension_hood",
+          "label": {
+            "en": "Solid Metal Reverse-Curve (Surface-Tension) Gutter Hood",
+            "es": "Cubierta metálica sólida de curva invertida (tensión superficial)"
+          },
+          "description": {
+            "en": "Solid aluminum hood curving over the gutter so rainwater adheres around the nose into a narrow horizontal slot while leaves and sticks shed off the edge.",
+            "es": "Cubierta sólida de aluminio con borde curvo donde el agua entra por tensión superficial mientras hojas y ramas resbalan hacia afuera."
+          },
+          "key_specs": [
+            "Confirm exact non-invasive attachment brackets (do not force under brittle shingles)",
+            "Verify valley splash-diverter sizing so heavy rain does not overshoot the nose",
+            "Written warranty specifies cleaning service terms if pests/debris enter slot (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Heavy broad-leaf canopies on moderate-pitch roofs",
+            "es": "Techos de pendiente moderada bajo árboles frondosos de hoja grande"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "helpful",
+        "video_walkthrough_prompt": {
+          "en": "From ground level only (never climb a ladder), walk around the home filming the roofline gutters, overhanging trees, steep roof valleys, and downspout runs.",
+          "es": "Únicamente desde el suelo (nunca suba a una escalera), rodee la casa grabando las canaletas, árboles cercanos, valles del techo y bajantes."
+        },
+        "why_pro_needs_these": {
+          "en": "Seeing tree types, story height, roof material, and corner/valley count lets installers quote exact linear footage and splash guards accurately.",
+          "es": "Ver el tipo de árboles, altura de pisos, cubierta del techo y cantidad de valles permite cotizar pies lineales y deflectores con precisión."
+        }
+      },
+      "photos": [
+        {
+          "id": "eaves_and_overhanging_trees_ground",
+          "label": {
+            "en": "Roofline eaves and nearby trees (from ground)",
+            "es": "Aleros y árboles cercanos (desde el suelo)"
+          },
+          "ask": {
+            "en": "From the ground only (never climb a ladder or roof), photograph the gutters along each side of the home and any overhanging tree branches.",
+            "es": "Únicamente desde el suelo (nunca suba a escaleras ni techos), fotografíe las canaletas en cada lado de la casa y las ramas de árboles cercanas."
+          }
+        },
+        {
+          "id": "roof_valleys_and_corners_ground",
+          "label": {
+            "en": "Roof valleys and gutter corners",
+            "es": "Valles del techo y esquinas"
+          },
+          "ask": {
+            "en": "From ground level, show any steep roof valleys emptying into gutters and any visible sagging or staining at corners.",
+            "es": "Desde el suelo, muestre valles del techo que descargan a canaletas y cualquier escurrimiento o desnivel visible en esquinas."
+          }
+        },
+        {
+          "id": "downspouts_and_ladder_clearance",
+          "label": {
+            "en": "Downspouts and ground slope",
+            "es": "Bajantes y terreno alrededor"
+          },
+          "ask": {
+            "en": "Show where downspouts run down the walls and whether landscaping, decks, or slopes sit beneath high gutters.",
+            "es": "Muestre los bajantes en los muros y si hay decks, jardines o pendientes debajo de las canaletas altas."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "gutter_linear_feet",
+          "label": {
+            "en": "Approximate gutter length to cover",
+            "es": "Longitud aproximada de canaletas a cubrir"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Pace along the ground directly beneath every gutter run you want covered (a typical 2,000 sq ft home has ~150–220 linear ft).",
+            "es": "Camine por el suelo debajo de cada tramo de canaleta a cubrir para estimar los pies lineales (una casa típica tiene ~150–220 pies lineales)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "guard_material_mesh_and_non_invasive_mount",
+          "public_text": {
+            "en": "Exact gutter-guard design specified upfront (stainless-steel micro-mesh, perforated aluminum cover, or reverse-curve hood), exact mounting method (fastened to front gutter lip/hangers rather than lifting/voiding roof shingles), and noncombustible all-metal construction for ember-prone areas (USFA WUI)",
+            "es": "Diseño exacto de protector especificado (micromalla de acero inoxidable, cubierta de aluminio perforado o curva invertida), método de sujeción en el labio de la canaleta sin levantar tejas del techo y construcción totalmente metálica resistente a brasas (USFA WUI)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "guard_style_and_tree_debris",
+          "source_ids": [
+            "usfa_wui_fire",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "pre_install_cleaning_repitch_and_seam_sealing",
+          "public_text": {
+            "en": "Full pre-installation debris cleaning and downspout flush, gutter hanger tightening, slope/re-pitch check for positive drainage toward downspouts (EPA Soak Up the Rain), and resealing leaking miters/end-caps before covering",
+            "es": "Limpieza previa total y destape de bajantes, apriete de soportes, revisión de pendiente hacia los bajantes (EPA) y resellado de esquinas o tapas con fuga antes de colocar los protectores"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "existing_gutter_condition",
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_soak_up_rain"
+          ]
+        },
+        {
+          "id": "valley_splash_guards_and_safe_cleanup",
+          "public_text": {
+            "en": "Custom mitered corners, valley splash guards/diverters to prevent heavy-rain overshoot at steep roof valleys, OSHA ladder safety during installation, and complete ground debris/screw cleanup",
+            "es": "Cortes ingletados en esquinas, deflectores en valles del techo para evitar desborde en lluvia intensa, seguridad con escaleras OSHA durante la instalación y limpieza total de residuos y tornillos en el suelo"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "story_height_and_roof_type",
+          "source_ids": [
+            "osha_ladders_3660",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "linear_footage_and_noclog_warranty",
+          "public_text": {
+            "en": "Exact linear feet and gutter width (5-inch vs 6-inch K-style or half-round) itemized in writing, plus written material & 'no-clog' performance warranty stating exact cleaning-service terms, pine-needle/shingle-grit maintenance expectations, and exclusions (16 CFR Part 701)",
+            "es": "Pies lineales exactos y ancho de canaleta (5 o 6 pulgadas) desglosados por escrito, más garantía escrita de material y desempeño contra taponamientos aclarando mantenimiento por agujas de pino o sedimentos y exclusiones (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "guard_style_and_tree_debris",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "guard_style_and_tree_debris",
+          "label": {
+            "en": "Tree debris and guard style",
+            "es": "Tipo de basura arbórea y protector"
+          },
+          "ask": {
+            "en": "What kind of debris clogs your gutters (large leaves, pine needles, oak tassels/seed pods, or roof shingle grit), and do you prefer stainless micro-mesh, perforated aluminum, or solid hood covers?",
+            "es": "¿Qué tipo de residuos tapan sus canaletas (hojas grandes, agujas de pino, semillas finas o arenilla de techo) y prefiere micromalla inoxidable, aluminio perforado o cubierta sólida?"
+          },
+          "why_public": {
+            "en": "Pine needles and small tree seeds slip straight through wide-slot screens and require fine surgical-grade stainless micro-mesh.",
+            "es": "Las agujas de pino y semillas finas atraviesan mallas abiertas y requieren micromalla fina de acero inoxidable."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Pine needles, oak tassels, or fine seeds (micro-mesh)",
+                "es": "Agujas de pino o semillas finas (micromalla)"
+              },
+              {
+                "en": "Mostly broad leaves (perforated aluminum or micro-mesh)",
+                "es": "Principalmente hojas grandes (aluminio perforado o micromalla)"
+              },
+              {
+                "en": "Wildfire/ember-prone zone (all-metal noncombustible)",
+                "es": "Zona con riesgo de brasas/incendio (100 % metálico)"
+              },
+              {
+                "en": "Open to installer recommendation",
+                "es": "Abierto a recomendación del instalador"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "usfa_wui_fire",
+            "epa_soak_up_rain"
+          ]
+        },
+        {
+          "id": "existing_gutter_condition",
+          "label": {
+            "en": "Current gutter condition and size",
+            "es": "Estado y tamaño de canaletas"
+          },
+          "ask": {
+            "en": "Are your existing gutters sturdy and watertight (standard or oversized), or do some runs sag, drip at corners, or need replacement first?",
+            "es": "¿Sus canaletas actuales están firmes y sin fugas (estándar o amplias), o hay tramos vencidos, con goteras en esquinas o que deban cambiarse primero?"
+          },
+          "why_public": {
+            "en": "Covering sagging, reverse-pitched, or leaking gutters locks in drainage problems; pre-install tune-ups fix pitch and seams before guards go on.",
+            "es": "Cubrir canaletas vencidas o con fugas agrava los problemas; afinar la pendiente y sellar esquinas antes de taparlas evita retrabajos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Good shape; just need cleaning and guards",
+                "es": "Buen estado; solo limpieza y protectores"
+              },
+              {
+                "en": "Minor sagging or corner drips to tune up first",
+                "es": "Pequeños desniveles o goteras por ajustar antes"
+              },
+              {
+                "en": "Want new seamless gutters + guards together",
+                "es": "Deseo canaletas nuevas sin costura + protectores"
+              },
+              {
+                "en": "Unsure of gutter width or condition",
+                "es": "No sé el ancho o estado de las canaletas"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "story_height_and_roof_type",
+          "label": {
+            "en": "Home height and roof material",
+            "es": "Altura de la casa y tipo de techo"
+          },
+          "ask": {
+            "en": "How many stories high are the gutters, and what roof material sits above them (asphalt shingles, metal, clay/concrete tile, or slate)?",
+            "es": "¿A cuántos pisos de altura están las canaletas y qué tipo de techo tiene arriba (teja asfáltica, metal, teja de barro/concreto o pizarra)?"
+          },
+          "why_public": {
+            "en": "Metal, tile, and slate roofs require fascia- or gutter-lip-mounted guards that never tuck under fragile tiles or interfere with standing-seam panels.",
+            "es": "Los techos metálicos, de teja o pizarra requieren protectores fijados a la canaleta o fascia sin meterse debajo de la cubierta."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Single-story home with asphalt shingles",
+                "es": "Casa de un piso con teja asfáltica"
+              },
+              {
+                "en": "Multi-story home with asphalt shingles",
+                "es": "Casa de varios pisos con teja asfáltica"
+              },
+              {
+                "en": "Metal, tile, or slate roof (non-invasive mount)",
+                "es": "Techo de metal, teja o pizarra (montaje sin invadir techo)"
+              },
+              {
+                "en": "Tall multi-level or steep sloped yard ladder access",
+                "es": "Casa muy alta o terreno inclinado difícil para escalera"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "osha_ladders_3660",
+            "usfa_wui_fire"
+          ]
+        },
+        {
+          "id": "coverage_scope_all_or_partial",
+          "label": {
+            "en": "Full house vs problem runs",
+            "es": "Casa completa o tramos específicos"
+          },
+          "ask": {
+            "en": "Do you want guards on every gutter run around the entire house, or only under overhanging trees and high upper-story runs?",
+            "es": "¿Desea instalar protectores en todas las canaletas de la casa o únicamente en los tramos bajo árboles y pisos altos?"
+          },
+          "why_public": {
+            "en": "Specifying full-perimeter vs targeted runs keeps every bid aligned to the exact same linear footage.",
+            "es": "Definir si es perímetro completo o solo tramos específicos asegura que todas las cotizaciones midan los mismos pies lineales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "All gutters around the entire home",
+                "es": "Todas las canaletas alrededor de toda la casa"
+              },
+              {
+                "en": "Tree-shaded or upper-story runs only",
+                "es": "Solo tramos bajo árboles o piso superior"
+              },
+              {
+                "en": "Include detached garage or porch gutters",
+                "es": "Incluir garaje independiente o porche"
+              },
+              {
+                "en": "Compare both full and partial coverage options",
+                "es": "Comparar cobertura completa y parcial"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "rotted_fascia_and_underground_drains",
+          "public_text": {
+            "en": "Replacing rotted wood fascia/soffit boards, full gutter replacement (if quoting guards only), and clearing or replacing underground downspout drainage pipes unless itemized",
+            "es": "Cambio de madera fascia/sofito podrida, reemplazo total de canaletas y destape o cambio de drenajes pluviales enterrados, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will your guard attachment avoid lifting or nailing through my roof shingles, and do you clean and flush all downspouts before installing?",
+            "es": "¿La fijación de los protectores evita levantar o perforar las tejas del techo, e incluye limpieza y destape de todos los bajantes antes de instalar?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "surface_brushing_and_ice_dam_limits",
+          "public_text": {
+            "en": "Periodic exterior top-brushing of wet pollen/pine mats and roof ice-dam removal (guards block debris inside troughs but do not eliminate attic heat-loss ice dams)",
+            "es": "Cepillado exterior ocasional de polen o colchones de agujas húmedas y remoción de presas de hielo (los protectores bloquean basura pero no sustituyen aislamiento del ático)"
+          },
+          "ask_bidder": {
+            "en": "What does your no-clog warranty cover if debris collects inside the gutter, and are valley splash guards included at roof valleys?",
+            "es": "¿Qué cubre exactamente su garantía contra taponamientos si entra basura a la canaleta e incluye deflectores en los valles del techo?"
+          },
+          "source_ids": [
+            "ecfr_16_701_warranty",
+            "usfa_wui_fire"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa_wui_fire",
+          "title": "US Fire Administration (FEMA): Wildland Urban Interface (WUI) Home Ignition Defense",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/wui/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain",
+          "title": "US EPA: Soak Up the Rain Stormwater Management Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Safe Use of Extension Ladders in Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -24583,6 +26984,499 @@
           "publisher": "",
           "url": "https://www.azleg.gov/ars/32/01158.htm",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "metal_roofing.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "metal-roofing-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "standing_seam_concealed_fastener_pvdf",
+          "label": {
+            "en": "Standing Seam Concealed-Fastener Metal Roof (24- or 26-Gauge Steel/Aluminum, PVDF Finish)",
+            "es": "Techo metálico engargolado con fijación oculta (cal. 24 o 26, acabado PVDF)"
+          },
+          "description": {
+            "en": "Site-roll-formed full-length panels locked via snap-lock or mechanically seamed ribs with concealed clips allowing thermal expansion, continuous high-temp underlayment, and fade-resistant PVDF/Kynar 500 cool-roof paint.",
+            "es": "Paneles rolados a largo completo con costura engargolada y clips ocultos que absorben dilatación térmica, membrana de alta temperatura continua y pintura PVDF/Kynar 500 resistente a decoloración."
+          },
+          "key_specs": [
+            "Zero exposed screws through the weather panel; Class A noncombustible fire rating (USFA WUI)",
+            "Specifies exact metal gauge (24g vs 26g), rib height, clip spacing, and PVDF paint warranty",
+            "Compatible with non-penetrating standing-seam solar mounts and snow guards"
+          ],
+          "best_for": {
+            "en": "Primary residences seeking 40–50+ year longevity, high wind/wildfire resilience, and zero exposed screws",
+            "es": "Viviendas principales que buscan máxima vida útil, resistencia al viento/fuego y cero tornillos expuestos"
+          },
+          "source_ids": [
+            "usfa_wui_fire",
+            "epa_cool_roofs",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "exposed_fastener_ribbed_metal_panel",
+          "label": {
+            "en": "Exposed-Fastener Ribbed Metal Roof (26- or 29-Gauge Steel, SMP/PVDF Finish)",
+            "es": "Techo de lámina metálica acanalada con fijación expuesta (cal. 26 o 29)"
+          },
+          "description": {
+            "en": "Overlapping corrugated or trapezoidal rib metal panels secured directly through the face with EPDM-washer screws over high-temp underlayment or furring strips, sealed with matching ridge/eave closures.",
+            "es": "Paneles metálicos acanalados traslapados fijados con tornillos con arandela EPDM sobre membrana de alta temperatura o polines, sellados con cierres en cumbrera y aleros."
+          },
+          "key_specs": [
+            "Lower upfront material cost than standing seam; specify 26-gauge vs thinner 29-gauge clearly",
+            "Discloses future washer-screw inspection/replacement maintenance cycle",
+            "Includes full perimeter drip edge, valley pans, and rodent/ember closure strips"
+          ],
+          "best_for": {
+            "en": "Garages, detached shops, porches, cabins, and budget-conscious metal roof conversions",
+            "es": "Garajes, talleres, porches, cabañas y proyectos con presupuesto controlado"
+          },
+          "source_ids": [
+            "usfa_wui_fire",
+            "pnnl_basc_above_deck_rigid_foam",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "stone_coated_steel_shingles_or_tiles",
+          "label": {
+            "en": "Interlocking Stone-Coated Steel Shingles, Shake, or Barrel Tile",
+            "es": "Teja metálica entrelazada con recubrimiento pétreo (estilo teja o madera)"
+          },
+          "description": {
+            "en": "Stamped steel interlocking roof panels coated with acrylic-bonded stone granules delivering traditional architectural shingle, cedar-shake, or clay-tile curb appeal with lightweight steel impact and fire resistance.",
+            "es": "Paneles metálicos estampados y entrelazados recubiertos con gránulo pétreo que ofrecen estética tradicional de teja o tejamanil con la resistencia ligera del acero al granizo y al fuego."
+          },
+          "key_specs": [
+            "HOA-friendly architectural profile with lightweight interlocking wind/hail performance",
+            "Installed direct-to-deck or over batten system per manufacturer engineering",
+            "Separate written finish/granule and installer weathertight warranties (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "HOA neighborhoods or hail-prone regions wanting traditional tile/shingle appearance in metal",
+            "es": "Fraccionamientos con reglas estéticas o zonas de granizo que buscan apariencia clásica en metal"
+          },
+          "source_ids": [
+            "usfa_wui_fire",
+            "nist_buildings_construction",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk around the house at ground level only (never climb onto the roof or a ladder), filming each side of the roofline, valleys, chimneys, skylights, gutters, and driveway staging access.",
+          "es": "Camine alrededor de la casa únicamente a nivel del suelo (nunca suba al techo ni a una escalera), grabando cada cara del techo, valles, chimeneas, tragaluces, canaletas y acceso vehicular."
+        },
+        "why_pro_needs_these": {
+          "en": "Metal roofers check pitch, valley count, chimney/skylight flashing complexity, and roll-forming trailer access before quoting exact panel profiles and trim.",
+          "es": "Los techadores confirman inclinación, cantidad de valles, complejidad de tapajuntas y acceso para el remolque antes de cotizar perfiles y molduras."
+        }
+      },
+      "photos": [
+        {
+          "id": "front_and_rear_roof_from_ground",
+          "label": {
+            "en": "Front and rear roof (from ground)",
+            "es": "Frente y parte trasera (desde el suelo)"
+          },
+          "ask": {
+            "en": "From the ground only (never climb onto the roof or a ladder), photograph the front and rear roof planes showing pitch and story height.",
+            "es": "Únicamente desde el suelo (nunca suba al techo ni a una escalera), fotografíe el frente y la parte trasera del techo mostrando pendiente y altura."
+          }
+        },
+        {
+          "id": "valleys_chimneys_and_penetrations_ground",
+          "label": {
+            "en": "Valleys, chimneys, and skylights",
+            "es": "Valles, chimeneas y tragaluces"
+          },
+          "ask": {
+            "en": "From ground level, capture any chimneys, dormers, skylights, roof valleys, or solar arrays that require custom flashing.",
+            "es": "Desde el suelo, muestre chimeneas, tragaluces, valles del techo o paneles solares que requieran tapajuntas a medida."
+          }
+        },
+        {
+          "id": "eaves_fascia_and_yard_access",
+          "label": {
+            "en": "Eaves, gutters, and driveway access",
+            "es": "Aleros, canaletas y acceso vehicular"
+          },
+          "ask": {
+            "en": "Photograph the roofline eaves/gutters and the driveway staging area for a dumpster and roll-forming trailer.",
+            "es": "Fotografíe los aleros/canaletas y la entrada vehicular donde se estacionará el contenedor y el remolque rolador."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "home_footprint_or_roof_squares",
+          "label": {
+            "en": "Approximate roof area or home footprint",
+            "es": "Área aproximada del techo o planta de la casa"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Share your home's ground-floor living + garage square footage (or roofing squares from a prior inspection; 1 square = 100 sq ft).",
+            "es": "Indique los pies cuadrados de planta baja más garaje (o la medida de techo de una inspección previa)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "roof_stories_count",
+          "label": {
+            "en": "Number of stories",
+            "es": "Número de pisos"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count the highest story level of the roofline (1, 1.5, 2, or 3 stories).",
+            "es": "Indique la altura máxima en niveles del techo (1, 2 o 3 pisos)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "panel_profile_metal_gauge_and_pvdf_finish",
+          "public_text": {
+            "en": "Exact metal roof profile specified (concealed-fastener standing seam vs exposed-fastener rib panel vs stone-coated steel), exact steel/aluminum gauge (e.g., 24-gauge vs 26-gauge), seam height/lock type, and paint finish system (PVDF/Kynar 500 vs SMP) with Class A fire & cool-roof reflectivity rating (USFA WUI / EPA Cool Roofs)",
+            "es": "Perfil metálico exacto especificado (engargolado con fijación oculta, panel acanalado expuesto o acero con recubrimiento pétreo), calibre exacto (p. ej. calibre 24 vs 26), altura de engargolado y recubrimiento de pintura (PVDF/Kynar 500 vs SMP) con clasificación contra fuego Clase A (USFA WUI / EPA)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "metal_profile_and_gauge_choice",
+          "source_ids": [
+            "usfa_wui_fire",
+            "epa_cool_roofs"
+          ]
+        },
+        {
+          "id": "tearoff_deck_and_hightemp_underlay",
+          "public_text": {
+            "en": "Full tear-off vs engineered roof-over disclosure, rotted roof-deck sheathing replacement unit rate, continuous high-temperature self-adhering ice-and-water/synthetic underlayment rated for metal roof heat (DOE/PNNL), and balanced ridge/soffit attic ventilation check (ENERGY STAR)",
+            "es": "Definición clara de retiro total vs sobre-techo, tarifa por hoja de madera dañada en cubierta, membrana sintética/autoadherible de alta temperatura apta para techos metálicos (DOE/PNNL) y revisión de ventilación de ático (ENERGY STAR)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "existing_roof_and_tearoff",
+          "source_ids": [
+            "pnnl_basc_above_deck_rigid_foam",
+            "energystar_seal_insulate"
+          ]
+        },
+        {
+          "id": "custom_flashing_penetrations_and_snow_guards",
+          "public_text": {
+            "en": "Matching-gauge drip edge, valley pans, chimney/wall counter-flashing, high-temp EPDM/silicone pipe boots, gable/eave foam closure strips against pests and embers (USFA WUI), snow-retention rails where snow slides threaten entries/gutters, and OSHA crew fall protection with magnetic nail sweep",
+            "es": "Botaguas, canaletas de valle, tapajuntas de chimenea y muros del mismo calibre, botas de silicón de alta temperatura para tubos, cierres contra brasas y plagas (USFA WUI), retenedores de nieve en climas nevados, seguridad en altura OSHA y barrido magnético"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "roof_complexity_and_climate_features",
+          "source_ids": [
+            "usfa_wui_fire",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "permits_written_scope_and_split_warranties",
+          "public_text": {
+            "en": "Local building permit & wind-uplift/inspection responsibility stated upfront, plus separate written warranties for paint finish/chalking/fade, metal substrate, and contractor weathertight workmanship (16 CFR Part 701)",
+            "es": "Responsabilidad de permisos locales e inspecciones definida por escrito, junto con garantías separadas para recubrimiento de pintura, sustrato metálico y mano de obra hermética del instalador (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "metal_profile_and_gauge_choice",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "metal_profile_and_gauge_choice",
+          "label": {
+            "en": "Metal roof style and finish",
+            "es": "Tipo de techo metálico y acabado"
+          },
+          "ask": {
+            "en": "Which metal roof system do you want: concealed-fastener standing seam, exposed-fastener ribbed panels, or stone-coated metal shingles/tiles?",
+            "es": "¿Qué sistema de techo metálico desea: engargolado con fijación oculta (standing seam), lámina acanalada con tornillo expuesto o teja metálica con grano pétreo?"
+          },
+          "why_public": {
+            "en": "Standing seam hides fasteners from UV and thermal expansion for maximum lifespan, while exposed-fastener panels require periodic washer-screw maintenance.",
+            "es": "El techo engargolado oculta las fijaciones del sol y la dilatación térmica para mayor vida útil, mientras el atornillado expuesto requiere mantenimiento periódico de empaques."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standing seam (concealed fasteners, heavy-gauge steel/aluminum)",
+                "es": "Engargolado standing seam (fijación oculta, calibre grueso)"
+              },
+              {
+                "en": "Exposed-fastener agricultural/ribbed panel",
+                "es": "Panel acanalado con fijación expuesta"
+              },
+              {
+                "en": "Stone-coated steel shingles or metal tile",
+                "es": "Teja metálica con recubrimiento pétreo"
+              },
+              {
+                "en": "Compare standing seam vs exposed fastener",
+                "es": "Comparar engargolado vs fijación expuesta"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "usfa_wui_fire",
+            "epa_cool_roofs"
+          ]
+        },
+        {
+          "id": "existing_roof_and_tearoff",
+          "label": {
+            "en": "Current roof and tear-off plan",
+            "es": "Techo actual y retiro"
+          },
+          "ask": {
+            "en": "What roofing is on the home now, and do you want a full tear-off down to the wood deck (recommended for deck inspection) or a roof-over if local code allows?",
+            "es": "¿Qué tipo de techo tiene actualmente la casa y prefiere retiro completo hasta la madera (recomendado para inspeccionar la cubierta) o instalación sobre techo existente si el código local lo permite?"
+          },
+          "why_public": {
+            "en": "Full tear-off exposes hidden rotted decking and allows proper high-temp underlayment; multi-layer roofs typically cannot be overlaid under local codes.",
+            "es": "El retiro completo permite revisar madera podrida y colocar membrana de alta temperatura; los techos con varias capas suelen exigir retiro total por código."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Single layer asphalt shingles — full tear-off preferred",
+                "es": "Una capa de teja asfáltica — prefiero retiro total"
+              },
+              {
+                "en": "Single layer asphalt shingles — open to code-allowed roof-over",
+                "es": "Una capa de teja asfáltica — abierto a sobre-techo si se permite"
+              },
+              {
+                "en": "Multiple shingle layers, wood shake, tile, or old metal",
+                "es": "Varias capas, tejamanil, teja de barro o metal viejo"
+              },
+              {
+                "en": "New construction bare wood deck",
+                "es": "Construcción nueva sobre cubierta de madera"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "pnnl_basc_above_deck_rigid_foam",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "roof_complexity_and_climate_features",
+          "label": {
+            "en": "Pitch, stories, and climate extras",
+            "es": "Pendiente, pisos y clima"
+          },
+          "ask": {
+            "en": "How steep and complex is the roof (valleys, dormers, skylights, chimneys), and do you live in a snow, coastal salt-spray, or high-wind/wildfire zone?",
+            "es": "¿Qué tan inclinado y complejo es el techo (valles, tragaluces, chimeneas) y se ubica en zona de nieve, costa salina, vientos fuertes o incendios?"
+          },
+          "why_public": {
+            "en": "Coastal salt air often requires aluminum instead of steel, snow zones need snow-retention guards, and wildfire/hurricane zones require specific seam/clip ratings.",
+            "es": "La brisa salina costera suele requerir aluminio en vez de acero, zonas de nieve requieren retenedores y zonas de viento o incendio exigen fijaciones específicas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Simple gable/hip roof; standard inland climate",
+                "es": "Techo sencillo; clima interior estándar"
+              },
+              {
+                "en": "Steep or multi-valley roof with skylights/chimneys",
+                "es": "Techo inclinado o con varios valles, tragaluces o chimeneas"
+              },
+              {
+                "en": "Heavy snow climate (need snow-retention guards)",
+                "es": "Zona de nieve (requiere retenedores de nieve)"
+              },
+              {
+                "en": "Coastal salt-air, high-wind, or wildfire zone",
+                "es": "Zona costera salina, vientos fuertes o riesgo de incendio"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "usfa_wui_fire",
+            "nist_buildings_construction"
+          ]
+        },
+        {
+          "id": "gutters_solar_and_attic_ventilation",
+          "label": {
+            "en": "Gutters, solar, and ventilation",
+            "es": "Canaletas, paneles solares y ventilación"
+          },
+          "ask": {
+            "en": "Are there rooftop solar panels to detach/reset, existing gutters to protect or replace, or skylights to swap during the metal roof install?",
+            "es": "¿Hay paneles solares que desmontar y reinstalar, canaletas existentes que proteger o cambiar, o tragaluces que renovar durante la obra?"
+          },
+          "why_public": {
+            "en": "Standing-seam ribs allow clamp-mounted solar without roof penetrations, and coordinating skylights or gutters during roof install prevents repeat labor.",
+            "es": "Las costillas standing seam permiten montar paneles solares con abrazaderas sin perforar, y coordinar tragaluces o canaletas evita rehacer trabajo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Metal roof only; keep existing gutters",
+                "es": "Solo techo metálico; conservar canaletas actuales"
+              },
+              {
+                "en": "Replace gutters or add gutter guards too",
+                "es": "Cambiar canaletas o agregar protectores también"
+              },
+              {
+                "en": "Existing solar panels need detach & reset",
+                "es": "Hay paneles solares que desmontar y reinstalar"
+              },
+              {
+                "en": "Replace skylights or upgrade ridge ventilation",
+                "es": "Cambiar tragaluces o mejorar ventilación de cumbrera"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "energystar_seal_insulate",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "structural_framing_and_excess_decking",
+          "public_text": {
+            "en": "Structural rafter/truss repair, rotted plywood/OSB deck sheets beyond an itemized base allowance, and fascia/soffit carpentry unless explicitly listed",
+            "es": "Reparación estructural de vigas o armaduras, hojas de madera dañadas fuera de una asignación base desglosada y carpintería de fascia/sofito, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "What is your per-sheet unit rate if rotted roof decking is uncovered after tear-off, and do you use high-temp underlayment across the full deck?",
+            "es": "¿Cuál es la tarifa por hoja si aparece madera podrida al retirar el techo viejo y colocan membrana de alta temperatura en toda la cubierta?"
+          },
+          "source_ids": [
+            "pnnl_basc_above_deck_rigid_foam",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "solar_detach_and_oil_canning_disclosure",
+          "public_text": {
+            "en": "Solar panel detach/re-commissioning, skylight replacement, and cosmetic 'oil-canning' (natural light-reflection waviness in flat panels) unless mitigated with striated panels or heavier gauge",
+            "es": "Desmontaje/reinstalación de paneles solares, cambio de tragaluces y ondulaciones estéticas leves ('oil-canning') en paneles lisos, salvo uso de estrías o mayor calibre"
+          },
+          "ask_bidder": {
+            "en": "Are panels roll-formed onsite to exact full lengths without horizontal end-laps, and do you recommend striations or 24-gauge to reduce oil-canning?",
+            "es": "¿Los paneles se fabrican en sitio a largo completo sin traslapes horizontales y recomiendan estrías o calibre 24 para reducir el efecto oil-canning?"
+          },
+          "source_ids": [
+            "nist_buildings_construction",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa_wui_fire",
+          "title": "US Fire Administration (FEMA): Wildland Urban Interface (WUI) Home Ignition Defense",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/wui/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_cool_roofs",
+          "title": "US EPA: Using Cool Roofs to Reduce Heat Islands",
+          "publisher": "",
+          "url": "https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "pnnl_basc_above_deck_rigid_foam",
+          "title": "DOE/PNNL Building America Solution Center: Above-Deck Roof Insulation & Underlayment",
+          "publisher": "",
+          "url": "https://basc.pnnl.gov/resource-guides/above-deck-rigid-foam-insulation-existing-roofs",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "energystar_seal_insulate",
+          "title": "ENERGY STAR (US EPA): Seal and Insulate with ENERGY STAR",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/seal_insulate",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Safe Use of Extension Ladders in Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "nist_buildings_construction",
+          "title": "NIST: Buildings and Construction Research",
+          "publisher": "",
+          "url": "https://www.nist.gov/buildings-construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -33111,6 +36005,500 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "spray_foam_insulation.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "spray-foam-insulation"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "closed_cell_high_r_vapor_retarder_spf",
+          "label": {
+            "en": "Closed-Cell Spray Polyurethane Foam (~2.0 lb/ft³, High R-Value & Vapor Retarder)",
+            "es": "Espuma de poliuretano de celda cerrada (~2.0 lb/pie³, alto valor R y barrera de vapor)"
+          },
+          "description": {
+            "en": "Dense, rigid closed-cell spray foam delivering high R-value per inch, continuous air sealing, and Class II vapor retarder performance at ~2+ inches, plus structural racking rigidity.",
+            "es": "Espuma rígida de celda cerrada con alto valor R por pulgada, sellado continuo de aire, retardador de vapor a partir de ~2 pulgadas y mayor rigidez."
+          },
+          "key_specs": [
+            "FTC R-Value Rule (16 CFR Part 460) written thickness & delivered R-value certificate",
+            "Ideal where cavity depth is tight or moisture-vapor control is critical",
+            "Requires code-compliant drywall thermal barrier or authorized ignition barrier"
+          ],
+          "best_for": {
+            "en": "Rim joists, basement walls, crawlspaces, 2x4 walls, and humid/cold roof decks",
+            "es": "Vigas perimetrales, muros de sótano, espacios bajo piso, muros 2x4 y climas húmedos o fríos"
+          },
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "energystar_seal_insulate",
+            "pnnl_basc_attic_air_seal_ice_dam"
+          ]
+        },
+        {
+          "id": "open_cell_low_density_air_seal_spf",
+          "label": {
+            "en": "Open-Cell Spray Polyurethane Foam (~0.5 lb/ft³, Full-Cavity Air Seal & Sound Control)",
+            "es": "Espuma de poliuretano de celda abierta (~0.5 lb/pie³, sellado de aire y acústica)"
+          },
+          "description": {
+            "en": "Vapor-permeable, flexible low-density spray foam expanding to fill deep roof rafters or interior framing cavities completely, paired with moisture/climate verification and required fire-barrier protection.",
+            "es": "Espuma flexible y permeable al vapor que llena cavidades profundas de techos o muros con sellado de aire continuo y reducción acústica, con su barrera contra fuego correspondiente."
+          },
+          "key_specs": [
+            "Specifies exact sprayed depth to hit climate-zone R-value target (ENERGY STAR)",
+            "Trimmed flush with studs where drywall follows; ignition barrier if exposed in attic",
+            "Verify vapor-retarder suitability with local code in cold climate zones"
+          ],
+          "best_for": {
+            "en": "Deep attic roof rafters in mild/warm zones and interior sound-damping walls",
+            "es": "Vigas profundas de ático en climas templados/cálidos y muros con control acústico"
+          },
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "doe_energy_codes"
+          ]
+        },
+        {
+          "id": "flash_and_batt_hybrid_system",
+          "label": {
+            "en": "Flash-and-Batt Hybrid (Closed-Cell Air/Vapor Flash Coat + Batt/Blown Insulation)",
+            "es": "Sistema híbrido Flash-and-Batt (capa de celda cerrada + fibra o celulosa)"
+          },
+          "description": {
+            "en": "Spraying an initial continuous closed-cell foam layer (typically 2 inches) against exterior sheathing or foundation walls for air sealing and condensation control, then filling remaining cavity depth with unfaced batt or blown insulation.",
+            "es": "Aplicación inicial de capa continua de espuma de celda cerrada contra el revestimiento exterior para sellado de aire y control de condensación, completando la cavidad con aislante de fibra o celulosa."
+          },
+          "key_specs": [
+            "Discloses both closed-cell thickness and secondary batt/blown R-value separately (16 CFR Part 460)",
+            "Checks climate-zone dew-point thickness to avoid interior sheathing condensation",
+            "Written SDS and vacate/re-entry schedule still required during foam flash coat"
+          ],
+          "best_for": {
+            "en": "Deep wall cavities balancing closed-cell air/vapor sealing with full R-value fill",
+            "es": "Cavidades profundas buscando sellado de aire y vapor con máximo valor R"
+          },
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "energystar_seal_insulate",
+            "epa_saferchoice_home"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From solid floors or the open attic/crawlspace hatch (do not climb into tight or unfloored spaces), pan across the framing cavities, roof deck, or rim joists to show cavity depth, existing insulation, and nearby vents or ducts.",
+          "es": "Desde piso firme o el acceso abierto al ático o espacio bajo piso (sin ingresar a áreas estrechas o sin piso), muestre las cavidades, vigas, aislante existente y ductos o ventilas cercanas."
+        },
+        "why_pro_needs_these": {
+          "en": "Spray-foam estimators calculate board-feet, identify old-insulation removal, check clearance around recessed lights and flues, and plan ignition-barrier coatings accurately.",
+          "es": "Los instaladores calculan pies tabla de espuma, retiro de aislante viejo, separaciones alrededor de ductos o chimeneas y necesidad de barrera de ignición."
+        }
+      },
+      "photos": [
+        {
+          "id": "framing_or_attic_overview_safe",
+          "label": {
+            "en": "Cavity or attic hatch overview",
+            "es": "Vista de cavidades o acceso al ático"
+          },
+          "ask": {
+            "en": "From solid floor or the open attic/crawlspace hatch (never crawl into tight, dark, or unfloored spaces), photograph the framing depth and roof deck or walls.",
+            "es": "Desde piso firme o la boca de acceso al ático o espacio bajo piso (sin entrar a zonas estrechas o sin piso firme), fotografíe la estructura y cavidades."
+          }
+        },
+        {
+          "id": "existing_insulation_or_vents",
+          "label": {
+            "en": "Existing insulation and roof vents",
+            "es": "Aislante actual y ventilas"
+          },
+          "ask": {
+            "en": "Show any existing batt/blown insulation, gable or ridge vents, and recessed light cans or ducts in the zone.",
+            "es": "Muestre cualquier aislante existente, ventilas de techo, luminarias empotradas o ductos en el área."
+          }
+        },
+        {
+          "id": "mechanicals_and_driveway_access",
+          "label": {
+            "en": "HVAC/water heater and truck access",
+            "es": "Equipos cercanos y acceso vehicular"
+          },
+          "ask": {
+            "en": "Add a photo of any furnace or water heater inside the zone and the driveway/access path for the spray rig.",
+            "es": "Agregue una foto de cualquier calefacción o calentador en la zona y del acceso vehicular para el equipo."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "target_surface_area_sqft",
+          "label": {
+            "en": "Approximate surface area to spray",
+            "es": "Superficie aproximada a aislar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate the wall, ceiling, or roof-deck surface area in square feet (include roof slope factor for pitched attic decks).",
+            "es": "Estime el área en pies cuadrados de muros, techos o cubierta del ático (considerando la inclinación del techo)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "framing_cavity_depth_in",
+          "label": {
+            "en": "Stud or rafter depth",
+            "es": "Profundidad de postes o vigas"
+          },
+          "unit": "inches",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Note whether exposed framing is 2x4 (~3.5 in), 2x6 (~5.5 in), or 2x8+ roof rafters.",
+            "es": "Indique si la estructura expuesta es de 2x4 (~3.5 pulg.), 2x6 (~5.5 pulg.) o vigas de techo más profundas."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "foam_chemistry_depth_and_r_value_disclosure",
+          "public_text": {
+            "en": "Exact spray polyurethane foam type specified (0.5 lb/ft³ open-cell vs 2.0 lb/ft³ closed-cell), exact installed inches per zone (roof deck, walls, rim joists, crawlspace), and FTC R-Value Rule written disclosure certificate (16 CFR Part 460)",
+            "es": "Tipo exacto de espuma de poliuretano especificado (celda abierta 0.5 lb/pie³ vs celda cerrada 2.0 lb/pie³), espesor exacto en pulgadas por zona y certificado escrito de valor R conforme a la regla FTC (16 CFR Parte 460)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "foam_type_and_target_zone",
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "energystar_seal_insulate"
+          ]
+        },
+        {
+          "id": "thermal_and_ignition_barrier_protection",
+          "public_text": {
+            "en": "Code-required fire protection over exposed foam plastic specified upfront—whether 1/2-inch gypsum drywall thermal barrier for living spaces or intumescent ignition-barrier coating/tested foam assembly for attics and crawlspaces (confirmed with local building code)",
+            "es": "Protección contra fuego requerida por código local sobre espuma expuesta definida desde el inicio: barrera térmica de tablaroca de 1/2 pulgada en áreas habitables o recubrimiento intumescente de barrera de ignición en áticos y espacios bajo piso"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "barrier_and_prep_requirements",
+          "source_ids": [
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "doe_energy_codes"
+          ]
+        },
+        {
+          "id": "ventilation_masking_and_reentry_protocol",
+          "public_text": {
+            "en": "Poly-sheeting masking of windows, wiring boxes, recessed fixtures, and HVAC equipment, active exhaust ventilation during spraying, Safety Data Sheet (SDS) product disclosure, and written occupancy vacate & re-entry hours (EPA Safer Choice / IAQ)",
+            "es": "Protección con plástico de ventanas, cajas eléctricas y equipos HVAC, extracción activa durante la aplicación, entrega de hojas de seguridad (SDS) y horario escrito de desalojo y reingreso seguro (EPA)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "occupancy_and_ventilation_access",
+          "source_ids": [
+            "epa_saferchoice_home",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "moisture_venting_plan_and_warranty",
+          "public_text": {
+            "en": "Unvented-attic vs vented-attic moisture/HVAC design check (confirming roof-deck leak inspection, combustion-air safety for fuel-burning appliances, and baffle/soffit handling per DOE/PNNL guidance), plus written workmanship warranty (16 CFR Part 701)",
+            "es": "Revisión de control de humedad y ventilación en áticos cerrados (verificando fugas de techo, aire de combustión seguro para equipos a gas y manejo de ventilas según guía DOE/PNNL) más garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "foam_type_and_target_zone",
+          "source_ids": [
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "foam_type_and_target_zone",
+          "label": {
+            "en": "Area to spray and foam type",
+            "es": "Zona a aislar y tipo de espuma"
+          },
+          "ask": {
+            "en": "Which areas are you insulating (attic roof deck, open wall cavities, rim joists/basement, or crawlspace) and do you prefer open-cell or closed-cell spray foam?",
+            "es": "¿Qué zonas desea aislar (bajo cubierta del ático, muros abiertos, vigas perimetrales o espacio bajo piso) y prefiere espuma de celda abierta o celda cerrada?"
+          },
+          "why_public": {
+            "en": "Closed-cell foam acts as a vapor retarder with higher R-value per inch for basements, crawlspaces, and thin cavities, while open-cell foam fills deep roof rafters at lower density.",
+            "es": "La espuma de celda cerrada funciona como retardador de vapor con mayor valor R por pulgada en sótanos o cavidades estrechas, mientras la de celda abierta llena vigas profundas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Attic underside of roof deck (unvented attic)",
+                "es": "Cara inferior del techo en ático"
+              },
+              {
+                "en": "Open stud walls (remodel or addition)",
+                "es": "Muros abiertos en remodelación o ampliación"
+              },
+              {
+                "en": "Crawlspace, basement walls, or rim joists",
+                "es": "Espacio bajo piso, muros de sótano o vigas"
+              },
+              {
+                "en": "Pole barn, garage, or bonus room ceiling",
+                "es": "Garaje, taller o techo de cuarto adicional"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "energystar_seal_insulate",
+            "pnnl_basc_attic_air_seal_ice_dam"
+          ]
+        },
+        {
+          "id": "barrier_and_prep_requirements",
+          "label": {
+            "en": "Existing insulation and fire barrier",
+            "es": "Aislante actual y barrera contra fuego"
+          },
+          "ask": {
+            "en": "Is old fiberglass/cellulose insulation currently in place, and will the sprayed foam stay exposed (needing an ignition-barrier coating) or be covered by drywall?",
+            "es": "¿Existe aislante viejo de fibra o celulosa que deba retirarse, y la espuma quedará expuesta (requiriendo barrera de ignición) o cubierta con tablaroca?"
+          },
+          "why_public": {
+            "en": "Old insulation removal/bagging and intumescent ignition-barrier coatings on exposed attic or crawlspace foam are major line items often omitted from low bids.",
+            "es": "Retirar aislante viejo y aplicar pintura intumescente de barrera de ignición sobre espuma expuesta suelen quedar fuera de cotizaciones incompletas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Bare framing; will be covered with drywall",
+                "es": "Estructura desnuda; se cubrirá con tablaroca"
+              },
+              {
+                "en": "Bare framing; foam stays exposed (needs ignition barrier)",
+                "es": "Estructura desnuda; espuma expuesta (requiere barrera de ignición)"
+              },
+              {
+                "en": "Old insulation present; needs removal first",
+                "es": "Hay aislante viejo; requiere retiro previo"
+              },
+              {
+                "en": "Not sure what barrier local code requires",
+                "es": "No sé qué barrera exige el código local"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "doe_energy_codes",
+            "pnnl_basc_attic_air_seal_ice_dam"
+          ]
+        },
+        {
+          "id": "occupancy_and_ventilation_access",
+          "label": {
+            "en": "Home occupancy and rig access",
+            "es": "Ocupación de la casa y acceso"
+          },
+          "ask": {
+            "en": "Is the home currently occupied (requiring a planned vacate/re-entry window), and can a spray-rig truck/trailer park within hose reach?",
+            "es": "¿La vivienda está habitada actualmente (requiriendo ventana de desalojo y reingreso) y puede estacionarse el camión de equipo cerca?"
+          },
+          "why_public": {
+            "en": "Occupied homes require strict poly containment, exhaust ventilation, and manufacturer-specified vacate hours before family and pets re-enter.",
+            "es": "Las viviendas habitadas requieren sellado con plástico, extracción activa y horas estrictas de desalojo antes del reingreso de personas y mascotas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Occupied home; can vacate during spray and cure window",
+                "es": "Casa habitada; podemos salir durante aplicación y curado"
+              },
+              {
+                "en": "Vacant remodel or new construction",
+                "es": "Obra vacía o remodelación sin habitar"
+              },
+              {
+                "en": "Detached garage or outbuilding only",
+                "es": "Solo garaje o estructura independiente"
+              },
+              {
+                "en": "Tight driveway or restricted parking access",
+                "es": "Acceso vehicular estrecho o limitado"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "epa_saferchoice_home",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "mechanicals_and_roof_leak_status",
+          "label": {
+            "en": "HVAC/gas appliances and moisture",
+            "es": "Equipos HVAC/gas y humedad"
+          },
+          "ask": {
+            "en": "Are there gas furnaces/water heaters in the space to be sealed, or any active roof or foundation leaks?",
+            "es": "¿Hay calentadores o calefacciones a gas en el espacio a sellar, o existe alguna filtración activa en techo o cimientos?"
+          },
+          "why_public": {
+            "en": "Spray foam should never trap active roof leaks or starve atmospheric-vented gas appliances of safe combustion air.",
+            "es": "La espuma nunca debe cubrir filtraciones activas ni dejar sin aire de combustión a equipos a gas de tiro atmosférico."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Dry space; no fuel-burning appliances inside zone",
+                "es": "Espacio seco; sin equipos a gas en la zona"
+              },
+              {
+                "en": "Furnace or water heater located inside attic/basement",
+                "es": "Calefacción o calentador dentro del ático o sótano"
+              },
+              {
+                "en": "Past dampness or roof stain to verify first",
+                "es": "Mancha de humedad previa por revisar antes"
+              },
+              {
+                "en": "Unsure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "energystar_seal_insulate"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "drywall_hanging_and_roof_repairs",
+          "public_text": {
+            "en": "Installing or taping drywall thermal barriers, repairing active roof/plumbing leaks, or modifying HVAC ducting/combustion-air vents unless separately itemized",
+            "es": "Instalación o acabado de tablaroca, reparación de fugas activas en techo o plomería y ajustes de ductos HVAC o aire de combustión, salvo desglose separado"
+          },
+          "ask_bidder": {
+            "en": "Does your bid include trimming foam flush with studs for drywall, and is an intumescent ignition barrier included if foam stays exposed?",
+            "es": "¿Su presupuesto incluye recortar la espuma al ras de los postes para tablaroca e incluye barrera intumescente si la espuma queda expuesta?"
+          },
+          "source_ids": [
+            "doe_energy_codes",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "old_insulation_removal_and_vermiculite_testing",
+          "public_text": {
+            "en": "Vacuuming out existing fiberglass/cellulose insulation or specialized abatement if suspect pre-1990 vermiculite insulation is present",
+            "es": "Extracción de aislante existente de fibra o celulosa y manejo especializado si existe vermiculita sospechosa previa a 1990"
+          },
+          "ask_bidder": {
+            "en": "Is old-insulation removal and haul-away included, and how many hours must occupants and pets stay out after spraying?",
+            "es": "¿Incluye el retiro y acarreo del aislante viejo y cuántas horas deben permanecer fuera los ocupantes y mascotas tras aplicar?"
+          },
+          "source_ids": [
+            "epa_saferchoice_home",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "energystar_seal_insulate",
+          "title": "ENERGY STAR (US EPA): Seal and Insulate with ENERGY STAR",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/seal_insulate",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_460_r_value",
+          "title": "16 CFR Part 460: FTC Labeling and Advertising of Home Insulation (R-Value Rule)",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-460",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_saferchoice_home",
+          "title": "US EPA Safer Choice: Safer Chemical Products and Home Application Guidance",
+          "publisher": "",
+          "url": "https://www.epa.gov/saferchoice",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "pnnl_basc_attic_air_seal_ice_dam",
+          "title": "DOE/PNNL Building America Solution Center: Attic Air Sealing, Insulating, and Ventilating",
+          "publisher": "",
+          "url": "https://basc.pnnl.gov/information/attic-air-sealing-insulating-and-ventilating-ice-dam-prevention",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "doe_energy_codes",
+          "title": "US DOE Building Energy Codes Program",
+          "publisher": "",
+          "url": "https://www.energycodes.gov/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "standby_generator.installation",
       "pack_version": 1,
       "blueprint_version": "5-module",
@@ -36495,6 +39883,477 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "water_softener.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "water-softener-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "demand_metered_salt_ion_exchange",
+          "label": {
+            "en": "Demand-Metered Salt-Based Ion-Exchange Water Softener (Single or Twin Tank)",
+            "es": "Suavizador de intercambio iónico con sal dosificado por demanda"
+          },
+          "description": {
+            "en": "True calcium/magnesium mineral removal using metered regeneration triggered by actual gallon usage (rather than wasteful fixed timers), sized to household hardness grains/gallon with bypass valve and air-gap drain.",
+            "es": "Eliminación real de calcio y magnesio mediante regeneración automática medida por consumo real de galones, dimensionado a la dureza del hogar con válvula bypass y desagüe con espacio de aire."
+          },
+          "key_specs": [
+            "Demand-initiated metered control valve reduces salt and backwash water waste",
+            "Names grain capacity (e.g., 32K / 48K / 64K) and resin cross-linking grade upfront",
+            "Includes full-port bypass valve and air-gap backwash drain protection"
+          ],
+          "best_for": {
+            "en": "Homes with moderate-to-very-hard water (>7 grains/gallon) wanting true soft water and scale elimination",
+            "es": "Hogares con agua dura que buscan eliminación real de sarro y agua verdaderamente suave"
+          },
+          "source_ids": [
+            "usgs_water_hardness",
+            "epa_watersense_leaks",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "softener_plus_whole_house_carbon_combo",
+          "label": {
+            "en": "Ion-Exchange Water Softener + Whole-House Catalytic Carbon Filtration",
+            "es": "Suavizador de intercambio iónico + filtro de carbón catalítico para toda la casa"
+          },
+          "description": {
+            "en": "Two-stage system pairing dedicated catalytic carbon media (reducing city chlorine, chloramines, and odors before resin contact) with a demand-metered ion-exchange softener.",
+            "es": "Sistema en dos etapas que combina filtro de carbón catalítico (reduciendo cloro, cloraminas y olores municipales antes de la resina) con suavizador dosificado por demanda."
+          },
+          "key_specs": [
+            "Protects softener resin life against municipal chlorine/chloramine degradation",
+            "Separate tanks allow replacing carbon media without discarding softener resin",
+            "Written media replacement interval and valve/tank warranty clearly stated"
+          ],
+          "best_for": {
+            "en": "Municipal city water with both hard minerals and strong chlorine taste/odor",
+            "es": "Agua municipal con sarro duro y olor o sabor marcado a cloro"
+          },
+          "source_ids": [
+            "epa_drinking_water",
+            "usgs_water_hardness",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "salt_free_tac_scale_conditioner",
+          "label": {
+            "en": "Salt-Free Template-Assisted Crystallization (TAC) Scale Conditioner + Carbon",
+            "es": "Acondicionador antincrustante sin sal (TAC) + filtro de carbón"
+          },
+          "description": {
+            "en": "Zero-salt, zero-backwash-drain conditioning media that converts dissolved hardness minerals into microscopic inert crystals to reduce pipe/heater scale buildup without adding sodium or needing a drain/outlet.",
+            "es": "Sistema sin sal y sin desagüe de retrolavado que cristaliza minerales para reducir incrustación de sarro en tuberías y calentadores sin agregar sodio ni requerir electricidad."
+          },
+          "key_specs": [
+            "Clarifies upfront: conditions scale rather than removing hardness grains (no slippery soap feel)",
+            "No brine discharge—useful where local rules restrict salt backwash or no drain exists",
+            "Requires pre-filtration if iron or sediment is present in well water"
+          ],
+          "best_for": {
+            "en": "Brine-restricted communities, tight closets without drains, or sodium-averse households",
+            "es": "Zonas con restricción de salmuera, espacios sin desagüe o hogares que evitan el sodio"
+          },
+          "source_ids": [
+            "usgs_water_hardness",
+            "epa_drinking_water"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From dry footing, film your main water shutoff valve or softener loop, pan to the nearest drain (laundry box, utility sink, or floor drain) and nearest 120V outlet, and show floor clearance for the salt tank.",
+          "es": "Desde superficie seca, grabe la llave de paso principal o la preparación del suavizador, enfoque el desagüe y contacto eléctrico de 120 V más cercanos y muestre el espacio libre en piso."
+        },
+        "why_pro_needs_these": {
+          "en": "Plumbers confirm pipe type (PEX vs copper), loop orientation, drain air-gap distance, and floor footprint so every fitting arrives on visit one.",
+          "es": "Los plomeros confirman tipo de tubería (PEX o cobre), distancia al desagüe con espacio de aire y espacio disponible para llevar todos los accesorios."
+        }
+      },
+      "photos": [
+        {
+          "id": "main_shutoff_and_softener_loop",
+          "label": {
+            "en": "Main water shutoff or softener loop",
+            "es": "Llave de paso principal o preparación"
+          },
+          "ask": {
+            "en": "From dry footing, photograph your main water shutoff valve or pre-plumbed softener loop showing the surrounding wall and floor space.",
+            "es": "Desde superficie seca, fotografíe la llave de paso principal o la preparación del suavizador mostrando el espacio disponible en muro y piso."
+          }
+        },
+        {
+          "id": "nearby_drain_and_outlet",
+          "label": {
+            "en": "Nearest drain and power outlet",
+            "es": "Desagüe cercano y contacto eléctrico"
+          },
+          "ask": {
+            "en": "Show the nearest laundry standpipe, utility sink, or floor drain and any standard wall outlet nearby.",
+            "es": "Muestre el desagüe de lavadora, tarja de servicio o coladera más cercana y cualquier contacto eléctrico cercano."
+          }
+        },
+        {
+          "id": "existing_unit_if_replacing",
+          "label": {
+            "en": "Existing water softener (if any)",
+            "es": "Suavizador actual (si existe)"
+          },
+          "ask": {
+            "en": "If replacing an old softener, photograph the full tank setup and valve connections.",
+            "es": "Si reemplaza un equipo existente, fotografíe el tanque completo y sus conexiones de válvula."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "household_occupants_and_bathrooms",
+          "label": {
+            "en": "Household occupants and full bathrooms",
+            "es": "Habitantes y baños completos en casa"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count the number of people living in the home (plus total bathrooms) to calculate daily softened-gallon demand.",
+            "es": "Cuente cuántas personas habitan la vivienda (y total de baños) para calcular el consumo diario de agua suavizada."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "water_hardness_gpg",
+          "label": {
+            "en": "Measured water hardness in grains per gallon",
+            "es": "Dureza del agua en granos por galón"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "If you have a recent city water report or test-strip result, note grains per gallon (gpg); otherwise the installer tests onsite.",
+            "es": "Si cuenta con reporte municipal o prueba reciente, anote los granos por galón (gpg); de lo contrario el técnico lo mide en sitio."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "water_hardness_test_and_grain_sizing",
+          "public_text": {
+            "en": "Baseline water-hardness test (grains per gallon / mg/L CaCO3 per USGS hardness scale) plus iron/chlorine check (EPA Drinking Water) matching household occupancy to exact grain capacity, resin type (e.g., 10% cross-linked for chlorinated municipal water), and demand-metered control valve model",
+            "es": "Prueba inicial de dureza del agua (granos por galón / mg/L CaCO3 según escala USGS) y revisión de hierro/cloro (EPA) para dimensionar exactamente capacidad en granos, tipo de resina y modelo de válvula dosificadora por demanda"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "water_source_and_system_type",
+          "source_ids": [
+            "usgs_water_hardness",
+            "epa_drinking_water"
+          ]
+        },
+        {
+          "id": "main_line_loop_bypass_and_air_gap_drain",
+          "public_text": {
+            "en": "Plumbing tie-in to existing softener loop or new main-line cut-in (keeping exterior hose bibs unsoftened where accessible), full-port isolation & bypass valve assembly, and code-compliant backwash drain line with physical air gap preventing sewer cross-connection",
+            "es": "Conexión a preparación existente o corte en línea principal (dejando llaves exteriores de jardín sin suavizar cuando sea posible), válvula de bypass/corte y línea de desagüe de retrolavado con espacio de aire (air gap) contra contraflujo"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "softener_loop_and_drain_location",
+          "source_ids": [
+            "epa_drinking_water",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "startup_programming_leak_test_and_haul_away",
+          "public_text": {
+            "en": "Pressure and watertight leak verification on all new joints (EPA WaterSense), hardness-value controller programming, initial sanitization/flush cycle, and removal/disposal of any old softener tank if replacing",
+            "es": "Prueba de presión y hermeticidad en todas las uniones nuevas (EPA WaterSense), programación del cabezal según dureza medida, ciclo inicial de enjuague/desinfección y retiro del equipo viejo si aplica"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "install_type_and_existing_unit",
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "written_scope_and_tank_valve_warranty",
+          "public_text": {
+            "en": "Written scope naming exact equipment brand/model, pipe material (copper, PEX, or brass), and local permit handling, plus written warranty separating resin tank, control valve, and installation labor terms (16 CFR Part 701)",
+            "es": "Alcance escrito especificando marca/modelo exacto del equipo, tipo de tubería (cobre o PEX) y manejo de permisos locales, más garantía escrita separando tanque, válvula de control y mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "water_source_and_system_type",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "water_source_and_system_type",
+          "label": {
+            "en": "Water source and treatment goal",
+            "es": "Fuente de agua y sistema deseado"
+          },
+          "ask": {
+            "en": "Are you on city water or a private well, and do you want a salt-based ion-exchange softener, a combo softener plus whole-house carbon filter, or a no-salt scale conditioner?",
+            "es": "¿Su casa tiene agua municipal o pozo privado, y desea un suavizador con sal (intercambio iónico), combo suavizador más filtro de carbón o acondicionador sin sal?"
+          },
+          "why_public": {
+            "en": "City water contains chlorine/chloramines that benefit from carbon pre-filtration and chlorine-tolerant resin, while well water often needs sediment/iron pre-treatment.",
+            "es": "El agua municipal contiene cloro/cloraminas que requieren resina resistente o carbón activado, mientras el agua de pozo suele necesitar prefiltro de sedimentos o hierro."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "City water — salt-based ion-exchange softener",
+                "es": "Agua municipal — suavizador tradicional con sal"
+              },
+              {
+                "en": "City water — softener plus whole-house carbon filter",
+                "es": "Agua municipal — suavizador más filtro de carbón"
+              },
+              {
+                "en": "Private well — softener plus sediment/iron pre-filter",
+                "es": "Pozo privado — suavizador más prefiltro sedimento/hierro"
+              },
+              {
+                "en": "No-salt scale conditioner or open to recommendation",
+                "es": "Acondicionador sin sal o abierto a recomendación"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "usgs_water_hardness",
+            "epa_drinking_water"
+          ]
+        },
+        {
+          "id": "softener_loop_and_drain_location",
+          "label": {
+            "en": "Plumbing loop, drain, and outlet",
+            "es": "Preparación, desagüe y contacto"
+          },
+          "ask": {
+            "en": "Where will the softener sit (garage, basement, or utility closet), and do you already have a pre-plumbed softener loop, nearby drain, and standard wall outlet?",
+            "es": "¿Dónde se instalará el suavizador (garaje, sótano o cuarto de servicio) y ya cuenta con preparación de tubería, desagüe cercano y contacto eléctrico?"
+          },
+          "why_public": {
+            "en": "A pre-plumbed loop with drain and power installs quickly, while cutting into a buried/finished main line or routing a new air-gap drain line adds plumbing labor.",
+            "es": "Una preparación existente con desagüe y electricidad simplifica la obra; cortar la línea principal o tender nuevo desagüe con espacio de aire añade mano de obra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Existing pre-plumbed softener loop + drain + outlet",
+                "es": "Ya tengo preparación, desagüe y contacto"
+              },
+              {
+                "en": "Exposed basement/garage main line; needs new tie-in",
+                "es": "Línea principal expuesta; requiere conexión nueva"
+              },
+              {
+                "en": "Main line behind drywall or tight closet",
+                "es": "Línea detrás de muro o clóset reducido"
+              },
+              {
+                "en": "Unsure — will show photos",
+                "es": "No estoy seguro — subiré fotos"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "install_type_and_existing_unit",
+          "label": {
+            "en": "New install vs replacement",
+            "es": "Instalación nueva o reemplazo"
+          },
+          "ask": {
+            "en": "Is this a brand-new water softener installation, replacing an old failed unit, or installing a customer-supplied softener?",
+            "es": "¿Se trata de una instalación nueva, reemplazo de un equipo antiguo o instalación de un equipo adquirido por usted?"
+          },
+          "why_public": {
+            "en": "Replacing an old unit involves disconnection and haul-away; customer-supplied units typically carry labor-only warranties separate from manufacturer coverage.",
+            "es": "Reemplazar un equipo incluye desconexión y retiro; los equipos comprados por el propietario suelen tener garantía solo de mano de obra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "New install — contractor supplies & installs unit",
+                "es": "Instalación nueva — contratista provee e instala"
+              },
+              {
+                "en": "Replacing old softener — supply, install & haul away",
+                "es": "Reemplazo — proveer, instalar y retirar equipo viejo"
+              },
+              {
+                "en": "Labor-only install of softener I already bought",
+                "es": "Solo mano de obra para equipo que ya compré"
+              },
+              {
+                "en": "Want option for under-sink RO drinking water too",
+                "es": "Cotizar también ósmosis inversa bajo tarja"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "hose_bibs_and_septic_discharge",
+          "label": {
+            "en": "Outdoor faucets and drain type",
+            "es": "Llaves exteriores y tipo de drenaje"
+          },
+          "ask": {
+            "en": "Is your home on municipal sewer or a private septic system, and should outdoor irrigation/hose bibs stay on raw hard water?",
+            "es": "¿Su vivienda descarga a drenaje municipal o fosa séptica, y desea mantener las llaves exteriores de jardín con agua sin suavizar?"
+          },
+          "why_public": {
+            "en": "Bypassing outdoor hose bibs saves salt and protects landscaping, and some local rules restrict brine backwash discharge into certain septic or storm drains.",
+            "es": "Dejar las llaves de jardín fuera ahorra sal y cuida plantas, y algunas normas locales regulan la descarga de salmuera en fosas sépticas o drenaje pluvial."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "City sewer; keep outdoor hose bibs unsoftened",
+                "es": "Drenaje municipal; dejar llaves exteriores sin suavizar"
+              },
+              {
+                "en": "Private septic system; verify local drain routing",
+                "es": "Fosa séptica privada; verificar ruta de descarga"
+              },
+              {
+                "en": "Already separated on builder softener loop",
+                "es": "Ya viene separado en la preparación original"
+              },
+              {
+                "en": "Unsure how pipes are split",
+                "es": "No sé cómo están divididas las líneas"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_drinking_water",
+            "usgs_water_hardness"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "new_electrical_outlet_and_drywall_patching",
+          "public_text": {
+            "en": "Running a new 120V electrical circuit/GFCI outlet, patching drywall openings made to access hidden main lines, and ongoing salt/potassium bag refills unless itemized",
+            "es": "Tendido de nuevo circuito eléctrico de 120 V, resane de tablaroca abierta para acceder a la línea principal y suministro continuo de bolsas de sal, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Is an air-gap drain fitting and initial startup salt fill included in your bid, or billed separately?",
+            "es": "¿Su presupuesto incluye el accesorio air-gap en el desagüe y la primera carga de sal de arranque, o se cotiza aparte?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "iron_sulfur_or_ro_drinking_water_upgrades",
+          "public_text": {
+            "en": "Dedicated iron/manganese oxidation filters, UV disinfection for bacteria, or kitchen reverse-osmosis (RO) drinking-water systems if water testing reveals contaminants beyond hardness",
+            "es": "Filtros dedicados para hierro/azufre, desinfección UV o sistemas de ósmosis inversa en cocina si el análisis detecta contaminantes adicionales a la dureza"
+          },
+          "ask_bidder": {
+            "en": "Will you test water hardness and chlorine/iron onsite before sizing the resin tank, and can you quote an optional kitchen RO tap?",
+            "es": "¿Realizarán prueba de dureza y cloro/hierro en sitio antes de elegir capacidad y pueden cotizar aparte ósmosis inversa en cocina?"
+          },
+          "source_ids": [
+            "usgs_water_hardness",
+            "epa_drinking_water"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usgs_water_hardness",
+          "title": "US Geological Survey (USGS) Water Science School: Hardness of Water",
+          "publisher": "",
+          "url": "https://www.usgs.gov/water-science-school/science/hardness-water",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_drinking_water",
+          "title": "US EPA: Ground Water and Drinking Water Home Treatment Resources",
+          "publisher": "",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },

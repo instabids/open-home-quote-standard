@@ -1,6 +1,161 @@
 [
   {
     "schema_version": "1.0",
+    "pack_id": "adu.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "adu-builder"
+    },
+    "questions": [
+      {
+        "id": "adu_type_and_plans_status",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "ADU build type and plans status",
+          "es": "Tipo de ADU y estado de planos"
+        },
+        "ask": {
+          "en": "Are you planning a detached backyard ADU, an attached addition, or an existing garage conversion—and do you already have stamped architectural/permit plans?",
+          "es": "¿Planea construir una unidad accesoria (ADU) independiente en el patio, una ampliación adosada o conversión de garaje existente, y ya cuenta con planos arquitectónicos autorizados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Detached backyard ADU — need design-build plans & permits",
+              "es": "ADU independiente en patio — necesito diseño y permisos"
+            },
+            {
+              "en": "Detached backyard ADU — already have permit-ready plans",
+              "es": "ADU independiente — ya tengo planos listos para permiso"
+            },
+            {
+              "en": "Existing garage or basement conversion ADU",
+              "es": "Conversión de garaje o sótano existente en ADU"
+            },
+            {
+              "en": "Attached ADU addition or prefab/modular ADU",
+              "es": "ADU adosada a la casa o unidad prefabricada/modular"
+            }
+          ]
+        }
+      },
+      {
+        "id": "adu_size_and_finish_level",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Bedrooms, size, and finish tier",
+          "es": "Recámaras, tamaño y nivel de acabado"
+        },
+        "ask": {
+          "en": "What layout are you targeting (studio, single-bedroom, or multi-bedroom) and what finish tier (functional rental-grade, mid-range custom, or high-end architectural)?",
+          "es": "¿Qué distribución busca (estudio, recámara sencilla o varias recámaras) y qué nivel de acabados (funcional, gama media o arquitectónico de lujo)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Compact studio — clean functional finishes",
+              "es": "Estudio compacto — acabados funcionales"
+            },
+            {
+              "en": "Single-bedroom suite — mid-range finishes",
+              "es": "Suite de recámara sencilla — gama media"
+            },
+            {
+              "en": "Multi-bedroom layout — full kitchen & laundry",
+              "es": "Varias recámaras — cocina y lavandería completas"
+            },
+            {
+              "en": "Custom architectural finishes (open to design options)",
+              "es": "Acabados arquitectónicos a medida"
+            }
+          ]
+        }
+      },
+      {
+        "id": "utility_trenching_and_site_access",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Site slope, access, and utilities",
+          "es": "Terreno, acceso y servicios"
+        },
+        "ask": {
+          "en": "Is the build area flat with clear truck/crane access, or is it sloped/narrow—and how far is it from your main house electrical panel and sewer/water lines?",
+          "es": "¿El terreno de obra es plano con buen acceso vehicular o es inclinado/estrecho, y a qué distancia están el tablero eléctrico principal y las líneas de agua y drenaje?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Flat yard, clear side/alley access, utilities close by",
+              "es": "Terreno plano, buen acceso y servicios cercanos"
+            },
+            {
+              "en": "Flat yard with narrow access or long utility run",
+              "es": "Terreno plano con acceso estrecho o servicios lejanos"
+            },
+            {
+              "en": "Sloped lot, trees/shed to clear, or septic system",
+              "es": "Terreno inclinado, árboles/bodega por retirar o fosa séptica"
+            },
+            {
+              "en": "Existing garage structure — utilities already adjacent",
+              "es": "Garaje existente con servicios muy cercanos"
+            }
+          ]
+        }
+      },
+      {
+        "id": "turnkey_vs_shell_and_city_fees",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Turnkey vs construction-only scope",
+          "es": "Llave en mano vs solo construcción"
+        },
+        "ask": {
+          "en": "Do you want a full turnkey design-build scope (plans, permits, site utilities, and move-in finishes) or construction-only from existing stamped plans?",
+          "es": "¿Desea alcance completo llave en mano (planos, permisos, servicios y acabados listos para habitar) o solo construcción con planos ya autorizados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Full turnkey design-build (city permits itemized separately)",
+              "es": "Llave en mano completo (permisos municipales aparte)"
+            },
+            {
+              "en": "Construction-only from my stamped plans",
+              "es": "Solo construcción con mis planos aprobados"
+            },
+            {
+              "en": "Compare stick-built vs prefab/modular turnkey",
+              "es": "Comparar construcción tradicional vs prefabricada/modular"
+            },
+            {
+              "en": "Need feasibility & zoning check first",
+              "es": "Necesito estudio de factibilidad y zonificación primero"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "air_duct_cleaning.maintenance",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -2473,6 +2628,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "concrete_leveling.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "concrete-leveling-contractor"
+    },
+    "questions": [
+      {
+        "id": "lifting_method_and_slab_location",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Sunken concrete area and method",
+          "es": "Zona hundida y método"
+        },
+        "ask": {
+          "en": "Which concrete slab has settled (driveway, sidewalk, porch steps, patio, pool deck, or garage floor), and do you prefer polyurethane foam injection or mudjacking?",
+          "es": "¿Qué losa de concreto se hundió (cochera, banqueta, escalones, patio, borde de piscina o piso de garaje) y prefiere espuma de poliuretano o inyección de mortero (mudjacking)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Driveway apron or driveway panels",
+              "es": "Acceso vehicular o secciones de cochera"
+            },
+            {
+              "en": "Front sidewalk, walkway, or porch steps",
+              "es": "Banqueta, andador o escalones de entrada"
+            },
+            {
+              "en": "Backyard patio or pool deck",
+              "es": "Patio trasero o andador de piscina"
+            },
+            {
+              "en": "Interior garage or basement slab",
+              "es": "Piso interior de garaje o sótano"
+            }
+          ]
+        }
+      },
+      {
+        "id": "slab_cracking_and_settlement_depth",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Drop height and slab condition",
+          "es": "Desnivel y estado de la losa"
+        },
+        "ask": {
+          "en": "Roughly how many inches has the slab dropped, and are the concrete panels mostly intact or broken into small crumbling pieces?",
+          "es": "¿Aproximadamente cuántas pulgadas se hundió la losa y las secciones están enteras o fracturadas en pedazos pequeños?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Minor trip lip, panels intact",
+              "es": "Desnivel leve, losa entera"
+            },
+            {
+              "en": "Moderate drop, intact or a few clean cracks",
+              "es": "Hundimiento moderado, losa entera o con pocas grietas"
+            },
+            {
+              "en": "Deep settlement or visible void under slab",
+              "es": "Hundimiento profundo o hueco visible bajo la losa"
+            },
+            {
+              "en": "Heavily crumbled or lifted by tree roots",
+              "es": "Muy fracturada o levantada por raíces de árbol"
+            }
+          ]
+        }
+      },
+      {
+        "id": "drainage_and_utility_proximity",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Downspouts and buried lines",
+          "es": "Bajantes y tuberías enterradas"
+        },
+        "ask": {
+          "en": "Does a roof downspout empty next to the sunken slab, or do sprinkler pipes, pool plumbing, or drains run underneath it?",
+          "es": "¿Descarga algún bajante de lluvia junto a la losa hundida o pasan tuberías de riego, piscina o drenaje por debajo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Downspout or roof runoff empties right next to slab",
+              "es": "Bajante o agua de lluvia cae junto a la losa"
+            },
+            {
+              "en": "Sprinkler, pool, or drain pipes run nearby",
+              "es": "Hay líneas de riego, piscina o drenaje cerca"
+            },
+            {
+              "en": "Neither — standard yard/soil settlement",
+              "es": "Ninguno — asentamiento normal del terreno"
+            },
+            {
+              "en": "Unsure what is underneath",
+              "es": "No estoy seguro qué pasa debajo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "joint_caulking_and_crack_sealing",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Joint caulking and crack sealing",
+          "es": "Sellado de juntas y grietas"
+        },
+        "ask": {
+          "en": "Do you want flexible polyurethane joint caulking and crack sealing included after the lift to keep rainwater out of the soil beneath?",
+          "es": "¿Desea incluir sellado flexible con poliuretano en juntas y grietas después de nivelar para evitar que vuelva a entrar agua bajo la losa?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Yes — include joint and crack sealing in bid",
+              "es": "Sí — incluir sellado de juntas y grietas"
+            },
+            {
+              "en": "List joint sealing as an optional add-on",
+              "es": "Incluir sellado de juntas como opción separada"
+            },
+            {
+              "en": "Lift and void stabilization only",
+              "es": "Solo nivelación y relleno de huecos"
+            },
+            {
+              "en": "Open to contractor advice",
+              "es": "Abierto a recomendación del contratista"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "countertop.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -3820,6 +4130,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "epoxy_garage_floor.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "epoxy-garage-floor-installer"
+    },
+    "questions": [
+      {
+        "id": "slab_condition_and_old_coating",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current garage slab condition",
+          "es": "Estado actual del piso"
+        },
+        "ask": {
+          "en": "Is your garage floor bare concrete, or does it have old paint, peeling epoxy, heavy oil stains, or spalling/pitting?",
+          "es": "¿El piso de su garaje es concreto desnudo o tiene pintura vieja, epóxico descarapelado, manchas fuertes de aceite o concreto picado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Bare concrete in good shape",
+              "es": "Concreto desnudo en buen estado"
+            },
+            {
+              "en": "Bare concrete with cracks, pitting, or stains",
+              "es": "Concreto con grietas, picaduras o manchas"
+            },
+            {
+              "en": "Old paint, sealer, or peeling coating",
+              "es": "Pintura vieja, sellador o recubrimiento dañado"
+            },
+            {
+              "en": "Freshly poured concrete (recently cured)",
+              "es": "Concreto recién colado (curado reciente)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "coating_system_and_finish",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Coating system and look",
+          "es": "Tipo de recubrimiento y acabado"
+        },
+        "ask": {
+          "en": "Which garage floor finish do you want: full-broadcast decorative flake, partial flake, solid-color epoxy, or clear concrete sealer?",
+          "es": "¿Qué acabado desea para el piso: hojuela decorativa de cobertura total, hojuela parcial, epóxico de color sólido o sellador transparente?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Full-broadcast flake with UV polyaspartic topcoat",
+              "es": "Hojuela cobertura total con sello poliaspártico UV"
+            },
+            {
+              "en": "Partial flake over commercial-solids epoxy",
+              "es": "Hojuela parcial sobre epóxico comercial"
+            },
+            {
+              "en": "Solid color or metallic epoxy",
+              "es": "Epóxico color sólido o metálico"
+            },
+            {
+              "en": "Open to installer recommendation",
+              "es": "Abierto a recomendación del instalador"
+            }
+          ]
+        }
+      },
+      {
+        "id": "garage_size_and_stem_walls",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Garage size and vertical surfaces",
+          "es": "Tamaño del garaje y zoclos"
+        },
+        "ask": {
+          "en": "How large is the garage, and should vertical concrete stem walls, steps, or the exterior apron strip be coated too?",
+          "es": "¿De qué tamaño es el garaje y desea recubrir también los zoclos de concreto, escalones o el borde exterior de la entrada?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard single-car or double-car floor only",
+              "es": "Garaje sencillo o doble solo piso"
+            },
+            {
+              "en": "Double-car floor plus stem walls or steps",
+              "es": "Garaje doble más zoclos o escalones"
+            },
+            {
+              "en": "Large multi-bay or oversized workshop garage",
+              "es": "Garaje amplio multi-auto o taller"
+            },
+            {
+              "en": "Include exterior door apron strip",
+              "es": "Incluir franja exterior bajo el portón"
+            }
+          ]
+        }
+      },
+      {
+        "id": "contents_clearing_and_downtime",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Clearing items and cure timing",
+          "es": "Despeje y tiempo de curado"
+        },
+        "ask": {
+          "en": "Will the garage be completely emptied before install day, and do you need quick single-day turnaround or is a multi-day moisture-primer cure fine?",
+          "es": "¿Estará el garaje completamente vacío antes de la instalación y necesita entrega rápida en un día o puede esperar un curado de varios días?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "I will empty garage; single-day fast cure preferred",
+              "es": "Vaciaré el garaje; prefiero sistema rápido en un día"
+            },
+            {
+              "en": "I will empty garage; multi-day moisture cure is fine",
+              "es": "Vaciaré el garaje; curado de varios días está bien"
+            },
+            {
+              "en": "Need help moving heavy shelving or appliances",
+              "es": "Necesito apoyo para mover anaqueles o equipos pesados"
+            },
+            {
+              "en": "Flexible on cure schedule",
+              "es": "Flexible en el calendario de curado"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "ev_charger.installation",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -5014,6 +5479,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "french_drain.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "french-drain-installation"
+    },
+    "questions": [
+      {
+        "id": "drainage_zone_and_outlet_path",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water problem and yard slope",
+          "es": "Zona con agua y pendiente del terreno"
+        },
+        "ask": {
+          "en": "Where is water pooling (along the house foundation, low backyard lawn, side-yard swale, or behind a retaining wall), and does your yard slope downhill to a daylight outlet or is it flat?",
+          "es": "¿Dónde se acumula el agua (junto a la cimentación, en el patio trasero, pasillo lateral o tras un muro de contención) y su terreno tiene caída natural hacia una salida o es plano?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Along house foundation — yard slopes away",
+              "es": "Junto a la cimentación — el terreno cae hacia afuera"
+            },
+            {
+              "en": "Soggy backyard or side-yard swale with natural slope",
+              "es": "Patio o pasillo encharcado con pendiente natural"
+            },
+            {
+              "en": "Flat yard with no obvious downhill exit (may need dry well/pump)",
+              "es": "Terreno plano sin salida natural (posible pozo o bomba)"
+            },
+            {
+              "en": "Behind retaining wall or patio",
+              "es": "Detrás de muro de contención o patio"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pipe_type_and_downspout_tieins",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Downspouts and catch basins",
+          "es": "Bajantes y cajas colectoras"
+        },
+        "ask": {
+          "en": "Do you also want roof downspouts piped underground in a separate solid line or surface catch basins added for fast-draining puddles?",
+          "es": "¿Desea entubar también bajantes de techo en una línea sólida aparte o agregar rejillas colectoras para desalojar charcos rápidos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Subsurface French drain only (groundwater/seepage)",
+              "es": "Solo drenaje francés subterráneo (humedad del suelo)"
+            },
+            {
+              "en": "French drain + separate solid pipe for roof downspouts",
+              "es": "Drenaje francés + tubería sólida separada para bajantes"
+            },
+            {
+              "en": "French drain + surface catch basins for pooling water",
+              "es": "Drenaje francés + cajas colectoras para charcos"
+            },
+            {
+              "en": "Full combo: French drain + downspouts + catch basins",
+              "es": "Combo completo: drenaje francés + bajantes + rejillas"
+            }
+          ]
+        }
+      },
+      {
+        "id": "restoration_and_site_obstacles",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Obstacles and lawn restoration",
+          "es": "Obstáculos y restauración del jardín"
+        },
+        "ask": {
+          "en": "Does the drain path cross any walkways, sprinkler lines, fences, or mature tree roots, and do you want sod replacement, grass seed, or decorative river rock on top?",
+          "es": "¿La ruta cruza andadores, líneas de riego, cercas o raíces de árboles grandes, y desea restaurar con pasto en rollo, semilla o grava decorativa?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open lawn — restore with topsoil & sod or seed",
+              "es": "Jardín abierto — restaurar con tierra y pasto o semilla"
+            },
+            {
+              "en": "Leave gravel/river-rock surface swale on top",
+              "es": "Dejar acabado superior con grava o piedra decorativa"
+            },
+            {
+              "en": "Crosses irrigation lines, fence, or walkway",
+              "es": "Cruza líneas de riego, cerca o andador"
+            },
+            {
+              "en": "Narrow side gate — hand-digging required",
+              "es": "Puerta lateral angosta — requiere excavación manual"
+            }
+          ]
+        }
+      },
+      {
+        "id": "discharge_point_and_neighbor_rules",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where water will exit",
+          "es": "Punto de salida del agua"
+        },
+        "ask": {
+          "en": "Where can the collected water safely exit on your property (sloped rear yard/woodline, dry well/rain garden, or permitted street storm inlet)?",
+          "es": "¿Dónde puede salir el agua de forma segura dentro de su terreno (zona baja o arbolada, pozo de absorción/jardín de lluvia o desagüe pluvial autorizado)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Daylight open outlet on my sloped yard/woodline",
+              "es": "Salida a cielo abierto en pendiente de mi propio patio"
+            },
+            {
+              "en": "Pop-up emitter on lower lawn",
+              "es": "Emisor emergente (pop-up) en parte baja del pasto"
+            },
+            {
+              "en": "Underground dry well or rain-garden infiltration zone",
+              "es": "Pozo de absorción subterráneo o jardín de lluvia"
+            },
+            {
+              "en": "Need contractor to evaluate legal outlet option",
+              "es": "Necesito que el contratista evalúe la salida legal"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "garage_door.repair",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -5545,6 +6165,161 @@
             {
               "en": "Not sure",
               "es": "No estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "gutter_guard.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "gutter-guard-installer"
+    },
+    "questions": [
+      {
+        "id": "guard_style_and_tree_debris",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Tree debris and guard style",
+          "es": "Tipo de basura arbórea y protector"
+        },
+        "ask": {
+          "en": "What kind of debris clogs your gutters (large leaves, pine needles, oak tassels/seed pods, or roof shingle grit), and do you prefer stainless micro-mesh, perforated aluminum, or solid hood covers?",
+          "es": "¿Qué tipo de residuos tapan sus canaletas (hojas grandes, agujas de pino, semillas finas o arenilla de techo) y prefiere micromalla inoxidable, aluminio perforado o cubierta sólida?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Pine needles, oak tassels, or fine seeds (micro-mesh)",
+              "es": "Agujas de pino o semillas finas (micromalla)"
+            },
+            {
+              "en": "Mostly broad leaves (perforated aluminum or micro-mesh)",
+              "es": "Principalmente hojas grandes (aluminio perforado o micromalla)"
+            },
+            {
+              "en": "Wildfire/ember-prone zone (all-metal noncombustible)",
+              "es": "Zona con riesgo de brasas/incendio (100 % metálico)"
+            },
+            {
+              "en": "Open to installer recommendation",
+              "es": "Abierto a recomendación del instalador"
+            }
+          ]
+        }
+      },
+      {
+        "id": "existing_gutter_condition",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current gutter condition and size",
+          "es": "Estado y tamaño de canaletas"
+        },
+        "ask": {
+          "en": "Are your existing gutters sturdy and watertight (standard or oversized), or do some runs sag, drip at corners, or need replacement first?",
+          "es": "¿Sus canaletas actuales están firmes y sin fugas (estándar o amplias), o hay tramos vencidos, con goteras en esquinas o que deban cambiarse primero?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Good shape; just need cleaning and guards",
+              "es": "Buen estado; solo limpieza y protectores"
+            },
+            {
+              "en": "Minor sagging or corner drips to tune up first",
+              "es": "Pequeños desniveles o goteras por ajustar antes"
+            },
+            {
+              "en": "Want new seamless gutters + guards together",
+              "es": "Deseo canaletas nuevas sin costura + protectores"
+            },
+            {
+              "en": "Unsure of gutter width or condition",
+              "es": "No sé el ancho o estado de las canaletas"
+            }
+          ]
+        }
+      },
+      {
+        "id": "story_height_and_roof_type",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Home height and roof material",
+          "es": "Altura de la casa y tipo de techo"
+        },
+        "ask": {
+          "en": "How many stories high are the gutters, and what roof material sits above them (asphalt shingles, metal, clay/concrete tile, or slate)?",
+          "es": "¿A cuántos pisos de altura están las canaletas y qué tipo de techo tiene arriba (teja asfáltica, metal, teja de barro/concreto o pizarra)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Single-story home with asphalt shingles",
+              "es": "Casa de un piso con teja asfáltica"
+            },
+            {
+              "en": "Multi-story home with asphalt shingles",
+              "es": "Casa de varios pisos con teja asfáltica"
+            },
+            {
+              "en": "Metal, tile, or slate roof (non-invasive mount)",
+              "es": "Techo de metal, teja o pizarra (montaje sin invadir techo)"
+            },
+            {
+              "en": "Tall multi-level or steep sloped yard ladder access",
+              "es": "Casa muy alta o terreno inclinado difícil para escalera"
+            }
+          ]
+        }
+      },
+      {
+        "id": "coverage_scope_all_or_partial",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Full house vs problem runs",
+          "es": "Casa completa o tramos específicos"
+        },
+        "ask": {
+          "en": "Do you want guards on every gutter run around the entire house, or only under overhanging trees and high upper-story runs?",
+          "es": "¿Desea instalar protectores en todas las canaletas de la casa o únicamente en los tramos bajo árboles y pisos altos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "All gutters around the entire home",
+              "es": "Todas las canaletas alrededor de toda la casa"
+            },
+            {
+              "en": "Tree-shaded or upper-story runs only",
+              "es": "Solo tramos bajo árboles o piso superior"
+            },
+            {
+              "en": "Include detached garage or porch gutters",
+              "es": "Incluir garaje independiente o porche"
+            },
+            {
+              "en": "Compare both full and partial coverage options",
+              "es": "Comparar cobertura completa y parcial"
             }
           ]
         }
@@ -7250,6 +8025,161 @@
             {
               "en": "Noticeably overgrown (needs initial reset)",
               "es": "Muy crecido (requiere corte inicial de rescate)"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "metal_roofing.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "metal-roofing-contractor"
+    },
+    "questions": [
+      {
+        "id": "metal_profile_and_gauge_choice",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Metal roof style and finish",
+          "es": "Tipo de techo metálico y acabado"
+        },
+        "ask": {
+          "en": "Which metal roof system do you want: concealed-fastener standing seam, exposed-fastener ribbed panels, or stone-coated metal shingles/tiles?",
+          "es": "¿Qué sistema de techo metálico desea: engargolado con fijación oculta (standing seam), lámina acanalada con tornillo expuesto o teja metálica con grano pétreo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standing seam (concealed fasteners, heavy-gauge steel/aluminum)",
+              "es": "Engargolado standing seam (fijación oculta, calibre grueso)"
+            },
+            {
+              "en": "Exposed-fastener agricultural/ribbed panel",
+              "es": "Panel acanalado con fijación expuesta"
+            },
+            {
+              "en": "Stone-coated steel shingles or metal tile",
+              "es": "Teja metálica con recubrimiento pétreo"
+            },
+            {
+              "en": "Compare standing seam vs exposed fastener",
+              "es": "Comparar engargolado vs fijación expuesta"
+            }
+          ]
+        }
+      },
+      {
+        "id": "existing_roof_and_tearoff",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current roof and tear-off plan",
+          "es": "Techo actual y retiro"
+        },
+        "ask": {
+          "en": "What roofing is on the home now, and do you want a full tear-off down to the wood deck (recommended for deck inspection) or a roof-over if local code allows?",
+          "es": "¿Qué tipo de techo tiene actualmente la casa y prefiere retiro completo hasta la madera (recomendado para inspeccionar la cubierta) o instalación sobre techo existente si el código local lo permite?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Single layer asphalt shingles — full tear-off preferred",
+              "es": "Una capa de teja asfáltica — prefiero retiro total"
+            },
+            {
+              "en": "Single layer asphalt shingles — open to code-allowed roof-over",
+              "es": "Una capa de teja asfáltica — abierto a sobre-techo si se permite"
+            },
+            {
+              "en": "Multiple shingle layers, wood shake, tile, or old metal",
+              "es": "Varias capas, tejamanil, teja de barro o metal viejo"
+            },
+            {
+              "en": "New construction bare wood deck",
+              "es": "Construcción nueva sobre cubierta de madera"
+            }
+          ]
+        }
+      },
+      {
+        "id": "roof_complexity_and_climate_features",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Pitch, stories, and climate extras",
+          "es": "Pendiente, pisos y clima"
+        },
+        "ask": {
+          "en": "How steep and complex is the roof (valleys, dormers, skylights, chimneys), and do you live in a snow, coastal salt-spray, or high-wind/wildfire zone?",
+          "es": "¿Qué tan inclinado y complejo es el techo (valles, tragaluces, chimeneas) y se ubica en zona de nieve, costa salina, vientos fuertes o incendios?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Simple gable/hip roof; standard inland climate",
+              "es": "Techo sencillo; clima interior estándar"
+            },
+            {
+              "en": "Steep or multi-valley roof with skylights/chimneys",
+              "es": "Techo inclinado o con varios valles, tragaluces o chimeneas"
+            },
+            {
+              "en": "Heavy snow climate (need snow-retention guards)",
+              "es": "Zona de nieve (requiere retenedores de nieve)"
+            },
+            {
+              "en": "Coastal salt-air, high-wind, or wildfire zone",
+              "es": "Zona costera salina, vientos fuertes o riesgo de incendio"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gutters_solar_and_attic_ventilation",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Gutters, solar, and ventilation",
+          "es": "Canaletas, paneles solares y ventilación"
+        },
+        "ask": {
+          "en": "Are there rooftop solar panels to detach/reset, existing gutters to protect or replace, or skylights to swap during the metal roof install?",
+          "es": "¿Hay paneles solares que desmontar y reinstalar, canaletas existentes que proteger o cambiar, o tragaluces que renovar durante la obra?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Metal roof only; keep existing gutters",
+              "es": "Solo techo metálico; conservar canaletas actuales"
+            },
+            {
+              "en": "Replace gutters or add gutter guards too",
+              "es": "Cambiar canaletas o agregar protectores también"
+            },
+            {
+              "en": "Existing solar panels need detach & reset",
+              "es": "Hay paneles solares que desmontar y reinstalar"
+            },
+            {
+              "en": "Replace skylights or upgrade ridge ventilation",
+              "es": "Cambiar tragaluces o mejorar ventilación de cumbrera"
             }
           ]
         }
@@ -9781,6 +10711,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "spray_foam_insulation.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "spray-foam-insulation"
+    },
+    "questions": [
+      {
+        "id": "foam_type_and_target_zone",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Area to spray and foam type",
+          "es": "Zona a aislar y tipo de espuma"
+        },
+        "ask": {
+          "en": "Which areas are you insulating (attic roof deck, open wall cavities, rim joists/basement, or crawlspace) and do you prefer open-cell or closed-cell spray foam?",
+          "es": "¿Qué zonas desea aislar (bajo cubierta del ático, muros abiertos, vigas perimetrales o espacio bajo piso) y prefiere espuma de celda abierta o celda cerrada?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Attic underside of roof deck (unvented attic)",
+              "es": "Cara inferior del techo en ático"
+            },
+            {
+              "en": "Open stud walls (remodel or addition)",
+              "es": "Muros abiertos en remodelación o ampliación"
+            },
+            {
+              "en": "Crawlspace, basement walls, or rim joists",
+              "es": "Espacio bajo piso, muros de sótano o vigas"
+            },
+            {
+              "en": "Pole barn, garage, or bonus room ceiling",
+              "es": "Garaje, taller o techo de cuarto adicional"
+            }
+          ]
+        }
+      },
+      {
+        "id": "barrier_and_prep_requirements",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Existing insulation and fire barrier",
+          "es": "Aislante actual y barrera contra fuego"
+        },
+        "ask": {
+          "en": "Is old fiberglass/cellulose insulation currently in place, and will the sprayed foam stay exposed (needing an ignition-barrier coating) or be covered by drywall?",
+          "es": "¿Existe aislante viejo de fibra o celulosa que deba retirarse, y la espuma quedará expuesta (requiriendo barrera de ignición) o cubierta con tablaroca?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Bare framing; will be covered with drywall",
+              "es": "Estructura desnuda; se cubrirá con tablaroca"
+            },
+            {
+              "en": "Bare framing; foam stays exposed (needs ignition barrier)",
+              "es": "Estructura desnuda; espuma expuesta (requiere barrera de ignición)"
+            },
+            {
+              "en": "Old insulation present; needs removal first",
+              "es": "Hay aislante viejo; requiere retiro previo"
+            },
+            {
+              "en": "Not sure what barrier local code requires",
+              "es": "No sé qué barrera exige el código local"
+            }
+          ]
+        }
+      },
+      {
+        "id": "occupancy_and_ventilation_access",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Home occupancy and rig access",
+          "es": "Ocupación de la casa y acceso"
+        },
+        "ask": {
+          "en": "Is the home currently occupied (requiring a planned vacate/re-entry window), and can a spray-rig truck/trailer park within hose reach?",
+          "es": "¿La vivienda está habitada actualmente (requiriendo ventana de desalojo y reingreso) y puede estacionarse el camión de equipo cerca?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Occupied home; can vacate during spray and cure window",
+              "es": "Casa habitada; podemos salir durante aplicación y curado"
+            },
+            {
+              "en": "Vacant remodel or new construction",
+              "es": "Obra vacía o remodelación sin habitar"
+            },
+            {
+              "en": "Detached garage or outbuilding only",
+              "es": "Solo garaje o estructura independiente"
+            },
+            {
+              "en": "Tight driveway or restricted parking access",
+              "es": "Acceso vehicular estrecho o limitado"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mechanicals_and_roof_leak_status",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "HVAC/gas appliances and moisture",
+          "es": "Equipos HVAC/gas y humedad"
+        },
+        "ask": {
+          "en": "Are there gas furnaces/water heaters in the space to be sealed, or any active roof or foundation leaks?",
+          "es": "¿Hay calentadores o calefacciones a gas en el espacio a sellar, o existe alguna filtración activa en techo o cimientos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Dry space; no fuel-burning appliances inside zone",
+              "es": "Espacio seco; sin equipos a gas en la zona"
+            },
+            {
+              "en": "Furnace or water heater located inside attic/basement",
+              "es": "Calefacción o calentador dentro del ático o sótano"
+            },
+            {
+              "en": "Past dampness or roof stain to verify first",
+              "es": "Mancha de humedad previa por revisar antes"
+            },
+            {
+              "en": "Unsure",
+              "es": "No estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "standby_generator.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -11037,6 +12122,161 @@
         "answer": {
           "type": "yes_no",
           "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "water_softener.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "water-softener-installer"
+    },
+    "questions": [
+      {
+        "id": "water_source_and_system_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water source and treatment goal",
+          "es": "Fuente de agua y sistema deseado"
+        },
+        "ask": {
+          "en": "Are you on city water or a private well, and do you want a salt-based ion-exchange softener, a combo softener plus whole-house carbon filter, or a no-salt scale conditioner?",
+          "es": "¿Su casa tiene agua municipal o pozo privado, y desea un suavizador con sal (intercambio iónico), combo suavizador más filtro de carbón o acondicionador sin sal?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "City water — salt-based ion-exchange softener",
+              "es": "Agua municipal — suavizador tradicional con sal"
+            },
+            {
+              "en": "City water — softener plus whole-house carbon filter",
+              "es": "Agua municipal — suavizador más filtro de carbón"
+            },
+            {
+              "en": "Private well — softener plus sediment/iron pre-filter",
+              "es": "Pozo privado — suavizador más prefiltro sedimento/hierro"
+            },
+            {
+              "en": "No-salt scale conditioner or open to recommendation",
+              "es": "Acondicionador sin sal o abierto a recomendación"
+            }
+          ]
+        }
+      },
+      {
+        "id": "softener_loop_and_drain_location",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Plumbing loop, drain, and outlet",
+          "es": "Preparación, desagüe y contacto"
+        },
+        "ask": {
+          "en": "Where will the softener sit (garage, basement, or utility closet), and do you already have a pre-plumbed softener loop, nearby drain, and standard wall outlet?",
+          "es": "¿Dónde se instalará el suavizador (garaje, sótano o cuarto de servicio) y ya cuenta con preparación de tubería, desagüe cercano y contacto eléctrico?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Existing pre-plumbed softener loop + drain + outlet",
+              "es": "Ya tengo preparación, desagüe y contacto"
+            },
+            {
+              "en": "Exposed basement/garage main line; needs new tie-in",
+              "es": "Línea principal expuesta; requiere conexión nueva"
+            },
+            {
+              "en": "Main line behind drywall or tight closet",
+              "es": "Línea detrás de muro o clóset reducido"
+            },
+            {
+              "en": "Unsure — will show photos",
+              "es": "No estoy seguro — subiré fotos"
+            }
+          ]
+        }
+      },
+      {
+        "id": "install_type_and_existing_unit",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "New install vs replacement",
+          "es": "Instalación nueva o reemplazo"
+        },
+        "ask": {
+          "en": "Is this a brand-new water softener installation, replacing an old failed unit, or installing a customer-supplied softener?",
+          "es": "¿Se trata de una instalación nueva, reemplazo de un equipo antiguo o instalación de un equipo adquirido por usted?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "New install — contractor supplies & installs unit",
+              "es": "Instalación nueva — contratista provee e instala"
+            },
+            {
+              "en": "Replacing old softener — supply, install & haul away",
+              "es": "Reemplazo — proveer, instalar y retirar equipo viejo"
+            },
+            {
+              "en": "Labor-only install of softener I already bought",
+              "es": "Solo mano de obra para equipo que ya compré"
+            },
+            {
+              "en": "Want option for under-sink RO drinking water too",
+              "es": "Cotizar también ósmosis inversa bajo tarja"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hose_bibs_and_septic_discharge",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Outdoor faucets and drain type",
+          "es": "Llaves exteriores y tipo de drenaje"
+        },
+        "ask": {
+          "en": "Is your home on municipal sewer or a private septic system, and should outdoor irrigation/hose bibs stay on raw hard water?",
+          "es": "¿Su vivienda descarga a drenaje municipal o fosa séptica, y desea mantener las llaves exteriores de jardín con agua sin suavizar?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "City sewer; keep outdoor hose bibs unsoftened",
+              "es": "Drenaje municipal; dejar llaves exteriores sin suavizar"
+            },
+            {
+              "en": "Private septic system; verify local drain routing",
+              "es": "Fosa séptica privada; verificar ruta de descarga"
+            },
+            {
+              "en": "Already separated on builder softener loop",
+              "es": "Ya viene separado en la preparación original"
+            },
+            {
+              "en": "Unsure how pipes are split",
+              "es": "No sé cómo están divididas las líneas"
+            }
+          ]
         }
       }
     ]
