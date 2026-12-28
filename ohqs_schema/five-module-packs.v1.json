@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 34,
+  "total_packs": 40,
   "packs": [
     {
       "schema_version": "1.0",
@@ -6087,6 +6087,502 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "exterior_painting.maintenance",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "trade": {
+        "public_slug": "painter"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "full_exterior_acrylic_repaint",
+          "label": {
+            "en": "Full Exterior Siding & Trim Acrylic Latex System (Wood / Fiber Cement)",
+            "es": "Repintado exterior completo en acrílico látex (madera / fibrocemento)"
+          },
+          "description": {
+            "en": "Soft/pressure wash, mildew cleaning, scraping and feather-sanding loose paint, exterior elastomeric caulking of trim joints, bonding/stain-blocking spot primer on bare wood, and two full finish coats of named exterior 100% acrylic paint.",
+            "es": "Lavado y limpieza de moho, raspado y lijado de pintura suelta, sellado de juntas con masilla exterior, sellador en madera expuesta y dos manos completas de pintura acrílica exterior nombrada."
+          },
+          "key_specs": [
+            "Named primer and topcoat brand, exact product tier/line, sheen per surface, and full coat count",
+            "EPA 40 CFR Part 745 RRP lead-safe containment & HEPA cleanup on pre-1978 homes",
+            "Written peeling/blistering workmanship warranty (16 CFR Part 701) + carpentry change-order rule (e.g., 10 M.R.S. § 1487)"
+          ],
+          "best_for": {
+            "en": "Wood clapboard, cedar, engineered wood, and fiber-cement siding repaints",
+            "es": "Casas con revestimiento de madera, cedro, madera compuesta o fibrocemento"
+          },
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "stucco_masonry_elastomeric_coating",
+          "label": {
+            "en": "Stucco & Masonry Breathable Acrylic or Elastomeric Coating System",
+            "es": "Recubrimiento acrílico transpirable o elastomérico para estuco y mampostería"
+          },
+          "description": {
+            "en": "Chalk-binder washing, hairline crack patching with textured elastomeric filler, alkali-resistant masonry primer on chalky or repaired stucco, and high-build breathable exterior masonry finish coats.",
+            "es": "Lavado despolvador, resane de grietas finas con masilla elastomérica texturizada, sellador alcali-resistente para mampostería y acabado exterior transpirable de alto espesor."
+          },
+          "key_specs": [
+            "Alkali-resistant masonry primer for chalking stucco or fresh cement patches",
+            "Crack-bridging elastomeric caulk/patch before finish coats",
+            "Window, stone, driveway, and landscape masking plan"
+          ],
+          "best_for": {
+            "en": "Chalking stucco, hairline masonry cracking, and high-UV sun-belt exteriors",
+            "es": "Estuco polvoriento, microgrietas en mampostería y fachadas con alta exposición solar"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "trim_fascia_and_entry_door_refinish",
+          "label": {
+            "en": "Exterior Trim, Fascia, Soffit & Entry Door Refresh",
+            "es": "Renovación de molduras exteriores, fascia, sofitos y puertas de entrada"
+          },
+          "description": {
+            "en": "Focused scraping, caulking, bare-wood priming, and urethane/acrylic enamel finish coats on fascia boards, window casings, eaves, garage-door frames, and entry doors using OSHA-safe ladder access.",
+            "es": "Raspado focalizado, sellado, primario en madera expuesta y esmalte acrílico/uretano en fascia, marcos de ventanas, aleros y puertas usando acceso seguro con escaleras OSHA."
+          },
+          "key_specs": [
+            "Exact list of included trim elements (fascia, soffits, window trim, garage frames, doors, downspouts)",
+            "OSHA portable ladder footing & overhead utility-drop clearance",
+            "Written wood-rot replacement approval rule before carpentry starts"
+          ],
+          "best_for": {
+            "en": "Brick/stone/vinyl homes where only wood trim, eaves, and exterior doors need repainting",
+            "es": "Casas de ladrillo, piedra o vinilo donde solo molduras, aleros y puertas requieren pintura"
+          },
+          "source_ids": [
+            "osha_ladders_3660",
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk all four sides of the house from the ground showing wall height, siding/stucco condition, peeling areas, window trim, and landscaping or deck obstacles along the perimeter.",
+          "es": "Recorra los cuatro lados de la casa desde el suelo mostrando altura de muros, estado de la pintura, marcos de ventanas y arbustos o tarimas alrededor."
+        },
+        "why_pro_needs_these": {
+          "en": "Exterior painters price primarily on prep labor (scraping/sanding/caulking), ladder/scaffold height, substrate texture (smooth lap vs rough stucco), and trim detail density.",
+          "es": "Los pintores exteriores cotizan sobre todo según horas de preparación (raspado/lijado), altura de escaleras, textura del muro y cantidad de molduras."
+        }
+      },
+      "photos": [
+        {
+          "id": "exterior_front_elevation",
+          "label": {
+            "en": "Front and side elevations",
+            "es": "Fachada frontal y laterales"
+          },
+          "ask": {
+            "en": "From the ground, take wide photos of the front and back of your home showing stories, siding texture, and trim.",
+            "es": "Desde el suelo, tome fotos amplias del frente y parte trasera mostrando niveles, textura de muros y molduras."
+          }
+        },
+        {
+          "id": "exterior_peeling_or_rot_closeup",
+          "label": {
+            "en": "Peeling paint or bare wood spots",
+            "es": "Zonas con pintura suelta o madera expuesta"
+          },
+          "ask": {
+            "en": "Add a closer photo of any peeling paint, cracked caulk, stucco hairline cracks, or weathered window sills.",
+            "es": "Agregue una foto más cercana de pintura descascarada, sellador agrietado, grietas en estuco o marcos desgastados."
+          }
+        },
+        {
+          "id": "exterior_trim_and_ladder_access",
+          "label": {
+            "en": "Shrubs decks and ladder access",
+            "es": "Arbustos, tarimas y espacio para escaleras"
+          },
+          "ask": {
+            "en": "Show any tight side yards, shrubs, slopes, or porches right next to tall walls so crews plan masking and ladder footing.",
+            "es": "Muestre pasillos angostos, arbustos, pendientes o porches junto a muros altos para planear protección y escaleras."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "home_exterior_wall_sqft",
+          "label": {
+            "en": "Approximate home living area or paintable wall area",
+            "es": "Superficie aproximada de vivienda o muros exteriores"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Provide your home's approximate square footage (or perimeter × wall height) so estimators gauge gallons and crew days.",
+            "es": "Indique los pies cuadrados aproximados de su vivienda (o perímetro × altura) para estimar galones y días de trabajo."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "exterior_stories_count",
+          "label": {
+            "en": "Number of stories on tallest side",
+            "es": "Número de niveles en el lado más alto"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Count stories from ground grade on the highest elevation (include walk-out basement level if applicable).",
+            "es": "Cuente los niveles desde el suelo en el lado más alto (incluya sótano expuesto si aplica)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "surface_prep_wash_scrape_caulk",
+          "public_text": {
+            "en": "Detailed surface preparation stages: washing/mildew cleaning, scraping loose paint, feather-sanding, exterior caulking of seams/trim, and spot-priming bare wood or masonry",
+            "es": "Etapas detalladas de preparación de superficies: lavado y limpieza de moho, raspado de pintura suelta, lijado de bordes, sellado con masilla exterior y sellador en madera o mampostería expuesta"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "exterior_surface_type",
+          "source_ids": [
+            "epa_rrp_lead",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "pre_1978_epa_rrp_lead_safe",
+          "public_text": {
+            "en": "EPA 40 CFR Part 745 RRP lead-paint testing or lead-safe containment, ground sheeting, HEPA cleanup, and the federal lead-safety pamphlet disclosure for homes built before 1978",
+            "es": "Prueba de pintura con plomo o contención segura conforme a 40 CFR Parte 745 (RRP de la EPA), lonas protectoras en suelo, limpieza HEPA y entrega del folleto informativo en viviendas anteriores a 1978"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "paint_brand_product_line_and_coats",
+          "public_text": {
+            "en": "Exact primer and finish-coat manufacturer, specific product tier/line, sheen by surface (siding, trim, fascia, doors), and number of full finish coats applied",
+            "es": "Fabricante exacto de sellador y pintura de acabado, línea o gama específica, brillo por superficie (revestimiento, molduras, fascia, puertas) y número de manos completas aplicadas"
+          },
+          "kind": "material",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "masking_landscape_protection_and_cleanup",
+          "public_text": {
+            "en": "Masking of windows, light fixtures, brick/stone, walkways, and shrubs, plus daily site cleanup and proper leftover paint/waste disposal",
+            "es": "Protección y enmascarado de ventanas, luminarias, ladrillo o piedra, andadores y plantas, más limpieza diaria y disposición adecuada de residuos de pintura"
+          },
+          "kind": "protection",
+          "importance": "common",
+          "source_ids": [
+            "cslb_contracts",
+            "epa_rrp_lead"
+          ]
+        },
+        {
+          "id": "schedule_walkthrough_and_warranty",
+          "public_text": {
+            "en": "Written start/completion window accounting for dry weather conditions, final touch-up walkthrough, and written peeling/blistering workmanship warranty terms",
+            "es": "Ventana escrita de inicio y término considerando clima seco, recorrido final de retoques y garantía escrita de mano de obra contra descascaramiento o ampollamiento"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "exterior_surface_type",
+          "label": {
+            "en": "Exterior wall surface",
+            "es": "Superficie exterior"
+          },
+          "ask": {
+            "en": "What is the main exterior surface being painted?",
+            "es": "¿Cuál es la superficie exterior principal que se va a pintar?"
+          },
+          "why_public": {
+            "en": "Wood siding, stucco, fiber cement, and brick require different primers, caulks, and prep steps.",
+            "es": "La madera, el estuco, el fibrocemento y el ladrillo requieren distintos selladores, masillas y pasos de preparación."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Wood or engineered siding",
+                "es": "Revestimiento de madera o compuesto"
+              },
+              {
+                "en": "Stucco or masonry",
+                "es": "Estuco o mampostería"
+              },
+              {
+                "en": "Fiber cement or vinyl",
+                "es": "Fibrocemento o vinilo"
+              },
+              {
+                "en": "Mixed surfaces or not sure",
+                "es": "Superficies mixtas o no estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10,
+          "source_ids": [
+            "cslb_contracts",
+            "epa_rrp_lead"
+          ]
+        },
+        {
+          "id": "exterior_paint_scope",
+          "label": {
+            "en": "Areas to paint",
+            "es": "Áreas exteriores a pintar"
+          },
+          "ask": {
+            "en": "Are you painting the full house exterior and trim, or only trim, doors, or selected walls?",
+            "es": "¿Va a pintar toda la fachada y molduras de la casa, o solo molduras, puertas o muros específicos?"
+          },
+          "why_public": {
+            "en": "Full-house repaints and trim-only refreshes require completely different washing, masking, and gallon quantities.",
+            "es": "Pintar toda la casa frente a solo molduras requiere distinto lavado, enmascarado y volumen de pintura."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full exterior body and trim",
+                "es": "Toda la fachada y molduras"
+              },
+              {
+                "en": "Trim fascia and doors only",
+                "es": "Solo molduras, fascia y puertas"
+              },
+              {
+                "en": "Siding or stucco walls only",
+                "es": "Solo muros o revestimiento"
+              },
+              {
+                "en": "Selected sides or touch up",
+                "es": "Lados específicos o retoque"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "exterior_stories_height",
+          "label": {
+            "en": "House height and access",
+            "es": "Altura de la casa y acceso"
+          },
+          "ask": {
+            "en": "Is your home single-story, multi-story, or on a sloped lot with high gables?",
+            "es": "¿Su vivienda es de una planta, varios niveles o está en terreno inclinado con muros altos?"
+          },
+          "why_public": {
+            "en": "High gables and sloped lots require taller extension ladders, stabilizers, or scaffolding setup.",
+            "es": "Los muros altos y terrenos inclinados requieren escaleras de extensión más altas, estabilizadores o andamios."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Single story home",
+                "es": "Vivienda de una planta"
+              },
+              {
+                "en": "Multi story home",
+                "es": "Vivienda de varios niveles"
+              },
+              {
+                "en": "Sloped lot or tall gables",
+                "es": "Terreno inclinado o muros muy altos"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "exterior_pre_1978_era",
+          "label": {
+            "en": "Older home paint era",
+            "es": "Época de construcción"
+          },
+          "ask": {
+            "en": "Is your home an older pre-lead-era house, or is existing paint peeling heavily?",
+            "es": "¿Su vivienda es antigua de la época previa a la prohibición de plomo, o tiene pintura muy descascarada?"
+          },
+          "why_public": {
+            "en": "Homes built before the late seventies require EPA Lead RRP containment sheeting and HEPA cleanup whenever scraping disturbs paint.",
+            "es": "Las viviendas antiguas anteriores a finales de los setenta requieren contención EPA RRP con lonas y limpieza HEPA al raspar pintura."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Older home with peeling paint",
+                "es": "Casa antigua con pintura descascarada"
+              },
+              {
+                "en": "Older home in fair condition",
+                "es": "Casa antigua en buen estado"
+              },
+              {
+                "en": "Newer modern home",
+                "es": "Casa moderna reciente"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "carpentry_and_wood_rot_replacement",
+          "public_text": {
+            "en": "Replacing rotted wood siding, fascia boards, window sills, or stucco cracks beyond minor patching unless itemized with a written unit scope",
+            "es": "Reemplazo de madera podrida en revestimiento, fascia, marcos de ventana o grietas profundas de estuco más allá de resanes menores, salvo detalle por escrito"
+          },
+          "ask_bidder": {
+            "en": "How will rotted trim or siding boards found during scraping be documented and authorized before carpentry begins?",
+            "es": "¿Cómo se documentarán y aprobarán las tablas o molduras podridas que aparezcan al raspar antes de repararlas?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "detached_structures_fences_and_decks",
+          "public_text": {
+            "en": "Detached garages, sheds, fences, decks, pergolas, or gutters unless specifically listed in the written areas included",
+            "es": "Garajes independientes, cobertizos, cercas, terrazas, pérgolas o canaletas, salvo inclusión explícita en las áreas escritas"
+          },
+          "ask_bidder": {
+            "en": "Are soffits, gutters, downspouts, exterior doors, and detached structures included or excluded?",
+            "es": "¿Están incluidos o excluidos los sofitos, canaletas, bajantes, puertas exteriores y estructuras independientes?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "extra_color_changes_or_primer_coats",
+          "public_text": {
+            "en": "Additional primer or finish coats required for drastic dark-to-light color changes or homeowner mid-job color changes",
+            "es": "Manos adicionales de sellador o acabado requeridas por cambios drásticos de color oscuro a claro o cambios de color solicitados a mitad del trabajo"
+          },
+          "ask_bidder": {
+            "en": "Does your bid cover full coverage if switching from a dark color to a light color?",
+            "es": "¿Su oferta garantiza cobertura completa si se cambia de un color oscuro a uno claro?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_rrp_lead",
+          "title": "US EPA: lead renovation, repair and painting (RRP) program",
+          "publisher": "",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: EPA lead-based paint poisoning prevention in residential structures",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "US OSHA Publication 3660: Falling Off Ladders Can Kill — Safe Ladder Use",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "fence.installation",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -9015,6 +9511,483 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "gutter.repair",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "gutter-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "re_pitch_and_hidden_hanger_refasten",
+          "label": {
+            "en": "Sagging Gutter Re-Pitching & Screw-In Hidden Hanger Upgrade",
+            "es": "Renivelación de canaleta vencida y cambio a soportes ocultos atornillados"
+          },
+          "description": {
+            "en": "Clearing standing debris in the affected run, pulling loose spikes/ferrules, installing heavy-duty screw-in hidden hangers into solid fascia wood (flagging any rotted fascia before work), re-setting positive slope toward the outlet, and hose-testing flow.",
+            "es": "Limpieza del tramo afectado, retiro de clavos sueltos, colocación de soportes ocultos atornillados sobre fascia firme, ajuste de pendiente positiva hacia el bajante y prueba con agua."
+          },
+          "key_specs": [
+            "Replaces failing spikes with corrosion-resistant screw-in hidden hangers spaced per load",
+            "OSHA 3660 portable ladder footing and overhead power-line clearance",
+            "Post-repair water flow test verifying zero standing water"
+          ],
+          "best_for": {
+            "en": "Gutters pulling away from the fascia, overflowing mid-run, or holding stagnant water",
+            "es": "Canaletas desprendidas de la fascia, con desbordamiento o agua estancada"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "osha_ladders_3660",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "corner_miter_and_endcap_reseal",
+          "label": {
+            "en": "Inside/Outside Miter Corner, Seam & End-Cap Strip-and-Reseal",
+            "es": "Limpieza y resellado de esquinas, uniones y tapas de canaleta"
+          },
+          "description": {
+            "en": "Removing failed dry caulk/tar inside leaking corners and end caps, drying and cleaning the metal channel, fastening loose miters with rivets/screws, applying high-grade exterior tri-polymer gutter sealant, and leak-testing.",
+            "es": "Retiro de sellador viejo seco en esquinas y tapas con fuga, limpieza y secado del canal, fijación con remaches/tornillos, sellador exterior especializado para canaletas y prueba de hermeticidad."
+          },
+          "key_specs": [
+            "Old sealant stripped clean before re-sealing (never smearing caulk over wet debris)",
+            "Unfastens and cleanly reinstalls existing leaf guards where present",
+            "Written leak/workmanship warranty scoped to repaired joints (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Dripping miter corners, leaking end caps, and water staining soffits or walkways below",
+            "es": "Esquinas que gotean, tapas con fuga y manchas de agua en sofitos o banquetas"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "downspout_elbow_and_extension_repair",
+          "label": {
+            "en": "Downspout Reattachment, Crushed Elbow Swap & Foundation Extension",
+            "es": "Fijación de bajantes, cambio de codos aplastados y extensiones lejos de la cimentación"
+          },
+          "description": {
+            "en": "Clearing clogged outlet drops, replacing crushed/disconnected downspout sections and elbows, anchoring straps into siding/masonry, and adding ground extensions or splash blocks to direct roof runoff away from foundations per EPA guidance.",
+            "es": "Desobstrucción de salidas, sustitución de tramos y codos de bajante dañados, fijación de abrazaderas al muro y colocación de extensiones para alejar el agua de la cimentación."
+          },
+          "key_specs": [
+            "Redirects roof runoff safely away from foundations/crawlspaces (EPA Soak Up the Rain & Mold Guide)",
+            "Clear scope boundary separating above-ground downspout repair from buried yard drain snaking",
+            "Written repair list & change-order terms for hidden fascia rot (e.g., A.R.S. § 32-1158)"
+          ],
+          "best_for": {
+            "en": "Wind-blown detached downspouts, lawnmower-crushed elbows, and water pooling next to the house",
+            "es": "Bajantes sueltos por viento, codos aplastados y agua acumulándose junto al muro"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From the ground, film along the leaking or sagging gutter run showing height, leaf guards if visible, the downspout path down the wall, and ground clearance below for ladders.",
+          "es": "Desde el suelo, grabe a lo largo de la canaleta afectada mostrando altura, guardahojas si existen, el recorrido del bajante y el espacio en el suelo para escaleras."
+        },
+        "why_pro_needs_these": {
+          "en": "Gutter repair techs confirm material/color match, 5-inch vs 6-inch profile, leaf-guard type, fascia rot indicators, and ladder height/slope access.",
+          "es": "Los técnicos confirman material y color, perfil de canaleta, tipo de guardahojas, posibles daños en fascia y altura de escaleras."
+        }
+      },
+      "photos": [
+        {
+          "id": "gutter_problem_spot",
+          "label": {
+            "en": "Sagging or leaking gutter area",
+            "es": "Zona de canaleta vencida o con fuga"
+          },
+          "ask": {
+            "en": "From the ground, take a clear photo of the leaking corner, sagging gutter section, or loose downspout.",
+            "es": "Desde el suelo, tome una foto clara de la esquina con fuga, tramo vencido o bajante suelto."
+          }
+        },
+        {
+          "id": "gutter_ground_below",
+          "label": {
+            "en": "Ground below for ladder placement",
+            "es": "Terreno debajo para escaleras"
+          },
+          "ask": {
+            "en": "Add a wider photo showing the wall height and ground area below the gutter (shrubs, deck, or slope).",
+            "es": "Agregue una foto más amplia mostrando la altura del muro y el terreno debajo (arbustos, tarima o pendiente)."
+          }
+        },
+        {
+          "id": "downspout_outlet_and_drain",
+          "label": {
+            "en": "Downspout outlet and ground drain",
+            "es": "Base del bajante y desagüe"
+          },
+          "ask": {
+            "en": "Add a photo showing where the affected downspout empties near the ground or underground drain pipe.",
+            "es": "Agregue una foto mostrando dónde vacía el bajante afectado junto al suelo o tubería subterránea."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "affected_gutter_run_lf",
+          "label": {
+            "en": "Approximate length of affected gutter run",
+            "es": "Longitud aproximada del tramo de canaleta afectado"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Pace along the ground directly beneath the sagging or leaking gutter section.",
+            "es": "Mida caminando desde el suelo debajo de la sección vencida o con fuga."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "eave_height_ft",
+          "label": {
+            "en": "Height of gutter above ground",
+            "es": "Altura de la canaleta desde el suelo"
+          },
+          "unit": "feet",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Estimate height from ground to roofline (~10 ft first floor vs ~20 ft second story).",
+            "es": "Estime la altura desde el suelo al alero (~10 pies planta baja frente a ~20 pies segundo piso)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "re_pitching_re_securing_and_seam_resealing",
+          "public_text": {
+            "en": "Clearing debris in the affected run, replacing pulled spikes with screw-in hidden hangers, re-pitching sagging sections so standing water drains, and stripping/resealing leaking miter corners and end caps with exterior gutter sealant",
+            "es": "Limpieza de obstrucciones en el tramo afectado, cambio de clavos sueltos por soportes atornillados, ajuste de pendiente para eliminar encharcamientos y resellado de esquinas y tapas con sellador exterior"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "gutter_repair_issue",
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "downspout_reattachment_and_flow_test",
+          "public_text": {
+            "en": "Reattaching or replacing crushed downspout elbows/straps, adding downspout extensions away from the foundation, and hose-testing repaired seams and slope for leak-free flow",
+            "es": "Fijación o cambio de codos y abrazaderas de bajante dañados, colocación de extensiones lejos de la cimentación y prueba con agua para verificar pendiente y ausencia de fugas"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "ladder_safety_and_fascia_check",
+          "public_text": {
+            "en": "Safe ladder footing and power-line clearance (OSHA portable ladder rules) plus inspecting whether soft/rotted fascia wood caused hangers to pull loose",
+            "es": "Apoyo seguro de escaleras y distancia de cables eléctricos (normas OSHA) más revisión de madera de fascia por si la pudrición soltó los soportes"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "gutter_repair_stories",
+          "source_ids": [
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "written_repair_scope_and_warranty",
+          "public_text": {
+            "en": "Written list of exact runs, corners, and downspouts repaired (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ) and written leak/workmanship warranty (16 CFR Part 701)",
+            "es": "Lista escrita de tramos, esquinas y bajantes reparados y garantía escrita de hermeticidad y mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "gutter_repair_issue",
+          "label": {
+            "en": "Gutter problem",
+            "es": "Problema en la canaleta"
+          },
+          "ask": {
+            "en": "What is happening with your gutters: leaking seams/corners, sagging or pulling off the fascia, overflowing, or a detached downspout?",
+            "es": "¿Qué problema tienen sus canaletas: fugas en uniones o esquinas, desprendimiento de la fascia, desbordamiento o bajante suelto?"
+          },
+          "why_public": {
+            "en": "Resealing a corner miter, re-hanging a pitched run, and replacing a damaged downspout require different parts and labor.",
+            "es": "Resellar una esquina, reajustar la pendiente de un tramo y cambiar un bajante requieren piezas y mano de obra distintas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Leaking seams or corners",
+                "es": "Fugas en uniones o esquinas"
+              },
+              {
+                "en": "Sagging or pulling away from fascia",
+                "es": "Vencidas o desprendidas de la fascia"
+              },
+              {
+                "en": "Detached or crushed downspout",
+                "es": "Bajante suelto o aplastado"
+              },
+              {
+                "en": "Overflowing during rain",
+                "es": "Se desbordan cuando llueve"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "gutter_repair_stories",
+          "label": {
+            "en": "Height of repair area",
+            "es": "Altura del área a reparar"
+          },
+          "ask": {
+            "en": "Is the gutter section needing repair on the first floor or second story (or higher)?",
+            "es": "¿El tramo de canaleta que requiere reparación está en primer piso o segundo piso (o más alto)?"
+          },
+          "why_public": {
+            "en": "Second-story or steep-slope access requires taller extension ladders and stabilization.",
+            "es": "El acceso a segundos pisos o pendientes pronunciadas requiere escaleras más altas y estabilización."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "First story",
+                "es": "Primer piso"
+              },
+              {
+                "en": "Second story",
+                "es": "Segundo piso"
+              },
+              {
+                "en": "Both first and second story",
+                "es": "Primer y segundo piso"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 20,
+          "source_ids": [
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "gutter_has_guards",
+          "label": {
+            "en": "Existing leaf guards",
+            "es": "Guardahojas existentes"
+          },
+          "ask": {
+            "en": "Do your gutters currently have leaf guards or screens installed on top?",
+            "es": "¿Sus canaletas cuentan actualmente con guardahojas o mallas instaladas encima?"
+          },
+          "why_public": {
+            "en": "Guards must be unfastened and reinstalled cleanly to reseal seams or replace internal hangers.",
+            "es": "Los guardahojas deben retirarse y reinstalarse con cuidado para resellar uniones o cambiar soportes internos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes, leaf guards installed",
+                "es": "Sí, tienen guardahojas"
+              },
+              {
+                "en": "No guards (open gutters)",
+                "es": "Sin guardahojas (abiertas)"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "gutter_material_and_profile",
+          "label": {
+            "en": "Gutter material and style",
+            "es": "Material y estilo de canaleta"
+          },
+          "ask": {
+            "en": "What material are your existing gutters made of: seamless aluminum, vinyl, steel, or copper?",
+            "es": "¿De qué material son sus canaletas actuales: aluminio continuo, vinilo, acero o cobre?"
+          },
+          "why_public": {
+            "en": "Aluminum, vinyl, galvanized steel, and soldered copper require different sealants, hidden hangers, and splice components.",
+            "es": "El aluminio, vinilo, acero galvanizado y cobre soldado requieren distintos selladores, soportes ocultos y piezas de unión."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Seamless aluminum gutters",
+                "es": "Canaletas continuas de aluminio"
+              },
+              {
+                "en": "Vinyl or galvanized steel gutters",
+                "es": "Canaletas de vinilo o acero"
+              },
+              {
+                "en": "Copper or curved round gutters",
+                "es": "Canaletas de cobre o media caña"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "epa_soak_up_rain_home"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "whole_home_cleaning_and_leaf_guard_install",
+          "public_text": {
+            "en": "Full-perimeter gutter cleaning on unrelated rooflines or installing new leaf guards unless itemized",
+            "es": "Limpieza completa de canaletas en aleros no relacionados o instalación de guardahojas nuevos, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does this repair include flushing all gutters and downspouts, or only the damaged run?",
+            "es": "¿Esta reparación incluye limpiar todas las canaletas y bajantes o solo el tramo dañado?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "rotted_fascia_board_replacement",
+          "public_text": {
+            "en": "Replacing rotted wooden fascia or rafter tails behind pulled-out gutter hangers unless authorized by written change order",
+            "es": "Reemplazo de madera de fascia podrida detrás de los soportes desprendidos, salvo orden de cambio escrita"
+          },
+          "ask_bidder": {
+            "en": "If the fascia wood behind the sagging gutter is too soft to hold new screws, how is wood replacement authorized?",
+            "es": "Si la madera de la fascia está demasiado blanda para sujetar tornillos nuevos, ¿cómo se aprueba su reemplazo?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "underground_drain_snaking",
+          "public_text": {
+            "en": "Snaking or excavating clogged underground yard drain pipes beyond the above-ground downspout elbow",
+            "es": "Desazolve o excavación de drenajes subterráneos obstruidos más allá del codo superficial del bajante"
+          },
+          "ask_bidder": {
+            "en": "If a downspout backs up because the buried drain pipe is clogged, is underground line clearing separate?",
+            "es": "Si un bajante se tapa por obstrucción en la tubería subterránea, ¿su desazolve se maneja aparte?"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "US OSHA Publication 3660: Falling Off Ladders Can Kill — Use Them Safely",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "gutter.replacement",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -9524,6 +10497,474 @@
           "title": "City of Bloomington, MN: Building and Inspection FAQ (Local Example)",
           "publisher": "",
           "url": "https://www.bloomingtonmn.gov/bldg/frequently-asked-questions",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "hvac.repair",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "hvac"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "cooling_electrical_and_refrigerant_repair",
+          "label": {
+            "en": "Air Conditioner & Heat Pump Electrical, Compressor & Refrigerant Leak Repair",
+            "es": "Reparación eléctrica, de compresor y fugas de refrigerante en aire acondicionado o bomba de calor"
+          },
+          "description": {
+            "en": "Component-level electrical diagnosis (capacitor, contactor, control board, condenser fan motor), coil/line-set leak testing, and EPA Section 608 compliant refrigerant recovery, leak repair, evacuation, and precision weigh-in charge.",
+            "es": "Diagnóstico eléctrico (capacitor, contactor, tarjeta, ventilador exterior), detección de fugas en serpentín/tubería y recuperación/carga de refrigerante conforme a la Sección 608 de la EPA."
+          },
+          "key_specs": [
+            "Exact replacement part model/spec in writing before install",
+            "EPA Section 608 certified refrigerant recovery & leak repair (never topping off an active leak without disclosure)",
+            "Post-repair temperature split (Delta-T), amp draw, and subcooling/superheat check"
+          ],
+          "best_for": {
+            "en": "Warm air blowing, iced-over evaporator coils, humming outdoor condenser, and tripped breakers",
+            "es": "Aire tibio, serpentines congelados, unidad exterior que zumba o interruptor disparado"
+          },
+          "source_ids": [
+            "energystar_hvac_replace",
+            "epa_section_608",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "furnace_ignition_and_combustion_safety_repair",
+          "label": {
+            "en": "Gas/Electric Furnace Ignition, Limit Switch & Combustion Safety Repair",
+            "es": "Reparación de encendido, sensor y seguridad de combustión en horno"
+          },
+          "description": {
+            "en": "Diagnosis and repair of igniters, flame sensors, gas valves, inducer motors, sequencer relays, and limit controls, paired with heat-exchanger visual/combustion check and flue-vent CO safety verification per EPA IAQ guidance.",
+            "es": "Diagnóstico y reparación de encendedores, sensores de flama, válvulas de gas, motores extractores y controles límite, más revisión del intercambiador y escape de gases contra monóxido de carbono."
+          },
+          "key_specs": [
+            "Flue/vent draft and carbon-monoxide safety verification on fuel-burning furnaces (EPA CO guidance)",
+            "Written diagnosis before any full-furnace replacement recommendation",
+            "Separate manufacturer parts vs repair workmanship warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Furnace short-cycling, blowing cold air, ignition lockout error codes, or noisy inducer motors",
+            "es": "Hornos que se apagan rápido, soplan aire frío, marcan códigos de error o hacen ruido"
+          },
+          "source_ids": [
+            "epa_co_iaq",
+            "energystar_hvac_replace",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "airflow_blower_condensate_and_duct_repair",
+          "label": {
+            "en": "Blower Motor, Condensate Drain, Thermostat & Accessible Duct Leak Repair",
+            "es": "Reparación de motor soplador, drenaje de condensado, termostato y ductos accesibles"
+          },
+          "description": {
+            "en": "Replacing failed indoor blower motors/ECM modules, clearing clogged condensate drains/float switches causing water shutdowns, repairing thermostat control wiring, and reattaching/sealing kinked or disconnected accessible ducts.",
+            "es": "Cambio de motor soplador interior, desazolve de drenaje de condensado e interruptor flotador, ajuste de cableado de termostato y sellado de ductos accesibles sueltos o doblados."
+          },
+          "key_specs": [
+            "Inspects accessible attic/crawlspace duct connections per ENERGY STAR duct-sealing guidance",
+            "Condensate pan/drain flush and safety float-switch function test",
+            "Clear boundary separating localized repair from whole-home duct replacement"
+          ],
+          "best_for": {
+            "en": "Weak airflow in specific rooms, water around indoor air handler, and blank/unresponsive thermostats",
+            "es": "Poco flujo de aire, agua junto a la manejadora interior o termostato sin respuesta"
+          },
+          "source_ids": [
+            "energystar_hvac_ducts",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Film the thermostat display and mode setting, walk to the indoor air handler/furnace showing its model sticker and any blinking error LED or water in the drain pan, then briefly show the outdoor unit running or stopped.",
+          "es": "Grabe la pantalla del termostato, pase a la unidad interior mostrando la etiqueta de modelo y cualquier luz de error o agua en la charola, y muestre brevemente la unidad exterior."
+        },
+        "why_pro_needs_these": {
+          "en": "Model/serial plates reveal OEM parts, refrigerant type, and warranty eligibility, while blinking error codes and ice/water patterns let techs arrive with likely replacement parts on the truck.",
+          "es": "Las placas de modelo revelan piezas originales y tipo de refrigerante, y las luces de error o escarcha ayudan al técnico a llegar con refacciones probables."
+        }
+      },
+      "photos": [
+        {
+          "id": "unit_nameplate",
+          "label": {
+            "en": "Model and serial plate",
+            "es": "Placa de modelo y serie"
+          },
+          "ask": {
+            "en": "Take a close photo of the model sticker on your indoor or outdoor unit.",
+            "es": "Tome una foto de cerca de la etiqueta de modelo en su unidad interior o exterior."
+          }
+        },
+        {
+          "id": "thermostat_display",
+          "label": {
+            "en": "Thermostat screen",
+            "es": "Pantalla del termostato"
+          },
+          "ask": {
+            "en": "Take a photo showing what the thermostat screen displays right now.",
+            "es": "Tome una foto mostrando lo que aparece en la pantalla del termostato ahora."
+          }
+        },
+        {
+          "id": "frost_water_or_code",
+          "label": {
+            "en": "Ice water or indicator light",
+            "es": "Escarcha agua o luz indicadora"
+          },
+          "ask": {
+            "en": "If it is safe to get near it, take a photo of any frost on pipes, water pooling, or indicator light.",
+            "es": "Si es seguro acercarse, tome una foto de cualquier escarcha en tuberías, agua acumulada o luz indicadora."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "system_age_years",
+          "label": {
+            "en": "Approximate age of HVAC equipment",
+            "es": "Antigüedad aproximada del equipo HVAC"
+          },
+          "unit": "years",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Check the manufacture date on the unit nameplate or estimate how many years ago it was installed.",
+            "es": "Revise la fecha de fabricación en la placa del equipo o estime hace cuántos años se instaló."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "affected_zone_count",
+          "label": {
+            "en": "Number of affected systems or zones",
+            "es": "Cantidad de sistemas o zonas afectadas"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Count how many thermostats or separate HVAC units are malfunctioning.",
+            "es": "Cuente cuántos termostatos o unidades HVAC separadas presentan falla."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "diagnostic_check_and_root_cause",
+          "public_text": {
+            "en": "Written diagnosis of the heating, cooling, airflow, humidity, or thermostat fault before replacement parts are installed",
+            "es": "Diagnóstico por escrito de la falla de calefacción, enfriamiento, flujo de aire, humedad o termostato antes de instalar piezas de repuesto"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "hvac_repair_symptom",
+          "source_ids": [
+            "energystar_hvac_replace",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "replacement_parts_and_refrigerant_handling",
+          "public_text": {
+            "en": "Exact replacement part names and models in writing, plus EPA Section 608 compliant refrigerant recovery and leak repair when the cooling circuit is opened",
+            "es": "Nombres y modelos exactos de las piezas de repuesto por escrito, más recuperación de refrigerante y reparación de fugas conforme a la Sección 608 de la EPA si se abre el circuito de enfriamiento"
+          },
+          "kind": "material",
+          "importance": "core",
+          "source_ids": [
+            "epa_section_608",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "duct_airflow_and_combustion_safety_check",
+          "public_text": {
+            "en": "Inspection of accessible duct connections or kinked flexible ducts when airflow is poor, and flue/vent leak and combustion check on fuel-burning furnaces",
+            "es": "Inspección de uniones accesibles de ductos o ductos flexibles doblados cuando el flujo de aire es bajo, y revisión de fugas de escape y combustión en hornos a combustible"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "source_ids": [
+            "energystar_hvac_ducts",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "cleanup_schedule_and_repair_warranty",
+          "public_text": {
+            "en": "Removal of failed parts, written service schedule, and separate written warranty terms for newly installed parts and repair workmanship",
+            "es": "Retiro de piezas falladas, calendario escrito de servicio y términos escritos separados de garantía para piezas nuevas y mano de obra de reparación"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "hvac_repair_symptom",
+          "label": {
+            "en": "System problem",
+            "es": "Problema del sistema"
+          },
+          "ask": {
+            "en": "What problem are you having with your heating or cooling system?",
+            "es": "¿Qué problema tiene con su sistema de calefacción o enfriamiento?"
+          },
+          "why_public": {
+            "en": "No cooling, no heating, weak airflow, and thermostat faults point contractors to different diagnostic checks and parts.",
+            "es": "Falta de enfriamiento, falta de calefacción, flujo de aire débil y fallas del termostato orientan el diagnóstico y las piezas necesarias."
+          },
+          "source_ids": [
+            "energystar_hvac_replace",
+            "energystar_hvac_ducts"
+          ],
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Not cooling properly",
+                "es": "No enfría bien"
+              },
+              {
+                "en": "Not heating properly",
+                "es": "No calienta bien"
+              },
+              {
+                "en": "Weak airflow or duct issue",
+                "es": "Poco flujo de aire o ductos"
+              },
+              {
+                "en": "Strange noise or thermostat issue",
+                "es": "Ruido extraño o termostato"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10
+        },
+        {
+          "id": "equipment_category",
+          "label": {
+            "en": "System type",
+            "es": "Tipo de sistema"
+          },
+          "ask": {
+            "en": "What kind of heating or cooling system needs repair?",
+            "es": "¿Qué tipo de sistema de calefacción o enfriamiento necesita reparación?"
+          },
+          "why_public": {
+            "en": "Central air conditioners, gas or electric furnaces, heat pumps, and ductless units use different parts and diagnostic steps.",
+            "es": "Los aires acondicionados centrales, hornos a gas o eléctricos, bombas de calor y equipos sin ductos usan piezas y diagnósticos distintos."
+          },
+          "source_ids": [
+            "energystar_hvac_replace",
+            "epa_co_iaq"
+          ],
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Central air conditioner",
+                "es": "Aire acondicionado central"
+              },
+              {
+                "en": "Gas or electric furnace",
+                "es": "Horno a gas o eléctrico"
+              },
+              {
+                "en": "Heat pump",
+                "es": "Bomba de calor"
+              },
+              {
+                "en": "Ductless mini split",
+                "es": "Minisplit sin ductos"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20
+        },
+        {
+          "id": "outdoor_fan_status",
+          "label": {
+            "en": "Outdoor unit behavior",
+            "es": "Funcionamiento de la unidad exterior"
+          },
+          "ask": {
+            "en": "Is the outdoor fan running when the thermostat calls for heating or cooling?",
+            "es": "¿Funciona el ventilador exterior cuando el termostato solicita calefacción o enfriamiento?"
+          },
+          "why_public": {
+            "en": "Noting whether the outdoor unit runs helps contractors distinguish outdoor equipment faults from indoor airflow or thermostat issues.",
+            "es": "Indicar si funciona la unidad exterior ayuda a distinguir fallas exteriores de problemas interiores de flujo de aire o termostato."
+          },
+          "source_ids": [
+            "energystar_hvac_replace"
+          ],
+          "answer": {
+            "type": "yes_no",
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 30
+        },
+        {
+          "id": "hvac_equipment_age_tier",
+          "label": {
+            "en": "Approximate equipment age",
+            "es": "Antigüedad aproximada del equipo"
+          },
+          "ask": {
+            "en": "Is your heating or cooling unit fairly new, mid-life, or an older aging system?",
+            "es": "¿Su equipo de calefacción o enfriamiento es relativamente nuevo, de mediana edad o un sistema antiguo?"
+          },
+          "why_public": {
+            "en": "Older systems may still be under parts warranty or may use phased-out refrigerants that affect repair options.",
+            "es": "Los equipos más nuevos pueden conservar garantía de fábrica, mientras que los antiguos pueden usar refrigerantes descontinuados."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Newer unit possibly under warranty",
+                "es": "Equipo reciente posiblemente con garantía"
+              },
+              {
+                "en": "Mid-life residential system",
+                "es": "Sistema residencial de mediana edad"
+              },
+              {
+                "en": "Older aging system",
+                "es": "Sistema antiguo"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "energystar_hvac_replace",
+            "epa_section_608"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "full_system_replacement_pivot",
+          "public_text": {
+            "en": "Full furnace, air conditioner, or heat-pump replacement if inspection shows major equipment failure, unless authorized by written change order",
+            "es": "Reemplazo completo del horno, aire acondicionado o bomba de calor si la inspección muestra falla mayor, salvo aprobación por escrito"
+          },
+          "ask_bidder": {
+            "en": "If the unit cannot be reliably repaired, will you document the diagnosis in writing before quoting replacement?",
+            "es": "Si el equipo no puede repararse con seguridad, ¿documentará el diagnóstico por escrito antes de cotizar el reemplazo?"
+          },
+          "source_ids": [
+            "energystar_hvac_replace",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "whole_home_duct_replacement",
+          "public_text": {
+            "en": "Replacing leaky or undersized ductwork throughout the attic, crawlspace, or walls beyond immediate repair connections",
+            "es": "Reemplazo de ductos con fugas o insuficientes en el ático, espacio bajo la casa o paredes más allá de la reparación puntual"
+          },
+          "ask_bidder": {
+            "en": "Are whole-home duct sealing or duct replacement outside this repair scope?",
+            "es": "¿Quedan fuera de este alcance el sellado o reemplazo completo de ductos de la casa?"
+          },
+          "source_ids": [
+            "energystar_hvac_ducts",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "home_electrical_panel_or_chimney_rebuild",
+          "public_text": {
+            "en": "Main electrical panel modifications or structural chimney/flue rebuilding beyond the heating or cooling appliance repair",
+            "es": "Modificaciones al panel eléctrico principal o reconstrucción estructural de chimenea o ducto más allá de la reparación del equipo"
+          },
+          "ask_bidder": {
+            "en": "If an upstream electrical or chimney vent defect is found, is that excluded from this repair bid?",
+            "es": "Si se encuentra un defecto eléctrico previo o en la chimenea, ¿queda excluido de esta oferta de reparación?"
+          },
+          "source_ids": [
+            "epa_co_iaq",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "energystar_hvac_replace",
+          "title": "ENERGY STAR: When Is It Time to Replace Your HVAC Equipment?",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/heating-cooling/replace",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "energystar_hvac_ducts",
+          "title": "ENERGY STAR: Duct Sealing Guide",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/heating-cooling/duct-sealing",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_section_608",
+          "title": "US EPA: Stationary Refrigeration and Air Conditioning (Section 608)",
+          "publisher": "",
+          "url": "https://www.epa.gov/section608",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
         }
       ]
@@ -10563,6 +12004,521 @@
           "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
           "publisher": "",
           "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "interior_painting.maintenance",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "trade": {
+        "public_slug": "painter"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "low_voc_wall_and_ceiling_repaint",
+          "label": {
+            "en": "Low-VOC Interior Wall & Ceiling Repaint (Two-Coat Finish)",
+            "es": "Repintado interior bajo en COV para muros y techos"
+          },
+          "description": {
+            "en": "Drop-cloth masking of floors/furniture, switch-plate removal, nail-hole spackling, pole-sanding, spot priming, and two uniform coats of named low-VOC interior acrylic paint (flat ceiling, eggshell/matte/satin walls) with ventilation.",
+            "es": "Protección de pisos y muebles, retiro de placas de contactos, resane de perforaciones, lijado fino, sellador puntual y dos manos uniformes de pintura acrílica baja en COV con ventilación."
+          },
+          "key_specs": [
+            "EPA low-VOC indoor air quality formulation + active room ventilation during drying",
+            "Named paint brand, exact product tier, sheen by room, and full coat count",
+            "Final lighting walkthrough with labeled leftover touch-up cans"
+          ],
+          "best_for": {
+            "en": "Move-in refreshes, bedroom/living-area repaints, and clean wall color updates",
+            "es": "Renovación al mudarse, recámaras, salas y actualización de color en muros"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "trim_baseboard_and_door_enamel_finish",
+          "label": {
+            "en": "Baseboard, Window Casing, Crown Molding & Door Urethane Enamel",
+            "es": "Acabado en esmalte para zoclos, marcos, molduras y puertas interiores"
+          },
+          "description": {
+            "en": "Deglossing/sanding existing trim, flexible acrylic caulking along wall/trim seams, bonding primer where transitioning from oil-based enamel, and durable semi-gloss or satin waterborne urethane-alkyd trim finish.",
+            "es": "Lijado/matizado de molduras existentes, sellado de juntas con masilla acrílica, primario de adherencia sobre esmalte anterior y acabado durable en esmalte uretano base agua."
+          },
+          "key_specs": [
+            "Bonding primer test when painting waterborne enamel over older oil-based trim",
+            "Crisp cut-in lines and hardware masking/removal on doors and hinges",
+            "Written workmanship warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Scuffed baseboards, yellowed trim, interior doors, and crisp modern millwork updates",
+            "es": "Zoclos golpeados, molduras amarillentas, puertas interiores y carpintería fina"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "pre_1978_lead_safe_and_stain_block_prep",
+          "label": {
+            "en": "Pre-1978 EPA Lead RRP Containment & Stain-Blocking Restoration Prep",
+            "es": "Preparación segura EPA RRP anterior a 1978 y sellado antimanchas"
+          },
+          "description": {
+            "en": "Federal EPA 40 CFR Part 745 plastic containment, HVAC vent sealing, wet-sanding/HEPA vacuum cleanup, stain-blocking primer over water/smoke stains, and OSHA-safe high-stairwell ladder rigging.",
+            "es": "Contención plástica conforme a EPA 40 CFR Parte 745, sellado de rejillas, limpieza HEPA, sellador bloqueador de manchas de agua/humo y escaleras seguras OSHA en escaleras altas."
+          },
+          "key_specs": [
+            "EPA 40 CFR Part 745 RRP lead-safe work practices & cleaning verification on pre-1978 paint",
+            "OSHA portable ladder footing & reach safety on double-height foyers/stairwells",
+            "Written change-order rules for wallpaper removal or heavy skim-coating (e.g., 10 M.R.S. § 1487)"
+          ],
+          "best_for": {
+            "en": "Older pre-1978 homes with peeling plaster/trim, water-stained ceilings, and tall stairwells",
+            "es": "Casas anteriores a 1978 con yeso o molduras descascaradas, manchas de agua y cubos altos"
+          },
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "osha_ladders_3660",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk from room to room filming walls, ceilings, window trim, baseboards, doors, any high stairwells, and close-ups of nail holes, peeling spots, or dark accent walls.",
+          "es": "Recorra cada habitación grabando muros, techos, marcos, zoclos, puertas, escaleras altas y acercamientos a resanes, manchas o muros oscuros."
+        },
+        "why_pro_needs_these": {
+          "en": "Interior painters estimate from ceiling height, trim/door count, wall patch condition, furniture density, and whether drastic color shifts require primer.",
+          "es": "Los pintores interiores estiman según altura de techos, cantidad de puertas/molduras, estado del muro, muebles y cambios fuertes de color."
+        }
+      },
+      "photos": [
+        {
+          "id": "interior_room_wide_view",
+          "label": {
+            "en": "Wide view of main room",
+            "es": "Vista general de la habitación principal"
+          },
+          "ask": {
+            "en": "Take a wide photo from a doorway showing wall height, trim, windows, and furniture clearance.",
+            "es": "Tome una foto amplia desde la puerta mostrando altura de muros, molduras, ventanas y espacio libre."
+          }
+        },
+        {
+          "id": "interior_wall_prep_areas",
+          "label": {
+            "en": "Areas needing patching or staining",
+            "es": "Áreas que requieren resane o sellador"
+          },
+          "ask": {
+            "en": "Add a photo of any peeling paint, water stains, nail pops, or drywall patches that need prep before painting.",
+            "es": "Agregue una foto de pintura descascarada, manchas de agua o resanes de tablaroca que requieran preparación."
+          }
+        },
+        {
+          "id": "interior_ceiling_and_trim_detail",
+          "label": {
+            "en": "Trim doors or high stairwell",
+            "es": "Molduras, puertas o escalera alta"
+          },
+          "ask": {
+            "en": "Add a photo of any baseboards, crown molding, interior doors, or high stairwell walls included in your painting scope.",
+            "es": "Agregue una foto de zoclos, molduras, puertas interiores o muros altos de escalera incluidos en el trabajo."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "paintable_floor_area_sqft",
+          "label": {
+            "en": "Approximate floor area of rooms being painted",
+            "es": "Superficie aproximada de piso de las áreas a pintar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate combined square footage of the rooms included (e.g., 12×14 bedroom = 168 sq ft, or whole-home sq ft).",
+            "es": "Estime los pies cuadrados combinados de las habitaciones incluidas (ej. recámara 12×14 = 168 pies cuadrados)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "ceiling_height_ft",
+          "label": {
+            "en": "Typical ceiling height",
+            "es": "Altura típica de techos"
+          },
+          "unit": "feet",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Note standard 8–9 ft ceilings vs vaulted/two-story 14–18 ft walls.",
+            "es": "Indique si son techos estándar de 8–9 pies o doble altura/bóveda de 14–18 pies."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "room_count",
+          "label": {
+            "en": "Number of rooms, hallways, or closets",
+            "es": "Número de habitaciones, pasillos o clósets"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count each distinct bedroom, bath, living space, hallway, or stairwell included.",
+            "es": "Cuente cada recámara, baño, sala, pasillo o cubo de escalera incluido."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "surface_prep_masking_and_lead_safe_containment",
+          "public_text": {
+            "en": "Furniture and floor drop-cloth masking, wall cleaning, nail-hole spackling, caulking trim joints, light sanding, and EPA Lead RRP containment/HEPA cleanup whenever disturbing painted surfaces in pre-1978 homes",
+            "es": "Protección de muebles y pisos con lonas, limpieza de muros, resane de perforaciones, sellado de molduras, lijado ligero y contención EPA RRP con limpieza HEPA en viviendas anteriores a 1978"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "home_built_before_1978",
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "primer_and_low_voc_paint_specification",
+          "public_text": {
+            "en": "Named paint brand, product line, sheen (flat/eggshell/satin/semi-gloss), low-VOC formulation, stain-blocking primer on patched/dark areas, exact coat count, and room ventilation during application",
+            "es": "Marca, línea de pintura, acabado (mate/cáscara de huevo/satinado/semibrillante), formulación baja en COV, sellador antimanchas en áreas resanadas, número exacto de manos y ventilación durante la aplicación"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "interior_surfaces_included",
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "safe_high_reach_and_hardware_handling",
+          "public_text": {
+            "en": "Safe ladder setup for stairwells/high ceilings (OSHA portable ladder footing and reach controls), removal and reinstallation of switch/outlet cover plates, and sharp cut-in lines at ceilings and trim",
+            "es": "Uso seguro de escaleras en cubos de escalera y techos altos, retiro y recolocación de placas de apagadores y contactos, y recortes limpios en techos y molduras"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "interior_room_count",
+          "source_ids": [
+            "osha_ladders_3660",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "walkthrough_touchups_cleanup_and_warranty",
+          "public_text": {
+            "en": "Final lighting walkthrough with touch-ups, labeled leftover paint cans for homeowner touch-up, full masking/debris removal, written change-order terms (e.g., Maine 10 M.R.S. § 1487 above its threshold; other states differ), and written workmanship warranty (16 CFR Part 701)",
+            "es": "Recorrido final con retoques, entrega de sobrantes de pintura etiquetados, retiro completo de protecciones y residuos, órdenes de cambio por escrito y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "interior_room_count",
+          "label": {
+            "en": "Rooms to paint",
+            "es": "Habitaciones a pintar"
+          },
+          "ask": {
+            "en": "How many rooms or areas are you planning to paint, and are there any tall foyers or stairwells?",
+            "es": "¿Cuántas habitaciones o áreas planea pintar y hay vestíbulos de doble altura o cubos de escalera?"
+          },
+          "why_public": {
+            "en": "Room count and high-wall stairwell access drive ladder setup, masking time, and paint volume.",
+            "es": "La cantidad de habitaciones y el acceso a muros altos definen el equipo de escaleras, protección y pintura."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "A single room or accent space",
+                "es": "Una sola habitación o espacio"
+              },
+              {
+                "en": "Several standard rooms",
+                "es": "Varias habitaciones estándar"
+              },
+              {
+                "en": "Whole interior",
+                "es": "Todo el interior"
+              },
+              {
+                "en": "Includes high ceiling or stairwell",
+                "es": "Incluye techo alto o escalera"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10,
+          "source_ids": [
+            "osha_ladders_3660",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "interior_surfaces_included",
+          "label": {
+            "en": "Surfaces included",
+            "es": "Superficies incluidas"
+          },
+          "ask": {
+            "en": "Which surfaces should be painted: walls only, or also ceilings, baseboards, doors, and window trim?",
+            "es": "¿Qué superficies deben pintarse: solo muros, o también techos, zoclos, puertas y marcos de ventanas?"
+          },
+          "why_public": {
+            "en": "Trim, doors, and ceilings use different primers, sheens, and masking steps than wall coats.",
+            "es": "Las molduras, puertas y techos usan distintos selladores, acabados y pasos de protección que los muros."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Walls only",
+                "es": "Solo muros"
+              },
+              {
+                "en": "Walls and ceilings",
+                "es": "Muros y techos"
+              },
+              {
+                "en": "Walls, ceilings, and trim/doors",
+                "es": "Muros, techos y molduras/puertas"
+              },
+              {
+                "en": "Not sure yet",
+                "es": "Aún no estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 20,
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "home_built_before_1978",
+          "label": {
+            "en": "Older home paint era",
+            "es": "Vivienda construida antes de 1978"
+          },
+          "ask": {
+            "en": "Is your home an older pre-lead-era house (built before the late seventies)?",
+            "es": "¿Su vivienda fue construida antes de 1978?"
+          },
+          "why_public": {
+            "en": "Pre-1978 painted surfaces trigger federal EPA Lead RRP safe containment and cleanup rules whenever scraping or sanding disturbs existing paint.",
+            "es": "Las superficies pintadas anteriores a 1978 activan las reglas federales EPA RRP de contención y limpieza segura al lijar o raspar."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes, older pre-lead-era home",
+                "es": "Sí, antes de 1978"
+              },
+              {
+                "en": "No, newer modern home",
+                "es": "No, 1978 o posterior"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 30,
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "interior_color_change_shift",
+          "label": {
+            "en": "Color change extent",
+            "es": "Cambio de color"
+          },
+          "ask": {
+            "en": "Are you repainting a similar shade, or making a big switch like dark walls to light white?",
+            "es": "¿Va a repintar en un tono similar o hacer un cambio drástico como de muros oscuros a blanco claro?"
+          },
+          "why_public": {
+            "en": "Dramatic color changes, stained ceilings, and fresh drywall patches often need dedicated stain-blocking primer or an extra finish coat.",
+            "es": "Los cambios drásticos de color, techos manchados y resanes nuevos suelen requerir sellador antimanchas o una mano adicional."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Similar shade refresh",
+                "es": "Renovación en tono similar"
+              },
+              {
+                "en": "Big dark-to-light or accent shift",
+                "es": "Cambio fuerte de oscuro a claro"
+              },
+              {
+                "en": "Covering stains or bare patches",
+                "es": "Cubrir manchas o resanes nuevos"
+              },
+              {
+                "en": "Not sure yet",
+                "es": "Aún no estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "wallpaper_removal_and_heavy_drywall_skimming",
+          "public_text": {
+            "en": "Wallpaper stripping, adhesive removal, popcorn-ceiling scraping, or full-wall drywall skim-coating unless itemized",
+            "es": "Retiro de papel tapiz y adhesivo, raspado de techos texturizados o empastado completo de muros, salvo desglose explícito"
+          },
+          "ask_bidder": {
+            "en": "Is wallpaper removal or heavy drywall patching beyond minor nail holes included or quoted separately?",
+            "es": "¿El retiro de papel tapiz o resane mayor de tablaroca está incluido o se cotiza aparte?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "cabinet_refinishing_and_specialty_accent_coats",
+          "public_text": {
+            "en": "Kitchen/bath cabinet spraying, dramatic dark-to-light color changes needing extra coats, or interior closet shelving unless listed",
+            "es": "Pintura de gabinetes de cocina o baño, cambios drásticos de color oscuro a claro con manos adicionales o interior de clósets, salvo inclusión"
+          },
+          "ask_bidder": {
+            "en": "How many finish coats are included, and are closets or drastic color changes covered in the written scope?",
+            "es": "¿Cuántas manos de acabado se incluyen y están cubiertos los clósets o cambios drásticos de color en el alcance escrito?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "heavy_furniture_moving_and_wall_mounts",
+          "public_text": {
+            "en": "Disassembling beds, moving heavy pianos/safes, or unmounting televisions and artwork unless agreed beforehand",
+            "es": "Desarmado de camas, traslado de muebles pesados o desmontaje de televisores y cuadros, salvo acuerdo previo"
+          },
+          "ask_bidder": {
+            "en": "Which furniture and wall-mounted items should the homeowner move before prep starts?",
+            "es": "¿Qué muebles y artículos montados en muro debe mover el propietario antes de iniciar la preparación?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_rrp_lead",
+          "title": "US EPA: Lead Renovation, Repair and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: EPA Lead-Based Paint Poisoning Prevention in Residential Structures",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "US OSHA Publication 3660: Falling Off Ladders Can Kill — Use Them Safely",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
           "checked_on": "2026-12-28"
         },
         {
@@ -11717,6 +13673,519 @@
           "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
           "publisher": "",
           "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "landscaping.maintenance",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "trade": {
+        "public_slug": "landscaping-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "recurring_turf_and_bed_upkeep",
+          "label": {
+            "en": "Recurring Weekly/Bi-Weekly Turf, Edging & Planting-Bed Maintenance",
+            "es": "Mantenimiento recurrente semanal o quincenal de césped, bordes y jardineras"
+          },
+          "description": {
+            "en": "Scheduled mowing at season-appropriate turf height, string trimming, hard-surface edging, hand/mechanical bed weeding, pet-safe gate latching, walkway blowing, and clear rain-day/seasonal-pause terms.",
+            "es": "Corte programado a altura adecuada por temporada, perfilado, deshierbe de jardineras, cierre seguro de portones, soplado de pasillos y reglas claras por lluvia o pausa estacional."
+          },
+          "key_specs": [
+            "Written visit cadence, included yard zones (front/back/sides), and gate/pet protocol",
+            "Tree-trunk string-trimmer protection and hardscape cleanup after every visit",
+            "Clear separation of mechanical upkeep vs chemical fertilization/pest treatments"
+          ],
+          "best_for": {
+            "en": "Homeowners wanting consistent year-round or growing-season curb appeal",
+            "es": "Propietarios que buscan mantenimiento constante durante toda la temporada"
+          },
+          "source_ids": [
+            "epa_watersense_what_to_plant",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "seasonal_spring_fall_cleanup_and_mulch",
+          "label": {
+            "en": "One-Time Spring/Fall Yard Cleanup, Bed Re-Edging & Mulch Refresh",
+            "es": "Limpieza estacional única de primavera/otoño, perfilado y mantillo"
+          },
+          "description": {
+            "en": "Leaf and dead-foliage clearing, bed weed extraction, fresh spade-cut bed edging, specified mulch type and depth (keeping mulch pulled back from tree trunks), gutter-discharge swale clearing, and green-waste haul-away.",
+            "es": "Retiro de hojas y follaje seco, deshierbe profundo, perfilado de jardineras, aplicación de mantillo con espesor y tipo definidos (sin ahogar troncos) y retiro de residuos."
+          },
+          "key_specs": [
+            "Named mulch type (hardwood, pine bark, cedar, rock), cubic-yard volume, and target depth",
+            "EPA WaterSense mulching & Soak Up the Rain drainage-swale clearance",
+            "Written change-order rules for out-of-scope plantings or storm brush (e.g., A.R.S. § 32-1158)"
+          ],
+          "best_for": {
+            "en": "Spring mulch refreshes, fall leaf cleanups, and overgrown move-in/listing turnarounds",
+            "es": "Renovación primaveral de mantillo, limpieza otoñal de hojas y puesta a punto de jardines"
+          },
+          "source_ids": [
+            "epa_watersense_what_to_plant",
+            "epa_soak_up_rain_home",
+            "az_ars_32_1158",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "watersense_irrigation_and_shrub_pruning",
+          "label": {
+            "en": "Ornamental Shrub Pruning & Seasonal WaterSense Irrigation Check",
+            "es": "Poda de arbustos ornamentales y revisión estacional de riego WaterSense"
+          },
+          "description": {
+            "en": "Selective shaping of low ornamental shrubs/hedges within defined height limits plus seasonal irrigation zone walk-through checking spray-head alignment, misting/pressure loss, drip emitters, and weather-based controller schedules.",
+            "es": "Poda selectiva de arbustos y setos ornamentales dentro de la altura acordada más revisión estacional de zonas de riego, alineación de aspersores, goteo y horarios del controlador."
+          },
+          "key_specs": [
+            "Defined max shrub height separating routine landscape pruning from high-canopy tree service",
+            "EPA WaterSense sprinkler body & controller schedule audit to eliminate hardscape overspray",
+            "811 locate before any deep bed edging, aeration, or trenching + replacement-plant warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Irrigated landscapes with hedges, perennial beds, and seasonal watering adjustments",
+            "es": "Jardines con riego automático, setos ornamentales y ajustes estacionales"
+          },
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "epa_watersense_sprinkler_bodies",
+            "mn_ops_811_dig",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "helpful",
+        "video_walkthrough_prompt": {
+          "en": "Walk from the front curb through the side gate into the backyard showing lawn coverage, planting beds, hedge height, leaf/weed density, and any slopes or tight obstacles.",
+          "es": "Camine desde la banqueta delantera por el portón lateral hacia el patio trasero mostrando el césped, jardineras, altura de setos, maleza y pendientes u obstáculos."
+        },
+        "why_pro_needs_these": {
+          "en": "Crew leads check mower deck width against gate openings, bed-to-turf ratio, shrub height, and green-waste volume before quoting recurring or one-time visits.",
+          "es": "Los encargados verifican ancho de portón para podadoras, proporción de jardineras, altura de arbustos y volumen de residuos vegetales."
+        }
+      },
+      "photos": [
+        {
+          "id": "yard_front_and_beds",
+          "label": {
+            "en": "Front yard and garden beds",
+            "es": "Jardín delantero y jardineras"
+          },
+          "ask": {
+            "en": "Take a wide photo showing lawn areas, garden beds, shrubs, and driveway edging.",
+            "es": "Tome una foto amplia mostrando el césped, las jardineras, los arbustos y los bordes."
+          }
+        },
+        {
+          "id": "yard_back_and_gate",
+          "label": {
+            "en": "Backyard and gate access",
+            "es": "Patio trasero y acceso de portón"
+          },
+          "ask": {
+            "en": "Add a photo of the backyard and the side gate so contractors can plan mower width and haul-out.",
+            "es": "Agregue una foto del patio trasero y del portón lateral para planear el ancho del equipo y el retiro de residuos."
+          }
+        },
+        {
+          "id": "shrub_beds_and_edging_detail",
+          "label": {
+            "en": "Shrubs hedges and planting beds",
+            "es": "Arbustos, setos y jardineras"
+          },
+          "ask": {
+            "en": "Add a closer photo of overgrown hedges, weeded beds, or mulched areas that need pruning or refreshing.",
+            "es": "Agregue una foto más cercana de setos crecidos, jardineras con maleza o áreas que requieran poda o mantillo."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "maintained_yard_sqft",
+          "label": {
+            "en": "Approximate total maintained yard area",
+            "es": "Área total aproximada de jardín a mantener"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Estimate combined front and back lawn/bed square footage (or note lot size minus house footprint).",
+            "es": "Estime los pies cuadrados combinados de jardín delantero y trasero."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "mulch_bed_area_sqft",
+          "label": {
+            "en": "Planting bed area needing weeding or mulch",
+            "es": "Área de jardineras para deshierbe o mantillo"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Estimate total bed length × average depth to calculate mulch volume.",
+            "es": "Estime el largo total de jardineras × profundidad promedio para calcular el mantillo."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "gate_width_in",
+          "label": {
+            "en": "Narrowest backyard gate opening",
+            "es": "Ancho mínimo del portón al patio trasero"
+          },
+          "unit": "inches",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Measure inside clearance between gate posts (determines walk-behind vs wide-deck mower access).",
+            "es": "Mida el espacio libre entre postes del portón para saber qué tamaño de equipo entra."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "scheduled_turf_bed_and_pruning_scope",
+          "public_text": {
+            "en": "Written maintenance visit schedule specifying mowing height, edging, bed weeding, shrub pruning boundaries, mulch depth/material, and green-waste haul-away",
+            "es": "Calendario escrito de visitas detallando altura de corte de césped, perfilado, deshierbe de jardineras, poda de arbustos, espesor de mantillo y retiro de residuos vegetales"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "landscape_maint_tasks",
+          "source_ids": [
+            "epa_watersense_what_to_plant",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "water_smart_irrigation_and_runoff_checks",
+          "public_text": {
+            "en": "Seasonal check of irrigation schedules, spray-head alignment, pressure/misting issues, and downspout/drainage swale clearance so water stays off hardscapes and foundations",
+            "es": "Revisión estacional de horarios de riego, alineación de aspersores, presión/fugas y limpieza de canaletas de drenaje para evitar escurrimientos hacia banquetas o cimentación"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "has_irrigation_system",
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "epa_watersense_sprinkler_bodies",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "property_protection_and_underground_line_care",
+          "public_text": {
+            "en": "Protection of tree trunks from trimmer damage, gate latching for pets, blowing off walkways/driveways, and 811 utility locate before any deep edging, aerating, or bed excavation",
+            "es": "Protección de troncos de árboles contra desbrozadora, cierre de portones para mascotas, limpieza de pasillos y localización 811 antes de aireación profunda o excavación de jardineras"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "epa_watersense_what_to_plant",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "written_service_terms_and_change_orders",
+          "public_text": {
+            "en": "Written visit frequency, seasonal pause/cancellation terms, written approval before out-of-scope plantings or storm cleanups (for example, Arizona's A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ), and written workmanship warranty for replacement plantings (16 CFR Part 701)",
+            "es": "Frecuencia escrita de visitas, términos de pausa o cancelación, aprobación escrita para plantaciones adicionales o limpieza por tormentas y garantía escrita para plantas nuevas (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "landscape_maint_tasks",
+          "label": {
+            "en": "Maintenance tasks",
+            "es": "Tareas de mantenimiento"
+          },
+          "ask": {
+            "en": "Which upkeep tasks do you need: routine lawn mowing, seasonal bed cleanup and mulching, shrub pruning, or a full yard package?",
+            "es": "¿Qué tareas de mantenimiento necesita: corte regular de césped, limpieza estacional y mantillo, poda de arbustos o paquete completo de jardín?"
+          },
+          "why_public": {
+            "en": "One-time seasonal cleanups and recurring lawn/bed plans have different visit schedules, mulch quantities, and disposal needs.",
+            "es": "Las limpiezas estacionales únicas y los planes recurrentes tienen distintos calendarios, volumen de mantillo y retiro de residuos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Recurring lawn mowing and edging",
+                "es": "Corte y perfilado recurrente de césped"
+              },
+              {
+                "en": "Single seasonal cleanup and mulch",
+                "es": "Limpieza estacional única y mantillo"
+              },
+              {
+                "en": "Shrub pruning and bed weeding",
+                "es": "Poda de arbustos y deshierbe"
+              },
+              {
+                "en": "Full recurring yard maintenance",
+                "es": "Mantenimiento integral recurrente"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10,
+          "source_ids": [
+            "epa_watersense_what_to_plant",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "has_irrigation_system",
+          "label": {
+            "en": "Sprinkler system check",
+            "es": "Revisión de sistema de riego"
+          },
+          "ask": {
+            "en": "Do you have an in-ground sprinkler or drip irrigation system you want checked seasonally?",
+            "es": "¿Cuenta con un sistema de riego por aspersión o goteo que desee revisar por temporada?"
+          },
+          "why_public": {
+            "en": "Checking heads, drip lines, and seasonal controller schedules prevents water waste and dry spots.",
+            "es": "Revisar aspersores, líneas de goteo y programación evita desperdicio de agua y zonas secas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes, check irrigation too",
+                "es": "Sí, revisar también el riego"
+              },
+              {
+                "en": "No irrigation system",
+                "es": "Sin sistema de riego"
+              },
+              {
+                "en": "Have system, skip irrigation service",
+                "es": "Tengo sistema, pero no lo incluya"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 20,
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "epa_watersense_sprinkler_bodies"
+          ]
+        },
+        {
+          "id": "yard_access_and_size",
+          "label": {
+            "en": "Yard access",
+            "es": "Acceso al jardín"
+          },
+          "ask": {
+            "en": "Are both front and back yards included, and is there a gated backyard entrance?",
+            "es": "¿Se incluyen jardín delantero y trasero y hay portón de acceso al patio trasero?"
+          },
+          "why_public": {
+            "en": "Gate width determines mower size, and knowing fenced areas protects pets and gates.",
+            "es": "El ancho del portón define el tamaño del equipo y proteger áreas cercadas cuida mascotas y accesos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Front and back, wide gate",
+                "es": "Frente y patio trasero, portón amplio"
+              },
+              {
+                "en": "Front and back, narrow gate",
+                "es": "Frente y patio trasero, portón angosto"
+              },
+              {
+                "en": "Front yard only",
+                "es": "Solo jardín delantero"
+              },
+              {
+                "en": "Open yard, no fence",
+                "es": "Jardín abierto sin cerca"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "landscape_green_waste_handling",
+          "label": {
+            "en": "Yard debris disposal",
+            "es": "Manejo de residuos vegetales"
+          },
+          "ask": {
+            "en": "Should crews haul all pruned branches, weeds, and clippings away, or place them in your yard-waste bin?",
+            "es": "¿Las cuadrillas deben retirar todas las ramas podadas, maleza y recortes, o colocarlos en su contenedor de residuos vegetales?"
+          },
+          "why_public": {
+            "en": "Green-waste dump haul-away versus curbside bin loading changes crew time and disposal scope.",
+            "es": "Retirar el follaje en camioneta frente a usar el contenedor municipal cambia tiempo y alcance de disposición."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Crew hauls all green waste away",
+                "es": "La cuadrilla retira todos los residuos"
+              },
+              {
+                "en": "Use homeowner yard waste bin",
+                "es": "Usar contenedor municipal de la casa"
+              },
+              {
+                "en": "Mulch clippings back into lawn",
+                "es": "Triturar recortes sobre el césped"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "epa_watersense_what_to_plant"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "large_tree_pruning_and_stump_removal",
+          "public_text": {
+            "en": "High-canopy tree climbing, power-line tree clearance, or full tree/stump removal beyond low ornamental shrubs",
+            "es": "Poda de copas altas de árboles, libranza de cables eléctricos o tala y retiro de tocones más allá de arbustos bajos"
+          },
+          "ask_bidder": {
+            "en": "What maximum shrub or branch height is included in routine pruning versus separate tree service?",
+            "es": "¿Cuál es la altura máxima de arbustos o ramas incluida en la poda de rutina frente a servicio de árboles aparte?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "chemical_fertilizer_and_pest_applications",
+          "public_text": {
+            "en": "Turf fertilization, weed/pest chemical treatments, or overseeding unless itemized with product disclosures",
+            "es": "Fertilización de césped, aplicaciones químicas contra maleza/plagas o resiembra, salvo desglose con especificaciones de producto"
+          },
+          "ask_bidder": {
+            "en": "Are fertilizer or weed-control applications included, or is this strictly mechanical mowing, weeding, and mulching?",
+            "es": "¿Se incluyen fertilizantes o control de maleza, o es únicamente corte mecánico, deshierbe y mantillo?"
+          },
+          "source_ids": [
+            "epa_watersense_what_to_plant",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "major_irrigation_valve_and_hardscape_repairs",
+          "public_text": {
+            "en": "Digging up broken underground mainlines, replacing irrigation valves/controllers, or re-leveling sunken pavers",
+            "es": "Excavación de tuberías principales rotas, reemplazo de válvulas/controladores de riego o renivelación de adoquines hundidos"
+          },
+          "ask_bidder": {
+            "en": "If a broken sprinkler head or buried leak is spotted during service, how is repair authorized before work?",
+            "es": "Si se detecta un aspersor roto o fuga enterrada durante el servicio, ¿cómo se aprueba la reparación antes de hacerla?"
+          },
+          "source_ids": [
+            "epa_watersense_sprinkler_bodies",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_watersense_what_to_plant",
+          "title": "US EPA WaterSense: What to Plant (Water-Smart Landscaping Guide)",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/what-plant",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_watersense_irrigation_controllers",
+          "title": "US EPA WaterSense: Weather-Based Irrigation Controllers",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/irrigation-controllers",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_watersense_sprinkler_bodies",
+          "title": "US EPA WaterSense: Spray Sprinkler Bodies",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/spray-sprinkler-bodies",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Underground Facility Damage Prevention (811 Example)",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
         }
       ]
@@ -17744,6 +20213,498 @@
           "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "tree_service.maintenance",
+      "pack_version": 3,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "trade": {
+        "public_slug": "tree-service"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "full_tree_removal_and_rigging",
+          "label": {
+            "en": "Full Tree Removal (Sectional Rigging, Bucket Truck, or Crane)",
+            "es": "Tala completa de árbol (aparejo seccional, canastilla o grúa)"
+          },
+          "description": {
+            "en": "Controlled sectional dismantling or felling with OSHA 3940 drop-zone perimeter, OSHA 3861 10-foot overhead energized power-line clearance (or utility line drop), turf/driveway protection mats, trunk flush cut, and full log/brush haul-away.",
+            "es": "Desmontaje seccional controlado o derribo con zona segura OSHA 3940, libranza mínima de 10 pies ante líneas eléctricas OSHA 3861, tapetes de protección, corte al ras y retiro de troncos y ramas."
+          },
+          "key_specs": [
+            "Written tree count, species/location, and rigging vs crane method",
+            "OSHA 3861 >=10-foot clearance from energized overhead lines (utility coordination if closer)",
+            "Explicit log, brush, and wood-chip haul-away vs homeowner retention"
+          ],
+          "best_for": {
+            "en": "Dead, leaning, storm-damaged, or overgrown trees threatening roofs, driveways, or fences",
+            "es": "Árboles secos, inclinados, dañados por tormenta o que amenazan techos y cercas"
+          },
+          "source_ids": [
+            "osha_3861_electricity_tree_care",
+            "osha_3940_tree_care_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "crown_pruning_and_deadwood_reduction",
+          "label": {
+            "en": "Canopy Pruning, Roof/Line Clearance & Deadwood Removal",
+            "es": "Poda de copa, libranza de techos y retiro de ramas secas"
+          },
+          "description": {
+            "en": "Selective crown raising, structural limb reduction away from roofs and siding, removal of dead/hanging limbs, clean branch-collar cuts (avoiding destructive topping), and brush chipping/cleanup.",
+            "es": "Elevación selectiva de copa, despeje de ramas sobre techos y muros, retiro de madera seca, cortes limpios en cuello de rama y triturado con limpieza."
+          },
+          "key_specs": [
+            "Specific clearance targets from roofs, gutters, driveways, and streetlights",
+            "Controlled rope lowering over structures, gardens, and fences",
+            "Written work dates and scope boundaries (e.g., A.R.S. § 32-1158 where applicable)"
+          ],
+          "best_for": {
+            "en": "Healthy mature trees rubbing rooflines, shading yards, or holding hazardous dead limbs",
+            "es": "Árboles maduros sanos rozando techos o con ramas secas peligrosas"
+          },
+          "source_ids": [
+            "osha_3940_tree_care_hazards",
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "stump_grinding_and_root_cleanup",
+          "label": {
+            "en": "Stump Grinding, Surface-Root Chase & Chip Cleanup",
+            "es": "Destoconado, rebaje de raíces superficiales y retiro de viruta"
+          },
+          "description": {
+            "en": "811 underground utility locate prior to grinding, mechanical stump grinding to specified depth below grade (typically 6–12 inches), surface-root grinding where scoped, and explicit chip haul-away vs topsoil backfill.",
+            "es": "Localización 811 antes de trabajar, destoconado a profundidad especificada bajo nivel del suelo, rebaje de raíces superficiales y retiro de viruta o relleno con tierra según alcance."
+          },
+          "key_specs": [
+            "811 public utility locate before grinding (private shallow sprinkler lines flagged separately)",
+            "Specified grind depth below grade and whether surface flare roots are included",
+            "Explicit grindings haul-away vs mounded chip retention"
+          ],
+          "best_for": {
+            "en": "Clearing old stumps for lawn mowing, replanting, fencing, or hardscape installation",
+            "es": "Eliminar tocones antiguos para cortar pasto, replantar o instalar cercas y patios"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From a safe distance on the ground, pan slowly from the trunk base up to the top of the canopy, show nearby roofs, fences, or overhead wires, and walk out to the street/gate showing truck access.",
+          "es": "Desde una distancia segura en el suelo, grabe desde la base del tronco hasta la copa, muestre techos, cercas o cables cercanos y camine hacia el portón o calle para mostrar acceso."
+        },
+        "why_pro_needs_these": {
+          "en": "Arborists gauge trunk diameter, canopy spread over structures, overhead utility drop hazards, and whether a bucket truck, mini-loader, or stump grinder fits through your gate.",
+          "es": "Los arboristas evalúan diámetro del tronco, copa sobre techos, cables aéreos y si la maquinaria cabe por su portón."
+        }
+      },
+      "photos": [
+        {
+          "id": "full_tree_from_ground",
+          "label": {
+            "en": "Full tree from ground",
+            "es": "Árbol completo desde el suelo"
+          },
+          "ask": {
+            "en": "Stand back at a safe distance on the ground and take a photo showing the full tree from trunk base to canopy.",
+            "es": "Desde una distancia segura en el suelo, tome una foto que muestre el árbol completo desde la base del tronco hasta la copa."
+          }
+        },
+        {
+          "id": "nearby_roof_or_lines",
+          "label": {
+            "en": "Nearby roof, fence, or lines",
+            "es": "Techo, cerca o cables cercanos"
+          },
+          "ask": {
+            "en": "From the ground, add a photo showing the space between the branches and any nearby roof, fence, or overhead wires.",
+            "es": "Desde el suelo, agregue una foto que muestre el espacio entre las ramas y cualquier techo, cerca o cable aéreo cercano."
+          }
+        },
+        {
+          "id": "yard_gate_and_drop_zone",
+          "label": {
+            "en": "Drop zone and gate access",
+            "es": "Zona de caída y portón"
+          },
+          "ask": {
+            "en": "From the ground, add a photo of the lawn, driveway, or side gate crews will use for brush hauling and rigging.",
+            "es": "Desde el suelo, agregue una foto del jardín, entrada o portón lateral que usará el equipo para maniobras y retiro."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "tree_trunk_diameter_in",
+          "label": {
+            "en": "Approximate trunk diameter at chest height",
+            "es": "Diámetro aproximado del tronco a altura del pecho"
+          },
+          "unit": "inches",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Estimate diameter across the trunk (or measure circumference around it and divide by 3).",
+            "es": "Estime el diámetro del tronco (o mida la circunferencia y divida entre 3)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "estimated_tree_height_ft",
+          "label": {
+            "en": "Approximate tree height",
+            "es": "Altura aproximada del árbol"
+          },
+          "unit": "feet",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Compare to your roofline (~12 ft one-story, ~22 ft two-story, 40–70+ ft tall mature shade tree).",
+            "es": "Compárelo con su techo (~12 pies una planta, ~22 pies dos plantas, 40–70+ pies árbol maduro alto)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "tree_count",
+          "label": {
+            "en": "Number of trees or stumps included",
+            "es": "Cantidad de árboles o tocones incluidos"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count every individual tree to remove/prune and every stump to grind.",
+            "es": "Cuente cada árbol a talar o podar y cada tocón a destoconar."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "tree_count_and_rigging_method",
+          "public_text": {
+            "en": "Exact tree count, species/location on the lot, removal versus pruning scope, and rigging or crane access plan near roofs, fences, or structures",
+            "es": "Cantidad exacta de árboles, ubicación en el terreno, alcance de tala frente a poda y plan de aparejo o grúa cerca de techos, cercas o estructuras"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "tree_work_type",
+          "source_ids": [
+            "osha_3940_tree_care_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "overhead_power_line_clearance_and_drop_zone",
+          "public_text": {
+            "en": "Overhead energized power-line hazard protocol (maintaining at least 10-foot clearance or utility line-drop coordination per OSHA 3861), controlled drop-zone perimeter, wood-chipper safety, and lawn/driveway protection mats",
+            "es": "Protocolo de seguridad ante líneas eléctricas aéreas energizadas (mantener al menos 10 pies de distancia libre o coordinar desconexión con la compañía eléctrica según OSHA 3861), control de zona de caída, operación segura de trituradora y tapetes protectores"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "tree_obstacles_and_lines",
+          "source_ids": [
+            "osha_3861_electricity_tree_care",
+            "osha_3940_tree_care_hazards"
+          ]
+        },
+        {
+          "id": "stump_grinding_utility_locate_and_haul_away",
+          "public_text": {
+            "en": "Public underground utility locate (811) before stump grinding, target grind depth below grade, surface-root grinding, and explicit haul-away versus on-site retention of logs, branches, and wood chips",
+            "es": "Localización pública de servicios subterráneos (811) antes de destoconar, profundidad objetivo bajo el nivel del suelo, retiro de raíces superficiales y detalle de si troncos, ramas y astillas se retiran o quedan en sitio"
+          },
+          "kind": "disposal",
+          "importance": "core",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "permit_schedule_and_cleanup",
+          "public_text": {
+            "en": "Responsibility for any municipal tree-removal permit or HOA approval (checked against separate local permit rules), written work dates (for example, Arizona's A.R.S. § 32-1158 requires written scope and estimated dates on residential contracts above the state's statutory dollar threshold; other states differ), and final rake/blow cleanup",
+            "es": "Responsabilidad por cualquier permiso municipal de tala o aprobación vecinal (verificada en las reglas locales), fechas escritas de trabajo y limpieza final completa del área"
+          },
+          "kind": "document",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "tree_work_type",
+          "label": {
+            "en": "Tree service needed",
+            "es": "Servicio de árboles"
+          },
+          "ask": {
+            "en": "Are you removing a tree, pruning branches, or grinding an existing stump?",
+            "es": "¿Desea retirar un árbol completo, podar ramas o destoconar un tocón existente?"
+          },
+          "why_public": {
+            "en": "Full tree removal, canopy pruning, and stump grinding require different crews, rigging equipment, and debris disposal scopes.",
+            "es": "La tala completa, la poda de copa y el destoconado requieren distintos equipos, maniobras y alcance de retiro de residuos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full tree removal",
+                "es": "Tala completa de árbol"
+              },
+              {
+                "en": "Pruning or trimming",
+                "es": "Poda o recorte"
+              },
+              {
+                "en": "Stump grinding only",
+                "es": "Solo destoconado"
+              },
+              {
+                "en": "Multiple tree tasks",
+                "es": "Varios trabajos de árboles"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10,
+          "source_ids": [
+            "osha_3940_tree_care_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "tree_obstacles_and_lines",
+          "label": {
+            "en": "Nearby wires or structures",
+            "es": "Cables o estructuras cercanas"
+          },
+          "ask": {
+            "en": "Are any branches close to overhead power lines, your roof, a fence, or a neighbor's yard?",
+            "es": "¿Hay ramas cerca de líneas eléctricas aéreas, su techo, una cerca o el terreno de un vecino?"
+          },
+          "why_public": {
+            "en": "Branches near energized overhead power lines require OSHA 10-foot clearance protocols or utility coordination, and overhanging roofs require technical rigging.",
+            "es": "Las ramas cerca de líneas eléctricas aéreas requieren protocolos de distancia mínima de OSHA o coordinación con la eléctrica, y las que cubren techos requieren maniobras con aparejo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Near overhead power lines",
+                "es": "Cerca de líneas eléctricas aéreas"
+              },
+              {
+                "en": "Over roof, fence, or shed",
+                "es": "Sobre techo, cerca o cobertizo"
+              },
+              {
+                "en": "Open yard, clear drop area",
+                "es": "Patio abierto y despejado"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "osha_3861_electricity_tree_care",
+            "osha_3940_tree_care_hazards"
+          ]
+        },
+        {
+          "id": "tree_debris_preference",
+          "label": {
+            "en": "Wood and stump handling",
+            "es": "Manejo de madera y tocón"
+          },
+          "ask": {
+            "en": "Do you want all logs, branches, and wood chips hauled away, or keep firewood or mulch on site?",
+            "es": "¿Desea que se retiren todos los troncos, ramas y astillas, o conservar leña o mantillo en su propiedad?"
+          },
+          "why_public": {
+            "en": "Hauling heavy logs and grinding chips versus leaving cut firewood on site is one of the largest scope differences between tree bids.",
+            "es": "Retirar troncos pesados y astillas frente a dejar leña cortada en sitio es una de las mayores diferencias de alcance entre ofertas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Haul everything away",
+                "es": "Retirar todo el material"
+              },
+              {
+                "en": "Leave cut firewood, haul brush",
+                "es": "Dejar leña, retirar ramas"
+              },
+              {
+                "en": "Leave wood chips as mulch",
+                "es": "Dejar astillas como mantillo"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "tree_size_and_access",
+          "label": {
+            "en": "Tree size and truck access",
+            "es": "Tamaño del árbol y acceso"
+          },
+          "ask": {
+            "en": "Roughly how tall is the tree, and can a bucket truck or wood chipper park near the work zone?",
+            "es": "¿Qué altura aproximada tiene el árbol y puede acercarse una grúa o trituradora a la zona de trabajo?"
+          },
+          "why_public": {
+            "en": "Tall trees in tight fenced backyards require technical climbing and rigging instead of bucket-truck access.",
+            "es": "Los árboles altos en patios traseros cerrados requieren escalada técnica con aparejo en lugar de camión con canastilla."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Small tree under roofline",
+                "es": "Árbol pequeño debajo del techo"
+              },
+              {
+                "en": "Medium yard tree near driveway",
+                "es": "Árbol mediano cerca de la entrada"
+              },
+              {
+                "en": "Tall mature tree in fenced yard",
+                "es": "Árbol alto maduro en patio cercado"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "osha_3940_tree_care_hazards",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "stump_grinding_and_soil_backfill",
+          "public_text": {
+            "en": "Stump grinding, hauling away grindings, topsoil backfill, and reseeding/sodding over the stump footprint unless itemized",
+            "es": "Destoconado, retiro de virutas, relleno con tierra vegetal y resiembra o pasto sobre el área del tocón, salvo detalle explícito"
+          },
+          "ask_bidder": {
+            "en": "Are stump grinding, wood-chip haul-away, and topsoil fill included in this bid or separate?",
+            "es": "¿El destoconado, el retiro de astillas y el relleno con tierra están incluidos en esta oferta o aparte?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "underground_utility_and_irrigation_lines",
+          "public_text": {
+            "en": "Repairing unmarked private underground sprinkler lines, landscape lighting wires, or shallow cables in the stump-grinding zone",
+            "es": "Reparación de tuberías privadas de riego sin marcar, cables de iluminación exterior o conductos superficiales en la zona de destoconado"
+          },
+          "ask_bidder": {
+            "en": "Who calls 811 for public utility locates before stump grinding, and how are shallow irrigation lines handled?",
+            "es": "¿Quién llama al 811 para localizar servicios públicos antes de destoconar y cómo se protegen las líneas de riego?"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "fence_detach_and_utility_deenergize",
+          "public_text": {
+            "en": "Temporary fence-panel removal/reinstall for equipment access or utility company line drops when branches contact energized primary lines",
+            "es": "Retiro y reinstalación temporal de secciones de cerca para acceso de equipo o desconexión por la eléctrica cuando haya ramas tocando líneas primarias energizadas"
+          },
+          "ask_bidder": {
+            "en": "Is any fence removal or utility-company coordination needed to access this tree safely?",
+            "es": "¿Se requiere retirar parte de la cerca o coordinar con la compañía eléctrica para trabajar este árbol con seguridad?"
+          },
+          "source_ids": [
+            "osha_3861_electricity_tree_care",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "osha_3861_electricity_tree_care",
+          "title": "US OSHA Publication 3861: Prevent Electrocutions During Tree Care",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3861.pdf",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "osha_3940_tree_care_hazards",
+          "title": "US OSHA Publication 3940: Tree Care Work Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3940.pdf",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Underground Facility Damage Prevention (811 Example)",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
           "checked_on": "2026-12-27"
         }
       ]

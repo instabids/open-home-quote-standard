@@ -47,14 +47,15 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 40);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 40);
+  assert.equal(overlays.length, 47);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 47);
   const packIds = new Set(listForms().map(f => f.pack_id));
   const allowedStates = new Set([
-    "AZ", "CA", "CO", "FL", "GA", "IL", "MA", "MD", "MN", "NC",
-    "NM", "NV", "NY", "OH", "OR", "TX", "VA", "WA", "WI",
+    "AL", "AR", "AZ", "CA", "CO", "FL", "GA", "IL", "LA", "MA",
+    "MD", "MN", "NC", "ND", "NM", "NV", "NY", "OH", "OK", "OR",
+    "PA", "SC", "TX", "VA", "WA", "WI",
   ]);
-  assert.equal(new Set(overlays.map(o => o.state)).size, 19);
+  assert.equal(new Set(overlays.map(o => o.state)).size, 26);
   const lhpCount = overlays.filter(o => o.city === "Lighthouse Point" && o.state === "FL").length;
   const austinCount = overlays.filter(o => o.city === "Austin" && o.state === "TX").length;
   const seattleCount = overlays.filter(o => o.city === "Seattle" && o.state === "WA").length;
@@ -88,8 +89,8 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
 
 test("published 5-module trade packs integrity and defensive copies", () => {
   const packs = listFiveModulePacks();
-  assert.equal(packs.length, 34);
-  assert.equal(new Set(packs.map(p => p.pack_id)).size, 34);
+  assert.equal(packs.length, 40);
+  assert.equal(new Set(packs.map(p => p.pack_id)).size, 40);
   for (const summary of packs) {
     assert.ok(summary.variants_count > 0);
     const pack = getFiveModulePack(summary.pack_id);

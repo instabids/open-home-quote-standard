@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 40,
+  "total_overlays": 47,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -2124,6 +2124,412 @@
         "corpuschristi_tx_homeowner_guide_pdf": "855f1176a77e3719e1b9cebd0be2e246b9f3e3ef0c38ab2b2c2af13703e65c32"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Corpus Christi Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "pa-philadelphia__ez-permits-no-plans-exterior-and-trade",
+      "city": "Philadelphia",
+      "state": "PA",
+      "county": "Philadelphia",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "roof.replacement",
+        "siding.replacement",
+        "windows_and_doors.replacement",
+        "swimming_pool.installation",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "plumbing.replacement"
+      ],
+      "local_building_department": "City of Philadelphia Department of Licenses and Inspections (L&I)",
+      "ordinance_or_packet": "City of Philadelphia Department of Licenses and Inspections (L&I): EZ Permits Without Plans",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Philadelphia Department of Licenses and Inspections (L&I) issues plan-free EZ Permits (applied online via eCLIPSE or in person) for compliant projects including residential decks up to 216 sq ft (excluding roof decks), roof covering replacement, wall covering replacement, pools/spas, retaining walls, interior non-structural alterations, and electrical/mechanical/plumbing trade work; same-size exterior window/door swaps in non-historic 1–2 family homes do not need a permit.",
+        "es": "El Departamento de Licencias e Inspecciones de Filadelfia (L&I) emite permisos EZ sin planos (en línea vía eCLIPSE) para proyectos conformes como tarimas residenciales de hasta 216 pies cuadrados (excluyendo azoteas), reemplazo de cubierta de techo, revestimiento de muros, albercas/spas, muros de contención, alteraciones interiores no estructurales y oficios eléctricos/mecánicos/plomería; el cambio de ventanas/puertas del mismo tamaño en viviendas de 1–2 familias no históricas no requiere permiso."
+      },
+      "submittal_checklist": [
+        "Confirm project strictly complies with the applicable L&I EZ Standard (non-compliant EZ permits are subject to revocation)",
+        "Submit complete scope of work and current owner details under the Office of Property Assessment (OPA) legal address via eCLIPSE",
+        "Check historic-property designation before window, door, or masonry facade work (historic properties follow separate review)"
+      ],
+      "technical_rules": [
+        "EZ Permit eligible (no plans required): residential decks <=216 sq ft (excluding roof decks), roof covering replacement, wall covering replacement, retaining walls, above-ground & in-ground pools/spas, non-structural interior alterations, and electrical/mechanical/plumbing trade work",
+        "Exempt: exterior window and door replacement with no change in opening size on one- or two-family dwellings (unless historic)"
+      ],
+      "prohibited_areas": [
+        "Historic properties are excluded from the window/door exemption and masonry facade EZ standard"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "phila_pa_ez_permits",
+          "quote": "You can get an EZ permit for some construction and renovation projects. EZ permits do not require you to submit plans."
+        },
+        {
+          "source_id": "phila_pa_ez_permits",
+          "quote": "Residential decks up to 216 sq. ft. (excluding roof decks)"
+        },
+        {
+          "source_id": "phila_pa_ez_permits",
+          "quote": "Exterior window and door replacement with no change in size (one-or-two-family dwellings don’t need a permit for this, unless they are historic)"
+        },
+        {
+          "source_id": "phila_pa_ez_permits",
+          "quote": "Roof covering replacement"
+        }
+      ],
+      "source_urls": [
+        "https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/building-and-repair-permits/get-permits-without-plans-ez-permits/"
+      ],
+      "capture_sha256s": {
+        "phila_pa_ez_permits": "5d33b3d19737ab1ed0107a20b1f8650d2587729910ad3d9caf6382b0ec21f3b3"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Philadelphia Department of Licenses and Inspections (L&I). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "la-baton-rouge__residential-roof-siding-pool-fence-and-mep",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "county": "East Baton Rouge",
+      "trade_slug": "siding-contractor",
+      "pack_ids": [
+        "siding.replacement",
+        "drywall.repair",
+        "swimming_pool.installation",
+        "fence.installation",
+        "fence.repair",
+        "residential_solar.installation",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "plumbing.replacement",
+        "water_heater.replacement",
+        "concrete.installation"
+      ],
+      "local_building_department": "City of Baton Rouge / East Baton Rouge Parish Inspection Division",
+      "ordinance_or_packet": "City of Baton Rouge / East Baton Rouge Parish: Residential Permit Guide (MyGovernmentOnline / MGO Connect)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "East Baton Rouge Parish requires residential permits (applied online via MGO Connect) for structural roof/ceiling modifications, replacing >100 sq ft of exterior wall sheathing or thermal-envelope sheetrock, in-ground and above-ground swimming pools, fence installations and repairs, patio covers, solar panels, driveway expansions, electrical circuits/meters/disconnects, HVAC components, water heaters, and any water/drain/sewer pipe or valve replacements.",
+        "es": "Baton Rouge (East Baton Rouge Parish) exige permisos residenciales (vía MGO Connect) para modificaciones estructurales de techo, reemplazo de >100 pies cuadrados de entablado exterior o tablaroca de envolvente térmica, albercas enterradas y elevadas, instalación y reparación de cercas, paneles solares, ampliación de cocheras/entradas, circuitos y tableros eléctricos, componentes HVAC, calentadores de agua y cualquier tubería o válvula de agua o drenaje."
+      },
+      "submittal_checklist": [
+        "Apply online through MyGovernmentOnline (MGO Connect) for residential building and trade permits",
+        "Include ACCA Manual J/D/S load calculations where applicable for HVAC replacements and roofing forms for re-roofs",
+        "Verify Louisiana residential contractor registration/threshold rules directly with the local permit office (informational only)"
+      ],
+      "technical_rules": [
+        "Envelope & exterior permits required: structural roof/ceiling modifications, >100 sq ft exterior wall sheathing replacement, >100 sq ft thermal-envelope sheetrock/paneling, fence installation and repairs, patio covers, solar panels, and driveway additions/expansions",
+        "Pools & MEP permits required: in-ground and above-ground swimming pools, new/replaced/extended electrical circuits, meters/disconnects, HVAC condensers/air handlers/ductwork/furnaces (excluding window units), water heaters, gas lines, and water/vent/drain/sewer lines and valves"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "baton_rouge_la_residential",
+          "quote": "Replacement of more than 100 sf of exterior wall sheathing (plywood, osb or center-match either under the siding or integral to the siding.)"
+        },
+        {
+          "source_id": "baton_rouge_la_residential",
+          "quote": "Replacement of more than 100 sf of sheetrock or wall paneling on an exterior wall or ceiling (walls or ceilings that are part of the thermal envelope.)"
+        },
+        {
+          "source_id": "baton_rouge_la_residential",
+          "quote": "Swimming Pools, in ground and above ground."
+        },
+        {
+          "source_id": "baton_rouge_la_residential",
+          "quote": "Replacement of heating and air conditioner components (condenser, air handler, ductwork, furnace but excludes window units.)"
+        },
+        {
+          "source_id": "baton_rouge_la_residential",
+          "quote": "Replacement of any water line, vent, drain or sewer line."
+        }
+      ],
+      "source_urls": [
+        "https://www.brla.gov/2691/Residential"
+      ],
+      "capture_sha256s": {
+        "baton_rouge_la_residential": "f62101402f929a40e10c80fe78e708ec1b1daad4a3d9130e4c421a4ae93ed398"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Baton Rouge / East Baton Rouge Parish Inspection Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "sc-columbia__residential-building-and-trade-permits",
+      "city": "Columbia",
+      "state": "SC",
+      "county": "Richland",
+      "trade_slug": "painter",
+      "pack_ids": [
+        "exterior_painting.maintenance",
+        "interior_painting.maintenance",
+        "flooring.installation",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "plumbing.replacement"
+      ],
+      "local_building_department": "City of Columbia Planning & Development Services",
+      "ordinance_or_packet": "City of Columbia Planning & Development Services: Residential Projects (Building & Building Trade Permits)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Columbia requires either a Building Trade Permit (for electrical, mechanical, plumbing, and gas work not needing zoning/engineering review) or a Building Permit (reviewed by Permitting, Zoning, and Plans Examiner/Engineering), while exempting painting, flooring, and other cosmetic work—except that exterior cosmetic work in Historic or Design Districts may still require a Certificate of Design Approval.",
+        "es": "Columbia exige permiso de oficio (Building Trade Permit) para electricidad, mecánica, plomería y gas sin revisión de zonificación, o permiso de construcción (Building Permit) con revisión de planos y zonificación; la pintura, pisos y trabajos cosméticos están exentos, salvo en distritos históricos o de diseño donde la obra exterior puede requerir Certificado de Aprobación de Diseño."
+      },
+      "submittal_checklist": [
+        "Determine whether scope qualifies for a Residential Building Trade Permit (electrical, mechanical, plumbing, gas) or full Building Permit",
+        "Submit completed permit application and required drawings to Columbia's Development Center (or online Access portal)",
+        "Obtain a Certificate of Design Approval prior to permit issuance (or exterior cosmetic work) if located in a Historic or Design District"
+      ],
+      "technical_rules": [
+        "Building Trade Permits cover electrical, mechanical, plumbing, and gas scopes without full zoning/engineering review",
+        "Cosmetic work (painting, flooring, and similar finishes) is exempt from a building permit per IBC Section 105.2 exceptions",
+        "Historic or Design District properties require a Certificate of Design Approval before permitting or exterior cosmetic alterations"
+      ],
+      "prohibited_areas": [
+        "Historic or Design Districts require a Certificate of Design Approval even for exterior cosmetic work"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "columbia_sc_residential",
+          "quote": "A Building Trade Permit includes work such as electrical, mechanical, plumbing, and gas that typically does not require the review of Zoning, the Plans Examiner, Engineering or other agency outside of Permitting."
+        },
+        {
+          "source_id": "columbia_sc_residential",
+          "quote": "NOTE: Painting, flooring, and other cosmetic work does not require a building permit; see the International Building Code Section 105.2 for exceptions."
+        },
+        {
+          "source_id": "columbia_sc_residential",
+          "quote": "ALSO: If the subject property is located within a designated Historic or Design District, a Certificate of Design Approval is required before a permit can be issued."
+        }
+      ],
+      "source_urls": [
+        "https://planninganddevelopment.columbiasc.gov/residential-projects/"
+      ],
+      "capture_sha256s": {
+        "columbia_sc_residential": "6962f722a9af4addd475a2c1463fcef3f83dfa572959a9ffc63208e32686b08b"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Columbia Planning & Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "nd-fargo__fences-and-pool-barriers",
+      "city": "Fargo",
+      "state": "ND",
+      "county": "Cass",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "fence.repair",
+        "swimming_pool.installation",
+        "deck.installation",
+        "siding.replacement"
+      ],
+      "local_building_department": "City of Fargo Inspections Department",
+      "ordinance_or_packet": "City of Fargo Inspections Department: Residential Building Permit FAQs (Fences & Swimming Pool Barriers)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Fargo does not require a permit for yard fences <=6.5 ft tall (front-yard fences are capped at 3 ft solid or 4 ft see-through such as chain link, with a recommended 2-ft maintenance setback from property lines), while private swimming pools deeper than 24 inches require a >=48-inch barrier at least 4 ft from the pool with self-closing, self-latching gates.",
+        "es": "Fargo no exige permiso para cercas de patio de hasta 6.5 pies de altura (las cercas frontales tienen límite de 3 pies sólidas o 4 pies abiertas como malla ciclónica), mientras que las albercas privadas con más de 24 pulgadas de profundidad requieren una barrera de al menos 48 pulgadas separada 4 pies de la alberca con portones de cierre y pestillo automáticos."
+      },
+      "submittal_checklist": [
+        "Register and submit residential permit applications through Fargo's online permit portal for regulated decks, siding, pools, or tall fences (>6.5 ft)",
+        "Review Fargo's Residential Fence Regulations handout if building on a corner lot",
+        "Verify pool-barrier gate hardware positively closes and latches when released from 6 inches open"
+      ],
+      "technical_rules": [
+        "Yard fences: no permit required unless taller than 6.5 ft; front-yard fences max 3 ft solid or 4 ft see-through (e.g., chain link)",
+        "Pool barriers: private pools >24 inches deep require a >=48-inch fence/barrier set >=4 ft from the pool exterior",
+        "Pool gates: must be self-closing and self-latching; if latch is <54 inches above gate bottom, release must sit on pool side and positively latch from a 6-inch open position"
+      ],
+      "prohibited_areas": [
+        "Front-yard solid fences taller than 3 feet (or see-through fences taller than 4 feet) are prohibited"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "fargo_nd_inspections_faqs",
+          "quote": "In general, you do not need a permit unless your fence will be more than 6 ½ feet tall. You may not build a fence taller than 3 feet anywhere in the front of your home. It can be up to 4 feet tall if you can see through it, like chain link."
+        },
+        {
+          "source_id": "fargo_nd_inspections_faqs",
+          "quote": "To summarize, private swimming pools containing water more than 24 inches in depth are required to be surrounded by a fence or barrier. The fence or barrier must be at least 48 inches tall and is required to be at least 4 feet away from the outside of the pool."
+        },
+        {
+          "source_id": "fargo_nd_inspections_faqs",
+          "quote": "Gates and doors in such barriers shall be self-closing and self-latching. Where the self-latching device is less than 54 inches above the bottom of the gate, the release mechanism shall be located on the pool side of the gate."
+        }
+      ],
+      "source_urls": [
+        "https://fargond.gov/city-government/departments/inspections/faqs"
+      ],
+      "capture_sha256s": {
+        "fargo_nd_inspections_faqs": "4979b14e9b41e889516ca97c04ee92b27178038a333f0d0ac969cb9943982583"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Fargo Inspections Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ok-norman__asphalt-shingle-roofing-and-recover-rules",
+      "city": "Norman",
+      "state": "OK",
+      "county": "Cleveland",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair"
+      ],
+      "local_building_department": "City of Norman Development Services",
+      "ordinance_or_packet": "City of Norman Development Services: Common Questions for Roofing with Asphalt Shingles (2018 IRC / OUBCC Amendment R908.3.1.1)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Norman does not require a city roofing permit, but all asphalt shingle installations must still comply with adopted 2018 IRC + Oklahoma OUBCC amendments—strictly limiting asphalt roofs to one layer (no re-cover over existing asphalt shingles, water-soaked decking, or slate/clay/cement tile) and mandating ASTM-compliant underlayment (double layer on 2:12 to 4:12 slopes).",
+        "es": "Norman no exige permiso municipal de techado, pero todas las instalaciones de teja asfáltica deben cumplir con el IRC 2018 adoptado y las enmiendas estatales OUBCC de Oklahoma, limitando las tejas asfálticas a una sola capa (prohibiendo instalar otra capa sobre tejas asfálticas existentes, techos húmedos o teja de barro/pizarra) y exigiendo membrana ASTM (doble capa en pendientes de 2:12 a 4:12)."
+      },
+      "submittal_checklist": [
+        "No city roofing permit application is required in Norman, but full code compliance with 2018 IRC + OUBCC amendments is mandatory",
+        "Confirm full tear-off (no overlay) whenever existing asphalt shingles are already present on the roof",
+        "Specify ASTM D226/D4869/D6757 or D1970 (if allowed by shingle and underlayment instructions) underlayment and low-slope double-layer application (slopes from 2:12 up to 4:12) in written bid scope"
+      ],
+      "technical_rules": [
+        "Roofing permit NOT required in Norman, yet adopted 2018 IRC + OUBCC amendments still govern all work",
+        "Maximum 1 layer of asphalt shingles allowed (R908.3.1.1 & OUBCC Amendment): roof re-cover is prohibited over water-soaked/deteriorated roofs, slate/clay/cement tile, 2+ layers of any roofing, or 1+ existing layer of asphalt shingles",
+        "Underlayment must comply with ASTM D 226 Type I, ASTM D 4869 (Types I–IV), ASTM D 6757, or ASTM D 1970 (if allowed by shingle and underlayment instructions), with 2 layers on slopes from 2:12 up to 4:12"
+      ],
+      "prohibited_areas": [
+        "Asphalt shingle roof re-covers over existing asphalt shingles, water-soaked roofs, or slate/clay/cement tile are prohibited under adopted R908.3.1.1 / OUBCC amendment"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "norman_ok_roofing_faqs_pdf",
+          "quote": "Question: Does the City of Norman require a permit for roofing work?"
+        },
+        {
+          "source_id": "norman_ok_roofing_faqs_pdf",
+          "quote": "Answer: No, however work still has to comply with all adopted codes."
+        },
+        {
+          "source_id": "norman_ok_roofing_faqs_pdf",
+          "quote": "4. Where the existing roof has one or more application of asphalt shingles"
+        },
+        {
+          "source_id": "norman_ok_roofing_faqs_pdf",
+          "quote": "additional applications of asphalt shingles shall not be permitted."
+        }
+      ],
+      "source_urls": [
+        "https://www.normanok.gov/sites/default/files/documents/2026-04/260420_roofing_faqs.pdf"
+      ],
+      "capture_sha256s": {
+        "norman_ok_roofing_faqs_pdf": "c6931683849f81ca50cdc45f93aa4ab2da9034228453a4590a72fa81801f1022"
+      },
+      "public_disclaimer": "State statute, agency rule, and local permit examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local permit office or consult a qualified local professional. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ar-conway__residential-building-and-trade-permits",
+      "city": "Conway",
+      "state": "AR",
+      "county": "Faulkner",
+      "trade_slug": "foundation-repair",
+      "pack_ids": [
+        "foundation.repair",
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Conway Permits & Inspections",
+      "ordinance_or_packet": "City of Conway Permits & Inspections: Residential Building Permit Guidelines",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Conway requires building permits for residential new construction, remodels, additions, and accessory buildings plus individual permits for electrical, plumbing, gas, and mechanical work (submitted via Conway's EnerGov portal), with scaled footing/foundation plans and prerequisite Historic District or Floodplain Development Permit approvals where applicable.",
+        "es": "Conway exige permisos de construcción para obra nueva, remodelaciones, ampliaciones y estructuras accesorias, además de permisos individuales para electricidad, plomería, gas y mecánica (vía el portal EnerGov), con planos a escala de zapatas/cimentación y aprobaciones previas de Distrito Histórico o Zona de Inundación cuando aplique."
+      },
+      "submittal_checklist": [
+        "Apply online via Conway's EnerGov SelfService portal (or in person) for residential building permits and individual electrical, plumbing, gas, and mechanical permits",
+        "Submit scaled drawings including footing and foundation plans/details for one- and two-family projects requiring plan review",
+        "Obtain prerequisite Historical District approval, City Engineer culvert approval, or Floodplain Development Permit before building permit issuance if applicable"
+      ],
+      "technical_rules": [
+        "Building permits required for new construction, remodels, additions, and accessory buildings",
+        "Separate individual permits required for electrical, plumbing, gas, and mechanical trade work",
+        "Historical District and Floodplain Development approvals must precede building permit issuance when triggered"
+      ],
+      "prohibited_areas": [
+        "Properties in a Conway Historical District or floodplain require prerequisite approvals prior to building permit issuance"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "conway_ar_residential_guidelines",
+          "quote": "Building permits are required for new constructions, remodels, additions, and accessory buildings."
+        },
+        {
+          "source_id": "conway_ar_residential_guidelines",
+          "quote": "Individual permits are required for electrical, plumbing, gas, and mechanical work."
+        },
+        {
+          "source_id": "conway_ar_residential_guidelines",
+          "quote": "Should a Floodplain Development Permit be applicable, it will be required prior to the issuance of the Building Permit."
+        }
+      ],
+      "source_urls": [
+        "https://conwayarkansas.gov/permits-inspections/residential-building-permit-guidelines/"
+      ],
+      "capture_sha256s": {
+        "conway_ar_residential_guidelines": "31b97460f8001ea1cba40cb6fdd6041a676b426a6ef716b761ec775dfd7c6d72"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Conway Permits & Inspections. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "al-hoover__residential-building-and-subcontractor-permits",
+      "city": "Hoover",
+      "state": "AL",
+      "county": "Jefferson",
+      "trade_slug": "kitchen-remodeler",
+      "pack_ids": [
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Hoover Building Inspections Department",
+      "ordinance_or_packet": "City of Hoover Building Inspections Department: Building & Subcontractor Permits",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Hoover requires a residential building permit prior to starting any residential construction activity—including new construction, additions, or interior and exterior remodels—requires separate subcontractor permits, and explicitly does not accept permit submittals from third-party permitting services.",
+        "es": "Hoover exige permiso residencial de construcción antes de iniciar cualquier actividad constructiva —incluyendo obra nueva, ampliaciones o remodelaciones interiores y exteriores—, exige permisos de subcontratistas y no acepta trámites a través de gestores externos de permisos."
+      },
+      "submittal_checklist": [
+        "Obtain a residential building permit before starting any new construction, addition, or interior/exterior remodel",
+        "Confirm all trade subcontractors obtain their required Hoover subcontractor permits before starting work (working without a permit triggers Stop Work Orders)",
+        "Submit applications directly (Hoover Building Inspections does not accept submittals from third-party permitting services)"
+      ],
+      "technical_rules": [
+        "Residential building permit required prior to any new construction, addition, or interior/exterior remodel",
+        "Subcontractors working without permits are subject to Stop Work Order enforcement",
+        "Third-party permitting service submittals are not accepted by Hoover Building Inspections"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "hoover_al_building_permits",
+          "quote": "A residential building permit is required prior to beginning any construction activity, including new construction, additions, or remodels (interior and exterior)."
+        },
+        {
+          "source_id": "hoover_al_building_permits",
+          "quote": "*The City of Hoover Building Inspections Department does not accept permit submittals from any 3rd party permitting services.*"
+        }
+      ],
+      "source_urls": [
+        "https://hooveralabama.gov/336/Building-Subcontractor-Permits"
+      ],
+      "capture_sha256s": {
+        "hoover_al_building_permits": "285341e4a80f9de253a4fdf0824c283b07cbcfb2ed964070e781936150981db7"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Hoover Building Inspections Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]
