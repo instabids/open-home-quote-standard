@@ -114,26 +114,40 @@ class Forms(TestCase):
         with self.assertRaises(KeyError):
             get_five_module_pack("unknown")
 
-    def test_physical_safety_media_and_photos(self):
+    def test_physical_safety_all_fields(self):
         import json, re
         unsafe = re.compile(
-            r"open\s+(?:only\s+)?the\s+(?:hinged\s+)?(?:outer\s+)?(?:hinged\s+)?(?:panel|breaker|door)"
-            r"|open\s+the\s+panel|open\s+the\s+breaker|inside\s+the\s+breaker|remove\s+the\s+panel\s+cover"
-            r"|abra\s+(?:solo\s+)?la\s+puerta|abrir\s+el\s+panel|dentro\s+del\s+panel"
+            r"(?<!never\s)(?<!not\s)(?<!don't\s)(?:open\s+(?:only\s+)?the\s+(?:hinged\s+)?(?:outer\s+)?(?:hinged\s+)?(?:panel|breaker|door)|open\s+the\s+panel|open\s+the\s+breaker|remove\s+the\s+panel\s+cover)"
+            r"|inside\s+the\s+breaker"
+            r"|(?<!nunca\s)(?<!no\s)(?<!sin\s)(?:abra\s+(?:solo\s+)?la\s+puerta|abrir\s+(?:la\s+puerta\s+del\s+|el\s+)?panel)"
+            r"|dentro\s+del\s+panel"
             r"|walk\s+slowly\s+from\s+the\s+leak\s+origin\s+through\s+every\s+wet\s+room"
-            r"|recorra\s+lentamente\s+desde\s+el\s+origen\s+de\s+la\s+fuga\s+por\s+cada\s+habitaci",
+            r"|recorra\s+lentamente\s+desde\s+el\s+origen\s+de\s+la\s+fuga\s+por\s+cada\s+habitaci"
+            r"|with\s+outer\s+door\s+open|con\s+la\s+puerta\s+abatible\s+abierta"
+            r"|read\s+the\s+(?:rating|number)\s+(?:stamped|printed)\s+on\s+the\s+main\s+(?:breaker|shutoff)"
+            r"|lea\s+el\s+(?:valor|número)\s+(?:grabado|impreso)\s+en\s+(?:la\s+palanca\s+del|el)\s+interruptor\s+principal"
+            r"|count\s+breaker\s+handles\s+visible\s+inside\s+the\s+outer\s+door"
+            r"|cuente\s+los\s+interruptores\s+visibles\s+dentro\s+de\s+la\s+puerta\s+exterior"
+            r"|printed\s+on\s+top\s+switch|if\s+visible\s+on\s+handle|if\s+printed\s+on\s+main\s+breaker"
+            r"|brand\s+on\s+the\s+panel\s+door\s+label",
             re.I,
         )
+        for row in list_forms():
+            form = get_form(row["pack_id"])
+            ser = json.dumps(form, ensure_ascii=False)
+            self.assertIsNone(unsafe.search(ser), f"Unsafe §3.5 prompt in form {row['pack_id']}")
         for row in list_five_module_packs():
             pack = get_five_module_pack(row["pack_id"])
             ser = json.dumps(pack, ensure_ascii=False)
-            self.assertIsNone(unsafe.search(ser), f"Unsafe photo/video prompt in {row['pack_id']}")
+            self.assertIsNone(unsafe.search(ser), f"Unsafe §3.5 prompt in 5-module pack {row['pack_id']}")
         wd = json.dumps(get_five_module_pack("water_damage_restoration.repair"), ensure_ascii=False)
         self.assertIn("never step into standing water near outlets or appliances", wd)
+        ep = json.dumps(get_five_module_pack("electrical_panel.repair"), ensure_ascii=False)
+        self.assertIn("never open the panel door", ep)
 
     def test_citation_cff(self):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.11.1"', cff)
+        self.assertIn('version: "1.11.2"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

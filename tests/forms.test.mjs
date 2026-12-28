@@ -105,3 +105,17 @@ test("published 5-module trade packs integrity and defensive copies", () => {
   }
   assert.throws(() => getFiveModulePack("no.pack"), RangeError);
 });
+
+test("physical safety (§3.5) across all 59 forms and 57 five-module packs (photos, site_measurements, questions, video)", () => {
+  const unsafe = /(?<!never\s)(?<!not\s)(?<!don't\s)(?:open\s+(?:only\s+)?the\s+(?:hinged\s+)?(?:outer\s+)?(?:hinged\s+)?(?:panel|breaker|door)|open\s+the\s+panel|open\s+the\s+breaker|remove\s+the\s+panel\s+cover)|inside\s+the\s+breaker|(?<!nunca\s)(?<!no\s)(?<!sin\s)(?:abra\s+(?:solo\s+)?la\s+puerta|abrir\s+(?:la\s+puerta\s+del\s+|el\s+)?panel)|dentro\s+del\s+panel|walk\s+slowly\s+from\s+the\s+leak\s+origin\s+through\s+every\s+wet\s+room|recorra\s+lentamente\s+desde\s+el\s+origen\s+de\s+la\s+fuga\s+por\s+cada\s+habitaci|with\s+outer\s+door\s+open|con\s+la\s+puerta\s+abatible\s+abierta|read\s+the\s+(?:rating|number)\s+(?:stamped|printed)\s+on\s+the\s+main\s+(?:breaker|shutoff)|lea\s+el\s+(?:valor|número)\s+(?:grabado|impreso)\s+en\s+(?:la\s+palanca\s+del|el)\s+interruptor\s+principal|count\s+breaker\s+handles\s+visible\s+inside\s+the\s+outer\s+door|cuente\s+los\s+interruptores\s+visibles\s+dentro\s+de\s+la\s+puerta\s+exterior|printed\s+on\s+top\s+switch|if\s+visible\s+on\s+handle|if\s+printed\s+on\s+main\s+breaker|brand\s+on\s+the\s+panel\s+door\s+label/i;
+  for (const { pack_id } of listForms()) {
+    const ser = JSON.stringify(getForm(pack_id));
+    assert.ok(!unsafe.test(ser), `Unsafe §3.5 prompt in form ${pack_id}`);
+  }
+  for (const { pack_id } of listFiveModulePacks()) {
+    const ser = JSON.stringify(getFiveModulePack(pack_id));
+    assert.ok(!unsafe.test(ser), `Unsafe §3.5 prompt in 5-module pack ${pack_id}`);
+  }
+  assert.ok(JSON.stringify(getFiveModulePack("water_damage_restoration.repair")).includes("never step into standing water near outlets or appliances"));
+  assert.ok(JSON.stringify(getFiveModulePack("electrical_panel.repair")).includes("never open the panel door"));
+});

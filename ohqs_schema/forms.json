@@ -2774,8 +2774,8 @@
           "es": "Marca o antigüedad del tablero"
         },
         "ask": {
-          "en": "Do you know the brand on the panel door label or roughly how old the electrical panel is?",
-          "es": "¿Conoce la marca en la etiqueta del tablero eléctrico o su antigüedad aproximada?"
+          "en": "From home records, an inspection report, or any outside sticker on the closed panel, do you know the panel brand or rough age?",
+          "es": "Según sus documentos de vivienda, un reporte de inspección o alguna etiqueta exterior del tablero cerrado, ¿conoce la marca o antigüedad aproximada?"
         },
         "answer": {
           "type": "choice",
@@ -3124,28 +3124,28 @@
           "es": "Espacios libres en el tablero eléctrico"
         },
         "ask": {
-          "en": "If you already know from a prior home inspection or electrician (without opening the panel door), does your electrical panel have open breaker capacity or look mostly full?",
-          "es": "Si ya lo sabe por una inspección previa o un electricista (sin abrir la puerta del panel), ¿su tablero eléctrico tiene capacidad disponible o está casi lleno?"
+          "en": "From home records, an inspection report, or an electrician note, do you already know whether your electrical panel has spare capacity or a garage subpanel?",
+          "es": "Según sus documentos de vivienda, un reporte de inspección o una nota eléctrica previa, ¿sabe si su tablero eléctrico tiene capacidad disponible o un subpanel en la cochera?"
         },
         "answer": {
           "type": "choice",
           "unsure_ok": true,
           "options": [
             {
-              "en": "Open breaker spaces visible",
-              "es": "Tiene espacios libres visibles"
+              "en": "Records show spare capacity available",
+              "es": "Los registros muestran capacidad disponible"
             },
             {
-              "en": "Panel looks full or nearly full",
-              "es": "El tablero parece lleno o casi lleno"
+              "en": "Records note panel is full or near capacity",
+              "es": "Los registros indican tablero lleno o casi lleno"
             },
             {
               "en": "Have a subpanel inside garage",
               "es": "Hay un subpanel dentro de la cochera"
             },
             {
-              "en": "Not sure",
-              "es": "No estoy seguro"
+              "en": "Not sure contractor to verify on site",
+              "es": "No estoy seguro, que el contratista verifique en sitio"
             }
           ]
         }

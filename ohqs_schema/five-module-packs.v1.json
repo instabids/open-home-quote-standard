@@ -9372,8 +9372,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "From a safe distance without opening the panel door or removing any cover, record a brief video showing the closed electrical panel door, surrounding wall clearance, and nearby meter if outside.",
-          "es": "Desde una distancia segura sin abrir la puerta del panel ni quitar ninguna tapa, grabe un video breve mostrando la puerta cerrada del tablero eléctrico, el muro alrededor y el medidor cercano si está afuera."
+          "en": "From a safe distance without opening the panel door or touching covers, show the closed electrical panel and clear wall space around it (stop and step back if it is wet, hot, buzzing, or smells burnt).",
+          "es": "Desde una distancia segura, sin abrir la puerta del tablero ni tocar tapas, muestre el tablero eléctrico cerrado y el espacio libre frente a él (deténgase y aléjese si está húmedo, caliente, zumba o huele a quemado)."
         },
         "why_pro_needs_these": {
           "en": "Electricians must identify exact panel manufacturer/series to bring UL-listed compatible breakers and immediately spot obsolete panels, double-tapped symptoms, or working-clearance obstacles.",
@@ -9419,14 +9419,14 @@
         {
           "id": "main_breaker_amps",
           "label": {
-            "en": "Main breaker amperage (printed on top switch)",
+            "en": "Main breaker amperage (if known from records or exterior sticker)",
             "es": "Amperaje del interruptor principal"
           },
           "unit": "amps",
           "required_to_bid": false,
           "how_to_measure": {
-            "en": "Read the number printed on the main shutoff toggle (commonly 100A, 150A, or 200A) with outer door open.",
-            "es": "Lea el número impreso en el interruptor principal con la puerta abatible abierta."
+            "en": "Use your home inspection report, utility record, or exterior panel sticker if known (commonly 100A, 150A, or 200A; never open the panel door — the electrician verifies safely on site).",
+            "es": "Consulte su reporte de inspección, registro de servicios o etiqueta exterior si se conoce (comúnmente 100 A, 150 A o 200 A; nunca abra la puerta del tablero, el electricista lo verifica con seguridad en sitio)."
           },
           "dream_studio_unknown_ok": true
         },
@@ -9573,8 +9573,8 @@
             "es": "Marca o antigüedad del tablero"
           },
           "ask": {
-            "en": "Do you know the brand on the panel door label or roughly how old the electrical panel is?",
-            "es": "¿Conoce la marca en la etiqueta del tablero eléctrico o su antigüedad aproximada?"
+            "en": "From home records, an inspection report, or any outside sticker on the closed panel, do you know the panel brand or rough age?",
+            "es": "Según sus documentos de vivienda, un reporte de inspección o alguna etiqueta exterior del tablero cerrado, ¿conoce la marca o antigüedad aproximada?"
           },
           "why_public": {
             "en": "Replacement breakers must be listed for the specific panel brand, and obsolete panels may require full replacement instead of repair.",
@@ -9896,8 +9896,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "From a safe distance without opening the panel door or removing any cover, pan from the outdoor electric meter along the service entry to the closed indoor panel wall so contractors can see access and clearance.",
-          "es": "Desde una distancia segura sin abrir la puerta del panel ni quitar ninguna tapa, grabe desde el medidor exterior a lo largo de la acometida hasta el muro del tablero cerrado para mostrar acceso y espacio libre."
+          "en": "From a safe dry distance without opening the panel door or removing covers, show the closed main electrical panel and wall clearance around it, then walk outside to show the utility meter and overhead mast or underground conduit.",
+          "es": "Desde una distancia seca y segura, sin abrir la puerta del tablero ni quitar tapas, muestre el tablero eléctrico principal cerrado y el espacio libre alrededor, y luego salga a mostrar el medidor y la acometida."
         },
         "why_pro_needs_these": {
           "en": "Electricians check NEC 30-in × 36-in working clearance, panel brand/amperage, overhead mast vs underground feed, stucco/drywall flush vs surface mount, and visible ground rods.",
@@ -9949,8 +9949,8 @@
           "unit": "amps",
           "required_to_bid": false,
           "how_to_measure": {
-            "en": "Read the rating stamped on the main breaker handle (commonly 60A, 100A, 150A, or 200A) without removing any metal cover.",
-            "es": "Lea el valor grabado en la palanca del interruptor principal (60 A, 100 A, 150 A o 200 A) sin quitar ninguna tapa."
+            "en": "Use your home inspection report, utility record, or exterior panel sticker if known (commonly 60A, 100A, 150A, or 200A; never open the panel door — the electrician verifies on site).",
+            "es": "Consulte su reporte de inspección, registro de servicios o etiqueta exterior si se conoce (comúnmente 60 A, 100 A, 150 A o 200 A; nunca abra la puerta del tablero, el electricista lo verifica en sitio)."
           },
           "dream_studio_unknown_ok": true
         },
@@ -9977,8 +9977,8 @@
           "unit": "count",
           "required_to_bid": false,
           "how_to_measure": {
-            "en": "Count breaker handles visible inside the outer door (double-pole 240V breakers use two slots).",
-            "es": "Cuente los interruptores visibles dentro de la puerta exterior."
+            "en": "Use an existing panel directory or inspection report if available; otherwise leave blank for the electrician to count safely on site without opening the panel door yourself.",
+            "es": "Use un directorio existente o reporte de inspección si lo tiene; de lo contrario déjelo en blanco para que el electricista lo verifique en sitio sin que usted abra el tablero."
           },
           "dream_studio_unknown_ok": true
         }
@@ -10435,8 +10435,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "From a safe distance without opening the panel door or removing any cover, walk from the closed main electrical panel along the path to your planned garage or driveway EV parking spot.",
-          "es": "Desde una distancia segura sin abrir la puerta del panel ni quitar ninguna tapa, camine desde el tablero eléctrico principal cerrado a lo largo del recorrido hasta el lugar planeado de carga del vehículo eléctrico."
+          "en": "From a safe distance without opening the panel door or removing covers, show your closed main electrical panel and surrounding wall, then walk along the wall or ceiling route to the exact parking spot wall.",
+          "es": "Desde una distancia segura, sin abrir la puerta del tablero ni quitar tapas, muestre su tablero eléctrico principal cerrado y el muro alrededor, luego camine por la ruta hacia el muro del estacionamiento."
         },
         "why_pro_needs_these": {
           "en": "Electricians verify panel brand/amperage, spare breaker slots, wire-run length in feet, finished drywall vs exposed garage studs, and indoor vs weatherproof outdoor mounting.",
@@ -10496,14 +10496,14 @@
         {
           "id": "main_panel_rating_amps",
           "label": {
-            "en": "Main breaker amperage (if visible on handle)",
+            "en": "Main breaker amperage (if known from records or exterior sticker)",
             "es": "Amperaje del interruptor principal (si es visible)"
           },
           "unit": "amps",
           "required_to_bid": false,
           "how_to_measure": {
-            "en": "Read the number stamped on the main shutoff breaker (commonly 100A, 150A, or 200A) without removing the metal cover.",
-            "es": "Lea el valor impreso en el interruptor principal (100 A, 150 A o 200 A) sin quitar ninguna tapa."
+            "en": "Use your home inspection report, utility record, or exterior panel sticker if known (commonly 100A, 150A, or 200A; never open an electrical panel door — the electrician verifies on site).",
+            "es": "Consulte su reporte de inspección, registro de servicios o etiqueta exterior si se conoce (comúnmente 100 A, 150 A o 200 A; nunca abra la puerta del tablero, el electricista lo verifica en sitio)."
           },
           "dream_studio_unknown_ok": true
         },
@@ -10718,8 +10718,8 @@
             "es": "Espacios libres en el tablero eléctrico"
           },
           "ask": {
-            "en": "If you already know from a prior home inspection or electrician (without opening the panel door), does your electrical panel have open breaker capacity or look mostly full?",
-            "es": "Si ya lo sabe por una inspección previa o un electricista (sin abrir la puerta del panel), ¿su tablero eléctrico tiene capacidad disponible o está casi lleno?"
+            "en": "From home records, an inspection report, or an electrician note, do you already know whether your electrical panel has spare capacity or a garage subpanel?",
+            "es": "Según sus documentos de vivienda, un reporte de inspección o una nota eléctrica previa, ¿sabe si su tablero eléctrico tiene capacidad disponible o un subpanel en la cochera?"
           },
           "why_public": {
             "en": "Full panels or lower-amp services may need tandem breakers, a subpanel, a smart EV load-management controller, or a lower-amperage EVSE setting.",
@@ -10729,20 +10729,20 @@
             "type": "choice",
             "options": [
               {
-                "en": "Open breaker spaces visible",
-                "es": "Tiene espacios libres visibles"
+                "en": "Records show spare capacity available",
+                "es": "Los registros muestran capacidad disponible"
               },
               {
-                "en": "Panel looks full or nearly full",
-                "es": "El tablero parece lleno o casi lleno"
+                "en": "Records note panel is full or near capacity",
+                "es": "Los registros indican tablero lleno o casi lleno"
               },
               {
                 "en": "Have a subpanel inside garage",
                 "es": "Hay un subpanel dentro de la cochera"
               },
               {
-                "en": "Not sure",
-                "es": "No estoy seguro"
+                "en": "Not sure contractor to verify on site",
+                "es": "No estoy seguro, que el contratista verifique en sitio"
               }
             ],
             "unsure_ok": true
@@ -23330,14 +23330,14 @@
         {
           "id": "main_panel_rating_amps",
           "label": {
-            "en": "Main electrical panel amperage (if printed on main breaker)",
+            "en": "Main electrical panel amperage (if known from records or exterior sticker)",
             "es": "Capacidad en amperios del panel eléctrico principal"
           },
           "unit": "amps",
           "required_to_bid": false,
           "how_to_measure": {
-            "en": "Read the rating stamped on the main breaker handle (commonly 100A, 150A, or 200A) without removing the dead-front cover.",
-            "es": "Lea el valor impreso en el interruptor principal (usualmente 100A, 150A o 200A) sin retirar ninguna cubierta."
+            "en": "Use your home inspection report, utility record, or exterior panel sticker if known (commonly 100A, 150A, or 200A; never open an electrical panel door — the installer verifies on site).",
+            "es": "Consulte su reporte de inspección, registro de servicios o etiqueta exterior si se conoce (comúnmente 100 A, 150 A o 200 A; nunca abra la puerta del tablero, el instalador lo verifica en sitio)."
           },
           "dream_studio_unknown_ok": true
         },
@@ -28525,8 +28525,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "Only from dry, safe areas — never step into standing water near outlets, appliances, or electrical panels — pan slowly toward the water origin, lower walls, baseboards, and affected rooms.",
-          "es": "Solo desde áreas secas y seguras — nunca entre en agua estancada cerca de contactos, electrodomésticos ni tableros eléctricos — enfoque lentamente el origen del agua, muros bajos, zoclos y habitaciones afectadas."
+          "en": "Record only from dry, safe areas — never step into standing water near outlets or appliances — panning toward the leak source, baseboards, lower ceilings below upper-floor leaks, and the nearest closed electrical panel.",
+          "es": "Grabe únicamente desde áreas secas y seguras — nunca entre en agua estancada cerca de contactos o electrodomésticos — enfocando hacia el origen de la fuga, zoclos, techos inferiores y la zona del tablero eléctrico cerrado."
         },
         "why_pro_needs_these": {
           "en": "Restoration estimators count wet rooms, affected finishes, and containment boundaries to size dehumidifiers, air movers, and tear-out crew hours accurately.",
