@@ -3124,8 +3124,8 @@
           "es": "Espacios libres en el tablero eléctrico"
         },
         "ask": {
-          "en": "Looking at the breaker door without removing any metal cover, does your electrical panel look mostly full or does it have open breaker spaces?",
-          "es": "Mirando la puerta del tablero sin retirar ninguna tapa metálica, ¿su tablero eléctrico parece casi lleno o tiene espacios libres para interruptores?"
+          "en": "If you already know from a prior home inspection or electrician (without opening the panel door), does your electrical panel have open breaker capacity or look mostly full?",
+          "es": "Si ya lo sabe por una inspección previa o un electricista (sin abrir la puerta del panel), ¿su tablero eléctrico tiene capacidad disponible o está casi lleno?"
         },
         "answer": {
           "type": "choice",

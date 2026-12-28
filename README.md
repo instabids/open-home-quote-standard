@@ -2,7 +2,7 @@
 
 An open, offline-first specification for structured bilingual (English and Spanish) residential home-project scope forms and dated municipal `.gov` permit overlays. Founded and maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
-Use the same bilingual questions in a web form, a local planning tool, an AI coding-agent workflow, or a printed project brief. This `v1.11.0` snapshot contains:
+Use the same bilingual questions in a web form, a local planning tool, an AI coding-agent workflow, or a printed project brief. This `v1.11.1` snapshot contains:
 - **59 trade × job-mode form definitions and 239 bilingual questions** across five canonical job modes (`repair`, `replacement`, `installation`, `renovation`, `maintenance`), paired with Draft 2020-12 JSON Schemas for both closed form exchange and compatible source-pack reading.
 - **75 published flagship municipal permit overlays across 61 U.S. cities in 45 states + DC** (`ohqs_schema/city-overlays.v1.json`) sourced from official municipal, county, and state `.gov` records: all 8 trades in Lighthouse Point, FL; 3 in Austin, TX; 4 in Seattle, WA; 2 in Las Vegas, NV; 2 in Rochester, NY; plus 56 U.S. metros (Fairfax County, VA; Hayward, CA; Chandler, AZ; Richmond, VA; Odessa, TX; Bloomington, MN; Abilene, TX; Portland, OR; San Diego, CA; San Antonio, TX; Savannah, GA; Baltimore, MD; Green Bay, WI; Lake Havasu City, AZ; Cleveland, OH; Chicago, IL; Boston, MA; Boulder, CO; Albuquerque, NM; Charlotte/Mecklenburg, NC; Corpus Christi, TX; Philadelphia, PA; Baton Rouge, LA; Columbia, SC; Fargo, ND; Norman, OK; Conway, AR; Hoover, AL; Great Falls, MT; Independence, MO; Manhattan, KS; Jackson, MS; Honolulu, HI; Detroit, MI; Greenwood, IN; Paducah, KY; Burlington, VT; Washington, DC).
 - **57 published 5-module trade packs** (`ohqs_schema/five-module-packs.v1.json`) expanding core trades with bilingual material-system variants, media/photo guidance, site measurements, scope items, conditional questions, and explicit exclusions.
@@ -21,7 +21,7 @@ The bundled snapshot works completely offline with zero API keys, zero network r
 
 ### JavaScript / TypeScript (`@ohqs/schema`)
 
-Install from the [GitHub Release `v1.11.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.11.0) tarball (or run directly from this repository):
+Install from the [GitHub Release `v1.11.1`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.11.1) tarball (or run directly from this repository):
 
 ```js
 import {
@@ -52,7 +52,7 @@ console.log(overlays.length, fiveMod.length, lhpRoof.local_building_department);
 
 ### Python (`ohqs-schema`)
 
-Install the wheel (`ohqs_schema-1.11.0-py3-none-any.whl`) or source distribution from the [GitHub Release `v1.11.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.11.0), or run directly from this checkout:
+Install the wheel (`ohqs_schema-1.11.1-py3-none-any.whl`) or source distribution from the [GitHub Release `v1.11.1`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.11.1), or run directly from this checkout:
 
 ```python
 from ohqs_schema import (

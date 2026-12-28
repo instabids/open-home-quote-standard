@@ -111,8 +111,8 @@
             "es": "Placa de modelo y serie"
           },
           "ask": {
-            "en": "Take a sharp close-up of the brand, model number, and serial sticker (usually inside the door frame or rim).",
-            "es": "Tome un acercamiento nítido de la etiqueta con marca, modelo y serie (generalmente en el marco interior de la puerta)."
+            "en": "If it is safe to get near it without moving a heavy or wet unit, take a close-up of the brand, model, and serial sticker if visible.",
+            "es": "Si es seguro acercarse sin mover un equipo pesado o húmedo, tome un acercamiento de la etiqueta con marca, modelo y serie si es visible."
           }
         },
         {
@@ -1358,8 +1358,8 @@
             "es": "Acercamiento de costura, quemadura o hundimiento"
           },
           "ask": {
-            "en": "Take a close photo of the separated seam, melted fibers, or sunken area so the installer can see blade style and damage.",
-            "es": "Tome una foto cercana de la costura abierta, fibras derretidas o hundimiento para ver tipo de fibra y daño."
+            "en": "If it is safe to get near it, take a close photo of the separated seam, melted fibers, or sunken area so the installer can see blade style and damage.",
+            "es": "Si es seguro acercarse, tome una foto cercana de la costura abierta, fibras derretidas o hundimiento para ver tipo de fibra y daño."
           }
         },
         {
@@ -1911,8 +1911,8 @@
             "es": "Acercamiento a daños"
           },
           "ask": {
-            "en": "Add a close-up of alligator cracks, sunken wheel tracks, crumbling edges, or tree-root heaving.",
-            "es": "Agregue un acercamiento a grietas profundas, hundimientos de llantas, bordes rotos o levantamientos por raíces."
+            "en": "If it is safe to get near it, add a close-up of alligator cracks, sunken wheel tracks, crumbling edges, or tree-root heaving.",
+            "es": "Si es seguro acercarse, agregue un acercamiento a grietas profundas, hundimientos de llantas, bordes rotos o levantamientos por raíces."
           }
         }
       ],
@@ -4000,8 +4000,8 @@
             "es": "Acercamiento a juntas y ladrillos"
           },
           "ask": {
-            "en": "Photograph the crumbling mortar joints, spalled brick faces, or rusted steel lintel up close.",
-            "es": "Fotografíe de cerca las juntas desmoronadas, ladrillos descascarados o dinteles de acero oxidados."
+            "en": "If it is safe to get near it, photograph the crumbling mortar joints, spalled brick faces, or rusted steel lintel up close.",
+            "es": "Si es seguro acercarse, fotografíe de cerca las juntas desmoronadas, ladrillos descascarados o dinteles de acero oxidados."
           }
         },
         {
@@ -4954,8 +4954,8 @@
             "es": "Transiciones de piso y rejillas"
           },
           "ask": {
-            "en": "Add a close-up where carpet meets tile or wood flooring, plus any floor vents or low-hanging doors.",
-            "es": "Agregue un acercamiento donde la alfombra se une con loseta o madera y las rejillas de piso."
+            "en": "If it is safe to get near it, add a close-up where carpet meets tile or wood flooring, plus any floor vents or low-hanging doors.",
+            "es": "Si es seguro acercarse, agregue un acercamiento donde la alfombra se une con loseta o madera y las rejillas de piso."
           }
         }
       ],
@@ -5431,8 +5431,8 @@
             "es": "Interior del hogar de la chimenea"
           },
           "ask": {
-            "en": "If accessible, take a photo inside the firebox showing firebrick, hearth, and damper condition.",
-            "es": "Si es accesible, tome una foto del interior mostrando ladrillo refractario, hogar y compuerta."
+            "en": "Only when the fireplace is completely cool and safe, take a photo of the firebox, hearth, and visible damper from outside the opening.",
+            "es": "Solo cuando la chimenea esté completamente fría y sea seguro, tome una foto del hogar, la base y la compuerta visible desde afuera de la abertura."
           }
         }
       ],
@@ -6427,8 +6427,8 @@
             "es": "Acercamiento de grietas o desnivel"
           },
           "ask": {
-            "en": "Add a close-up showing crack width, flaking depth, or the uneven step height between slabs.",
-            "es": "Agregue un acercamiento mostrando el ancho de grieta, profundidad del desconchado o altura del desnivel."
+            "en": "If it is safe to get near it, add a close-up showing crack width, flaking depth, or the uneven step height between slabs.",
+            "es": "Si es seguro acercarse, agregue un acercamiento mostrando el ancho de grieta, profundidad del desconchado o altura del desnivel."
           }
         },
         {
@@ -6920,8 +6920,8 @@
             "es": "Tarja, parrilla y salpicadero"
           },
           "ask": {
-            "en": "Take a close-up of the sink/faucet area, cooktop cutout, and how the existing counter meets the wall backsplash.",
-            "es": "Tome un acercamiento de la tarja, parrilla y unión actual entre la cubierta y el muro o salpicadero."
+            "en": "If it is safe to get near it, take a close-up of the sink/faucet area, cooktop cutout, and how the existing counter meets the wall backsplash.",
+            "es": "Si es seguro acercarse, tome un acercamiento de la tarja, parrilla y unión actual entre la cubierta y el muro o salpicadero."
           }
         },
         {
@@ -8892,8 +8892,8 @@
             "es": "Acercamiento de la textura"
           },
           "ask": {
-            "en": "Add a close-up photo in side light showing the exact wall or ceiling texture to match.",
-            "es": "Agregue una foto cercana con luz lateral mostrando la textura exacta a igualar."
+            "en": "If it is safe to get near it, add a close-up photo in side light showing the exact wall or ceiling texture to match.",
+            "es": "Si es seguro acercarse, agregue una foto cercana con luz lateral mostrando la textura exacta a igualar."
           }
         },
         {
@@ -9372,8 +9372,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "Open only the outer hinged door (never remove the metal screw cover) and show the breaker layout, inside door brand sticker, and clear wall space around the panel.",
-          "es": "Abra solo la puerta abatible exterior (sin quitar la tapa metálica) y muestre los interruptores, la etiqueta de marca interior y el espacio libre frente al tablero."
+          "en": "From a safe distance without opening the panel door or removing any cover, record a brief video showing the closed electrical panel door, surrounding wall clearance, and nearby meter if outside.",
+          "es": "Desde una distancia segura sin abrir la puerta del panel ni quitar ninguna tapa, grabe un video breve mostrando la puerta cerrada del tablero eléctrico, el muro alrededor y el medidor cercano si está afuera."
         },
         "why_pro_needs_these": {
           "en": "Electricians must identify exact panel manufacturer/series to bring UL-listed compatible breakers and immediately spot obsolete panels, double-tapped symptoms, or working-clearance obstacles.",
@@ -9384,23 +9384,23 @@
         {
           "id": "panel_door_open_breakers",
           "label": {
-            "en": "Panel breakers (cover closed)",
-            "es": "Interruptores del tablero (con tapa puesta)"
+            "en": "Closed electrical panel",
+            "es": "Tablero eléctrico cerrado"
           },
           "ask": {
-            "en": "Open only the outer hinged door (do not remove the metal screw cover) and take a clear photo of the breakers and circuit labels.",
-            "es": "Abra solo la puerta abatible exterior (sin quitar la tapa metálica atornillada) y tome una foto clara de los interruptores y etiquetas."
+            "en": "From a safe distance without opening the door or touching covers, take a clear photo of the closed electrical panel (stop and step back if it is wet, hot, buzzing, or smells burnt).",
+            "es": "Desde una distancia segura, sin abrir la puerta ni tocar tapas, tome una foto clara del tablero eléctrico cerrado (deténgase y aléjese si está húmedo, caliente, zumba o huele a quemado)."
           }
         },
         {
           "id": "panel_brand_label",
           "label": {
-            "en": "Panel label inside door",
-            "es": "Etiqueta interior de la puerta"
+            "en": "Outside panel markings if visible",
+            "es": "Marcas exteriores visibles del tablero"
           },
           "ask": {
-            "en": "Take a close-up photo of the manufacturer label printed on the inside of the panel door.",
-            "es": "Tome una foto cercana de la etiqueta del fabricante impresa en el interior de la puerta del tablero."
+            "en": "If it is safe to get near it without opening the panel door, take a photo of any brand or rating sticker visible on the outside of the closed panel.",
+            "es": "Si es seguro acercarse sin abrir la puerta del tablero, tome una foto de cualquier etiqueta visible en el exterior del tablero cerrado."
           }
         },
         {
@@ -9896,8 +9896,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "From a safe dry spot (never remove metal covers), show the wall clearance around your main panel, open the outer hinged door briefly to show breaker spaces and brand label, then walk outside to show the utility meter and overhead mast or underground conduit.",
-          "es": "Desde un sitio seco y seguro (nunca quite tapas metálicas), muestre el espacio libre frente al tablero, abra la puerta exterior para ver marca e interruptores y salga a mostrar el medidor y la acometida."
+          "en": "From a safe distance without opening the panel door or removing any cover, pan from the outdoor electric meter along the service entry to the closed indoor panel wall so contractors can see access and clearance.",
+          "es": "Desde una distancia segura sin abrir la puerta del panel ni quitar ninguna tapa, grabe desde el medidor exterior a lo largo de la acometida hasta el muro del tablero cerrado para mostrar acceso y espacio libre."
         },
         "why_pro_needs_these": {
           "en": "Electricians check NEC 30-in × 36-in working clearance, panel brand/amperage, overhead mast vs underground feed, stucco/drywall flush vs surface mount, and visible ground rods.",
@@ -9930,12 +9930,12 @@
         {
           "id": "panel_open_door_breakers",
           "label": {
-            "en": "Breaker handles inside outer door",
-            "es": "Interruptores dentro de la puerta exterior"
+            "en": "Panel location and nearby subpanels",
+            "es": "Ubicación del tablero y subtableros cercanos"
           },
           "ask": {
-            "en": "If it is dry and safe, swing open only the hinged outer door (never remove the metal dead-front cover) and take a clear photo of the breakers and label.",
-            "es": "Si está seco y seguro, abra solo la puerta exterior abatible (nunca quite la tapa metálica) y tome una foto clara de los interruptores y etiqueta."
+            "en": "From a safe distance without opening any covers or doors, take a wider photo showing the closed main breaker box and any nearby subpanels or conduits.",
+            "es": "Desde una distancia segura, sin abrir puertas ni tapas, tome una foto amplia mostrando el tablero principal cerrado y cualquier subtablero o tubería cercana."
           }
         }
       ],
@@ -10435,8 +10435,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "Open only the hinged outer door of your main electrical panel (never remove the metal dead-front), zoom briefly on the main breaker rating and open slots, then walk along the wall/ceiling route to the exact parking spot wall.",
-          "es": "Abra solo la puerta exterior del tablero eléctrico (sin quitar la tapa metálica), muestre la capacidad del interruptor principal y espacios libres, y camine hacia el muro del estacionamiento."
+          "en": "From a safe distance without opening the panel door or removing any cover, walk from the closed main electrical panel along the path to your planned garage or driveway EV parking spot.",
+          "es": "Desde una distancia segura sin abrir la puerta del panel ni quitar ninguna tapa, camine desde el tablero eléctrico principal cerrado a lo largo del recorrido hasta el lugar planeado de carga del vehículo eléctrico."
         },
         "why_pro_needs_these": {
           "en": "Electricians verify panel brand/amperage, spare breaker slots, wire-run length in feet, finished drywall vs exposed garage studs, and indoor vs weatherproof outdoor mounting.",
@@ -10447,12 +10447,12 @@
         {
           "id": "ev_main_panel_breakers",
           "label": {
-            "en": "Main electrical panel (outer door open)",
-            "es": "Tablero eléctrico principal (puerta exterior abierta)"
+            "en": "Closed main electrical panel",
+            "es": "Tablero eléctrico principal cerrado"
           },
           "ask": {
-            "en": "Open only the hinged outer door (do not remove the metal cover) and take a clear photo showing the main breaker amp number and open breaker slots.",
-            "es": "Abra solo la puerta abatible exterior (sin quitar la tapa metálica) y tome una foto clara mostrando el interruptor principal y espacios disponibles."
+            "en": "From a safe distance without opening the door or removing covers, take a clear photo of your closed main electrical panel and the wall around it.",
+            "es": "Desde una distancia segura, sin abrir la puerta ni quitar tapas, tome una foto clara de su tablero eléctrico principal cerrado y el muro alrededor."
           }
         },
         {
@@ -10718,8 +10718,8 @@
             "es": "Espacios libres en el tablero eléctrico"
           },
           "ask": {
-            "en": "Looking at the breaker door without removing any metal cover, does your electrical panel look mostly full or does it have open breaker spaces?",
-            "es": "Mirando la puerta del tablero sin retirar ninguna tapa metálica, ¿su tablero eléctrico parece casi lleno o tiene espacios libres para interruptores?"
+            "en": "If you already know from a prior home inspection or electrician (without opening the panel door), does your electrical panel have open breaker capacity or look mostly full?",
+            "es": "Si ya lo sabe por una inspección previa o un electricista (sin abrir la puerta del panel), ¿su tablero eléctrico tiene capacidad disponible o está casi lleno?"
           },
           "why_public": {
             "en": "Full panels or lower-amp services may need tandem breakers, a subpanel, a smart EV load-management controller, or a lower-amperage EVSE setting.",
@@ -10987,8 +10987,8 @@
             "es": "Zonas con pintura suelta o madera expuesta"
           },
           "ask": {
-            "en": "Add a closer photo of any peeling paint, cracked caulk, stucco hairline cracks, or weathered window sills.",
-            "es": "Agregue una foto más cercana de pintura descascarada, sellador agrietado, grietas en estuco o marcos desgastados."
+            "en": "If it is safe to get near it, add a closer photo of any peeling paint, cracked caulk, stucco hairline cracks, or weathered window sills.",
+            "es": "Si es seguro acercarse, agregue una foto más cercana de pintura descascarada, sellador agrietado, grietas en estuco o marcos desgastados."
           }
         },
         {
@@ -11986,8 +11986,8 @@
             "es": "Base del poste o cerrojo del portón"
           },
           "ask": {
-            "en": "Add a close-up of the post base at ground level or the damaged gate hinges and latch.",
-            "es": "Agregue una foto cercana de la base del poste al nivel del suelo o de las bisagras y cerrojo dañados."
+            "en": "If it is safe to get near it, add a close-up of the post base at ground level or the damaged gate hinges and latch.",
+            "es": "Si es seguro acercarse, agregue una foto cercana de la base del poste al nivel del suelo o de las bisagras y cerrojo dañados."
           }
         },
         {
@@ -12477,8 +12477,8 @@
             "es": "Zoclos y umbrales de puertas interiores"
           },
           "ask": {
-            "en": "Add a close photo of an interior doorway threshold and baseboard trim so installers see clearance and trim height.",
-            "es": "Agregue una foto cercana de un umbral de puerta interior y el zoclo para ver la holgura y altura de molduras."
+            "en": "If it is safe to get near it, add a close photo of an interior doorway threshold and baseboard trim so installers see clearance and trim height.",
+            "es": "Si es seguro acercarse, agregue una foto cercana de un umbral de puerta interior y el zoclo para ver la holgura y altura de molduras."
           }
         }
       ],
@@ -12970,8 +12970,8 @@
             "es": "Acercamiento en puerta o rejilla"
           },
           "ask": {
-            "en": "Add a close-up at a doorway transition or floor vent so contractors can see the current floor layers.",
-            "es": "Agregue un acercamiento en una transición de puerta o rejilla de piso para identificar las capas actuales."
+            "en": "If it is safe to get near it, add a close-up at a doorway transition or floor vent so contractors can see the current floor layers.",
+            "es": "Si es seguro acercarse, agregue un acercamiento en una transición de puerta o rejilla de piso para identificar las capas actuales."
           }
         },
         {
@@ -15891,8 +15891,8 @@
             "es": "Acercamiento a cada tarea"
           },
           "ask": {
-            "en": "Take a clear close-up photo of each damaged door, wall hole, loose railing, trim piece, or mounting area.",
-            "es": "Tome un acercamiento claro de cada puerta dañada, hueco en pared, barandal flojo, moldura o zona de montaje."
+            "en": "If it is safe to get near it, take a clear close-up photo of each damaged door, wall hole, loose railing, trim piece, or mounting area.",
+            "es": "Si es seguro acercarse, tome un acercamiento claro de cada puerta dañada, hueco en pared, barandal flojo, moldura o zona de montaje."
           }
         },
         {
@@ -16333,8 +16333,8 @@
             "es": "Placa de modelo y serie"
           },
           "ask": {
-            "en": "Take a close photo of the model sticker on your indoor or outdoor unit.",
-            "es": "Tome una foto de cerca de la etiqueta de modelo en su unidad interior o exterior."
+            "en": "If it is safe to get near it, take a close photo of the model sticker on your indoor or outdoor unit.",
+            "es": "Si es seguro acercarse, tome una foto de cerca de la etiqueta de modelo en su unidad interior o exterior."
           }
         },
         {
@@ -16806,8 +16806,8 @@
             "es": "Unidad exterior y etiqueta"
           },
           "ask": {
-            "en": "Take a photo of the outdoor unit and a close shot of its metal specification plate.",
-            "es": "Tome una foto de la unidad exterior y una foto de cerca de su placa metálica de especificaciones."
+            "en": "If it is safe to get near it, take a photo of the outdoor unit and a close shot of its metal specification plate.",
+            "es": "Si es seguro acercarse, tome una foto de la unidad exterior y una foto de cerca de su placa metálica de especificaciones."
           }
         },
         {
@@ -20053,8 +20053,8 @@
             "es": "Arbustos, setos y jardineras"
           },
           "ask": {
-            "en": "Add a closer photo of overgrown hedges, weeded beds, or mulched areas that need pruning or refreshing.",
-            "es": "Agregue una foto más cercana de setos crecidos, jardineras con maleza o áreas que requieran poda o mantillo."
+            "en": "If it is safe to get near it, add a closer photo of overgrown hedges, weeded beds, or mulched areas that need pruning or refreshing.",
+            "es": "Si es seguro acercarse, agregue una foto más cercana de setos crecidos, jardineras con maleza o áreas que requieran poda o mantillo."
           }
         }
       ],
@@ -21260,8 +21260,8 @@
             "es": "Acercamiento a superficies afectadas"
           },
           "ask": {
-            "en": "Take a close photo showing the affected drywall, wood joists, insulation, or concrete surface.",
-            "es": "Tome una foto cercana mostrando la tablaroca, viguetas de madera, aislamiento o concreto afectado."
+            "en": "If it is safe to get near it, take a close photo showing the affected drywall, wood joists, insulation, or concrete surface.",
+            "es": "Si es seguro acercarse, tome una foto cercana mostrando la tablaroca, viguetas de madera, aislamiento o concreto afectado."
           }
         },
         {
@@ -22235,8 +22235,8 @@
             "es": "Vista cercana de la fuga o tubería"
           },
           "ask": {
-            "en": "Take a close photo of the leaking pipe fitting, valve, wet stain, or affected fixture.",
-            "es": "Tome una foto cercana de la unión con fuga, válvula, mancha de humedad o accesorio afectado."
+            "en": "If it is safe to get near it, take a close photo of the leaking pipe fitting, valve, wet stain, or affected fixture.",
+            "es": "Si es seguro acercarse, tome una foto cercana de la unión con fuga, válvula, mancha de humedad o accesorio afectado."
           }
         },
         {
@@ -25532,8 +25532,8 @@
             "es": "Tablero de control si existe"
           },
           "ask": {
-            "en": "If your system has an outdoor electrical box or alarm panel, take a clear photo of it.",
-            "es": "Si su sistema tiene una caja eléctrica o panel de alarma exterior, tome una foto clara."
+            "en": "From a safe distance without opening covers, photograph any outdoor electrical control box or alarm panel if present.",
+            "es": "Desde una distancia segura y sin abrir tapas, fotografíe cualquier caja eléctrica de control o tablero de alarma exterior si está presente."
           }
         },
         {
@@ -26026,8 +26026,8 @@
             "es": "Acercamiento del perfil del revestimiento"
           },
           "ask": {
-            "en": "If reachable safely from ground level, add a close-up of the siding texture, lap profile, and any exposed housewrap.",
-            "es": "Si es accesible desde el suelo, agregue un acercamiento de la textura, perfil de traslape y barrera expuesta."
+            "en": "If it is safe to get near it from ground level, add a close-up of the siding texture, lap profile, and any exposed housewrap.",
+            "es": "Si es seguro acercarse desde el suelo, agregue un acercamiento de la textura, perfil de traslape y barrera expuesta."
           }
         },
         {
@@ -26542,8 +26542,8 @@
             "es": "Acercamiento de revestimiento dañado"
           },
           "ask": {
-            "en": "If it is safe to reach from the ground, add a close-up of any cracked, warped, or peeling siding and trim.",
-            "es": "Si es seguro desde el suelo, agregue un acercamiento de cualquier zona agrietada, pandeada o descarapelada."
+            "en": "If it is safe to get near it from the ground, add a close-up of any cracked, warped, or peeling siding and trim.",
+            "es": "Si es seguro acercarse desde el suelo, agregue un acercamiento de cualquier zona agrietada, pandeada o descarapelada."
           }
         },
         {
@@ -28525,8 +28525,8 @@
       "media_guidance": {
         "media_mode": "essential",
         "video_walkthrough_prompt": {
-          "en": "Walk slowly from the leak origin through every wet room, panning along baseboards, ceilings below upper-floor leaks, and the nearest electrical panel.",
-          "es": "Recorra lentamente desde el origen de la fuga por cada habitación mojada enfocando zoclos, techos inferiores y acceso a tableros."
+          "en": "Only from dry, safe areas — never step into standing water near outlets, appliances, or electrical panels — pan slowly toward the water origin, lower walls, baseboards, and affected rooms.",
+          "es": "Solo desde áreas secas y seguras — nunca entre en agua estancada cerca de contactos, electrodomésticos ni tableros eléctricos — enfoque lentamente el origen del agua, muros bajos, zoclos y habitaciones afectadas."
         },
         "why_pro_needs_these": {
           "en": "Restoration estimators count wet rooms, affected finishes, and containment boundaries to size dehumidifiers, air movers, and tear-out crew hours accurately.",
@@ -28541,8 +28541,8 @@
             "es": "Zona de origen del agua"
           },
           "ask": {
-            "en": "Photograph where the water entered (under sink, water heater closet, ceiling stain, or basement wall).",
-            "es": "Fotografíe el punto de origen del agua (bajo fregadero, calentador, mancha en techo o muro de sótano)."
+            "en": "If it is safe to get near it, photograph where the water entered (under sink, water heater closet, ceiling stain, or basement wall) and never step into standing water near outlets or appliances.",
+            "es": "Si es seguro acercarse, fotografíe el punto de origen del agua (bajo fregadero, calentador, mancha en techo o muro de sótano) y nunca entre en agua estancada cerca de contactos o electrodomésticos."
           }
         },
         {
@@ -28563,8 +28563,8 @@
             "es": "Acercamiento a acabados mojados"
           },
           "ask": {
-            "en": "Add a close-up of cupped wood, swollen baseboards, sagging drywall, or standing water depth.",
-            "es": "Agregue un acercamiento de madera arqueada, zoclos hinchados, tablaroca vencida o nivel del agua."
+            "en": "If it is safe to get near it, add a close-up of cupped wood, swollen baseboards, or sagging drywall, and never step into standing water near outlets or appliances.",
+            "es": "Si es seguro acercarse, agregue un acercamiento de madera arqueada, zoclos hinchados o tablaroca vencida, y nunca entre en agua estancada cerca de contactos o electrodomésticos."
           }
         }
       ],

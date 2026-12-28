@@ -114,9 +114,26 @@ class Forms(TestCase):
         with self.assertRaises(KeyError):
             get_five_module_pack("unknown")
 
+    def test_physical_safety_media_and_photos(self):
+        import json, re
+        unsafe = re.compile(
+            r"open\s+(?:only\s+)?the\s+(?:hinged\s+)?(?:outer\s+)?(?:hinged\s+)?(?:panel|breaker|door)"
+            r"|open\s+the\s+panel|open\s+the\s+breaker|inside\s+the\s+breaker|remove\s+the\s+panel\s+cover"
+            r"|abra\s+(?:solo\s+)?la\s+puerta|abrir\s+el\s+panel|dentro\s+del\s+panel"
+            r"|walk\s+slowly\s+from\s+the\s+leak\s+origin\s+through\s+every\s+wet\s+room"
+            r"|recorra\s+lentamente\s+desde\s+el\s+origen\s+de\s+la\s+fuga\s+por\s+cada\s+habitaci",
+            re.I,
+        )
+        for row in list_five_module_packs():
+            pack = get_five_module_pack(row["pack_id"])
+            ser = json.dumps(pack, ensure_ascii=False)
+            self.assertIsNone(unsafe.search(ser), f"Unsafe photo/video prompt in {row['pack_id']}")
+        wd = json.dumps(get_five_module_pack("water_damage_restoration.repair"), ensure_ascii=False)
+        self.assertIn("never step into standing water near outlets or appliances", wd)
+
     def test_citation_cff(self):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.11.0"', cff)
+        self.assertIn('version: "1.11.1"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)
