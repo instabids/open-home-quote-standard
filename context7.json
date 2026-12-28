@@ -1,0 +1,11 @@
+{
+  "projectTitle": "Open Home Quote Standard",
+  "description": "Local English and Spanish form definitions, a pack compatibility schema and the v1 form exchange profile.",
+  "folders": ["docs", "examples", "ohqs_schema"],
+  "excludeFiles": ["forms.json"],
+  "rules": [
+    "Use getForm or get_form for the exact pack_id. Resolve conditional questions locally.",
+    "Match pack_id and pack_version before linking the hosted reference form. A local definition alone cannot establish hosted availability.",
+    "Render text in the selected language and preserve an explicit unsure answer. Do not collect contact details or send a project."
+  ]
+}

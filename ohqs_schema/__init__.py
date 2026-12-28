@@ -1,0 +1,62 @@
+"""Read-only Open Home Quote Standard form definitions, without network requests."""
+
+import json
+import re
+from copy import deepcopy
+from importlib.resources import files
+
+__all__ = ["get_form", "list_forms", "get_schema", "visible_questions"]
+__version__ = "1.0.0"
+
+
+def _read(name):
+    return json.loads(files(__package__).joinpath(name).read_text(encoding="utf-8"))
+
+
+_CATALOG = {record["pack_id"]: record for record in _read("forms.json")}
+
+
+def get_schema(kind="form"):
+    """Return a fresh JSON Schema for a public form or a compatible source pack."""
+    if kind not in ("pack", "form"):
+        raise ValueError("Expected form or pack")
+    return _read(kind + ".v1.schema.json")
+
+
+def list_forms():
+    """Return metadata, ordered by pack id."""
+    names = ("pack_id", "pack_version", "job_mode", "reviewed_on", "trade")
+    return [{k: deepcopy(row[k]) for k in names} for row in _CATALOG.values()]
+
+
+def get_form(pack_id):
+    """Return a copy. Unknown pack identifiers raise KeyError."""
+    if not isinstance(pack_id, str) or pack_id not in _CATALOG:
+        raise KeyError("Unknown pack_id")
+    return deepcopy(_CATALOG[pack_id])
+
+
+def _tokens(value):
+    return " " + re.sub(r"[\W_]+", " ", value.lower()).strip() + " "
+
+
+def visible_questions(pack_id, answers=None):
+    """Resolve conditional fields against earlier visible answers in memory."""
+    if answers is None:
+        answers = {}
+    if not isinstance(answers, dict):
+        raise TypeError("Expected answers keyed by question id")
+    seen = {}
+    for question in get_form(pack_id)["questions"]:
+        rule = question.get("when")
+        if rule:
+            parent = seen.get(rule["question"])
+            answer = answers.get(rule["question"])
+            if not parent or not isinstance(answer, str) or not answer.strip():
+                continue
+            options = parent["answer"].get("options", [])
+            text = _tokens(next((o["en"] for o in options if answer in (o["en"], o["es"])), answer))
+            if not any(_tokens(phrase) in text for phrase in rule["any_of"]):
+                continue
+        seen[question["id"]] = question
+    return list(seen.values())

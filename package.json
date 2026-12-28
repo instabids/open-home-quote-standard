@@ -1,0 +1,57 @@
+{
+  "name": "@ohqs/schema",
+  "version": "1.0.0",
+  "description": "Local English and Spanish home project form definitions and JSON Schemas for the Open Home Quote Standard v1.",
+  "author": "InstaBids Labs, Inc.",
+  "license": "MIT AND CC-BY-4.0",
+  "homepage": "https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/instabids/open-home-quote-standard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/instabids/open-home-quote-standard/issues"
+  },
+  "keywords": [
+    "ohqs",
+    "open-home-quote-standard",
+    "json-schema",
+    "home-improvement",
+    "contractor-quotes",
+    "bilingual-forms",
+    "instabids"
+  ],
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    },
+    "./form.schema.json": "./ohqs_schema/form.v1.schema.json",
+    "./pack.schema.json": "./ohqs_schema/pack.v1.schema.json",
+    "./forms.json": "./ohqs_schema/forms.json"
+  },
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "index.d.ts",
+    "ohqs_schema/*.json",
+    "LICENSE",
+    "DATA-LICENSE.md",
+    "docs/RFC-0001.md",
+    "examples/roof.replacement.json"
+  ],
+  "scripts": {
+    "test": "node --test tests/forms.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

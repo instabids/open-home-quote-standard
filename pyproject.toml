@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ohqs-schema"
+version = "1.0.0"
+description = "Local English and Spanish home project form definitions and JSON Schemas for the Open Home Quote Standard v1."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "InstaBids Labs, Inc."}]
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "DATA-LICENSE.md"]
+keywords = ["ohqs", "open-home-quote-standard", "json-schema", "home-improvement", "instabids"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/instabids/open-home-quote-standard"
+Repository = "https://github.com/instabids/open-home-quote-standard"
+Issues = "https://github.com/instabids/open-home-quote-standard/issues"
+Reference = "https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder"
+
+[tool.setuptools]
+packages = ["ohqs_schema"]
+
+[tool.setuptools.package-data]
+ohqs_schema = ["*.json"]

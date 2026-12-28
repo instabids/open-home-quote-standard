@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  node-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: ["18", "20", "22"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run Node tests
+        run: node --test tests/forms.test.mjs
+      - name: Pack tarball smoke check
+        run: npm pack --dry-run
+
+  python-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run Python tests
+        run: python -m unittest discover -s tests -p test_forms.py
+      - name: Validate JSON Schemas (Draft 2020-12)
+        run: |
+          python -m pip install --quiet jsonschema
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          form_schema = json.loads(Path("ohqs_schema/form.v1.schema.json").read_text())
+          pack_schema = json.loads(Path("ohqs_schema/pack.v1.schema.json").read_text())
+          forms = json.loads(Path("ohqs_schema/forms.json").read_text())
+          fv = Draft202012Validator(form_schema, format_checker=FormatChecker())
+          pv = Draft202012Validator(pack_schema, format_checker=FormatChecker())
+          assert len(forms) == 47
+          for f in forms:
+              fv.validate(f)
+              pv.validate(f)
+          print(f"Validated {len(forms)} forms against both Draft 2020-12 schemas.")
+          PY

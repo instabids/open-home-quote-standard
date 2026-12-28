@@ -1,0 +1,273 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Home Quote Standard v1 — pack form compatibility",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "pack_id",
+    "pack_version",
+    "license",
+    "job_mode",
+    "reviewed_on",
+    "trade",
+    "questions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "pack_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{1,63}\\.(repair|replacement|installation|renovation|maintenance)$"
+    },
+    "pack_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "job_mode": {
+      "enum": [
+        "repair",
+        "replacement",
+        "installation",
+        "renovation",
+        "maintenance"
+      ]
+    },
+    "reviewed_on": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "trade": {
+      "type": "object",
+      "required": [
+        "public_slug"
+      ],
+      "properties": {
+        "public_slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 25,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "order",
+          "priority",
+          "label",
+          "ask",
+          "answer"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/key"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "priority": {
+            "enum": [
+              "changes_scope",
+              "helps_compare",
+              "nice_to_know"
+            ]
+          },
+          "label": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "ask": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "answer": {
+            "type": "object",
+            "required": [
+              "type",
+              "unsure_ok"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "choice",
+                  "text",
+                  "measurement",
+                  "yes_no"
+                ]
+              },
+              "options": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "$ref": "#/$defs/bilingual"
+                },
+                "minItems": 2,
+                "uniqueItems": true
+              },
+              "unsure_ok": {
+                "const": true
+              }
+            },
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "choice"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "options"
+              ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "options"
+                ]
+              }
+            }
+          },
+          "when": {
+            "$ref": "#/$defs/when"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "key": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{2,47}$"
+    },
+    "bilingual": {
+      "type": "object",
+      "required": [
+        "en",
+        "es"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "es": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "when": {
+      "type": "object",
+      "required": [
+        "question",
+        "any_of"
+      ],
+      "properties": {
+        "question": {
+          "$ref": "#/$defs/key"
+        },
+        "any_of": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "minLength": 2
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "job_mode": {
+            "const": "repair"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pack_id": {
+            "pattern": "\\.repair$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "job_mode": {
+            "const": "replacement"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pack_id": {
+            "pattern": "\\.replacement$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "job_mode": {
+            "const": "installation"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pack_id": {
+            "pattern": "\\.installation$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "job_mode": {
+            "const": "renovation"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pack_id": {
+            "pattern": "\\.renovation$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "job_mode": {
+            "const": "maintenance"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pack_id": {
+            "pattern": "\\.maintenance$"
+          }
+        }
+      }
+    }
+  ]
+}
