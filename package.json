@@ -1,6 +1,6 @@
 {
   "name": "@ohqs/schema",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Local English and Spanish home project form definitions and JSON Schemas for the Open Home Quote Standard v1.",
   "author": "InstaBids Labs, Inc.",
   "license": "MIT AND CC-BY-4.0",
@@ -36,7 +36,8 @@
     "./form.schema.json": "./ohqs_schema/form.v1.schema.json",
     "./pack.schema.json": "./ohqs_schema/pack.v1.schema.json",
     "./forms.json": "./ohqs_schema/forms.json",
-    "./city-overlays.v1.json": "./ohqs_schema/city-overlays.v1.json"
+    "./city-overlays.v1.json": "./ohqs_schema/city-overlays.v1.json",
+    "./five-module-packs.v1.json": "./ohqs_schema/five-module-packs.v1.json"
   },
   "files": [
     "index.cjs",

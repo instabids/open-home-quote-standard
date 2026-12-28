@@ -2,9 +2,11 @@ from unittest import TestCase
 from urllib.parse import urlparse
 from ohqs_schema import (
     get_city_overlay,
+    get_five_module_pack,
     get_form,
     get_schema,
     list_city_overlays,
+    list_five_module_packs,
     list_forms,
     visible_questions,
 )
@@ -51,12 +53,16 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 12)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 12)
+        self.assertEqual(len(overlays), 22)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 22)
         pack_ids = {f["pack_id"] for f in list_forms()}
-        allowed_states = {"FL", "VA", "CA", "AZ", "TX"}
+        allowed_states = {"FL", "VA", "CA", "AZ", "TX", "MN", "WA"}
         lhp_count = sum(1 for o in overlays if o["city"] == "Lighthouse Point" and o["state"] == "FL")
-        self.assertEqual(lhp_count, 7)
+        austin_count = sum(1 for o in overlays if o["city"] == "Austin" and o["state"] == "TX")
+        seattle_count = sum(1 for o in overlays if o["city"] == "Seattle" and o["state"] == "WA")
+        self.assertEqual(lhp_count, 8)
+        self.assertEqual(austin_count, 3)
+        self.assertEqual(seattle_count, 4)
 
         for row in overlays:
             self.assertIn(row["state"], allowed_states)
@@ -80,3 +86,19 @@ class Forms(TestCase):
 
         with self.assertRaises(KeyError):
             get_city_overlay("unknown")
+
+    def test_five_module_packs(self):
+        packs = list_five_module_packs()
+        self.assertEqual(len(packs), 16)
+        self.assertEqual(len({p["pack_id"] for p in packs}), 16)
+        for row in packs:
+            self.assertGreater(row["variants_count"], 0)
+            pack = get_five_module_pack(row["pack_id"])
+            self.assertEqual(pack["license"], "CC-BY-4.0")
+            self.assertGreater(len(pack["material_system_variants"]), 0)
+            self.assertGreater(len(pack["site_measurements"]), 0)
+            self.assertGreater(len(pack["scope_items"]), 0)
+            pack["scope_items"].clear()
+            self.assertTrue(get_five_module_pack(row["pack_id"])["scope_items"])
+        with self.assertRaises(KeyError):
+            get_five_module_pack("unknown")

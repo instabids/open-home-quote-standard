@@ -12,8 +12,10 @@ __all__ = [
     "visible_questions",
     "list_city_overlays",
     "get_city_overlay",
+    "list_five_module_packs",
+    "get_five_module_pack",
 ]
-__version__ = "1.1.0"
+__version__ = "1.2.0"
 
 
 def _read(name):
@@ -22,6 +24,7 @@ def _read(name):
 
 _CATALOG = {record["pack_id"]: record for record in _read("forms.json")}
 _OVERLAYS = {record["overlay_id"]: record for record in _read("city-overlays.v1.json")["overlays"]}
+_FIVE_MODULE_PACKS = {record["pack_id"]: record for record in _read("five-module-packs.v1.json")["packs"]}
 
 
 def get_schema(kind="form"):
@@ -64,6 +67,34 @@ def get_city_overlay(overlay_id):
     if not isinstance(overlay_id, str) or overlay_id not in _OVERLAYS:
         raise KeyError("Unknown overlay_id")
     return deepcopy(_OVERLAYS[overlay_id])
+
+
+def list_five_module_packs():
+    """Return summary metadata for published 5-module trade packs."""
+    return [
+        {
+            "pack_id": row["pack_id"],
+            "pack_version": row["pack_version"],
+            "blueprint_version": row["blueprint_version"],
+            "job_mode": row["job_mode"],
+            "trade": deepcopy(row["trade"]),
+            "reviewed_on": row["reviewed_on"],
+            "variants_count": len(row["material_system_variants"]),
+            "photos_count": len(row["photos"]),
+            "site_measurements_count": len(row["site_measurements"]),
+            "scope_items_count": len(row["scope_items"]),
+            "questions_count": len(row["questions"]),
+            "exclusions_count": len(row["exclusions"]),
+        }
+        for row in _FIVE_MODULE_PACKS.values()
+    ]
+
+
+def get_five_module_pack(pack_id):
+    """Return a copy of one published 5-module trade pack."""
+    if not isinstance(pack_id, str) or pack_id not in _FIVE_MODULE_PACKS:
+        raise KeyError("Unknown five-module pack_id")
+    return deepcopy(_FIVE_MODULE_PACKS[pack_id])
 
 
 def _tokens(value):

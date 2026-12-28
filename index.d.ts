@@ -45,9 +45,43 @@ export interface CityOverlay extends CityOverlaySummary {
   public_disclaimer: string;
   license: "CC-BY-4.0";
 }
+export interface FiveModulePackSummary {
+  pack_id: string;
+  pack_version: number;
+  blueprint_version: string;
+  job_mode: "maintenance" | "repair" | "replacement" | "installation" | "renovation";
+  trade: {public_slug: string};
+  reviewed_on: string;
+  variants_count: number;
+  photos_count: number;
+  site_measurements_count: number;
+  scope_items_count: number;
+  questions_count: number;
+  exclusions_count: number;
+}
+export interface FiveModulePack {
+  schema_version: "1.0";
+  pack_id: string;
+  pack_version: number;
+  blueprint_version: string;
+  job_mode: "maintenance" | "repair" | "replacement" | "installation" | "renovation";
+  trade: {public_slug: string};
+  reviewed_on: string;
+  license: "CC-BY-4.0";
+  material_system_variants: Array<Record<string, unknown>>;
+  media_guidance: Record<string, unknown>;
+  photos: Array<Record<string, unknown>>;
+  site_measurements: Array<Record<string, unknown>>;
+  scope_items: Array<Record<string, unknown>>;
+  questions: Question[];
+  exclusions: Array<Record<string, unknown>>;
+  sources: Array<{id: string, title: string, publisher: string, url: string, checked_on: string}>;
+}
 export function getForm(packId: string): Form;
 export function listForms(): FormSummary[];
 export function getSchema(kind?: "form" | "pack"): Record<string, unknown>;
 export function visibleQuestions(packId: string, answers?: Record<string, string | null>): Question[];
 export function listCityOverlays(): CityOverlaySummary[];
 export function getCityOverlay(overlayId: string): CityOverlay;
+export function listFiveModulePacks(): FiveModulePackSummary[];
+export function getFiveModulePack(packId: string): FiveModulePack;

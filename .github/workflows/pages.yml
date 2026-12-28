@@ -25,6 +25,7 @@ jobs:
           cp site/index.html _site/index.html
           cp ohqs_schema/forms.json _site/forms.json
           cp ohqs_schema/city-overlays.v1.json _site/city-overlays.v1.json
+          cp ohqs_schema/five-module-packs.v1.json _site/five-module-packs.v1.json
           cp ohqs_schema/form.v1.schema.json _site/form.v1.schema.json
           cp ohqs_schema/pack.v1.schema.json _site/pack.v1.schema.json
           touch _site/.nojekyll

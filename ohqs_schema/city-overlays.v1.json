@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 12,
+  "total_overlays": 22,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -314,6 +314,53 @@
       "license": "CC-BY-4.0"
     },
     {
+      "overlay_id": "fl-lighthouse-point__pool",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "pool-builder",
+      "pack_ids": [
+        "swimming_pool.installation",
+        "swimming_pool.renovation"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "City of Lighthouse Point Swimming Pool Permit Requirements",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Swimming pool projects in Lighthouse Point require two sets of signed/sealed pool and deck plans by the Designer of Record, two copies of the Pool Safety Act device selection, a property survey (+ zoning affidavit if >12 months old), fence permit/verification, and separate plumbing/mechanical permits for pool heaters.",
+        "es": "Los proyectos de alberca en Lighthouse Point requieren dos juegos de planos firmados y sellados por el diseñador de registro, dos copias de la Ley de Seguridad de Albercas indicando el dispositivo elegido, plano topográfico, permiso/verificación de cerca y permisos separados para calentador."
+      },
+      "submittal_checklist": [
+        "Two sets of signed and sealed plans by the Designer of Record for pool and deck",
+        "Two copies of the Pool Safety Act indicating the safety device type used",
+        "Fence permit application OR survey marking existing fence location, permit number, height, and material",
+        "Property survey (+ zoning affidavit if survey is more than 12 months old)",
+        "Separate plumbing and/or mechanical permit if a pool heater is shown on plans"
+      ],
+      "technical_rules": [
+        "Pool barrier/safety device compliance and separate mechanical/plumbing permits for heated pools"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_pool_permit_pdf",
+          "quote": "Two sets of plans signed and sealed by the Designer of Record for the pool and the deck"
+        },
+        {
+          "source_id": "lhp_fl_pool_permit_pdf",
+          "quote": "Two copies of the Pool Safety Act with what type of safety device will be used is indicated"
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/1056/Pool-Requirements-PDF"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_pool_permit_pdf": "6318740f10b58cab8cbc1cc6bb896e1fd9a5b4ddfc83e85b6376de3eb1b40d29"
+      },
+      "public_disclaimer": "State statute, agency rule, and local permit examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local permit office or consult a qualified local professional. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
       "overlay_id": "fl-lighthouse-point__solar",
       "city": "Lighthouse Point",
       "state": "FL",
@@ -572,6 +619,491 @@
         "odessa_tx_electrical_packet": "96c44673a52fba5823ef5aa1da2ddfb9d91a67e0b97bf49ebd56fdc949d936fe"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Odessa Building Inspection. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "mn-bloomington__roof-and-siding",
+      "city": "Bloomington",
+      "state": "MN",
+      "county": "Hennepin",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "siding.replacement",
+        "siding.repair"
+      ],
+      "local_building_department": "City of Bloomington Building and Inspections Division",
+      "ordinance_or_packet": "City of Bloomington Building Inspections FAQ (Roofing & Siding Permits)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Bloomington requires a residential roofing/siding permit whenever replacing more than one square (100 square feet) of roofing, a house wrap inspection prior to installing new siding, manufacturer-specified roof venting, and ice barriers on attached garages and detached heated garages.",
+        "es": "Bloomington exige permiso residencial de techado o revestimiento al reemplazar más de un cuadro (100 pies cuadrados) de techo, inspección de barrera impermeable (house wrap) antes de instalar revestimiento nuevo, ventilación según fabricante y barrera contra hielo en cocheras adjuntas o independientes con calefacción."
+      },
+      "submittal_checklist": [
+        "Residential roofing/siding permit for work exceeding 100 sq ft (one square)",
+        "House wrap inspection prior to siding installation, final building inspection, and ice-barrier compliance for attached or detached heated garages"
+      ],
+      "technical_rules": [
+        "Permit triggered whenever replacing more than one square (100 sq ft) of roofing; maximum one existing layer of asphalt shingles may be roofed over",
+        "House wrap inspection required prior to installing new siding (and prior to any fanfold); follow roofing and ice-barrier manufacturer venting specs"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "bloomington_mn_bldg_faq",
+          "quote": "Whenever you are replacing more than one square (100 square foot area) of roofing, a residential roofing/siding permit is required."
+        },
+        {
+          "source_id": "bloomington_mn_bldg_faq",
+          "quote": "A house wrap inspection performed by a City of Bloomington inspector is required prior to installing the new siding."
+        },
+        {
+          "source_id": "bloomington_mn_bldg_faq",
+          "quote": "An ice barrier is required for all attached garages and for all detached heated garages."
+        }
+      ],
+      "source_urls": [
+        "https://www.bloomingtonmn.gov/bldg/frequently-asked-questions"
+      ],
+      "capture_sha256s": {
+        "bloomington_mn_bldg_faq": "e66f8c69f56ecf1592ccd0a01d40ed9a464fee44de4d58aed4d0cd17180cb637"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Bloomington Building and Inspections Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-abilene__irc-garage-and-exterior",
+      "city": "Abilene",
+      "state": "TX",
+      "county": "Taylor",
+      "trade_slug": "drywall-contractor",
+      "pack_ids": [
+        "drywall.installation",
+        "drywall.repair",
+        "foundation.repair",
+        "roof.replacement"
+      ],
+      "local_building_department": "City of Abilene Building Inspection Division",
+      "ordinance_or_packet": "City of Abilene 2021 International Residential Code Summary & Amendments",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Abilene's 2021 IRC local amendments enforce garage-to-dwelling opening protection (R302.5.1), standard foundation design per Figure 18-1-E (R401.1; professional engineer design for clear spans over 24 ft under R106.1), and a roofing permit threshold for re-roofing over 5 squares (R105.2 #11).",
+        "es": "Las enmiendas locales del IRC 2021 de Abilene exigen protección de aberturas entre cochera y vivienda (R302.5.1), diseño estándar de cimentación según la Figura 18-1-E (R401.1; ingeniero profesional para claros mayores de 24 pies bajo R106.1) y permiso para retejado mayor de 5 cuadros (R105.2 #11)."
+      },
+      "submittal_checklist": [
+        "Building permit for re-roofing over 5 squares (R105.2 #11) and structural/foundation work (professional engineer design required for clear spans exceeding 24 ft under R106.1)",
+        "IRC 2021 R302.5.1 garage-to-dwelling opening protection and R401.1 Figure 18-1-E standard foundation compliance"
+      ],
+      "technical_rules": [
+        "2021 IRC R302.5.1: no openings from private garage directly into sleeping rooms; solid wood/steel >=1-3/8 in or 20-min fire-rated self-latching doors between garage and dwelling",
+        "2021 IRC R401.1 & R106.1: standard 1- and 2-story foundations exempt from PE design must follow Figure 18-1-E; clear spans over 24 ft require professional engineer design",
+        "2021 IRC R105.2 #11: re-roofing 5 squares or less is exempt from a permit; larger re-roofs require a permit"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "abilene_tx_irc_2021_summary",
+          "quote": "R302.5.1 Opening protection. Openings from a private garage directly into a room used for"
+        },
+        {
+          "source_id": "abilene_tx_irc_2021_summary",
+          "quote": "Standard foundation design acceptable for one and two story buildings exempt from an engineer design, shall be designed in accordance with design figure 18-1-E."
+        },
+        {
+          "source_id": "abilene_tx_irc_2021_summary",
+          "quote": "11. When re-roofing 5 squares or less."
+        }
+      ],
+      "source_urls": [
+        "https://www.abilenetx.gov/DocumentCenter/View/3229/2021-International-Residential-Building-Code-PDF"
+      ],
+      "capture_sha256s": {
+        "abilene_tx_irc_2021_summary": "f4e4788cc8555b2d4408f8d16c2911d4fa4c58acf252b1a27266fe1f40c322cc"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Abilene Building Inspection Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-austin__roof-siding-and-minor-repairs",
+      "city": "Austin",
+      "state": "TX",
+      "county": "Travis",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "siding.replacement",
+        "drywall.repair",
+        "foundation.repair",
+        "insulation.installation"
+      ],
+      "local_building_department": "City of Austin Development Services Department",
+      "ordinance_or_packet": "City of Austin Development Services: Work Exempt from Building Permits & Residential Express Permits (Minor Repairs)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Austin exempts routine residential roof covering/asphalt shingle replacement unless the property is in the Wildland-Urban Interface (WUI) with >=50% roof replacement or roof decking repair exceeds 128 sq ft; drywall, siding, and foundation repairs <=128 sq ft (non-fire-rated/non-shear/non-wet-surround) are exempt, while larger minor repairs and insulation adding/removing qualify for 1-business-day Residential Express Permits (floodplain/historic checks apply).",
+        "es": "Austin exime el reemplazo rutinario de cubierta de techo salvo en zona Wildland-Urban Interface (WUI) con >=50% del techo o reemplazo de tablero >128 pies cuadrados; reparaciones de tablaroca, revestimiento y cimentación <=128 pies cuadrados están exentas, mientras que reparaciones mayores y aislamiento califican para Permiso Exprés Residencial."
+      },
+      "submittal_checklist": [
+        "Check Austin FloodPro floodplain status and Wildland-Urban Interface (WUI) / Historic District status before assuming exemption",
+        "For Residential Express Permits (>128 sq ft drywall/siding/roof decking, insulation adding/removing, size-for-size windows, or non-relocating bath/kitchen surround remodels): submit AB+C web form + color photos of each side and full front elevation",
+        "List any needed Plumbing, Electrical, or Mechanical trade permits on the Express Permit application"
+      ],
+      "technical_rules": [
+        "Roofing: asphalt shingle or non-structural roof covering replacement is exempt EXCEPT in WUI areas when 50% or more is replaced, or when roof decking replacement exceeds 128 sq ft",
+        "Drywall/siding/foundation: repairs <=128 sq ft (drywall not part of fire-rated, shear-wall, or tub/shower surround) are exempt; Express Permit covers drywall/siding >128 sq ft and foundation repairs not increasing impervious cover >128 sq ft (smoke/CO alarms must meet code)",
+        "All work exempt from a building permit must still comply with applicable Austin Building Codes and City Codes"
+      ],
+      "prohibited_areas": [
+        "Floodplain properties may require permits even for otherwise exempt residential work"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "austin_tx_work_exempt",
+          "quote": "Asphalt shingles that replace existing asphalt shingles, unless the property is located in the Wildland-Urban Interface area and 50% or more of the roofing is being replaced."
+        },
+        {
+          "source_id": "austin_tx_work_exempt",
+          "quote": "A gypsum board repair that does not exceed 128 square feet, is not part of a fire-resistance-rated construction assembly, a shear-wall assembly, or a tub and shower surround."
+        },
+        {
+          "source_id": "austin_tx_express_permits",
+          "quote": "The turnaround time to issue most Express Permits is one business day."
+        }
+      ],
+      "source_urls": [
+        "https://www.austintexas.gov/page/work-exempt-building-permits",
+        "https://www.austintexas.gov/page/express-permits"
+      ],
+      "capture_sha256s": {
+        "austin_tx_work_exempt": "658f7a1bd16fd7c8daea5999d0b09cd1caf5ea04553d6967595e9d607270c6e6",
+        "austin_tx_express_permits": "5bb22abd5ed7d6b3de17dced75ab5c20a7d9dc91cdc9593aa80cfd3f0d78a9b9"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Austin Development Services Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-austin__fence-deck-and-concrete",
+      "city": "Austin",
+      "state": "TX",
+      "county": "Travis",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "deck.installation",
+        "deck.repair",
+        "concrete.installation",
+        "swimming_pool.installation"
+      ],
+      "local_building_department": "City of Austin Development Services Department",
+      "ordinance_or_packet": "City of Austin Development Services: Residential Building Work Exempt from Permits (Title 25 / Ch. 25-12)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Outside flood hazard areas, Austin exempts residential fences <=7 ft high, private sidewalks/driveways/concrete flatwork outside public right-of-way, detached non-egress decks <=200 sq ft and <=30 in above grade, non-structural deck-board-only repairs, and prefabricated pools <24 in deep (permanent or deeper pools require permits under 2024 ISPSC).",
+        "es": "Fuera de zonas inundables, Austin exime cercas residenciales <=7 pies, banquetas/entradas/losas de concreto fuera de vía pública, tarimas independientes <=200 pies cuadrados y <=30 pulgadas de altura, cambios no estructurales de tablas y albercas prefabricadas <24 pulgadas de profundidad."
+      },
+      "submittal_checklist": [
+        "Verify floodplain status via Austin FloodPro before starting work (flood hazard zones remove standard exemptions)",
+        "Verify public right-of-way boundaries before pouring driveway aprons or sidewalks",
+        "Submit full residential permit for attached decks, decks >200 sq ft or >30 in high, fences >7 ft, or swimming pools >=24 in deep"
+      ],
+      "technical_rules": [
+        "Fences <=7 ft high outside flood hazard areas are permit-exempt (still must follow Austin zoning/fencing rules)",
+        "Sidewalks, driveways, and concrete flatwork outside the public right-of-way are permit-exempt",
+        "Detached decks <=200 sq ft and <=30 in above grade (non-egress, non-floodplain) and non-structural deck-board repairs (excluding guardrails/handrails) are permit-exempt",
+        "Swimming pools: only prefabricated pools <24 in deep are exempt; pools covered under 2024 ISPSC Section 801.1 require permits"
+      ],
+      "prohibited_areas": [
+        "Public right-of-way concrete work is not exempt",
+        "Flood hazard areas override standard residential permit exemptions"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "austin_tx_work_exempt",
+          "quote": "Unless located within a flood hazard area, a fence that is not over 7 feet (2,133.6 mm) high."
+        },
+        {
+          "source_id": "austin_tx_work_exempt",
+          "quote": "A sidewalk, driveway, or concrete flatwork that is not located in the public right-of-way."
+        },
+        {
+          "source_id": "austin_tx_work_exempt",
+          "quote": "A deck that is no more than 200 square feet (18.58 m2 ) in area, is no more than 30 inches (762 mm) above grade at any point, is not attached to a dwelling or townhouse, does not provide egress from the dwelling, and is not located within a flood hazard area."
+        }
+      ],
+      "source_urls": [
+        "https://www.austintexas.gov/page/work-exempt-building-permits"
+      ],
+      "capture_sha256s": {
+        "austin_tx_work_exempt": "658f7a1bd16fd7c8daea5999d0b09cd1caf5ea04553d6967595e9d607270c6e6"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Austin Development Services Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-austin__hvac-plumbing-and-backup-power",
+      "city": "Austin",
+      "state": "TX",
+      "county": "Travis",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "hvac.repair",
+        "water_heater.replacement",
+        "plumbing.replacement",
+        "electrical_panel.replacement",
+        "residential_solar.installation"
+      ],
+      "local_building_department": "City of Austin Development Services Department",
+      "ordinance_or_packet": "City of Austin Development Services: Stand-Alone MEP Trade Permits, Exemptions & Texas SB 1202 Home Backup Power",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Austin issues Stand-Alone Mechanical, Electrical, Plumbing, and Change-Out permits for single-family trade work unrelated to a building permit (valid 180 days per passing inspection). New or replacement tubs/showers are explicitly not permit-exempt, while replacing supply/return duct runs and exhaust ducts <15 ft is exempt; Texas SB 1202 (eff. 2025-09-01) provides a 3-business-day third-party compliance path for home backup power (generators, solar, batteries <=600V), while Austin Energy interconnection and separate shutdown/gas permits still apply.",
+        "es": "Austin emite permisos independientes mecánicos, eléctricos, de plomería y reemplazo de equipos para viviendas unifamiliares (vigentes 180 días por inspección aprobada). El reemplazo de tinas/regaderas no está exento; Texas SB 1202 (vigente desde 2025-09-01) ofrece emisión en 3 días hábiles con revisión de terceros para respaldo eléctrico doméstico <=600V, manteniéndose las políticas de Austin Energy y permisos separados de corte eléctrico o gas."
+      },
+      "submittal_checklist": [
+        "Apply via Austin Build + Connect (AB+C) Portal for Stand-Alone Trade Permits (Mechanical, Electrical, Plumbing, or Change-Out)",
+        "Schedule inspection before the 181st day after activation (each passing inspection extends expiration 180 days)",
+        "For Texas SB 1202 backup power (generator/solar/battery <=600V): upload Third-Party Review Compliance Letter at application and Third-Party Inspection Approval Letter at final inspection (plus separate Electrical permit if shutdown needed and Plumbing permit if natural gas/propane is used)"
+      ],
+      "technical_rules": [
+        "Plumbing exemptions cover stopping leaks, clearing stoppages, and exposed trap/faucet/supply-valve swaps, but new or replacement showers, tubs, or tub-shower combinations are NOT exempt",
+        "Mechanical exemptions cover replacing supply/return duct runs, adding supply registers on existing duct runs, and exhaust/dryer ducts under 15 ft",
+        "Texas SB 1202 (eff. Sept. 1, 2025): permits for <=600V residential backup power with third-party compliance letters issue within 3 business days; Austin Energy retains municipal utility interconnection/tariff authority under SB 1202 §247.0025.b"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "austin_tx_work_exempt",
+          "quote": "For purposes of Section 104.2, a new installation or replacement of a shower, tub, or combination tub and shower is not exempt from the permit requirements of this code."
+        },
+        {
+          "source_id": "austin_tx_standalone_mep",
+          "quote": "Once a permit is activated, it expires on the 181 st day if the project has not been scheduled nor received an inspection."
+        },
+        {
+          "source_id": "austin_tx_standalone_mep",
+          "quote": "Texas Senate Bill 1202 (SB 1202) became law on September 1, 2025. It allows third-party professionals to review and inspect home backup power installations, like generators and battery storage, up to 600 volts for one- or two-family homes."
+        }
+      ],
+      "source_urls": [
+        "https://www.austintexas.gov/page/work-exempt-building-permits",
+        "https://www.austintexas.gov/page/apply-standalone-permit"
+      ],
+      "capture_sha256s": {
+        "austin_tx_work_exempt": "658f7a1bd16fd7c8daea5999d0b09cd1caf5ea04553d6967595e9d607270c6e6",
+        "austin_tx_standalone_mep": "7f3c2f9fe07335724f6070cb49342218f2d3446c8166db29f3ce28b320da3287"
+      },
+      "public_disclaimer": "State statute, agency rule, and local permit examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local permit office or consult a qualified local professional. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wa-seattle__deck",
+      "city": "Seattle",
+      "state": "WA",
+      "county": "King",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "deck.repair"
+      ],
+      "local_building_department": "Seattle Department of Construction & Inspections (SDCI)",
+      "ordinance_or_packet": "Seattle SDCI: Common Projects — Residential Decks (Seattle Residential Code Ch. 5 / Sec. R507.9.1.3)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Seattle SDCI requires a permit for any deck more than 18 inches above ground, any roof deck, or any deck in an Environmentally Critical Area (ECA). Most standard decks qualify for a Subject-to-Field-Inspection (STFI) permit, while decks >8 ft high, >750 sq ft, with beams >=14 ft, solid-surface flooring, roof decks, or ECA sites require an Addition/Alteration permit.",
+        "es": "Seattle SDCI exige permiso para cualquier tarima a más de 18 pulgadas sobre el suelo, en azotea o en Área Ambientalmente Crítica (ECA). La mayoría califica para permiso STFI, mientras que tarimas >8 pies de alto, >750 pies cuadrados, con vigas >=14 pies, piso sólido o en ECA requieren permiso de ampliación/alteración."
+      },
+      "submittal_checklist": [
+        "Check Environmentally Critical Area (ECA) status (pre-application site visit required before applying in/near an ECA)",
+        "Verify lot coverage (decks >36 in count toward 50% NR1–NR3 lot coverage cap) and property-line setbacks (decks >18 in high)",
+        "Submit STFI permit or Addition/Alteration permit drawings showing 60 psf live load, seismic ledger connection, guards, and stair geometry"
+      ],
+      "technical_rules": [
+        "Minimum structural live load design is 60 pounds per square foot",
+        "House-attached ledgers must follow Seattle Residential Code Sec. R507.9.1.3 prescriptive seismic connection standards (or engineer design)",
+        "Guardrails required if deck is >30 in above adjacent surface (min 36 in tall, openings <=4 in; special SBC 1015.2.1/2407 rules for glass guards)",
+        "Stairs: max 7-3/4 in riser, min 10 in tread, min 36 in width; handrail required for 4+ risers (34–38 in height); treated/decay-resistant wood required near concrete/earth"
+      ],
+      "prohibited_areas": [
+        "Decks >18 in high may not encroach into front (10–15 ft), side (3–5 ft), or rear (5/10/15 ft) residential setbacks"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "seattle_wa_sdci_decks",
+          "quote": "The minimum live load design that we require is 60 pounds per square foot."
+        },
+        {
+          "source_id": "seattle_wa_sdci_decks",
+          "quote": "We require guardrails if your deck is more than 30 inches above adjacent surfaces, such as the ground or a lower roof. Your guardrail must be at least 36 inches tall with rail openings that are no more than 4 inches in diameter."
+        },
+        {
+          "source_id": "seattle_wa_sdci_decks",
+          "quote": "See pre-approved standards for connecting ledger to your house (called a prescriptive connection) in the Seattle Residential Code Chapter 5, Section R507.9.1.3."
+        }
+      ],
+      "source_urls": [
+        "https://www.seattle.gov/sdci/permits/common-projects/decks"
+      ],
+      "capture_sha256s": {
+        "seattle_wa_sdci_decks": "b3798d5c7a4721c9013b185485e3576816ce77787535a121637afb1089d25fd5"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Seattle Department of Construction & Inspections (SDCI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wa-seattle__fence",
+      "city": "Seattle",
+      "state": "WA",
+      "county": "King",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "fence.repair"
+      ],
+      "local_building_department": "Seattle Department of Construction & Inspections (SDCI)",
+      "ordinance_or_packet": "Seattle SDCI: Common Projects — Fences (Seattle Residential Code Sec. R105.2 & Land Use Zoning)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Seattle SDCI exempts fences <=8 ft tall without masonry/concrete elements over 6 ft (unless in a flood-prone area), while Seattle zoning caps residential fences at 6 ft (+2 ft open architectural features like arbors/trellises) and 4 ft in front or street-side setbacks.",
+        "es": "Seattle SDCI exime cercas <=8 pies de alto sin mampostería/concreto mayor a 6 pies (salvo en zonas inundables), mientras que la zonificación limita cercas residenciales a 6 pies (+2 pies en arcos/pérgolas) y 4 pies en retiros frontales o hacia la calle."
+      },
+      "submittal_checklist": [
+        "Check flood-prone area and Environmentally Critical Area (ECA) overlays before building",
+        "Confirm zoning height limits (6 ft residential, 4 ft front/street-side setback, 9'-6\" combined cap above a grade-raising retaining wall)",
+        "For fences >8 ft, >6 ft masonry, or in flood-prone areas: submit STFI construction permit application with scaled site plan and section/detail drawings"
+      ],
+      "technical_rules": [
+        "Permit exempt if total height <=8 ft with no masonry/concrete >6 ft and outside flood-prone areas",
+        "Residential zoning height caps: 6 ft standard (+2 ft arbors/trellises), 4 ft in front/street-side setbacks, up to 8 ft on sloping sites if average height between posts is 6 ft",
+        "Fence atop a grade-raising retaining wall is capped at 9 ft 6 in combined height"
+      ],
+      "prohibited_areas": [
+        "Flood-prone areas require a construction permit even under 8 ft",
+        "Environmentally Critical Areas (wetlands/steep slopes) carry added restrictions"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "seattle_wa_sdci_fences",
+          "quote": "You don’t need a permit if you’re building a fence with a total height of 8 feet high or less that doesn’t have masonry or concrete elements over 6 feet. You will need a construction permit if the fence will be located in a flood-prone area."
+        },
+        {
+          "source_id": "seattle_wa_sdci_fences",
+          "quote": "In neighborhood residential and multifamily zones, our zoning code limits your fence height to 6 feet, with an additional 2 feet of architectural features such as arbors or trellises. We limit the height of the fence to 4 feet when it is located in a front or street side setback."
+        }
+      ],
+      "source_urls": [
+        "https://www.seattle.gov/sdci/permits/common-projects/fences"
+      ],
+      "capture_sha256s": {
+        "seattle_wa_sdci_fences": "669cff9e9ac6136ab7c1a54e09c35967de627e03a02859ace4dafe7a8c2096db"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Seattle Department of Construction & Inspections (SDCI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wa-seattle__reroof-and-insulation",
+      "city": "Seattle",
+      "state": "WA",
+      "county": "King",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "roofing_insulation.installation"
+      ],
+      "local_building_department": "Seattle Department of Construction & Inspections (SDCI)",
+      "ordinance_or_packet": "Seattle SDCI: Re-Roof Permit & Energy Code Insulation Compliance",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Seattle SDCI requires a same-day online Re-Roof Permit on 1- and 2-family homes and townhouses whenever re-roofing includes sheathing replacement (or when exposed roof cavities require energy-code insulation upgrades); like-for-like residential roof replacement without envelope changes (or with equivalent-or-better insulation) and roof recovers do not require a permit, and permitted re-roofs close via emailed Roof Replacement Affidavit without an on-site inspection.",
+        "es": "Seattle SDCI exige un permiso en línea de retejado el mismo día en viviendas de 1 o 2 familias cuando se reemplaza el tablero (sheathing) o se exponen cavidades que requieren aislamiento según código energético; los retejados sin cambios en la envolvente y sobrecubiertas no requieren permiso, y los permisos se cierran enviando la declaración jurada de reemplazo de techo por correo electrónico sin inspección en sitio."
+      },
+      "submittal_checklist": [
+        "Apply online via Seattle Services Portal (same-day issuance) whenever residential re-roofing includes sheathing replacement (structural changes to sheathing type/thickness/nailing require a Construction Permit)",
+        "Add roof insulation meeting current Seattle Energy Code when existing roof sheathing/insulation is exposed or cavities are uninsulated",
+        "Close permit by emailing the completed Affidavit-Roof Replacement to SCI_INSPECTIONS@seattle.gov (no on-site inspection required)"
+      ],
+      "technical_rules": [
+        "1- and 2-family homes/townhouses: permit required if re-roofing includes sheathing replacement; exempt if no envelope change other than adding/replacing equivalent-or-better insulation",
+        "Energy code requires adding insulation when existing roof sheathing or insulation is exposed or existing roof cavities are uninsulated",
+        "Commercial/multifamily re-roofs >500 sq ft or any sheathing replacement require a permit; unreinforced masonry (URM) buildings carry parapet bracing guidance"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "seattle_wa_sdci_reroof",
+          "quote": "You need a re-roof permit for roof replacement at one- and two-family homes and townhouses if your re-roofing work includes sheathing replacement."
+        },
+        {
+          "source_id": "seattle_wa_sdci_reroof",
+          "quote": "You need to add insulation to meet current energy code standards when the existing roof sheathing or insulation is exposed or the existing roof cavities are not insulated."
+        },
+        {
+          "source_id": "seattle_wa_sdci_reroof",
+          "quote": "An on-site inspection is not required for a re-roof permit. To close and final your permit, fill out the “Affidavit-Roof Replacement” and email the completed document to SCI_INSPECTIONS@seattle.gov ."
+        }
+      ],
+      "source_urls": [
+        "https://www.seattle.gov/sdci/permits/permits-we-issue-(a-z)/re-roof-permit"
+      ],
+      "capture_sha256s": {
+        "seattle_wa_sdci_reroof": "e67e6d3b27b2d052a900e57a32392ed4f40b9e2dff0c5ecd55fcae625987129e"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Seattle Department of Construction & Inspections (SDCI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wa-seattle__hvac-mechanical",
+      "city": "Seattle",
+      "state": "WA",
+      "county": "King",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "hvac.repair"
+      ],
+      "local_building_department": "Seattle Department of Construction & Inspections (SDCI)",
+      "ordinance_or_packet": "Seattle SDCI: Mechanical Permit (HVAC, Noise Code & Structural/Seismic Anchorage)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Seattle SDCI requires a Mechanical Permit to install HVAC heating/venting/air-conditioning equipment (plumbing, gas piping, refrigeration, and boilers require separate permits). Simple projects qualify for a 24-hour Subject-to-Field-Inspection (STFI) permit, exterior units must show property-line distances and meet Seattle's noise code, and units >400 lbs require PE-stamped structural and seismic anchorage calculations.",
+        "es": "Seattle SDCI exige un Permiso Mecánico para instalar equipos HVAC (plomería, líneas de gas, refrigeración y calderas requieren permisos separados). Proyectos sencillos califican para permiso STFI en 24 horas; las unidades exteriores deben mostrar distancia a linderos y cumplir el código de ruido, y equipos >400 libras requieren cálculos estructurales y anclaje sísmico sellados por ingeniero."
+      },
+      "submittal_checklist": [
+        "Apply via Seattle Services Portal (24-hour STFI permit for simple qualifying jobs; full plan review for complex systems, valid 18 months)",
+        "Include Heating Equipment Sizing Form, equipment schedule, and heating/cooling load calculations where applicable",
+        "Show exterior unit dimensions to property line for Seattle noise code compliance; submit PE-stamped structural & seismic anchor details for any unit >400 lbs",
+        "Pull separate permits where scope includes gas piping, refrigeration, plumbing, or boiler pressure vessels"
+      ],
+      "technical_rules": [
+        "Mechanical permits cover HVAC and kitchen hood exhaust; separate permits are required for plumbing, sprinklers, gas lines, refrigeration, and boilers",
+        "Exterior HVAC units must show distance to property lines on plans and meet Seattle noise code limits",
+        "Equipment weighing >400 lbs requires PE-stamped structural engineer calculations for existing structure adequacy and seismic anchorage"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "seattle_wa_sdci_mechanical",
+          "quote": "A mechanical permit enables you to install new mechanical equipment such as heating, venting, and air conditioning (HVAC) equipment and kitchen hood exhaust systems. It does not enable you to install plumbing, sprinklers, gas lines, refrigeration, and boiler pressure vessels; these all require a separate permit."
+        },
+        {
+          "source_id": "seattle_wa_sdci_mechanical",
+          "quote": "If your project is simple, we can issue you a mechanical subject-to-field-inspection permit within 24 hours."
+        },
+        {
+          "source_id": "seattle_wa_sdci_mechanical",
+          "quote": "You need to show the dimensions from the unit to the property line on your plans. You must meet the standards in our noise code ."
+        }
+      ],
+      "source_urls": [
+        "https://www.seattle.gov/sdci/permits/permits-we-issue-(a-z)/mechanical-permit"
+      ],
+      "capture_sha256s": {
+        "seattle_wa_sdci_mechanical": "0f7a434edae6c57798bb6037a58dd41f5fab7d944c416404399c313469440807"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Seattle Department of Construction & Inspections (SDCI). InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]

@@ -7,6 +7,8 @@ import {
   visibleQuestions,
   listCityOverlays,
   getCityOverlay,
+  listFiveModulePacks,
+  getFiveModulePack,
 } from "../index.mjs";
 
 test("catalog integrity, unique order, parent links, translations and copies", () => {
@@ -45,12 +47,16 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 12);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 12);
+  assert.equal(overlays.length, 22);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 22);
   const packIds = new Set(listForms().map(f => f.pack_id));
-  const allowedStates = new Set(["FL", "VA", "CA", "AZ", "TX"]);
+  const allowedStates = new Set(["FL", "VA", "CA", "AZ", "TX", "MN", "WA"]);
   const lhpCount = overlays.filter(o => o.city === "Lighthouse Point" && o.state === "FL").length;
-  assert.equal(lhpCount, 7);
+  const austinCount = overlays.filter(o => o.city === "Austin" && o.state === "TX").length;
+  const seattleCount = overlays.filter(o => o.city === "Seattle" && o.state === "WA").length;
+  assert.equal(lhpCount, 8);
+  assert.equal(austinCount, 3);
+  assert.equal(seattleCount, 4);
 
   for (const summary of overlays) {
     assert.ok(allowedStates.has(summary.state), `Unexpected state ${summary.state}`);
@@ -70,4 +76,21 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
     assert.ok(getCityOverlay(summary.overlay_id).submittal_checklist.length > 0);
   }
   assert.throws(() => getCityOverlay("no.overlay"), RangeError);
+});
+
+test("published 5-module trade packs integrity and defensive copies", () => {
+  const packs = listFiveModulePacks();
+  assert.equal(packs.length, 16);
+  assert.equal(new Set(packs.map(p => p.pack_id)).size, 16);
+  for (const summary of packs) {
+    assert.ok(summary.variants_count > 0);
+    const pack = getFiveModulePack(summary.pack_id);
+    assert.equal(pack.license, "CC-BY-4.0");
+    assert.ok(pack.material_system_variants.length > 0);
+    assert.ok(pack.site_measurements.length > 0);
+    assert.ok(pack.scope_items.length > 0);
+    pack.scope_items.length = 0;
+    assert.ok(getFiveModulePack(summary.pack_id).scope_items.length > 0);
+  }
+  assert.throws(() => getFiveModulePack("no.pack"), RangeError);
 });

@@ -5,8 +5,10 @@ const forms = structuredClone(require("./ohqs_schema/forms.json"));
 const formSchema = structuredClone(require("./ohqs_schema/form.v1.schema.json"));
 const packSchema = structuredClone(require("./ohqs_schema/pack.v1.schema.json"));
 const cityOverlaysDoc = structuredClone(require("./ohqs_schema/city-overlays.v1.json"));
+const fiveModulePacksDoc = structuredClone(require("./ohqs_schema/five-module-packs.v1.json"));
 const catalog = new Map(forms.map(form => [form.pack_id, form]));
 const overlayCatalog = new Map(cityOverlaysDoc.overlays.map(item => [item.overlay_id, item]));
+const fiveModuleCatalog = new Map(fiveModulePacksDoc.packs.map(item => [item.pack_id, item]));
 
 function getSchema(kind = "form") {
   if (kind !== "form" && kind !== "pack") throw new RangeError("Expected form or pack");
@@ -37,6 +39,31 @@ function getCityOverlay(overlayId) {
   return structuredClone(overlay);
 }
 
+function listFiveModulePacks() {
+  return fiveModulePacksDoc.packs.map(
+    ({pack_id, pack_version, blueprint_version, job_mode, trade, reviewed_on, material_system_variants, photos, site_measurements, scope_items, questions, exclusions}) => ({
+      pack_id,
+      pack_version,
+      blueprint_version,
+      job_mode,
+      trade: {...trade},
+      reviewed_on,
+      variants_count: material_system_variants.length,
+      photos_count: photos.length,
+      site_measurements_count: site_measurements.length,
+      scope_items_count: scope_items.length,
+      questions_count: questions.length,
+      exclusions_count: exclusions.length,
+    })
+  );
+}
+
+function getFiveModulePack(packId) {
+  const pack = fiveModuleCatalog.get(packId);
+  if (!pack) throw new RangeError("Unknown five-module pack_id");
+  return structuredClone(pack);
+}
+
 function tokens(value) {
   return " " + value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
 }
@@ -62,4 +89,13 @@ function visibleQuestions(packId, answers = {}) {
   });
 }
 
-module.exports = {getForm, listForms, getSchema, visibleQuestions, listCityOverlays, getCityOverlay};
+module.exports = {
+  getForm,
+  listForms,
+  getSchema,
+  visibleQuestions,
+  listCityOverlays,
+  getCityOverlay,
+  listFiveModulePacks,
+  getFiveModulePack,
+};
