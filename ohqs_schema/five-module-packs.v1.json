@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 40,
+  "total_packs": 45,
   "packs": [
     {
       "schema_version": "1.0",
@@ -1867,6 +1867,499 @@
           "publisher": "",
           "url": "https://www.nist.gov/buildings-construction",
           "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "basement_waterproofing.repair",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "basement-waterproofing"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "polyurethane_or_epoxy_crack_injection",
+          "label": {
+            "en": "Poured-Concrete Crack & Pipe-Penetration Resin Injection",
+            "es": "Inyección de poliuretano o epóxico en grietas y pasos de tubería"
+          },
+          "description": {
+            "en": "Cleaning and prepping active vertical/diagonal shrinkage cracks or tie-rod holes in poured concrete walls, setting injection ports, pumping flexible polyurethane foam (water-stopping) or structural epoxy resin full depth, and surface finishing.",
+            "es": "Limpieza de grietas activas o pasos de tubería en muros de concreto colado, colocación de puertos de inyección y bombeo a profundidad completa de poliuretano flexible o resina epóxica."
+          },
+          "key_specs": [
+            "Specifies exact crack count, linear feet, and flexible polyurethane vs rigid epoxy resin",
+            "Distinguishes non-structural shrinkage cracks from moving structural cracks",
+            "Written leak warranty specifying covered causes & exclusions (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Localized leaking cracks, tie-rod holes, and utility pipe penetrations in poured concrete basements",
+            "es": "Grietas puntuales con filtración y pasos de tubería en sótanos de concreto colado"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_radon_reduction_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "sump_pump_backup_and_check_valve_repair",
+          "label": {
+            "en": "Primary/Battery-Backup Sump Pump, Check Valve & Frozen-Line Repair",
+            "es": "Reparación de bomba sumergible, respaldo con batería, válvula check y descarga"
+          },
+          "description": {
+            "en": "Replacing failed cast-iron submersible primary pumps, float switches, silent check valves, or battery/water-powered backups (FEMA Ready.gov flood guidance), clearing exterior freeze-prone discharge lines, and re-sealing radon sump lids.",
+            "es": "Cambio de bomba sumergible principal, flotador, válvula check silenciosa o bomba de respaldo con batería, limpieza de línea de descarga exterior y resellado de tapa hermética contra radón."
+          },
+          "key_specs": [
+            "Named pump horsepower, switch style, check valve, and battery-backup capacity",
+            "Re-seals airtight sump pit cover where radon mitigation system is present (EPA Radon Guide)",
+            "Functional flood-float test confirming discharge flow safely away from foundation"
+          ],
+          "best_for": {
+            "en": "Failed or constantly running sump pumps, noisy water-hammer check valves, and power-outage backup upgrades",
+            "es": "Bombas detenidas o encendidas continuamente, golpe de ariete y respaldo ante apagones"
+          },
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_radon_reduction_pdf",
+            "epa_soak_up_rain_home"
+          ]
+        },
+        {
+          "id": "window_well_drain_and_tile_flush",
+          "label": {
+            "en": "Window-Well Drainage Repair & Existing Perimeter Tile Flushing",
+            "es": "Reparación de drenaje en pozo de ventana y desazolve de dren perimetral"
+          },
+          "description": {
+            "en": "Excavating silted gravel from leaking window wells, clearing or tapping standpipe drains into perimeter drain tile, adding clear well covers, flushing clogged existing drain lines, and checking exterior downspout redirection.",
+            "es": "Limpieza de grava azolvada en pozos de ventana, desobstrucción o conexión del drenaje vertical, colocación de cubierta transparente, lavado de dren existente y ajuste de bajantes exteriores."
+          },
+          "key_specs": [
+            "Checks exterior roof runoff and downspout extensions feeding the leak (EPA Soak Up the Rain)",
+            "Prompt 24–48 hour drying alert for damp framing/drywall (EPA Mold Guide)",
+            "Written scope & change-order rules if full-perimeter system is needed (e.g., A.R.S. § 32-1158)"
+          ],
+          "best_for": {
+            "en": "Basement window wells filling with rainwater and existing sump/perimeter drains slowed by iron ochre or silt",
+            "es": "Pozos de ventana inundados por lluvia y drenajes perimetrales existentes obstruidos por lodo"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Film the wet basement wall crack, window well, or sump pit up close, step back to show wall material (poured concrete vs block) and surrounding finished drywall, then walk outside to show the downspout and ground grade above that wall.",
+          "es": "Grabe de cerca la grieta húmeda, pozo de ventana o cárcamo, retroceda para mostrar el tipo de muro y tablaroca cercana, y luego grabe afuera el bajante y la pendiente del terreno."
+        },
+        "why_pro_needs_these": {
+          "en": "Waterproofing techs confirm poured vs hollow-block construction, crack width/displacement, sump pit depth and radon lid seal, and whether exterior runoff is driving the leak.",
+          "es": "Los técnicos confirman si el muro es colado o de bloque hueco, ancho de grieta, profundidad del cárcamo con tapa de radón y escurrimientos exteriores."
+        }
+      },
+      "photos": [
+        {
+          "id": "waterproofing_repair_crack_or_pit",
+          "label": {
+            "en": "Crack, sump pit, or leak point",
+            "es": "Grieta, cárcamo o punto de fuga"
+          },
+          "ask": {
+            "en": "Take a clear photo of the leaking wall crack, sump pump pit, or window well area.",
+            "es": "Tome una foto clara de la grieta con filtración, del cárcamo de la bomba o del pozo de ventana."
+          }
+        },
+        {
+          "id": "waterproofing_repair_discharge",
+          "label": {
+            "en": "Sump outlet pipe (if applicable)",
+            "es": "Tubería de descarga (si aplica)"
+          },
+          "ask": {
+            "en": "If repairing a sump system, add a photo showing the pump piping and where it exits the house.",
+            "es": "Si se trata de un sistema de bomba sumergible, agregue una foto de la tubería y su salida al exterior."
+          }
+        },
+        {
+          "id": "exterior_downspout_above_leak",
+          "label": {
+            "en": "Exterior ground and downspout above leak",
+            "es": "Terreno exterior y bajante sobre la fuga"
+          },
+          "ask": {
+            "en": "Add an exterior photo directly outside the leaking basement wall showing ground slope, window well, or nearby downspout.",
+            "es": "Agregue una foto exterior justo afuera del muro con fuga mostrando pendiente del terreno, pozo de ventana o bajante cercano."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "leak_crack_length_ft",
+          "label": {
+            "en": "Approximate length of leaking wall crack(s) (if applicable)",
+            "es": "Longitud aproximada de grietas con filtración (si aplica)"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Measure the height of each vertical wall crack from floor to top of wall (typically 7–8 ft per crack).",
+            "es": "Mida la altura de cada grieta vertical desde el piso hacia arriba (generalmente 7–8 pies cada una)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "leak_points_or_pumps_count",
+          "label": {
+            "en": "Number of leaking cracks, wells, or sump pumps",
+            "es": "Cantidad de grietas, pozos de ventana o bombas"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count each distinct wall crack, window well, or sump pump unit needing repair.",
+            "es": "Cuente cada grieta individual, pozo de ventana o bomba sumergible a reparar."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "leak_source_diagnosis_and_crack_injection",
+          "public_text": {
+            "en": "Targeted diagnosis of active leak points (poured-wall cracks, tie-rod holes, pipe penetrations, or window wells) and polyurethane/epoxy injection or exterior patch sealing with surface preparation",
+            "es": "Diagnóstico puntual de filtraciones activas (grietas en concreto, pasos de tubería o pozos de ventana) y sellado por inyección de poliuretano/epóxico o parche exterior con preparación de superficie"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "waterproofing_repair_target",
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_radon_reduction_pdf"
+          ]
+        },
+        {
+          "id": "sump_pump_check_valve_and_discharge_service",
+          "public_text": {
+            "en": "Testing and replacement of failed primary/backup sump pumps, float switches, check valves, or clogged/frozen discharge lines, and re-sealing sump lids when radon/vapor covers are present",
+            "es": "Prueba y reemplazo de bombas sumergibles principales o de respaldo, flotadores, válvulas check o líneas de descarga obstruidas/congeladas, y resellado de tapas de cárcamo si hay cubierta de radón"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "waterproofing_repair_target",
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_radon_reduction_pdf"
+          ]
+        },
+        {
+          "id": "exterior_drainage_and_moisture_control_check",
+          "public_text": {
+            "en": "Checking downspout extensions, window-well drains, and splash blocks feeding the leak zone, plus prompt drying guidance for any damp framing/drywall (within 24-48 hours per EPA mold guidance)",
+            "es": "Revisión de extensiones de bajantes, drenajes de pozos de ventana y desvíos hacia la zona con fuga, además de recomendaciones de secado oportuno para evitar moho (24-48 horas según EPA)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "source_ids": [
+            "epa_soak_up_rain_home",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "written_scope_and_repair_warranty",
+          "public_text": {
+            "en": "Written repair scope specifying exact crack count/footage or pump model replaced (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ) and written leak/pump warranty stating covered causes and exclusions (16 CFR Part 701)",
+            "es": "Alcance escrito detallando cantidad y longitud de grietas o modelo de bomba reemplazada y garantía escrita de fugas/bomba aclarando cobertura y exclusiones (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "waterproofing_repair_target",
+          "label": {
+            "en": "What needs repair",
+            "es": "Qué requiere reparación"
+          },
+          "ask": {
+            "en": "What needs repair: a leaking foundation wall crack, a failed sump pump or drain line, a clogged existing drain tile, or a leaking window well?",
+            "es": "¿Qué necesita reparación: una grieta con fuga en muro, una bomba sumergible o descarga fallando, un drenaje existente tapado o un pozo de ventana con filtración?"
+          },
+          "why_public": {
+            "en": "Single-crack injection, sump pump replacement, and clearing an existing French drain require different tools and materials.",
+            "es": "La inyección de grietas, el cambio de bomba sumergible y la limpieza de un drenaje existente requieren herramientas y materiales distintos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Leaking concrete wall crack or pipe penetration",
+                "es": "Grieta en muro de concreto o paso de tubería"
+              },
+              {
+                "en": "Sump pump, backup, or outlet pipe",
+                "es": "Bomba sumergible, respaldo o línea de descarga"
+              },
+              {
+                "en": "Existing perimeter drain clogged or backed up",
+                "es": "Drenaje perimetral existente obstruido"
+              },
+              {
+                "en": "Window well leak",
+                "es": "Filtración en pozo de ventana"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "ready_gov_floods"
+          ]
+        },
+        {
+          "id": "wall_construction_type",
+          "label": {
+            "en": "Basement wall type",
+            "es": "Tipo de muro del sótano"
+          },
+          "ask": {
+            "en": "Are the basement walls poured solid concrete, hollow cinder block, or stone/brick?",
+            "es": "¿Los muros del sótano son de concreto colado, bloque hueco o piedra/ladrillo?"
+          },
+          "why_public": {
+            "en": "Resin crack injection works on poured concrete walls, while hollow block and stone walls require different drainage or exterior repair methods.",
+            "es": "La inyección de resina funciona en concreto colado, mientras que el bloque hueco y la piedra requieren otros métodos de drenaje o sellado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Poured concrete",
+                "es": "Concreto colado"
+              },
+              {
+                "en": "Cinder / concrete block",
+                "es": "Bloque de concreto"
+              },
+              {
+                "en": "Stone or brick",
+                "es": "Piedra o ladrillo"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "active_water_now",
+          "label": {
+            "en": "Active water timing",
+            "es": "Momento de la filtración"
+          },
+          "ask": {
+            "en": "Is water actively dripping or standing right now, or only after heavy rain?",
+            "es": "¿Hay agua goteando o encharcada en este momento o solo después de lluvias fuertes?"
+          },
+          "why_public": {
+            "en": "Active standing water or failed pumps need urgent water extraction and dehumidification to prevent mold growth.",
+            "es": "El agua estancada o una bomba detenida requieren atención rápida y secado para prevenir moho."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Active water right now",
+                "es": "Agua activa en este momento"
+              },
+              {
+                "en": "Only during heavy rain or snowmelt",
+                "es": "Solo con lluvia fuerte o deshielo"
+              },
+              {
+                "en": "Damp stain, no active drip",
+                "es": "Mancha de humedad sin goteo activo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "order": 30,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "ready_gov_floods"
+          ]
+        },
+        {
+          "id": "basement_wall_finish_access",
+          "label": {
+            "en": "Wall access around leak",
+            "es": "Acceso al muro con fuga"
+          },
+          "ask": {
+            "en": "Is the leaking wall bare exposed concrete, or covered by finished drywall, paneling, or framing?",
+            "es": "¿El muro con filtración está en concreto expuesto o cubierto por tablaroca, paneles o muros terminados?"
+          },
+          "why_public": {
+            "en": "Exposed masonry allows direct crack injection, while finished walls require opening drywall and drying damp cavities.",
+            "es": "La mampostería expuesta permite inyección directa, mientras que muros terminados requieren abrir tablaroca y secar cavidades."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Bare unfinished basement wall",
+                "es": "Muro de sótano sin acabar expuesto"
+              },
+              {
+                "en": "Finished drywall or paneling",
+                "es": "Tablaroca o revestimiento terminado"
+              },
+              {
+                "en": "Tight utility room or sump closet",
+                "es": "Cuarto de máquinas o cárcamo estrecho"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "full_perimeter_system_if_hydrostatic",
+          "public_text": {
+            "en": "Converting a localized crack or pump repair into a full-perimeter French drain system if widespread hydrostatic seepage is diagnosed",
+            "es": "Convertir una reparación puntual de grieta o bomba en un sistema perimetral completo si se diagnostica filtración generalizada"
+          },
+          "ask_bidder": {
+            "en": "If localized crack sealing cannot stop floor-seam pressure, how are broader waterproofing options quoted separately?",
+            "es": "Si el sellado puntual no detiene la presión en la junta del piso, ¿cómo se cotizan por separado opciones más amplias?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "drywall_removal_and_mold_remediation",
+          "public_text": {
+            "en": "Removing finished basement walls to expose hidden cracks or performing professional mold remediation on wet drywall/carpet",
+            "es": "Demolición de muros terminados para exponer grietas ocultas o remediación de moho en tablaroca/alfombra mojada"
+          },
+          "ask_bidder": {
+            "en": "Do I need to open finished drywall around the leak beforehand, or is wall opening/patching part of the quote?",
+            "es": "¿Debo abrir la tablaroca alrededor de la filtración antes o el retiro y resane están incluidos?"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "structural_crack_movement_stabilization",
+          "public_text": {
+            "en": "Structural wall stabilization (carbon-fiber straps, wall anchors, or underpinning) if the leaking crack is caused by active foundation movement",
+            "es": "Estabilización estructural (bandas de fibra de carbono, anclajes o recalce) si la grieta con fuga proviene de movimiento estructural activo"
+          },
+          "ask_bidder": {
+            "en": "Does this crack show signs of structural movement, or is it a non-structural shrinkage crack suitable for injection?",
+            "es": "¿Esta grieta muestra señales de movimiento estructural o es una fisura de retracción apta para inyección?"
+          },
+          "source_ids": [
+            "epa_radon_reduction_pdf",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_radon_reduction_pdf",
+          "title": "US EPA: Consumer's Guide to Radon Reduction (How to Fix Your Home)",
+          "publisher": "",
+          "url": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ready_gov_floods",
+          "title": "Ready.gov (FEMA): Flood Preparedness and Home Water Intrusion Controls",
+          "publisher": "",
+          "url": "https://www.ready.gov/floods",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_home",
+          "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -3987,6 +4480,987 @@
           "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
           "publisher": "",
           "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "deck.repair",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "deck-builder"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "surface_board_swap_or_redeck",
+          "label": {
+            "en": "Rotted Board Spot Replacement or Full Frame-Reuse Re-Decking",
+            "es": "Cambio puntual de tablas podridas o renovación completa sobre estructura sana"
+          },
+          "description": {
+            "en": "Inspecting underlying joists, beams, hangers, and house ledger flashing first, sistering any localized soft joists, applying joist protection tape, and installing matched pressure-treated, cedar, or composite decking with corrosion-resistant fasteners.",
+            "es": "Inspección previa de viguetas, vigas, conectores y botaguas, refuerzo de viguetas dañadas, cinta protectora y reposición de tablas en madera tratada, cedro o compuesto con tornillería anticorrosión."
+          },
+          "key_specs": [
+            "Confirms existing joist spacing & framing integrity before re-decking (especially if upgrading wood to composite)",
+            "Hot-dip galvanized or stainless fasteners rated for treated lumber",
+            "Magnetic nail/screw sweep and haul-away of old lumber"
+          ],
+          "best_for": {
+            "en": "Splintered/rotted surface planks on a structurally sound deck substructure",
+            "es": "Tablas superficiales astilladas o podridas sobre una estructura todavía firme"
+          },
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "railing_baluster_and_stair_rebuild",
+          "label": {
+            "en": "Wobbly Guardrail Post Tensioning & Stair Stringer/Tread Rebuild",
+            "es": "Refuerzo de barandales flojos y reconstrucción de escaleras"
+          },
+          "description": {
+            "en": "Replacing notched or loose guardrail posts with code-compliant blocking and through-bolts/tension ties (Fairfax IRC deck detail principles), rebuilding cracked stair stringers on solid concrete landing pads, and installing graspable handrails.",
+            "es": "Reemplazo de postes de barandal flojos con bloqueos estructurales y pernos pasantes, reconstrucción de largueros de escalera sobre firme de concreto y pasamanos reglamentario."
+          },
+          "key_specs": [
+            "IRC guardrail height, baluster spacing, and structural post blocking/tension-tie attachment",
+            "Uniform stair riser height, solid footing pad at stair bottom, and continuous graspable handrail",
+            "Written repair warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Shaky deck railings, rotted stair treads/stringers, and safety inspection fixes",
+            "es": "Barandales inestables, peldaños o largueros podridos y correcciones de seguridad"
+          },
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "structural_ledger_post_and_footing_repair",
+          "label": {
+            "en": "Structural Ledger Flashing, Joist/Beam & Settled Footing Repair",
+            "es": "Reparación estructural de viga cargadora, viguetas, postes y zapatas"
+          },
+          "description": {
+            "en": "Temporary shoring, 811 locate before digging settled piers, replacing rotted support posts on elevated moisture-standoff bases, repairing/flashing house ledger connections with lateral load connectors, and verifying local structural repair permit triggers.",
+            "es": "Apuntalamiento temporal, localización 811 antes de excavar zapatas asentadas, postes nuevos sobre bases elevadas, corrección con botaguas y conectores en la viga cargadora y verificación de permiso."
+          },
+          "key_specs": [
+            "811 locate before any footing excavation + concrete piers set below local frost depth",
+            "Continuous ledger flashing & corrosion-resistant structural joist hangers",
+            "Written change-order rule if hidden house rim-joist rot appears (e.g., A.R.S. § 32-1158)"
+          ],
+          "best_for": {
+            "en": "Sagging deck frames, sinking corner posts, rusted joist hangers, and ledger water leaks",
+            "es": "Estructuras vencidas, postes hundidos, conectores oxidados y filtración en la unión con la casa"
+          },
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "mn_ops_811_dig",
+            "chandler_az_permit_manual",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk across the deck filming soft/rotted boards, shaking any loose railings gently, showing the stair treads/stringers, and then walk underneath (if accessible from ground) to film joists, posts, and the house ledger line.",
+          "es": "Recorra la tarima grabando tablas dañadas, barandales flojos y escaleras; luego desde el suelo grabe la parte inferior mostrando viguetas, postes y la unión con la casa."
+        },
+        "why_pro_needs_these": {
+          "en": "Deck pros check underside joist spacing, rusted hanger brackets, ledger flashing, and post footing contact before quoting whether surface repair or structural rebuild is needed.",
+          "es": "Los especialistas revisan la separación de viguetas, oxidación de conectores, botaguas y bases de postes para distinguir reparación superficial de estructural."
+        }
+      },
+      "photos": [
+        {
+          "id": "deck_top_damage",
+          "label": {
+            "en": "Deck surface and railings",
+            "es": "Superficie y barandales de la tarima"
+          },
+          "ask": {
+            "en": "Take a photo showing the damaged deck boards, stairs, or loose railings.",
+            "es": "Tome una foto mostrando las tablas dañadas, escaleras o barandales flojos."
+          }
+        },
+        {
+          "id": "deck_underside_framing",
+          "label": {
+            "en": "Underside framing and ledger (if visible)",
+            "es": "Estructura inferior y viga cargadora (si es visible)"
+          },
+          "ask": {
+            "en": "If visible safely from ground level, add a photo of the joists, posts, and where the deck meets the house.",
+            "es": "Si es visible de forma segura desde el suelo, agregue una foto de las viguetas, postes y la unión con la casa."
+          }
+        },
+        {
+          "id": "deck_stairs_and_post_bases",
+          "label": {
+            "en": "Stairs and support post bases",
+            "es": "Escaleras y bases de postes"
+          },
+          "ask": {
+            "en": "Add a photo showing the stair stringers and where the vertical support posts meet the ground or concrete piers.",
+            "es": "Agregue una foto mostrando los largueros de la escalera y dónde apoyan los postes verticales en el suelo o zapatas."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "damaged_deck_area_sqft",
+          "label": {
+            "en": "Approximate deck area needing repair or resurfacing",
+            "es": "Área aproximada de tarima a reparar o renovar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure length × width of the damaged zone (or entire deck footprint if re-decking all boards).",
+            "es": "Mida largo × ancho de la zona dañada (o toda la tarima si se cambiarán todas las tablas)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "railing_or_stair_length_lf",
+          "label": {
+            "en": "Length of railings or stair run needing repair (if applicable)",
+            "es": "Longitud de barandal o escalera a reparar (si aplica)"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Measure linear feet of loose railing or count stair steps needing replacement.",
+            "es": "Mida los pies lineales de barandal flojo o cuente los escalones a reemplazar."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "structural_framing_ledger_and_footing_check",
+          "public_text": {
+            "en": "Inspection of ledger board attachment and flashing, joists, beams, posts, stair stringers, and footings before replacing surface boards so hidden structural rot or rusted connectors are addressed",
+            "es": "Inspección de la fijación y botaguas de la viga cargadora, viguetas, vigas, postes, largueros de escalera y zapatas antes de cambiar tablas superficiales para atender pudrición o herrajes oxidados"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "deck_repair_issue",
+          "source_ids": [
+            "fairfax_va_deck_details"
+          ]
+        },
+        {
+          "id": "board_railing_stair_and_hardware_replacement",
+          "public_text": {
+            "en": "Replacement of rotted decking boards, damaged joists/posts, wobbly guardrails, or cracked stair treads using rated corrosion-resistant structural fasteners and matching lumber/composite dimensions",
+            "es": "Reemplazo de tablas podridas, viguetas o postes dañados, barandales flojos o peldaños fracturados usando fijaciones estructurales resistentes a la corrosión y materiales compatibles"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "deck_existing_material",
+          "source_ids": [
+            "fairfax_va_deck_details"
+          ]
+        },
+        {
+          "id": "safe_demo_utility_locate_and_cleanup",
+          "public_text": {
+            "en": "Public 811 locate before digging out any settled footing/post, magnetic nail/screw sweep around the yard, and haul-away of old lumber and rusted hardware",
+            "es": "Localización pública 811 antes de excavar cualquier poste o zapata asentada, barrido magnético de clavos y tornillos en el jardín y retiro de madera vieja"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "permit_check_written_scope_and_warranty",
+          "public_text": {
+            "en": "Permit check whenever structural framing, ledger attachment, stairs, or guardrails are altered (separate place permit records), written change-order terms for hidden rot (e.g., Arizona A.R.S. § 32-1158 above its threshold; other states differ), and written repair warranty (16 CFR Part 701)",
+            "es": "Verificación de permisos si se modifican estructura, viga cargadora, escaleras o barandales (verificados en el registro separado), alcance y cambios por escrito y garantía escrita de reparación (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "chandler_az_permit_manual",
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "deck_repair_issue",
+          "label": {
+            "en": "Deck problem",
+            "es": "Problema en la tarima"
+          },
+          "ask": {
+            "en": "What needs repair on your deck: soft/rotted boards, loose railings or stairs, sagging framing/posts, or ledger flashing?",
+            "es": "¿Qué necesita reparación en su tarima: tablas blandas o podridas, barandales o escaleras flojas, estructura/postes vencidos o botaguas?"
+          },
+          "why_public": {
+            "en": "Swapping surface boards is straightforward, whereas structural joists, ledger bolts, or sinking footings require deeper framing and possible permits.",
+            "es": "Cambiar tablas superficiales es sencillo, mientras que reparar viguetas, viga cargadora o zapatas requiere trabajo estructural y posibles permisos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Rotted or splintered surface boards",
+                "es": "Tablas superficiales podridas o astilladas"
+              },
+              {
+                "en": "Loose railings or broken stairs",
+                "es": "Barandales flojos o escaleras rotas"
+              },
+              {
+                "en": "Sagging framing, posts, or ledger",
+                "es": "Estructura, postes o viga cargadora vencida"
+              },
+              {
+                "en": "Resurface whole deck top",
+                "es": "Renovar toda la superficie"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "fairfax_va_deck_details"
+          ]
+        },
+        {
+          "id": "deck_existing_material",
+          "label": {
+            "en": "Existing decking material",
+            "es": "Material actual de la tarima"
+          },
+          "ask": {
+            "en": "Is the existing deck made of pressure-treated wood, cedar, or composite decking?",
+            "es": "¿La tarima actual es de madera tratada, cedro o material compuesto?"
+          },
+          "why_public": {
+            "en": "Replacement board thickness, joist-spacing limits, and fastener compatibility depend on the current deck surface.",
+            "es": "El espesor de las tablas, la separación de viguetas y las fijaciones dependen del material actual."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Pressure-treated wood",
+                "es": "Madera tratada"
+              },
+              {
+                "en": "Cedar or redwood",
+                "es": "Cedro o secuoya"
+              },
+              {
+                "en": "Composite / PVC",
+                "es": "Compuesto / PVC"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "deck_approximate_age",
+          "label": {
+            "en": "Deck age",
+            "es": "Antigüedad de la tarima"
+          },
+          "ask": {
+            "en": "Roughly how old is the deck?",
+            "es": "¿Qué antigüedad aproximada tiene la tarima?"
+          },
+          "why_public": {
+            "en": "Older framing may have corroded hangers or outdated ledger bolts that must be inspected before re-decking.",
+            "es": "Las estructuras más antiguas pueden tener conectores oxidados o pernos desactualizados que deben revisarse antes de cambiar tablas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Relatively newer deck",
+                "es": "Tarima relativamente reciente"
+              },
+              {
+                "en": "Mid-age weathered deck",
+                "es": "Tarima de edad intermedia"
+              },
+              {
+                "en": "Older aging deck",
+                "es": "Tarima antigua desgastada"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "order": 30,
+          "source_ids": [
+            "fairfax_va_deck_details"
+          ]
+        },
+        {
+          "id": "deck_repair_elevation",
+          "label": {
+            "en": "Deck height off ground",
+            "es": "Altura de la tarima"
+          },
+          "ask": {
+            "en": "Is the deck low near the ground, or elevated with railings and a staircase?",
+            "es": "¿La tarima es baja cerca del suelo o elevada con barandales y escalera?"
+          },
+          "why_public": {
+            "en": "Elevated decks require stricter guardrail anchoring, ledger-bolt checks, and tall-post bracing than low ground-level decks.",
+            "es": "Las tarimas elevadas requieren fijación reforzada de barandales, revisión de viga cargadora y arriostramiento de postes altos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Low ground-level deck",
+                "es": "Tarima baja a nivel del suelo"
+              },
+              {
+                "en": "Elevated deck with stairs and rails",
+                "es": "Tarima elevada con escaleras y barandales"
+              },
+              {
+                "en": "Second-story high deck",
+                "es": "Tarima alta de segundo piso"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "fairfax_va_deck_details"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "washing_sanding_and_restaining",
+          "public_text": {
+            "en": "Power washing, sanding, and staining/sealing the entire deck to blend new boards with weathered lumber unless listed",
+            "es": "Lavado a presión, lijado y entintado/sellado de toda la tarima para igualar tablas nuevas con madera envejecida, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does this repair include washing or staining the deck after new boards are installed?",
+            "es": "¿Esta reparación incluye lavado o sellado de la tarima tras instalar las tablas nuevas?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hidden_joist_or_ledger_replacement",
+          "public_text": {
+            "en": "Replacing hidden rotted joists, beams, or house rim-joist wood discovered once surface boards are lifted",
+            "es": "Reemplazo de viguetas, vigas o viga perimetral podridas descubiertas al levantar las tablas superficiales"
+          },
+          "ask_bidder": {
+            "en": "How are additional rotted joists found beneath the decking priced and authorized in writing?",
+            "es": "¿Cómo se cotizan y aprueban por escrito las viguetas podridas encontradas debajo del piso?"
+          },
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "code_upgrade_of_full_guardrail_system",
+          "public_text": {
+            "en": "Upgrading non-damaged sections of older guardrails or stairs to current height/spacing codes unless triggered by permit scope",
+            "es": "Actualización de tramos no dañados de barandales o escaleras antiguas al código vigente, salvo exigencia del permiso"
+          },
+          "ask_bidder": {
+            "en": "Will this repair trigger a permit requiring full guardrail or ledger-bolt code upgrades?",
+            "es": "¿Esta reparación requiere permiso que exija actualizar barandales o pernos de viga cargadora al código actual?"
+          },
+          "source_ids": [
+            "fairfax_va_deck_details",
+            "chandler_az_permit_manual"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "fairfax_va_deck_details",
+          "title": "Fairfax County, VA: Residential Deck Construction Details (IRC Local Example)",
+          "publisher": "",
+          "url": "https://www.fairfaxcounty.gov/landdevelopment/sites/landdevelopment/files/assets/documents/pdf/publications/deck-details.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Underground Facility Damage Prevention (811 Example)",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "chandler_az_permit_manual",
+          "title": "City of Chandler, AZ: Homeowner's Building Permit Manual (Local Example)",
+          "publisher": "",
+          "url": "https://www.chandleraz.gov/sites/default/files/departments/development-services/City-of-Chandler-Home-Owners-Building-Permit-Manual.pdf",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "drywall.installation",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "trade": {
+        "public_slug": "drywall-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "standard_interior_and_moisture_board",
+          "label": {
+            "en": "Standard 1/2\" Wall & 5/8\" Ceiling Board + Moisture-Resistant Bath/Basement Gypsum",
+            "es": "Tablaroca estándar en muros/techos y tablero resistente a humedad en baños y sótanos"
+          },
+          "description": {
+            "en": "Hanging specified 1/2-inch wall gypsum, sag-resistant or 5/8-inch ceiling board, and moisture/mold-resistant board in bathrooms and basements using code screw spacing, metal/paper-faced corner bead, and Level 4 smooth or matched texture finish.",
+            "es": "Colocación de tablaroca de 1/2 pulg. en muros, 5/8 pulg. en techos y tablero antihumedad en baños y sótanos con atornillado reglamentario, esquineros y acabado Nivel 4 liso o texturizado."
+          },
+          "key_specs": [
+            "Confirms rough-in framing/MEP/insulation inspection sign-off before hanging",
+            "Specifies exact board thickness, moisture-resistant zones, and GA Level 3/4/5 finish",
+            "HVAC register masking + low-VOC joint compound ventilation (EPA IAQ guidance)"
+          ],
+          "best_for": {
+            "en": "Basement finishes, bedroom/living additions, and full-room gut remodels",
+            "es": "Acabado de sótanos, ampliaciones de recámaras y remodelaciones completas"
+          },
+          "source_ids": [
+            "chandler_az_permit_manual",
+            "bloomington_mn_bldg_faq",
+            "epa_iaq_vocs",
+            "epa_indoor_air_paint"
+          ]
+        },
+        {
+          "id": "type_x_fire_rated_garage_separation",
+          "label": {
+            "en": "5/8\" Type X Fire-Rated Garage Separation & Fire-Tape Assembly",
+            "es": "Tablaroca Tipo X de 5/8\" resistente al fuego y encintado para cochera"
+          },
+          "description": {
+            "en": "Installing code-required 5/8-inch Type X gypsum board on attached garage walls/ceilings separating living space per IRC fire-separation rules, taped and bedded to fire-tape or paint-ready finish.",
+            "es": "Instalación reglamentaria de tablaroca Tipo X de 5/8 pulg. en muros y techos de cochera colindantes con vivienda según separación contra fuego IRC, con encintado de fuego o acabado listo para pintar."
+          },
+          "key_specs": [
+            "IRC fire-separation 5/8\" Type X board thickness and fastener spacing",
+            "Clear specification of fire-tape-only (Level 1/2) vs smooth paintable finish",
+            "Scrap haul-away & written workmanship warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Attached garages, utility closets, and under-stair fire-separation enclosures",
+            "es": "Cocheras adosadas, cuartos mecánicos y separaciones contra fuego bajo escaleras"
+          },
+          "source_ids": [
+            "abilene_tx_irc_2021_summary",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "level_5_skim_coat_or_soundproof_assembly",
+          "label": {
+            "en": "Level 5 Full Skim-Coat Smooth Finish or Sound-Damping Gypsum Assembly",
+            "es": "Acabado Nivel 5 empastado total o ensamble acústico insonorizado"
+          },
+          "description": {
+            "en": "Full-surface skim coat over Level 4 taped drywall for raking sunlight/glossy-paint rooms, or sound-damping double-layer / resilient-channel gypsum installation for home theaters, offices, and basement ceilings.",
+            "es": "Empastado fino en toda la superficie sobre Nivel 4 para áreas con luz rasante o pintura satinada, o ensamble acústico de doble capa / canal resiliente para oficinas, cines o techos de sótano."
+          },
+          "key_specs": [
+            "Full skim coat uniform porosity eliminating joint-photographing under grazing light",
+            "Written change-order rules for framing shimming/out-of-plumb studs (e.g., 10 M.R.S. § 1487)",
+            "Clarifies whether PVA primer coat is included or performed by the painter"
+          ],
+          "best_for": {
+            "en": "High-light modern smooth walls, dark/satin finishes, and basement/office sound control",
+            "es": "Muros lisos modernos con luz directa y aislamiento acústico en sótanos u oficinas"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "epa_iaq_vocs"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk through the framed rooms showing wall and ceiling height, HVAC soffits, electrical/plumbing cutouts, insulation readiness, and the stairwell or doorway path where long drywall sheets will enter.",
+          "es": "Recorra las habitaciones con estructura abierta mostrando altura de muros y techos, cajillos, cajas eléctricas, aislamiento y las escaleras o puertas de ingreso para las hojas."
+        },
+        "why_pro_needs_these": {
+          "en": "Drywall crews calculate sheet counts (8 ft vs 12 ft), ceiling lift/scaffold setup, soffit/corner-bead footage, and delivery stocking difficulty from walkthrough videos.",
+          "es": "Las cuadrillas calculan cantidad y largo de hojas, elevadores o andamios, metros de esquineros y dificultad de acarreo."
+        }
+      },
+      "photos": [
+        {
+          "id": "drywall_framed_space",
+          "label": {
+            "en": "Framed space ready for drywall",
+            "es": "Espacio con estructura lista para tablaroca"
+          },
+          "ask": {
+            "en": "Take a wide photo showing the open framing, ceiling height, beams/soffits, and electrical boxes.",
+            "es": "Tome una foto amplia mostrando la estructura abierta, altura de techo, cajillos y cajas eléctricas."
+          }
+        },
+        {
+          "id": "drywall_access_path",
+          "label": {
+            "en": "Stair or doorway material access",
+            "es": "Acceso por escalera o puerta"
+          },
+          "ask": {
+            "en": "Add a photo of the entry door or basement stairs where full drywall sheets will be carried in.",
+            "es": "Agregue una foto de la puerta de acceso o escaleras por donde entrarán las hojas de tablaroca."
+          }
+        },
+        {
+          "id": "drywall_ceiling_and_soffits",
+          "label": {
+            "en": "Ceiling framing and HVAC soffits",
+            "es": "Estructura de techo y cajillos"
+          },
+          "ask": {
+            "en": "Add a photo looking up at ceiling joists, recessed light cans, ductwork soffits, or garage firewall framing.",
+            "es": "Agregue una foto hacia arriba mostrando viguetas del techo, luminarias empotradas, cajillos de ductos o muro de cochera."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "drywall_board_area_sqft",
+          "label": {
+            "en": "Approximate total wall and ceiling area to drywall",
+            "es": "Superficie total aproximada de muros y techos"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Add wall perimeter × height plus ceiling length × width (or provide floor sq ft of the rooms/basement).",
+            "es": "Sume perímetro × altura de muros más largo × ancho de techos (o indique los pies cuadrados del sótano o habitaciones)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "ceiling_height_ft",
+          "label": {
+            "en": "Ceiling height",
+            "es": "Altura del techo"
+          },
+          "unit": "feet",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Measure floor to ceiling joists (8 ft, 9 ft, 10 ft, or vaulted height).",
+            "es": "Mida del piso a las viguetas del techo (8, 9, 10 pies o altura de bóveda)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "rough_in_inspection_clearance_before_hanging",
+          "public_text": {
+            "en": "Verification that rough-in framing, electrical, plumbing, HVAC, and insulation inspections are signed off before closing walls and ceilings (separate place permit records)",
+            "es": "Verificación de que las inspecciones de estructura, electricidad, plomería, climatización y aislamiento estén aprobadas antes de cerrar muros y techos"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "drywall_install_stage",
+          "source_ids": [
+            "chandler_az_permit_manual",
+            "bloomington_mn_bldg_faq"
+          ]
+        },
+        {
+          "id": "gypsum_board_type_thickness_and_fastening",
+          "public_text": {
+            "en": "Specified gypsum board type and thickness by location (standard 1/2 in walls, sag-resistant/5/8 in ceilings, 5/8 in Type X fire-rated garage/stair separations per IRC, moisture/mold-resistant board in baths/basements) with code screw spacing and corner bead",
+            "es": "Tipo y espesor de tablaroca por zona (estándar 1/2 pulg., techos 5/8 pulg., Tipo X 5/8 pulg. resistente al fuego en cochera/escaleras según IRC y resistente a humedad en baños/sótanos) con fijación y esquineros metálicos"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "drywall_install_space",
+          "source_ids": [
+            "abilene_tx_irc_2021_summary"
+          ]
+        },
+        {
+          "id": "finish_level_dust_control_and_ventilation",
+          "public_text": {
+            "en": "Named gypsum finish level (Level 3, 4, or Level 5 skim coat for critical lighting) or named ceiling/wall texture, low-VOC joint compound/primer ventilation, and HVAC register masking against sanding dust",
+            "es": "Nivel de acabado especificado (Nivel 3, 4 o Nivel 5 para iluminación crítica) o textura nombrada, ventilación adecuada y sellado de rejillas de aire acondicionado contra polvo de lijado"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "drywall_finish_level",
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "scrap_haul_away_change_orders_and_warranty",
+          "public_text": {
+            "en": "Haul-away of drywall offcuts and bucket waste, written change-order terms for framing shimming/out-of-plumb corrections (e.g., Maine 10 M.R.S. § 1487 above its threshold; other states differ), and written workmanship warranty (16 CFR Part 701)",
+            "es": "Retiro de sobrantes de tablaroca y cubetas, órdenes de cambio escritas por correcciones de plomo en estructura y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "drywall_install_space",
+          "label": {
+            "en": "Space being drywalled",
+            "es": "Espacio a instalar tablaroca"
+          },
+          "ask": {
+            "en": "What space are you drywalling: a basement finish, room addition, garage walls/ceiling, or interior remodel?",
+            "es": "¿En qué espacio instalará tablaroca: acabado de sótano, ampliación, muros/techo de cochera o remodelación interior?"
+          },
+          "why_public": {
+            "en": "Garages require fire-rated 5/8-inch Type X board, basements need moisture-resistant board, and additions require drywall-nailing inspections.",
+            "es": "Las cocheras exigen tablaroca Tipo X de 5/8 pulg., los sótanos requieren tablero resistente a humedad y las ampliaciones pasan inspección de fijación."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Basement finishing",
+                "es": "Acabado de sótano"
+              },
+              {
+                "en": "Room addition or new framing",
+                "es": "Ampliación o estructura nueva"
+              },
+              {
+                "en": "Garage walls / ceiling",
+                "es": "Muros o techo de cochera"
+              },
+              {
+                "en": "Remodeled rooms",
+                "es": "Habitaciones en remodelación"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10,
+          "source_ids": [
+            "abilene_tx_irc_2021_summary",
+            "chandler_az_permit_manual"
+          ]
+        },
+        {
+          "id": "drywall_finish_level",
+          "label": {
+            "en": "Target finish level",
+            "es": "Nivel de acabado deseado"
+          },
+          "ask": {
+            "en": "What finish level do you want: basic fire-tape only (garage), standard smooth paint-ready, premium skim-coat smooth, or textured?",
+            "es": "¿Qué nivel de acabado desea: solo encintado contra fuego (cochera), liso estándar listo para pintar, empastado fino o texturizado?"
+          },
+          "why_public": {
+            "en": "Finish level dramatically changes mud coats, sanding labor, and readiness for flat versus glossy paints.",
+            "es": "El nivel de acabado cambia notablemente las capas de pasta, lijado y preparación según el tipo de pintura."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard smooth paint-ready finish",
+                "es": "Liso estándar listo para pintar"
+              },
+              {
+                "en": "Premium smooth skim-coat finish",
+                "es": "Liso fino empastado"
+              },
+              {
+                "en": "Textured walls/ceilings",
+                "es": "Muros o techos texturizados"
+              },
+              {
+                "en": "Fire-tape only (garage/utility)",
+                "es": "Solo encintado contra fuego (cochera)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 20,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "drywall_install_stage",
+          "label": {
+            "en": "Readiness of framing and rough-ins",
+            "es": "Estado de estructura e instalaciones"
+          },
+          "ask": {
+            "en": "Are framing, wiring, plumbing, and insulation already installed and inspected?",
+            "es": "¿La estructura, el cableado, la plomería y el aislamiento ya están instalados e inspeccionados?"
+          },
+          "why_public": {
+            "en": "Hanging drywall before rough-in inspection sign-offs can force tear-down by the building inspector.",
+            "es": "Colocar tablaroca antes de aprobar las inspecciones preliminares puede obligar a retirarla para revisión."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes, ready to hang",
+                "es": "Sí, listo para instalar"
+              },
+              {
+                "en": "Rough-ins in progress",
+                "es": "Instalaciones aún en proceso"
+              },
+              {
+                "en": "No permit / cosmetic replacement",
+                "es": "Sin permiso / cambio cosmético"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "order": 30,
+          "source_ids": [
+            "chandler_az_permit_manual",
+            "bloomington_mn_bldg_faq"
+          ]
+        },
+        {
+          "id": "drywall_ceiling_height_tier",
+          "label": {
+            "en": "Ceiling height and layout",
+            "es": "Altura y diseño de techos"
+          },
+          "ask": {
+            "en": "Are the ceilings standard flat height, or are there tall vaulted ceilings, soffits, or stairwells?",
+            "es": "¿Los techos son planos de altura estándar, o hay techos altos abovedados, cajillos o cubos de escalera?"
+          },
+          "why_public": {
+            "en": "Tall vaulted ceilings, complex soffit framing, and stairwells require drywall lifts, scaffolding, and extra corner-bead finishing.",
+            "es": "Los techos abovedados, cajillos complejos y cubos de escalera requieren elevadores de placas, andamios y más esquineros."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard flat ceiling height",
+                "es": "Techo plano de altura estándar"
+              },
+              {
+                "en": "High or vaulted ceilings",
+                "es": "Techos altos o abovedados"
+              },
+              {
+                "en": "Basement with duct soffits and beams",
+                "es": "Sótano con cajillos de ductos y vigas"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "insulation_and_framing_corrections",
+          "public_text": {
+            "en": "Installing batt/spray insulation, adding missing nailers/backing, or reframing bowed studs unless itemized",
+            "es": "Instalación de aislamiento, colocación de respaldos faltantes o corrección de barrotes torcidos, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does this quote assume framing and insulation are 100% ready, or are minor backing nailers included?",
+            "es": "¿La cotización asume que la estructura y el aislamiento están listos o incluye ajustes menores de respaldos?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "pva_primer_and_finish_painting",
+          "public_text": {
+            "en": "PVA drywall primer coat and finish wall/ceiling painting unless explicitly bundled",
+            "es": "Aplicación de sellador PVA para tablaroca y pintura de acabado, salvo inclusión explícita"
+          },
+          "ask_bidder": {
+            "en": "Does the drywall quote include PVA priming, or finish at sanded paint-ready drywall?",
+            "es": "¿La cotización incluye aplicación de sellador PVA o termina en tablaroca lijada lista para pintar?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "drywall_delivery_staging_and_dumpster",
+          "public_text": {
+            "en": "Dedicated dumpster rental or carrying 12-foot sheets up tight/unfinished stairs if not confirmed at walkthrough",
+            "es": "Renta de contenedor dedicado o acarreo de hojas largas por escaleras estrechas si no se evaluó previamente"
+          },
+          "ask_bidder": {
+            "en": "Are sheet delivery stocking and drywall scrap haul-away included in the quote?",
+            "es": "¿El acarreo de materiales y el retiro de recortes y desperdicio de tablaroca están incluidos?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "abilene_tx_irc_2021_summary",
+          "title": "City of Abilene, TX: 2021 International Residential Code Summary & Amendments (Local Example)",
+          "publisher": "",
+          "url": "https://www.abilenetx.gov/DocumentCenter/View/3229/2021-International-Residential-Building-Code-PDF",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "chandler_az_permit_manual",
+          "title": "City of Chandler, AZ: Homeowner's Building Permit Manual (Local Example)",
+          "publisher": "",
+          "url": "https://www.chandleraz.gov/sites/default/files/departments/development-services/City-of-Chandler-Home-Owners-Building-Permit-Manual.pdf",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "bloomington_mn_bldg_faq",
+          "title": "City of Bloomington, MN: Building Inspections FAQ (Local Example)",
+          "publisher": "",
+          "url": "https://www.bloomingtonmn.gov/bldg/frequently-asked-questions",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
         }
       ]
@@ -8070,6 +9544,507 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "flooring.replacement",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "replacement",
+      "trade": {
+        "public_slug": "flooring-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "carpet_or_floating_to_lvp_laminate",
+          "label": {
+            "en": "Tear-Out & Luxury Vinyl Plank (LVP) or TSCA-Compliant Laminate Replacement",
+            "es": "Retiro de piso viejo e instalación de vinílico LVP o laminado TSCA"
+          },
+          "description": {
+            "en": "Pulling old carpet/pad/tack strips or floating laminate, inspecting exposed subfloor for moisture/flatness, installing vapor barrier/acoustic pad, laying click-lock LVP or TSCA Title VI (40 CFR Part 770) compliant laminate, and installing transitions/quarter-round.",
+            "es": "Retiro de alfombra o laminado existente, revisión de humedad y planicidad del subpiso, colocación de barrera de vapor/bajoalfombra, instalación de LVP o laminado conforme a TSCA Título VI (40 CFR Parte 770), transiciones y molduras."
+          },
+          "key_specs": [
+            "Named wear-layer mil thickness, core type (SPC/WPC), and TSCA Title VI composite-wood compliance",
+            "EPA pre-1980 caution if vintage vinyl tile/black mastic is uncovered under carpet",
+            "Haul-away of old flooring debris + written installation & material warranties (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Replacing worn carpet or dated laminate with waterproof, scratch-resistant LVP or modern laminate",
+            "es": "Reemplazo de alfombra desgastada o laminado viejo por LVP impermeable o laminado moderno"
+          },
+          "source_ids": [
+            "ecfr_40_770_composite_wood",
+            "epa_asbestos_home",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "hardwood_or_engineered_wood_replacement",
+          "label": {
+            "en": "Tear-Out & Solid or Engineered Hardwood Replacement (Low-VOC Adhesive/Finish)",
+            "es": "Retiro e instalación de madera sólida o de ingeniería con adhesivo bajo en COV"
+          },
+          "description": {
+            "en": "Controlled demolition of existing flooring, subfloor moisture testing and leveling, material acclimation, nail-down or low-VOC moisture-cure glue-down solid/engineered wood (40 CFR Part 770 compliant), flush stair nosings, and baseboard reinstall.",
+            "es": "Demolición controlada del piso existente, prueba de humedad y nivelación del subpiso, aclimatación del material, fijación clavada o con adhesivo bajo en COV, narices de escalón y reinstalación de zoclos."
+          },
+          "key_specs": [
+            "Written moisture-test & wood acclimation period before fastening",
+            "Low-VOC adhesives/finishes with indoor ventilation (EPA IAQ VOC guidance)",
+            "Written change-order rules for hidden subfloor rot or heavy leveling (e.g., 10 M.R.S. § 1487)"
+          ],
+          "best_for": {
+            "en": "Upgrading living rooms, hallways, and bedrooms to timeless solid or engineered hardwood",
+            "es": "Actualización de salas, pasillos y recámaras a madera sólida o de ingeniería"
+          },
+          "source_ids": [
+            "ecfr_40_770_composite_wood",
+            "epa_iaq_vocs",
+            "epa_mold_brief_guide",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "tile_demolition_and_porcelain_replacement",
+          "label": {
+            "en": "Mortared Tile Demolition, Grinding & New Porcelain/Ceramic Tile Replacement",
+            "es": "Demolición de loseta con mortero, desbaste e instalación de porcelanato nuevo"
+          },
+          "description": {
+            "en": "Dust-contained chipping of old ceramic/stone tile and thinset grinding (EPA IAQ dust control), crack-isolation or uncoupling membrane over concrete/wood subfloor, specified tile layout/grout joint, and sealed grout lines.",
+            "es": "Demolición con control de polvo de loseta vieja y desbaste de adhesivo, membrana desacoplante o antigríetas sobre el subpiso, colocación de porcelanato y boquilla sellada."
+          },
+          "key_specs": [
+            "Dust containment during mortared-tile chipping and thinset grinding (EPA IAQ guidance)",
+            "Subfloor deflection/flatness prep + uncoupling or waterproofing membrane where needed",
+            "Clear scope for appliance disconnect/reconnect, toilet resets, and dumpster haul-away"
+          ],
+          "best_for": {
+            "en": "Replacing cracked kitchen/bath/entry tile with modern large-format porcelain",
+            "es": "Cambio de loseta fracturada en cocinas, baños y accesos por porcelanato moderno"
+          },
+          "source_ids": [
+            "epa_indoor_air_paint",
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk through every room being replaced filming the existing floor material, doorway transitions, baseboards, closets, stairs, and appliances/toilets that sit on the flooring.",
+          "es": "Recorra todas las habitaciones grabando el piso actual a retirar, transiciones en puertas, zoclos, clósets, escaleras y muebles o sanitarios sobre el piso."
+        },
+        "why_pro_needs_these": {
+          "en": "Installers assess tear-out difficulty (stapled carpet vs mortared tile), furniture/appliance obstacles, door undercut clearances, and stair-tread transitions.",
+          "es": "Los instaladores evalúan la dificultad de retiro, muebles o equipos, holgura de puertas y transiciones en escaleras."
+        }
+      },
+      "photos": [
+        {
+          "id": "existing_floor_overview",
+          "label": {
+            "en": "Current flooring and baseboards",
+            "es": "Piso actual y zoclos"
+          },
+          "ask": {
+            "en": "Take a wide photo showing the existing flooring to be removed, room transitions, and baseboards.",
+            "es": "Tome una foto amplia mostrando el piso actual por retirar, transiciones y zoclos."
+          }
+        },
+        {
+          "id": "existing_floor_closeup_edge",
+          "label": {
+            "en": "Close-up at doorway or vent edge",
+            "es": "Acercamiento en puerta o rejilla"
+          },
+          "ask": {
+            "en": "Add a close-up at a doorway transition or floor vent so contractors can see the current floor layers.",
+            "es": "Agregue un acercamiento en una transición de puerta o rejilla de piso para identificar las capas actuales."
+          }
+        },
+        {
+          "id": "flooring_stairs_or_appliances",
+          "label": {
+            "en": "Stairs, cabinets, or heavy furniture",
+            "es": "Escaleras, gabinetes o muebles grandes"
+          },
+          "ask": {
+            "en": "Add a photo of any stairs, kitchen islands, toilets, or tight doorways along the rooms being replaced.",
+            "es": "Agregue una foto de escaleras, islas de cocina, inodoros o puertas estrechas en las habitaciones a reemplazar."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "floor_replacement_area_sqft",
+          "label": {
+            "en": "Total floor area to remove and replace",
+            "es": "Área total de piso a retirar y reemplazar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure length × width of each room, hallway, and closet included (installers typically add 10% waste factor).",
+            "es": "Mida largo × ancho de cada habitación, pasillo y clóset incluido (normalmente se añade 10% de desperdicio)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "stair_step_count",
+          "label": {
+            "en": "Number of stair steps included (if any)",
+            "es": "Número de escalones incluidos (si aplica)"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Count every individual tread/riser being replaced with matching stair nosing or carpet.",
+            "es": "Cuente cada peldaño y contrahuella que se renovará con nariz de escalón o alfombra."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "existing_floor_tearout_and_asbestos_caution",
+          "public_text": {
+            "en": "Controlled tear-out and haul-away of existing carpet, tack strips, laminate, hardwood, or tile plus adhesive scraping, with EPA pre-1980 asbestos caution (never dry-strip or sand suspect vintage vinyl tiles/mastic without testing)",
+            "es": "Retiro y disposición de alfombra, tiras de fijación, laminado, madera o loseta existente y raspado de adhesivo, con precaución EPA para viviendas anteriores a 1980 ante losetas vinílicas antiguas con posible asbesto"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "existing_floor_to_remove",
+          "source_ids": [
+            "epa_asbestos_home",
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "subfloor_inspection_moisture_and_leveling",
+          "public_text": {
+            "en": "Post-tearout inspection of exposed concrete/wood subfloor for water damage, squeaks, or unevenness, moisture testing, vapor barrier/underlayment, and material acclimation",
+            "es": "Inspección posterior al retiro del subpiso expuesto para detectar daños por humedad, rechinidos o desniveles, prueba de humedad, barrera de vapor/bajoalfombra y aclimatación"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "flooring_home_pre_1980",
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "new_flooring_spec_tsca_and_trim",
+          "public_text": {
+            "en": "Named replacement flooring material/thickness/wear layer, TSCA Title VI formaldehyde labeling for composite wood (40 CFR Part 770), low-VOC adhesives/finishes with ventilation, transitions, and baseboard/shoe-molding reinstallation",
+            "es": "Material de piso de reemplazo especificado (marca, espesor, capa de desgaste), etiquetado TSCA Título VI en madera compuesta (40 CFR Parte 770), adhesivos bajos en COV con ventilación, transiciones y molduras"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "replacement_floor_choice",
+          "source_ids": [
+            "ecfr_40_770_composite_wood",
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "disposal_change_orders_and_warranty",
+          "public_text": {
+            "en": "Full demolition debris haul-away, written change-order rules for hidden subfloor damage found after tear-out (e.g., Maine 10 M.R.S. § 1487 above its threshold; other states differ), and written installation + product warranties (16 CFR Part 701)",
+            "es": "Retiro completo de escombro de demolición, órdenes de cambio escritas si aparece daño oculto en el subpiso al retirar el anterior y garantías escritas de instalación y producto (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "existing_floor_to_remove",
+          "label": {
+            "en": "Current flooring to remove",
+            "es": "Piso actual a retirar"
+          },
+          "ask": {
+            "en": "What type of old flooring needs to be removed: carpet, glued/nailed hardwood, laminate/vinyl, or ceramic tile?",
+            "es": "¿Qué tipo de piso antiguo debe retirarse: alfombra, madera clavada o pegada, laminado/vinilo o loseta cerámica?"
+          },
+          "why_public": {
+            "en": "Demolishing mortared ceramic tile or full-spread glued wood requires much more dust containment, labor, and disposal than pulling carpet.",
+            "es": "Demoler loseta cerámica con mortero o madera pegada exige mucha más contención de polvo, mano de obra y disposición que retirar alfombra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Carpet and pad",
+                "es": "Alfombra y bajoalfombra"
+              },
+              {
+                "en": "Laminate or floating vinyl",
+                "es": "Laminado o vinílico flotante"
+              },
+              {
+                "en": "Nailed or glued hardwood",
+                "es": "Madera clavada o pegada"
+              },
+              {
+                "en": "Ceramic or porcelain tile",
+                "es": "Loseta cerámica o porcelanato"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_asbestos_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "replacement_floor_choice",
+          "label": {
+            "en": "Replacement flooring choice",
+            "es": "Nuevo material de piso"
+          },
+          "ask": {
+            "en": "What new flooring do you want installed in its place?",
+            "es": "¿Qué piso nuevo desea instalar en su lugar?"
+          },
+          "why_public": {
+            "en": "Matching subfloor prep, transition height, and adhesives depends on the replacement flooring material.",
+            "es": "La preparación del subpiso, la altura de transiciones y los adhesivos dependen del nuevo material."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Hardwood or engineered wood",
+                "es": "Madera sólida o de ingeniería"
+              },
+              {
+                "en": "Luxury vinyl plank (LVP) or laminate",
+                "es": "Vinílico de lujo (LVP) o laminado"
+              },
+              {
+                "en": "Tile",
+                "es": "Loseta cerámica o porcelanato"
+              },
+              {
+                "en": "Carpet",
+                "es": "Alfombra"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 20,
+          "source_ids": [
+            "ecfr_40_770_composite_wood",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "flooring_home_pre_1980",
+          "label": {
+            "en": "Older home vinyl era",
+            "es": "Vivienda construida antes de 1980"
+          },
+          "ask": {
+            "en": "Is your home an older house with vintage sheet vinyl or small square tiles that might predate modern safety rules?",
+            "es": "¿Su vivienda fue construida antes de 1980 (en especial si se retirará vinilo antiguo o losetas cuadradas viejas)?"
+          },
+          "why_public": {
+            "en": "Older vinyl tiles and black cutback adhesive can contain asbestos and should be tested or safely encapsulated rather than dry-scraped.",
+            "es": "Las losetas vinílicas antiguas y ciertos adhesivos negros pueden contener asbesto y deben analizarse o encapsularse sin raspado en seco."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Yes, older vintage home",
+                "es": "Sí, antes de 1980"
+              },
+              {
+                "en": "No, newer modern home",
+                "es": "No, 1980 o posterior"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 30,
+          "source_ids": [
+            "epa_asbestos_home"
+          ]
+        },
+        {
+          "id": "flooring_subfloor_type",
+          "label": {
+            "en": "Subfloor underneath",
+            "es": "Subpiso debajo"
+          },
+          "ask": {
+            "en": "Is the subfloor beneath the old flooring a wood subfloor over basement/crawlspace, or a concrete slab?",
+            "es": "¿El subpiso debajo del piso actual es de madera sobre sótano/espacio bajo piso, o una losa de concreto?"
+          },
+          "why_public": {
+            "en": "Concrete slabs need moisture vapor testing and self-leveling compound, while wood subfloors may need squeak screwing or plywood underlayment.",
+            "es": "Las losas de concreto requieren prueba de humedad y nivelador, mientras que los subpisos de madera pueden requerir fijación contra rechinidos o triplay."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Wood subfloor",
+                "es": "Subpiso de madera"
+              },
+              {
+                "en": "Concrete slab",
+                "es": "Losa de concreto"
+              },
+              {
+                "en": "Both wood and concrete areas",
+                "es": "Áreas de madera y concreto"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "asbestos_testing_and_abatement",
+          "public_text": {
+            "en": "Laboratory asbestos testing and specialized abatement if vintage pre-1980 vinyl tiles or cutback adhesive are uncovered",
+            "es": "Pruebas de laboratorio y retiro especializado de asbesto si aparecen losetas vinílicas o adhesivos antiguos anteriores a 1980"
+          },
+          "ask_bidder": {
+            "en": "If old vinyl tile or black mastic is found beneath carpet, how is testing or safe encapsulation handled?",
+            "es": "Si se encuentran losetas vinílicas antiguas o adhesivo negro bajo la alfombra, ¿cómo se maneja la prueba o encapsulado?"
+          },
+          "source_ids": [
+            "epa_asbestos_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hidden_subfloor_rot_and_heavy_grinding",
+          "public_text": {
+            "en": "Replacing rotted/pet-damaged subfloor panels or heavy concrete grinding/self-leveling discovered after old flooring comes up",
+            "es": "Reemplazo de tableros de subpiso podridos o desbaste/nivelación mayor de concreto descubierta al retirar el piso antiguo"
+          },
+          "ask_bidder": {
+            "en": "How is hidden subfloor water damage or heavy floor leveling priced and authorized in writing after tear-out?",
+            "es": "¿Cómo se cotiza y aprueba por escrito el daño oculto en el subpiso o la nivelación mayor tras el retiro?"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "baseboard_replacement_and_appliance_reconnection",
+          "public_text": {
+            "en": "Supplying/painting brand-new baseboards, disconnecting gas stoves/water lines, or resetting toilets unless listed",
+            "es": "Suministro y pintura de zoclos nuevos, desconexión de estufas de gas/líneas de agua o reinstalación de sanitarios, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are old flooring disposal fees, baseboard reinstall, and appliance/toilet resets included?",
+            "es": "¿Están incluidos el retiro del piso viejo, la recolocación de zoclos y el desmontaje de equipos o sanitarios?"
+          },
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_asbestos_home",
+          "title": "US EPA: Protect Your Family from Exposures to Asbestos",
+          "publisher": "",
+          "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_40_770_composite_wood",
+          "title": "40 CFR Part 770: EPA Formaldehyde Emission Standards for Composite Wood Products (TSCA Title VI)",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-770",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "foundation.repair",
       "pack_version": 3,
       "blueprint_version": "5-module",
@@ -12005,6 +13980,526 @@
           "publisher": "",
           "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
           "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "insulation.replacement",
+      "pack_version": 2,
+      "blueprint_version": "5-module",
+      "job_mode": "replacement",
+      "trade": {
+        "public_slug": "insulation-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "attic_vacuum_extraction_air_seal_and_blown_in",
+          "label": {
+            "en": "Contained Attic Extraction, Air Sealing & Blown-In Cellulose/Fiberglass Replacement",
+            "es": "Extracción contenida en ático, sellado de aire y aislamiento soplado nuevo"
+          },
+          "description": {
+            "en": "EPA vermiculite/asbestos visual pre-check, negative-pressure vacuum bagging and haul-away of contaminated or wet insulation, ENERGY STAR air sealing of top plates/penetrations, soffit baffles, flue/IC-light clearance dams, and FTC 16 CFR § 460.17 certified blown-in cellulose or fiberglass to climate-zone R-value.",
+            "es": "Revisión previa EPA de vermiculita, extracción con aspiradora y embolsado sellado, sellado de fugas de aire ENERGY STAR, deflectores de alero, barreras en chimeneas y relleno soplado con comprobante FTC 16 CFR § 460.17 al valor R de zona climática."
+          },
+          "key_specs": [
+            "FTC R-Value Rule (16 CFR § 460.17) written receipt: material type, R-value, settled thickness, coverage area & bag count",
+            "ENERGY STAR air sealing of exposed framing penetrations + metal clearances around combustion flues",
+            "Stop-work EPA caution if shiny pebble-like vermiculite granules are discovered"
+          ],
+          "best_for": {
+            "en": "Rodent-soiled, smoke-damaged, roof-leak-soaked, or flattened older attics",
+            "es": "Áticos contaminados por roedores, mojados por goteras o con aislamiento antiguo comprimido"
+          },
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "energystar_seal_insulate",
+            "epa_asbestos_home",
+            "doe_energy_codes"
+          ]
+        },
+        {
+          "id": "crawlspace_batt_removal_and_vapor_barrier",
+          "label": {
+            "en": "Crawlspace Fallen-Batt Removal, Ground Vapor Barrier & Floor/Rim Re-Insulation",
+            "es": "Retiro de fibra caída en espacio bajo piso, barrera de vapor y nuevo aislamiento"
+          },
+          "description": {
+            "en": "Bagging and hauling damp or sagging fiberglass batts from under-floor joists, confirming dry subfloor/moisture control (EPA Mold Guide), laying overlapped ground poly vapor barrier, air-sealing rim joists, and installing mechanically supported batts or encapsulated wall insulation.",
+            "es": "Embolsado y retiro de fibra húmeda o caída bajo el piso, verificación de control de humedad, barrera de vapor en el suelo, sellado perimetral y colocación de nuevo aislamiento con soporte mecánico."
+          },
+          "key_specs": [
+            "Addresses moisture/vapor control before closing in fresh insulation (EPA Mold Guide)",
+            "Written FTC § 460.17 R-value certificate for all installed batts or foam boards",
+            "Written change-order terms for hidden duct leaks or unvented fans (e.g., 10 M.R.S. § 1487)"
+          ],
+          "best_for": {
+            "en": "Damp, hanging, or animal-torn crawlspace floor insulation and cold winter floors",
+            "es": "Aislamiento húmedo o caído en espacio bajo piso y pisos fríos en invierno"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "ecfr_16_460_r_value",
+            "me_stat_10_1487",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "attic_removal_and_spray_foam_conversion",
+          "label": {
+            "en": "Old Attic Floor Extraction & Roof-Deck Spray Foam Unvented Conversion",
+            "es": "Extracción de aislamiento en piso del ático y conversión a espuma en cubierta"
+          },
+          "description": {
+            "en": "Full removal of old attic-floor insulation, combustion-appliance ventilation/draft safety review (EPA IAQ combustion products), and open-cell or closed-cell spray polyurethane foam applied to roof decking with code ignition/thermal barrier.",
+            "es": "Retiro total del aislamiento viejo en piso del ático, revisión de seguridad de combustión de equipos en el ático y aplicación de espuma en aerosol en cubierta con barrera térmica/ignífuga reglamentaria."
+          },
+          "key_specs": [
+            "Combustion-air & backdraft check for gas furnaces/water heaters located in the attic (EPA IAQ)",
+            "FTC R-Value disclosure for installed thickness/R-value + ignition barrier compliance",
+            "Written disposal, workmanship, and product warranties (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Hot-climate homes with HVAC ductwork and air handlers located inside the attic",
+            "es": "Viviendas en climas cálidos con ductos y manejadoras HVAC dentro del ático"
+          },
+          "source_ids": [
+            "epa_iaq_combustion_products",
+            "ecfr_16_460_r_value",
+            "doe_energy_codes",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Safely from the attic hatch or crawlspace door (without stirring up dust), film the condition and depth of the old insulation, any HVAC ducts or flues, and the hallway/driveway path for the extraction vacuum hose.",
+          "es": "Desde la compuerta del ático o acceso bajo piso de forma segura (sin levantar polvo), grabe el estado y espesor del aislamiento actual, ductos o chimeneas y la ruta para la manguera de aspirado."
+        },
+        "why_pro_needs_these": {
+          "en": "Insulation crews check for vermiculite warning signs, truss clearance, recessed light cans/flues, and vacuum hose routing distance before estimating extraction hours and bag count.",
+          "es": "Las cuadrillas revisan posibles señales de vermiculita, altura de armaduras, luminarias/chimeneas y distancia de manguera para estimar horas de extracción y bolsas."
+        }
+      },
+      "photos": [
+        {
+          "id": "insulation_old_material_view",
+          "label": {
+            "en": "Existing insulation from entry",
+            "es": "Aislamiento actual desde el acceso"
+          },
+          "ask": {
+            "en": "Safely from the hatch or crawlspace door (without disturbing dust), take a photo showing the old insulation condition.",
+            "es": "Desde la compuerta o entrada de forma segura (sin levantar polvo), tome una foto mostrando el estado del aislamiento actual."
+          }
+        },
+        {
+          "id": "insulation_entry_and_path",
+          "label": {
+            "en": "Access hatch and hallway path",
+            "es": "Compuerta de acceso y pasillo"
+          },
+          "ask": {
+            "en": "Add a photo of the attic hatch or crawlspace opening so contractors can plan vacuum-hose routing and floor protection.",
+            "es": "Agregue una foto del acceso al ático o espacio bajo piso para planear las mangueras de aspirado y protección de pisos."
+          }
+        },
+        {
+          "id": "insulation_ducts_and_vents",
+          "label": {
+            "en": "Ducts, recessed lights, or vents",
+            "es": "Ductos, luminarias o ventilaciones"
+          },
+          "ask": {
+            "en": "If safely visible from the hatch, add a photo showing HVAC ducts, exhaust vents, or chimney flues running through the space.",
+            "es": "Si es visible de forma segura desde la compuerta, agregue una foto mostrando ductos HVAC, extractores o chimeneas en el espacio."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "insulation_area_sqft",
+          "label": {
+            "en": "Approximate attic or crawlspace footprint area",
+            "es": "Superficie aproximada del ático o espacio bajo piso"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Use the footprint square footage of the home's top floor (for attic) or ground floor (for crawlspace).",
+            "es": "Use los pies cuadrados de planta del último piso (para ático) o planta baja (para espacio bajo piso)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "target_r_value",
+          "label": {
+            "en": "Target replacement R-value (if known)",
+            "es": "Valor R objetivo de reemplazo (si lo conoce)"
+          },
+          "unit": "r_value",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Enter your target climate-zone R-value (e.g., R-38, R-49, R-60) or leave blank for DOE IECC recommendation.",
+            "es": "Ingrese su valor R objetivo (ej. R-38, R-49, R-60) o déjelo en blanco para recomendación según zona climática."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "safe_old_insulation_removal_and_asbestos_caution",
+          "public_text": {
+            "en": "Contained vacuum extraction/bagging and haul-away of wet, moldy, fire-damaged, or pest-contaminated insulation, with EPA pre-1990 vermiculite/asbestos caution (never vacuum or disturb pebble-like vermiculite insulation without testing)",
+            "es": "Extracción contenida, embolsado y retiro de aislamiento húmedo, con moho o contaminado por plagas, con precaución EPA ante vermiculita antigua con posible asbesto (no aspirar ni remover sin pruebas)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "insulation_removal_reason",
+          "source_ids": [
+            "epa_asbestos_home",
+            "epa_mold_brief_guide",
+            "epa_indoor_air_paint"
+          ]
+        },
+        {
+          "id": "air_sealing_baffles_and_flue_dams",
+          "public_text": {
+            "en": "Air sealing newly exposed attic/crawlspace floor penetrations and top plates (ENERGY STAR Seal and Insulate), installing soffit ventilation baffles, and restoring metal clearances around chimneys, combustion flues, and non-IC recessed lights",
+            "es": "Sellado de penetraciones y juntas expuestas en el ático o espacio bajo piso, colocación de deflectores de ventilación en aleros y barreras metálicas alrededor de chimeneas, ductos de combustión y luminarias no IC"
+          },
+          "kind": "work",
+          "importance": "core",
+          "source_ids": [
+            "energystar_seal_insulate",
+            "epa_iaq_combustion_products"
+          ]
+        },
+        {
+          "id": "ftc_r_value_replacement_spec_and_receipt",
+          "public_text": {
+            "en": "Federal FTC R-Value Rule (16 CFR § 460.17) written specification and completion receipt for the replacement insulation stating material type, IECC climate-zone R-value, installed/settled thickness, coverage area, and bag count per 1,000 sq ft",
+            "es": "Especificación y comprobante obligatorio FTC R-Value (16 CFR § 460.17) del aislamiento de reemplazo detallando tipo, valor R según zona climática IECC, espesor inicial y asentado, área y bolsas por cada 1,000 pies cuadrados"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "insulation_replacement_type",
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "doe_energy_codes"
+          ]
+        },
+        {
+          "id": "disposal_change_orders_and_warranty",
+          "public_text": {
+            "en": "Haul-away and disposal of all old insulation bags, written change-order terms if roof leaks or framing rot are revealed after removal (e.g., Maine 10 M.R.S. § 1487 above its threshold; other states differ), and written workmanship + material warranties (16 CFR Part 701)",
+            "es": "Retiro y disposición de todas las bolsas de aislamiento viejo, órdenes de cambio escritas si aparecen goteras o madera podrida tras el retiro y garantías escritas de mano de obra y material (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "insulation_removal_reason",
+          "label": {
+            "en": "Reason for replacing insulation",
+            "es": "Motivo del reemplazo"
+          },
+          "ask": {
+            "en": "Why is the existing insulation being removed: water/leak damage, rodent/pest contamination, old compressed/settled insulation, or a crawlspace moisture upgrade?",
+            "es": "¿Por qué se retirará el aislamiento actual: daño por agua/goteras, contaminación por roedores/plagas, aislamiento viejo aplastado o mejora de humedad en espacio bajo piso?"
+          },
+          "why_public": {
+            "en": "Pest contamination and roof leaks require containment, sanitizing or leak verification, and full extraction before laying new insulation.",
+            "es": "La contaminación por plagas y las filtraciones requieren contención, desinfección o verificación de goteras antes de instalar material nuevo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Rodent or pest contamination",
+                "es": "Contaminación por roedores o plagas"
+              },
+              {
+                "en": "Water damage or mold concern",
+                "es": "Daño por agua o humedad/moho"
+              },
+              {
+                "en": "Old compressed or thin insulation",
+                "es": "Aislamiento viejo, comprimido o insuficiente"
+              },
+              {
+                "en": "Crawlspace vapor barrier and insulation redo",
+                "es": "Renovación de barrera de vapor y aislamiento bajo piso"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 10,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_indoor_air_paint"
+          ]
+        },
+        {
+          "id": "insulation_existing_kind",
+          "label": {
+            "en": "Current insulation look",
+            "es": "Tipo actual de aislamiento"
+          },
+          "ask": {
+            "en": "What does the old insulation look like (pink/yellow fiberglass batts, blown-in fluffy/gray cellulose, or shiny gray pebble-like granules)?",
+            "es": "¿Cómo luce el aislamiento actual (rollos rosas/amarillos de fibra de vidrio, celulosa gris esponjosa o gránulos grises brillantes tipo piedra)?"
+          },
+          "why_public": {
+            "en": "Pebble-like vermiculite granules in older homes can contain asbestos and must never be vacuumed like ordinary cellulose or fiberglass.",
+            "es": "Los gránulos de vermiculita en viviendas antiguas pueden contener asbesto y nunca deben aspirarse como fibra de vidrio o celulosa común."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Fiberglass batts or blown fiberglass",
+                "es": "Fibra de vidrio en rollo o soplada"
+              },
+              {
+                "en": "Gray blown-in cellulose",
+                "es": "Celulosa gris soplada"
+              },
+              {
+                "en": "Shiny pebble-like granules (possible vermiculite)",
+                "es": "Gránulos brillantes (posible vermiculita)"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_asbestos_home"
+          ]
+        },
+        {
+          "id": "insulation_replacement_type",
+          "label": {
+            "en": "New replacement material",
+            "es": "Nuevo material de reemplazo"
+          },
+          "ask": {
+            "en": "What replacement insulation do you want installed after removal and air sealing?",
+            "es": "¿Qué tipo de aislamiento nuevo desea instalar después del retiro y sellado de aire?"
+          },
+          "why_public": {
+            "en": "Specifying the replacement material lets every bidder quote the same R-value, thickness, and FTC disclosure sheet.",
+            "es": "Definir el material de reemplazo asegura que todos los contratistas coticen el mismo valor R, espesor y comprobante FTC."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Blown-in fiberglass or cellulose",
+                "es": "Fibra de vidrio o celulosa soplada"
+              },
+              {
+                "en": "Fiberglass or mineral-wool batts",
+                "es": "Rollos/placas de fibra de vidrio o lana mineral"
+              },
+              {
+                "en": "Spray foam",
+                "es": "Espuma en aerosol"
+              },
+              {
+                "en": "Open to recommendation",
+                "es": "Abierto a recomendación"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "order": 30,
+          "source_ids": [
+            "ecfr_16_460_r_value",
+            "energystar_seal_insulate"
+          ]
+        },
+        {
+          "id": "insulation_space_location",
+          "label": {
+            "en": "Area needing replacement",
+            "es": "Zona donde se reemplazará"
+          },
+          "ask": {
+            "en": "Where is the old insulation located: an open attic, a crawlspace under floors, or interior walls?",
+            "es": "¿Dónde está el aislamiento viejo: en un ático abierto, en un espacio bajo piso o dentro de muros?"
+          },
+          "why_public": {
+            "en": "Attic vacuum extraction, crawlspace overhead batt removal with vapor barrier, and wall cavity replacement use completely different crew setups.",
+            "es": "La extracción por aspirado en ático, el retiro bajo piso con barrera de vapor y el cambio en muros requieren equipos distintos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Open attic floor",
+                "es": "Piso de ático abierto"
+              },
+              {
+                "en": "Crawlspace under floors",
+                "es": "Espacio bajo piso"
+              },
+              {
+                "en": "Attic plus crawlspace",
+                "es": "Ático y espacio bajo piso"
+              },
+              {
+                "en": "Not sure",
+                "es": "No estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "energystar_seal_insulate",
+            "ecfr_16_460_r_value"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "vermiculite_asbestos_abatement",
+          "public_text": {
+            "en": "Specialized asbestos testing and abatement if vermiculite insulation is present in the attic or wall cavities",
+            "es": "Pruebas especializadas y retiro certificado de asbesto si se detecta aislamiento de vermiculita en el ático o muros"
+          },
+          "ask_bidder": {
+            "en": "If suspect vermiculite granules are discovered beneath newer insulation, what is the stop-work and testing procedure?",
+            "es": "Si se detectan gránulos sospechosos de vermiculita debajo del aislamiento actual, ¿cuál es el procedimiento de pausa y prueba?"
+          },
+          "source_ids": [
+            "epa_asbestos_home",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "pest_exclusion_and_roof_leak_repairs",
+          "public_text": {
+            "en": "Exterior rodent entry-point sealing, roof/flashing leak repairs, or damaged HVAC duct replacement uncovered during extraction unless listed",
+            "es": "Sellado exterior contra ingreso de roedores, reparación de goteras de techo o cambio de ductos dañados descubiertos al retirar el aislamiento, salvo inclusión"
+          },
+          "ask_bidder": {
+            "en": "Does this quote include sealing exterior rodent entry points and sanitizing the attic deck before re-insulating?",
+            "es": "¿Esta cotización incluye sellar accesos exteriores de roedores y desinfectar el espacio antes de reinsalar el aislamiento?"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "ductwork_and_electrical_code_corrections",
+          "public_text": {
+            "en": "Replacing crushed flexible HVAC ducts, old knob-and-tube wiring, or unvented exhaust fans discovered under the old insulation",
+            "es": "Reemplazo de ductos flexibles aplastados, cableado antiguo o extractores sin salida al exterior descubiertos bajo el aislamiento viejo"
+          },
+          "ask_bidder": {
+            "en": "How are hidden duct leaks or unvented bath fans handled if uncovered once the old insulation is removed?",
+            "es": "¿Cómo se atienden fugas en ductos o extractores de baño sin salida al exterior descubiertos al retirar el aislamiento?"
+          },
+          "source_ids": [
+            "epa_iaq_combustion_products",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "ecfr_16_460_r_value",
+          "title": "16 CFR Part 460: FTC Labeling and Advertising of Home Insulation (R-Value Rule)",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-460",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_asbestos_home",
+          "title": "US EPA: Protect Your Family from Exposures to Asbestos",
+          "publisher": "",
+          "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "energystar_seal_insulate",
+          "title": "ENERGY STAR: Seal and Insulate with ENERGY STAR",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/seal_insulate",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "doe_energy_codes",
+          "title": "US DOE: Building Energy Codes Program (IECC)",
+          "publisher": "",
+          "url": "https://www.energycodes.gov/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_iaq_combustion_products",
+          "title": "US EPA: Sources of Combustion Products in Indoor Air",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/sources-combustion-products",
+          "checked_on": "2026-12-27"
         },
         {
           "id": "cslb_contracts",
