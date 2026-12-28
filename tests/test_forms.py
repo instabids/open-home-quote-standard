@@ -15,8 +15,8 @@ from ohqs_schema import (
 class Forms(TestCase):
     def test_snapshot(self):
         records = list_forms()
-        self.assertEqual(len(records), 55)
-        self.assertEqual(len({r["pack_id"] for r in records}), 55)
+        self.assertEqual(len(records), 59)
+        self.assertEqual(len({r["pack_id"] for r in records}), 59)
         count = 0
         for row in records:
             form = get_form(row["pack_id"])
@@ -34,7 +34,7 @@ class Forms(TestCase):
                 count += 1
             form["questions"].clear()
             self.assertTrue(get_form(row["pack_id"])["questions"])
-        self.assertEqual(count, 223)
+        self.assertEqual(count, 239)
         self.assertFalse(get_schema()["additionalProperties"])
         with self.assertRaises(KeyError):
             get_form("unknown")
@@ -53,8 +53,8 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 67)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 67)
+        self.assertEqual(len(overlays), 71)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 71)
         pack_ids = {f["pack_id"] for f in list_forms()}
         allowed_states = {
             "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
@@ -84,7 +84,7 @@ class Forms(TestCase):
             self.assertGreaterEqual(len(overlay["source_urls"]), 1)
             for u in overlay["source_urls"]:
                 host = urlparse(u).hostname or ""
-                self.assertTrue(host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com"})
+                self.assertTrue(host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com", "www.houstonpermittingcenter.org", "dallascityhall.com", "www.denvergov.org"})
             for pid in overlay["pack_ids"]:
                 self.assertIn(pid, pack_ids)
             self.assertIn("not legal advice", overlay["public_disclaimer"])
@@ -100,8 +100,8 @@ class Forms(TestCase):
 
     def test_five_module_packs(self):
         packs = list_five_module_packs()
-        self.assertEqual(len(packs), 53)
-        self.assertEqual(len({p["pack_id"] for p in packs}), 53)
+        self.assertEqual(len(packs), 57)
+        self.assertEqual(len({p["pack_id"] for p in packs}), 57)
         for row in packs:
             self.assertGreater(row["variants_count"], 0)
             pack = get_five_module_pack(row["pack_id"])
@@ -118,5 +118,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.9.0"', cff)
+        self.assertIn('version: "1.10.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

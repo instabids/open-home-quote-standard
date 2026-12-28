@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 53,
+  "total_packs": 57,
   "packs": [
     {
       "schema_version": "1.0",
@@ -1786,6 +1786,467 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "asphalt_driveway.replacement",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "replacement",
+      "trade": {
+        "public_slug": "asphalt-driveway-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "full_depth_tearout_base_and_hotmix",
+          "label": {
+            "en": "Full Tear-Out, Compacted Stone Base & Hot-Mix Asphalt Replacement",
+            "es": "Retiro completo, base compactada de grava y carpeta asfáltica en caliente"
+          },
+          "description": {
+            "en": "Excavating failed pavement down to stable subgrade, installing and vibratory-compacting crushed aggregate base (6–8 in residential), paving hot-mix asphalt to specified compacted thickness (2.5–3+ in single or dual binder+surface lifts), and compacting edges/aprons.",
+            "es": "Excavación del pavimento fallado hasta subrasante firme, base de grava triturada compactada, tendido de mezcla asfáltica en caliente al espesor compacto especificado y compactación de bordes y accesos."
+          },
+          "key_specs": [
+            "Specifies exact compacted aggregate base depth and compacted hot-mix thickness (not loose depth)",
+            "Calls 811 underground utility locate prior to excavation and grades >=2% slope away from structures",
+            "Includes haul-away/recycling of excavated asphalt rubble and written settling/workmanship warranty"
+          ],
+          "best_for": {
+            "en": "Alligator-cracked, rutted, frost-heaved, or aging driveways needing a long-term structural rebuild",
+            "es": "Entradas con agrietamiento severo, hundimientos o base vencida que requieren reconstrucción duradera"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "milled_keycut_asphalt_overlay",
+          "label": {
+            "en": "Key-Cut Hot-Mix Asphalt Overlay / Resurfacing (Over Sound Base)",
+            "es": "Recarpeteo asfáltico en caliente con cajas de liga (sobre base sana)"
+          },
+          "description": {
+            "en": "Cleaning and patching isolated defects, milling key-cut butt joints at garage/sidewalk/street interfaces so finished pavement meets flush, applying tack coat, and paving a compacted hot-mix wearing course (typically 1.5–2 in compacted).",
+            "es": "Limpieza y bacheo puntual, corte de cajas de empalme en cochera/banqueta/calle para quedar al ras, riego de liga y carpeta asfáltica nueva compactada."
+          },
+          "key_specs": [
+            "Only appropriate when existing base has no widespread pumping, rutting, or drainage collapse",
+            "Includes tack coat and milled butt-joint transitions at garage doors and sidewalks",
+            "Discloses reflective-cracking risk over deep pre-existing cracks"
+          ],
+          "best_for": {
+            "en": "Structurally stable asphalt driveways with surface raveling or minor cosmetic oxidation",
+            "es": "Entradas de asfalto estructuralmente sanas con desgaste superficial"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "permeable_porous_asphalt_stormwater",
+          "label": {
+            "en": "Permeable (Porous) Asphalt Driveway with Open-Graded Stone Reservoir",
+            "es": "Asfalto permeable con reservorio de grava graduada para drenaje pluvial"
+          },
+          "description": {
+            "en": "Open-graded porous hot-mix asphalt over a deep, clean, washed crushed-stone infiltration bed (and geotextile/underdrain where soil requires) designed to capture and infiltrate residential stormwater runoff per EPA permeable-pavement principles.",
+            "es": "Mezcla asfáltica porosa de granulometría abierta sobre cama profunda de piedra lavada para captación e infiltración de agua pluvial conforme a principios de pavimento permeable de la EPA."
+          },
+          "key_specs": [
+            "Clean washed open-graded stone reservoir sized for local soil infiltration and frost depth",
+            "Explicit note: NEVER sealcoat porous asphalt (sealant clogs drainage voids)",
+            "Helps satisfy municipal impervious-surface or stormwater-runoff rules where applicable"
+          ],
+          "best_for": {
+            "en": "Properties with stormwater runoff limits, icy sheet-flow problems, or municipal lot-coverage caps",
+            "es": "Propiedades con restricciones de escurrimiento pluvial o límites municipales de superficie impermeable"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "mn_ops_811_dig"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk from the street curb to the garage door showing the full driveway, any sunken tire ruts or puddles, nearby retaining walls/curbs, and truck access overhead clearances.",
+          "es": "Camine desde la calle hasta la cochera mostrando todo el acceso, zonas hundidas o charcos, muros laterales y altura libre para maquinaria."
+        },
+        "why_pro_needs_these": {
+          "en": "Paving estimators judge whether base failure requires full excavation, check dump-truck and paver access, and inspect garage/street elevation transitions.",
+          "es": "Los contratistas evalúan si la base exige excavación total, acceso para camiones/pavimentadora y niveles de cochera y calle."
+        }
+      },
+      "photos": [
+        {
+          "id": "full_driveway_from_street",
+          "label": {
+            "en": "Full driveway from street",
+            "es": "Vista completa desde la calle"
+          },
+          "ask": {
+            "en": "Stand near the street and photograph the full driveway length, width, and street apron transition.",
+            "es": "Tome una foto desde la calle mostrando el largo, ancho y unión del acceso con la vía."
+          }
+        },
+        {
+          "id": "garage_apron_and_slope",
+          "label": {
+            "en": "Garage entrance and slope",
+            "es": "Entrada de cochera y pendiente"
+          },
+          "ask": {
+            "en": "Photograph where the driveway meets your garage slab, walkways, and any visible drainage low spots.",
+            "es": "Fotografíe donde la entrada se une con la cochera, banquetas y zonas donde se acumule agua."
+          }
+        },
+        {
+          "id": "cracking_rutting_closeup",
+          "label": {
+            "en": "Close-up of damage",
+            "es": "Acercamiento a daños"
+          },
+          "ask": {
+            "en": "Add a close-up of alligator cracks, sunken wheel tracks, crumbling edges, or tree-root heaving.",
+            "es": "Agregue un acercamiento a grietas profundas, hundimientos de llantas, bordes rotos o levantamientos por raíces."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "driveway_area_sqft",
+          "label": {
+            "en": "Approximate driveway area",
+            "es": "Superficie aproximada del acceso"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Multiply driveway length in feet by average width in feet, adding any turnaround or parking pad.",
+            "es": "Multiplique el largo en pies por el ancho promedio en pies, sumando bahías o áreas de vuelta."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "call_811_removal_and_subbase_compaction",
+          "public_text": {
+            "en": "Call 811 underground utility locate before digging, full removal and haul-away of old cracked asphalt (or milling/key-cutting if overlay), proof-rolling soft subgrade spots, and compacted crushed-aggregate stone base specifying exact compacted depth (typically 6-8 inches residential)",
+            "es": "Localización previa de líneas subterráneas (811), retiro total y acarreo del asfalto dañado, revisión de suelo blando y base compactada de grava triturada especificando espesor compacto exacto"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "current_driveway_condition",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hot_mix_asphalt_grade_and_compacted_depth",
+          "public_text": {
+            "en": "Itemized hot-mix asphalt specification naming state DOT/surface mix grade, single vs two-lift (binder + wearing course) placement, exact compacted thickness (e.g., 2.5-3+ inches after steel-drum vibratory rolling, not loose uncompacted depth), and hand-tamped garage/sidewalk/street transitions",
+            "es": "Especificación desglosada de mezcla asfáltica en caliente indicando tipo de mezcla, capas (base y rodadura), espesor compacto final tras rodillo vibratorio y remates en cochera, banqueta y calle"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "asphalt_replacement_method",
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "positive_drainage_slope_and_runoff_control",
+          "public_text": {
+            "en": "Laser-graded crown and positive surface slope pitching stormwater safely away from garage slabs, foundations, and neighboring lots (plus permeable-asphalt stone reservoir or trench-drain integration where scoped)",
+            "es": "Nivelación con pendiente positiva que aleje el agua pluvial de cocheras, cimientos y colindancias, o integración de drenaje/asfalto permeable cuando se incluya"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "drainage_or_apron_issues",
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "cure_window_change_orders_and_warranty",
+          "public_text": {
+            "en": "Written vehicle drive-on cure wait window and first-sealcoat timing, written change orders if hidden clay/soft subgrade undercut is discovered (for example, Maine 10 M.R.S. § 1487 covers written home construction contract elements above its threshold; other states differ), and written workmanship/settling warranty (16 CFR Part 701)",
+            "es": "Plazo escrito de curado antes de transitar y recomendación de sellado inicial, órdenes de cambio escritas ante suelos blandos ocultos y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "heavy_vehicles_or_widening",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "current_driveway_condition",
+          "label": {
+            "en": "Current driveway surface",
+            "es": "Estado actual del acceso"
+          },
+          "ask": {
+            "en": "What is on the driveway right now, and how severe is the cracking or sinking?",
+            "es": "¿Qué superficie tiene actualmente su entrada y qué tan severo es el agrietamiento o hundimiento?"
+          },
+          "why_public": {
+            "en": "Alligator cracking, frost heave, or rutting signals base failure requiring full tear-out rather than a thin surface overlay.",
+            "es": "Las grietas tipo piel de cocodrilo o hundimientos indican falla de base que exige retiro completo en lugar de sobrecarpeta."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Severely cracked rutted or sunken asphalt",
+                "es": "Asfalto muy agrietado o hundido"
+              },
+              {
+                "en": "Sound older asphalt with minor surface wear",
+                "es": "Asfalto firme con desgaste superficial menor"
+              },
+              {
+                "en": "Gravel or dirt driveway converting to asphalt",
+                "es": "Grava o tierra para pavimentar con asfalto"
+              },
+              {
+                "en": "Old broken concrete replacing with asphalt",
+                "es": "Concreto dañado cambiando a asfalto"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "osha_trenching_excavation",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "asphalt_replacement_method",
+          "label": {
+            "en": "Full rebuild or overlay",
+            "es": "Reconstrucción o sobrecarpeta"
+          },
+          "ask": {
+            "en": "Are you looking for a full tear-out and new stone base, or resurfacing over an existing solid base?",
+            "es": "¿Busca retiro completo con base nueva de grava o recarpeteo sobre una base sólida existente?"
+          },
+          "why_public": {
+            "en": "Full excavation, haul-away, and stone-base rebuilding is a totally different scope from laying a fresh surface lift.",
+            "es": "La excavación completa, acarreo y base nueva implican un alcance distinto al recarpeteo superficial."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full tear-out new stone base and hot-mix asphalt",
+                "es": "Retiro total, base nueva y asfalto caliente"
+              },
+              {
+                "en": "Resurface overlay over solid existing asphalt",
+                "es": "Sobrecarpeta sobre asfalto firme existente"
+              },
+              {
+                "en": "Permeable porous asphalt for drainage",
+                "es": "Asfalto permeable para drenaje pluvial"
+              },
+              {
+                "en": "Need contractor assessment of base stability",
+                "es": "Necesito evaluación técnica de la base"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "drainage_or_apron_issues",
+          "label": {
+            "en": "Water pooling or garage apron",
+            "es": "Encharcamientos o acceso de cochera"
+          },
+          "ask": {
+            "en": "Does rainwater currently pool near your garage door, foundation, or street apron?",
+            "es": "¿Se acumula agua de lluvia cerca de la cochera, cimientos o acceso a la calle?"
+          },
+          "why_public": {
+            "en": "Fixing standing water may require re-grading the slope, adding a channel drain, or adjusting the street apron.",
+            "es": "Resolver encharcamientos puede requerir corregir pendientes, agregar rejilla de drenaje o ajustar el acceso a calle."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Water drains away cleanly already",
+                "es": "El agua escurre bien actualmente"
+              },
+              {
+                "en": "Puddles form in middle or low spots",
+                "es": "Se forman charcos en zonas bajas"
+              },
+              {
+                "en": "Water runs toward garage or foundation",
+                "es": "El agua corre hacia la cochera o muro"
+              },
+              {
+                "en": "Street culvert or curb apron needs work",
+                "es": "Requiere trabajo en alcantarilla o guarnición"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement"
+          ]
+        },
+        {
+          "id": "heavy_vehicles_or_widening",
+          "label": {
+            "en": "Heavy vehicles or layout expansion",
+            "es": "Vehículos pesados o ampliación"
+          },
+          "ask": {
+            "en": "Will heavy trucks, RVs, or boats park on the driveway, or are you widening the footprint?",
+            "es": "¿Se estacionarán camiones pesados, casas rodantes o lanchas, o planea ampliar el ancho?"
+          },
+          "why_public": {
+            "en": "Heavy axle loads require thicker base stone and dual-lift binder plus top-coat asphalt, and widening may trigger lot-coverage limits.",
+            "es": "Las cargas pesadas exigen base más gruesa y doble capa asfáltica, y ampliar el ancho puede activar reglas locales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard passenger cars same footprint",
+                "es": "Autos estándar en el mismo trazo"
+              },
+              {
+                "en": "Widening or adding turnaround parking pad",
+                "es": "Ampliación o bahía adicional de estacionamiento"
+              },
+              {
+                "en": "Heavy RV boat or work truck parking",
+                "es": "Estacionamiento de vehículos pesados o RV"
+              },
+              {
+                "en": "Steep hill or long rural lane",
+                "es": "Pendiente pronunciada o acceso largo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "hidden_soft_subgrade_and_curb_apron_permits",
+          "public_text": {
+            "en": "Undercutting unexpected clay/organic soft spots below base grade, public right-of-way curb-cut/apron permits, trench-drain piping, and post-paving lawn edge topsoil/seeding unless itemized",
+            "es": "Excavación adicional por suelos blandos ocultos, permisos de guarnición en vía pública, drenajes lineales y nivelación de pasto lateral, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Is the quoted asphalt depth measured AFTER compaction, and are old-asphalt haul-away, base stone depth, and edge restoration included?",
+            "es": "¿El espesor cotizado de asfalto es DESPUÉS de compactar, e incluye acarreo de escombro, base de grava y remate de bordes?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "sealcoating_and_tree_root_removal",
+          "public_text": {
+            "en": "Future sealcoating (typically delayed until fresh asphalt cures), major tree-stump/root excavation, and private culvert pipe replacement unless explicitly scoped",
+            "es": "Sellado futuro tras el curado del asfalto, retiro mayor de raíces o tocones y cambio de alcantarillas privadas, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "How will you transition flush to my concrete garage floor and street edge without creating a lip or water trap?",
+            "es": "¿Cómo resolverá la transición al ras con el piso de la cochera y la calle sin crear escalones ni estancamientos?"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_soak_up_rain_permeable_pavement",
+          "title": "US EPA Soak Up the Rain: Permeable Pavement & Residential Stormwater Runoff",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-permeable-pavement",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_trenching_excavation",
+          "title": "OSHA: Trenching and Excavation Safety Overview",
+          "publisher": "",
+          "url": "https://www.osha.gov/trenching-excavation",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "basement_waterproofing.installation",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -3418,6 +3879,1425 @@
           "title": "Minnesota Statutes Section 327A.02: Statutory Residential Warranties (Minnesota Example)",
           "publisher": "",
           "url": "https://www.revisor.mn.gov/statutes/cite/327A.02",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "brick_masonry.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "brick-masonry-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "spot_or_full_wall_tuckpointing",
+          "label": {
+            "en": "Brick Tuckpointing / Repointing (Matched Mortar Strength & Color)",
+            "es": "Rejunteo de ladrillo (igualación de color y resistencia de mortero)"
+          },
+          "description": {
+            "en": "Removing deteriorated mortar to uniform clean depth using hand chisels or dust-shrouded tools (OSHA 29 CFR 1926.1153), flushing joints, packing compatible matched mortar (Type N/O/lime per NPS Brief 02) in lifts, tooling to match existing profile, and damp-curing.",
+            "es": "Retiro del mortero dañado a profundidad uniforme con control de polvo de sílice, limpieza de juntas, relleno en capas con mortero compatible igualado (NPS Brief 02), perfilado y curado."
+          },
+          "key_specs": [
+            "Mortar compressive strength stays softer than adjacent brick units (prevents future brick spalling)",
+            "Color/sand sample authorized before repointing full wall",
+            "Shrouded HEPA vacuum or wet silica dust suppression per OSHA 29 CFR 1926.1153"
+          ],
+          "best_for": {
+            "en": "Weathered, recessed, cracked, or missing mortar joints on brick facades, porches, and garden walls",
+            "es": "Juntas desgastadas, huecas o agrietadas en fachadas, porches y bardas de ladrillo"
+          },
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "osha_silica_construction"
+          ]
+        },
+        {
+          "id": "brick_replacement_and_lintel_flashing",
+          "label": {
+            "en": "Spalled Brick Tooth-In Replacement & Rusted Steel Lintel Rebuild",
+            "es": "Reemplazo dentado de ladrillos y reconstrucción de dintel de acero"
+          },
+          "description": {
+            "en": "Carefully cutting out cracked/spalled bricks or failed corroded steel lintels above windows/doors/garages, installing primed/galvanized structural angle lintel with flexible through-wall flashing, end dams, and open weep holes, and laying matched bricks.",
+            "es": "Corte cuidadoso de ladrillos dañados o dinteles oxidados sobre ventanas/puertas, instalación de ángulo de acero protegido con tapajuntas pasante y lloraderos abiertos, y reposición de ladrillos."
+          },
+          "key_specs": [
+            "Specifies galvanized/primed steel lintel thickness and bearing length on each jamb",
+            "Includes through-wall flashing membrane + open weep holes to prevent repeat rust-jacking",
+            "Written change-order protocol if hidden sheathing or framing rot is uncovered"
+          ],
+          "best_for": {
+            "en": "Step-cracks radiating from window/garage corners, sagging brick arches, or spalled brick faces",
+            "es": "Grietas escalonadas en esquinas de ventanas o cocheras y ladrillos fracturados por óxido"
+          },
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "osha_silica_construction",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "brick_steps_stoop_or_wall_rebuild",
+          "label": {
+            "en": "Brick Entry Steps, Porch Pier or Low Retaining Wall Partial Rebuild",
+            "es": "Reconstrucción parcial de escalones, columnas de porche o muro de ladrillo"
+          },
+          "description": {
+            "en": "Dismantling loose/heaved brick steps, treads, or piers down to sound footing, cleaning/salvaging intact bricks or supplying matched new units, relaying with proper drainage pitch, repointing caps, and sealing coping/step-to-wall joints.",
+            "es": "Desmontaje de escalones o columnas sueltas hasta base firme, recolocación con ladrillos rescatados o igualados con pendiente de desagüe y sellado de remates."
+          },
+          "key_specs": [
+            "Verifies concrete footing condition beneath loose brick steps before relaying",
+            "Sets consistent stair riser/tread geometry and slight forward drainage pitch",
+            "Written workmanship warranty disclosing freeze-thaw and de-icing salt care (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Loose front brick stair treads, crumbling porch skirts, mailbox columns, or low garden walls",
+            "es": "Escalones frontales sueltos, faldones de porche deteriorados o muros bajos de jardín"
+          },
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Pan across the entire affected brick elevation or steps, zoom in on crumbling mortar, spalled brick faces, or rusted steel lintels, and show the ground/roofline above.",
+          "es": "Recorra todo el muro o escalones de ladrillo, haga acercamiento a juntas dañadas o dinteles oxidados y muestre el terreno y techumbre cercanos."
+        },
+        "why_pro_needs_these": {
+          "en": "Masons identify brick texture/era, count square feet of repointing or individual brick swaps, check lintel rust-jacking, and size scaffolding before quoting.",
+          "es": "Los especialistas identifican el tipo de ladrillo, calculan metros de rejunteo o piezas a cambiar y dimensionan andamios antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "brick_wall_or_steps_wide",
+          "label": {
+            "en": "Full wall or steps view",
+            "es": "Vista completa del muro o escalones"
+          },
+          "ask": {
+            "en": "Take a wide shot showing the full brick wall, steps, or window header plus ground space for ladders or scaffolding.",
+            "es": "Tome una vista amplia del muro, escalones o dintel junto con el espacio inferior para escaleras o andamios."
+          }
+        },
+        {
+          "id": "mortar_and_spalling_closeup",
+          "label": {
+            "en": "Close-up of mortar and brick",
+            "es": "Acercamiento a juntas y ladrillos"
+          },
+          "ask": {
+            "en": "Photograph the crumbling mortar joints, spalled brick faces, or rusted steel lintel up close.",
+            "es": "Fotografíe de cerca las juntas desmoronadas, ladrillos descascarados o dinteles de acero oxidados."
+          }
+        },
+        {
+          "id": "crack_trace_and_gutters",
+          "label": {
+            "en": "Crack path and nearby runoff",
+            "es": "Recorrido de grietas y desagües"
+          },
+          "ask": {
+            "en": "Show where any step cracks start and end, including gutters, downspouts, or splash areas nearby.",
+            "es": "Muestre dónde inician y terminan las grietas, incluyendo canaletas o bajantes pluviales cercanos."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "repair_area_sqft",
+          "label": {
+            "en": "Approximate brick wall or step area",
+            "es": "Superficie aproximada de ladrillo a reparar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate the height times width of the damaged brick section (or count steps/damaged bricks).",
+            "es": "Estime el alto por ancho de la sección de ladrillo dañada (o cuente escalones/piezas dañadas)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "mortar_removal_depth_and_type_match",
+          "public_text": {
+            "en": "Careful mortar joint removal to clean sound depth (typically 2 to 2.5 times joint width without chipping brick edges) and repointing with color-, sand-, and strength-matched mortar (e.g., softer Type N/O or lime mortar per NPS Preservation Brief 02—never overly hard Portland cement on historic soft brick)",
+            "es": "Retiro cuidadoso del mortero deteriorado a profundidad sana sin astillar bordes de ladrillo y rejunteo con mortero igualado en color, arena y resistencia adecuada al ladrillo (según NPS Brief 02)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "masonry_repair_type",
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "brick_replacement_lintels_and_flashing",
+          "public_text": {
+            "en": "Toothing-in matching replacement bricks for spalled/cracked units, replacing rusted steel window/door lintels with primed/galvanized angle iron and through-wall flashing + open weep holes where scoped, and joint tooling/curing matched to existing brickwork",
+            "es": "Reposición dentada de ladrillos despostillados o fracturados, cambio de dinteles de acero oxidados con tapajuntas y lloraderos abiertos cuando se incluya, y acabado/curado igualado de juntas"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "brick_structure_location",
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "osha_silica_dust_and_scaffold_safety",
+          "public_text": {
+            "en": "OSHA crystalline silica engineering controls (29 CFR 1926.1153 Table 1 wet cutting or shrouded HEPA dust extraction during mortar grinding/brick sawing), window/landscaping tarping, safe ladder/scaffolding setup (OSHA 3660), and gentle masonry washdown cleanup",
+            "es": "Controles OSHA de polvo de sílice cristalina (corte húmedo o extracción HEPA en esmerilado de juntas y ladrillo), protección de ventanas/jardines, andamios o escaleras seguras (OSHA 3660) y limpieza final"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "work_height_and_home_age",
+          "source_ids": [
+            "osha_silica_construction",
+            "osha_crystalline_silica",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "hidden_cavity_change_orders_and_warranty",
+          "public_text": {
+            "en": "Written scope and change-order approval before expanding into hidden backing-wall rot, corroded wall ties, or foundation settlement (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ), plus written workmanship warranty (16 CFR Part 701)",
+            "es": "Alcance escrito y aprobación previa ante daños ocultos en muro de respaldo, anclajes corroídos o asentamientos, más garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "moisture_or_crack_pattern",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "masonry_repair_type",
+          "label": {
+            "en": "Type of brick repair needed",
+            "es": "Tipo de reparación en ladrillo"
+          },
+          "ask": {
+            "en": "What kind of brick or mortar problem are you seeing?",
+            "es": "¿Qué tipo de daño observa en el ladrillo o las juntas de mortero?"
+          },
+          "why_public": {
+            "en": "Surface mortar tuckpointing, spalled brick swaps, rusted window lintels, and rebuilding leaning steps each require different materials and staging.",
+            "es": "El rejunteo, cambio de ladrillos rotos, dinteles oxidados y reconstrucción de escalones requieren materiales y maniobras distintas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Crumbling or missing mortar joints tuckpointing",
+                "es": "Juntas de mortero desmoronadas o faltantes"
+              },
+              {
+                "en": "Cracked spalled or loose bricks to replace",
+                "es": "Ladrillos agrietados, despostillados o sueltos"
+              },
+              {
+                "en": "Stair-step wall cracks or rusted window lintel",
+                "es": "Grietas escalonadas o dintel metálico oxidado"
+              },
+              {
+                "en": "Brick steps porch piers or garden wall rebuild",
+                "es": "Escalones, columnas de porche o barda de ladrillo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "nps_brief_02_repointing_masonry"
+          ]
+        },
+        {
+          "id": "brick_structure_location",
+          "label": {
+            "en": "Where the brickwork is located",
+            "es": "Ubicación del ladrillo"
+          },
+          "ask": {
+            "en": "Which part of the home or yard has the brick damage?",
+            "es": "¿En qué parte de la casa o patio se encuentra el daño en ladrillo?"
+          },
+          "why_public": {
+            "en": "Exterior veneer walls, window headers, entry steps, and retaining walls face different load, flashing, and weatherproofing rules.",
+            "es": "Los muros exteriores, dinteles, escalones y muros de contención tienen distintos requisitos de carga e impermeabilización."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Exterior house brick wall or facade",
+                "es": "Muro exterior o fachada de ladrillo"
+              },
+              {
+                "en": "Front steps porch or stoop masonry",
+                "es": "Escalones frontales, porche o entrada"
+              },
+              {
+                "en": "Window or garage door brick lintel area",
+                "es": "Área de dintel sobre ventana o cochera"
+              },
+              {
+                "en": "Mailbox column retaining or garden wall",
+                "es": "Columna, muro de contención o barda"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "moisture_or_crack_pattern",
+          "label": {
+            "en": "Water leaks or active movement",
+            "es": "Filtraciones o movimiento activo"
+          },
+          "ask": {
+            "en": "Is water leaking inside, or are cracks widening across the wall or foundation?",
+            "es": "¿Hay filtración de agua al interior o las grietas siguen abriéndose?"
+          },
+          "why_public": {
+            "en": "Active moisture entry or foundation movement must be addressed so fresh mortar does not immediately crack or spall again.",
+            "es": "La filtración activa o movimiento de cimentación debe identificarse para evitar que el mortero nuevo vuelva a agrietarse."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Weathered mortar only no interior leaks",
+                "es": "Solo mortero desgastado sin filtraciones"
+              },
+              {
+                "en": "White powdery staining or flaking bricks",
+                "es": "Manchas blancas salitrosas o ladrillo descascarado"
+              },
+              {
+                "en": "Active water leak or bulging wall",
+                "es": "Filtración activa o muro abombado"
+              },
+              {
+                "en": "Unsure please inspect root cause",
+                "es": "No estoy seguro revisar causa raíz"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "nps_brief_02_repointing_masonry"
+          ]
+        },
+        {
+          "id": "work_height_and_home_age",
+          "label": {
+            "en": "Height access and historic brick",
+            "es": "Altura y antigüedad del ladrillo"
+          },
+          "ask": {
+            "en": "Is the damaged brick above ground level requiring scaffolding, or on an older historic brick home?",
+            "es": "¿El daño está en planta alta requiriendo andamio o pertenece a una casa histórica de ladrillo antiguo?"
+          },
+          "why_public": {
+            "en": "Upper-story access requires scaffolding, and softer historic brick demands lime-rich compatible mortar rather than hard modern cement.",
+            "es": "El trabajo en altura requiere andamios y el ladrillo histórico blando exige mortero compatible rico en cal."
+          },
+          "answer": {
+            "type": "yes_no",
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "osha_ladders_3660"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "structural_foundation_underpinning_and_exact_dye",
+          "public_text": {
+            "en": "Deep structural foundation underpinning/piering, exact factory color matching on discontinued vintage bricks (salvage/closest match authorized via sample), and full-wall breathable masonry water repellent unless itemized",
+            "es": "Recimentación estructural profunda, igualación exacta de ladrillos antiguos descontinuados y sellado hidrofóbico completo del muro, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Which exact mortar type (Type N, O, or lime match) will you use, will you make a small color test sample first, and do you use shrouded HEPA/wet silica dust controls?",
+            "es": "¿Qué tipo exacto de mortero usará, hará una muestra previa de color y utilizará control húmedo o HEPA para polvo de sílice?"
+          },
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "osha_silica_construction"
+          ]
+        },
+        {
+          "id": "chimney_flue_liners_and_interior_plaster",
+          "public_text": {
+            "en": "Interior drywall/plaster repairs from prior leaks, chimney flue-liner relining, and landscaping relocation unless explicitly scoped",
+            "es": "Reparaciones interiores de tablaroca o yeso por filtraciones previas, revestimiento interno de chimenea y retiro de jardinería, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "If replacing a rusted steel lintel, are new through-wall flashing, end dams, and open weep holes included?",
+            "es": "Si se reemplaza un dintel metálico oxidado, ¿se incluyen tapajuntas pasante, remates laterales y lloraderos abiertos?"
+          },
+          "source_ids": [
+            "nps_brief_02_repointing_masonry",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "nps_brief_02_repointing_masonry",
+          "title": "National Park Service Preservation Brief 02: Repointing Mortar Joints in Historic Masonry Buildings",
+          "publisher": "",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction (29 CFR 1926.1153)",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_crystalline_silica",
+          "title": "OSHA: Crystalline Silica Safety and Health Overview",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Falling Off Ladders Can Kill — Safe Ladder Practices",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "cabinet_refacing.renovation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "renovation",
+      "trade": {
+        "public_slug": "cabinet-refacing-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "real_wood_veneer_and_solid_doors",
+          "label": {
+            "en": "Real Wood Veneer + Solid Hardwood / Factory-Finished Shaker Doors",
+            "es": "Chapa de madera real y puertas de madera maciza con acabado de fábrica"
+          },
+          "description": {
+            "en": "Applying pressure-sensitive or contact-cemented real hardwood veneers (maple, oak, cherry, walnut) and 1/4-inch plywood end skins over prepped cabinet frames, paired with custom solid-wood/MDF factory-finished doors, drawer fronts, and concealed soft-close hinges.",
+            "es": "Aplicación de chapa de madera natural y paneles laterales sobre los marcos preparados, con puertas y frentes nuevos con acabado de fábrica y bisagras ocultas de cierre suave."
+          },
+          "key_specs": [
+            "TSCA Title VI formaldehyde-compliant plywood/MDF cores (40 CFR Part 770)",
+            "Factory catalyzed conversion-varnish finish resists kitchen grease and chipping better than site brush paint",
+            "Includes matching crown molding, scribe molding, toe-kicks, and concealed soft-close hinges"
+          ],
+          "best_for": {
+            "en": "Long-term kitchen upgrades keeping a solid layout with natural stain or crisp factory-painted wood doors",
+            "es": "Renovaciones duraderas conservando una distribución sólida con acabados naturales o pintados de fábrica"
+          },
+          "source_ids": [
+            "epa_formaldehyde_composite_wood",
+            "ecfr_40_770_composite_wood",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "rigid_thermofoil_or_acrylic_refacing",
+          "label": {
+            "en": "Rigid Thermofoil (RTF) or High-Gloss / Matte Acrylic Laminate Refacing",
+            "es": "Revestimiento en termofoil rígido (RTF) o laminado acrílico mate/brillante"
+          },
+          "description": {
+            "en": "Thermo-formed seamless vinyl/acrylic doors and matching laminate frame skins providing uniform color, easy wipe-down cleaning, and zero grain-show—specifying metal heat shields beside ovens/toasters to prevent delamination.",
+            "es": "Puertas termoformadas o acrílicas sin uniones visibles con revestimiento igualado en marcos, de fácil limpieza y color uniforme, especificando deflectores térmicos junto a hornos."
+          },
+          "key_specs": [
+            "Specifies heat-deflector shields adjacent to self-cleaning ovens and high-heat appliances",
+            "TSCA Title VI compliant MDF cores (40 CFR Part 770) with written peel/delamination warranty",
+            "Fast turnaround (typically 3–5 days on site) with minimal kitchen downtime"
+          ],
+          "best_for": {
+            "en": "Sleek contemporary slab kitchens, bright white low-maintenance finishes, and fast turnarounds",
+            "es": "Cocinas contemporáneas lisas, acabados blancos de fácil limpieza y ejecución rápida"
+          },
+          "source_ids": [
+            "epa_formaldehyde_composite_wood",
+            "ecfr_40_770_composite_wood",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "hybrid_refacing_plus_new_drawers_and_boxes",
+          "label": {
+            "en": "Hybrid Refacing + New Dovetail Drawer Boxes & Select Cabinet Box Additions",
+            "es": "Revestimiento híbrido más cajas de cajón nuevas y muebles complementarios"
+          },
+          "description": {
+            "en": "Refacing existing perimeter cabinet frames while replacing worn drawer boxes with solid-wood dovetail boxes on full-extension soft-close undermount glides, rebuilding a damaged sink base, or adding a new matching pantry/island cabinet.",
+            "es": "Revestimiento de marcos existentes combinado con cajones nuevos con correderas ocultas de cierre suave, reposición de caja bajo tarja dañada o adición de alacena/isla a juego."
+          },
+          "key_specs": [
+            "Itemizes exact count of new dovetail drawer boxes, pull-out trash/spice trays, and added boxes",
+            "Applies EPA RRP lead-safe dust controls when modifying/sanding pre-1978 painted frames",
+            "Written change-order approval before modifying adjacent plumbing or electrical lines"
+          ],
+          "best_for": {
+            "en": "Kitchens with good overall layout needing modern storage, smooth drawers, or a refreshed island",
+            "es": "Cocinas con buena distribución que buscan cajones modernos, mejor almacenaje o isla renovada"
+          },
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Slowly pan across all upper and lower cabinets and any island, opening a couple of doors, a drawer, and the under-sink cabinet so pros can inspect frame depth and hinge style.",
+          "es": "Recorra lentamente todos los gabinetes superiores, inferiores e isla, abriendo un par de puertas, un cajón y el mueble bajo tarja para revisar marcos y bisagras."
+        },
+        "why_pro_needs_these": {
+          "en": "Refacing pros count doors, drawer fronts, exposed side panels, and face-frame vs frameless box geometry to measure veneer sheets and hardware accurately.",
+          "es": "Los especialistas cuentan puertas, frentes de cajón, costados visibles y tipo de caja para calcular chapas y herrajes con precisión."
+        }
+      },
+      "photos": [
+        {
+          "id": "full_kitchen_cabinet_walls",
+          "label": {
+            "en": "Wide shots of all cabinet runs",
+            "es": "Vistas amplias de todos los muebles"
+          },
+          "ask": {
+            "en": "Photograph every wall of upper and lower cabinets, including any island, pantry, or refrigerator surround.",
+            "es": "Fotografíe cada muro de gabinetes superiores e inferiores, incluyendo isla, alacena o marco de refrigerador."
+          }
+        },
+        {
+          "id": "open_cabinet_hinges_and_drawers",
+          "label": {
+            "en": "Inside open doors and drawers",
+            "es": "Interior de puertas y cajones"
+          },
+          "ask": {
+            "en": "Open a few doors and drawers (including under the sink) to show frame construction, hinges, and glides.",
+            "es": "Abra algunas puertas y cajones (incluyendo bajo la tarja) para mostrar marcos, bisagras y correderas."
+          }
+        },
+        {
+          "id": "exposed_sides_and_crown",
+          "label": {
+            "en": "Exposed side panels and top trim",
+            "es": "Costados visibles y moldura superior"
+          },
+          "ask": {
+            "en": "Show exposed cabinet end panels, toe-kicks, and the space between upper cabinets and the ceiling.",
+            "es": "Muestre los costados visibles, zoclos y el espacio entre los gabinetes superiores y el techo."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "cabinet_door_count",
+          "label": {
+            "en": "Total number of cabinet doors",
+            "es": "Cantidad total de puertas de gabinete"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count every individual upper, lower, pantry, and island cabinet door to be replaced.",
+            "es": "Cuente cada puerta individual de muebles superiores, inferiores, alacena e isla a reemplazar."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "cabinet_drawer_front_count",
+          "label": {
+            "en": "Total number of drawer fronts",
+            "es": "Cantidad total de frentes de cajón"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count every drawer front (including false sink-front panels) across the kitchen.",
+            "es": "Cuente cada frente de cajón (incluyendo paneles falsos frente a la tarja)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "box_inspection_veneer_and_tsca_wood_spec",
+          "public_text": {
+            "en": "Pre-work cabinet-box structural inspection confirming sound frames, plus exact refacing material specification (real solid-wood veneer + solid-wood/MDF doors vs rigid thermofoil/acrylic) using EPA TSCA Title VI formaldehyde-compliant composite wood cores (40 CFR Part 770)",
+            "es": "Inspección estructural previa de cajas existentes y especificación exacta de chapa de madera real, termofoil o acrílico con núcleos de madera compuesta conformes a la norma federal TSCA Título VI de formaldehído (40 CFR Parte 770)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "refacing_finish_material",
+          "source_ids": [
+            "epa_formaldehyde_composite_wood",
+            "ecfr_40_770_composite_wood",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "door_drawer_count_hinges_and_trim_details",
+          "public_text": {
+            "en": "Exact count of new custom doors, drawer fronts, optional new dovetail drawer boxes, concealed soft-close European hinges, soft-close undermount glides, handles/pulls, plus matching toe-kicks, side end panels, crown molding, and light-rail trim",
+            "es": "Conteo exacto de puertas nuevas, frentes de cajón, cajas de cajón opcionales, bisagras ocultas de cierre suave, correderas, jaladeras, zoclos, paneles laterales y molduras"
+          },
+          "kind": "quantity",
+          "importance": "core",
+          "filled_by_question": "drawer_boxes_and_trim_addons",
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "lead_safe_prep_and_low_voc_adhesives",
+          "public_text": {
+            "en": "Countertop/appliance/floor masking, EPA RRP lead-safe dust controls (40 CFR Part 745) whenever sanding or disturbing painted wood cabinet frames in pre-1978 homes, and ventilated low-VOC contact adhesives/finishes (EPA IAQ)",
+            "es": "Protección de cubiertas, electrodomésticos y pisos, prácticas EPA RRP libres de plomo al lijar marcos pintados en viviendas anteriores a 1978 y ventilación con adhesivos de bajo VOC (EPA IAQ)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "existing_box_condition",
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "countertop_boundary_change_orders_and_warranty",
+          "public_text": {
+            "en": "Clear boundary separating cabinet refacing from countertop/backsplash/plumbing/electrical changes, written change orders for hidden water-damaged sink-base boxes (for example, Maine 10 M.R.S. § 1487 covers written home construction contract elements above its threshold; other states differ), and written peel/delamination + hardware warranty (16 CFR Part 701)",
+            "es": "Límite claro entre revestimiento de gabinetes y trabajos de cubiertas/azulejo/plomería, órdenes de cambio escritas por daños ocultos bajo tarja y garantía escrita contra desprendimiento y herrajes (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "refacing_scope_boundary",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "existing_box_condition",
+          "label": {
+            "en": "Condition of existing cabinet boxes",
+            "es": "Estado de las cajas actuales"
+          },
+          "ask": {
+            "en": "Are your current cabinet boxes sturdy and dry, or do any sink/base cabinets have water swelling or broken frames?",
+            "es": "¿Sus cajas de gabinete actuales están firmes y secas, o alguna presenta hinchazón por agua o marcos dañados?"
+          },
+          "why_public": {
+            "en": "Refacing relies on sound existing cabinet boxes; water-damaged sink bases must be repaired or rebuilt before refacing.",
+            "es": "El revestimiento requiere cajas sanas; las bases dañadas por agua deben repararse o reconstruirse antes de revestir."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "All cabinet boxes are solid and dry",
+                "es": "Todas las cajas están sólidas y secas"
+              },
+              {
+                "en": "Mostly solid sink base has minor moisture wear",
+                "es": "Sólidas en general salvo desgaste bajo tarja"
+              },
+              {
+                "en": "Older painted wood cabinets in vintage home",
+                "es": "Gabinetes antiguos de madera pintada"
+              },
+              {
+                "en": "Unsure please inspect box frames first",
+                "es": "No estoy seguro inspeccionar cajas primero"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_rrp_lead",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "refacing_finish_material",
+          "label": {
+            "en": "Door style and veneer finish",
+            "es": "Estilo de puerta y acabado"
+          },
+          "ask": {
+            "en": "Which door style and refacing finish are you targeting?",
+            "es": "¿Qué estilo de puertas y acabado de revestimiento prefiere?"
+          },
+          "why_public": {
+            "en": "Real hardwood veneers, factory-painted Shaker doors, and rigid thermofoil/acrylic laminates differ in heat resistance, edge durability, and lead time.",
+            "es": "La chapa de madera natural, puertas pintadas de fábrica y termofoil o acrílico varían en resistencia térmica y tiempo de entrega."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Real wood veneer with solid wood doors",
+                "es": "Chapa de madera real con puertas de madera"
+              },
+              {
+                "en": "Factory-painted Shaker wood or MDF doors",
+                "es": "Puertas Shaker pintadas de fábrica"
+              },
+              {
+                "en": "Rigid thermofoil or modern matte acrylic",
+                "es": "Termofoil rígido o acrílico mate moderno"
+              },
+              {
+                "en": "Open to durable kitchen recommendations",
+                "es": "Abierto a recomendaciones duraderas"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_formaldehyde_composite_wood",
+            "ecfr_40_770_composite_wood"
+          ]
+        },
+        {
+          "id": "drawer_boxes_and_trim_addons",
+          "label": {
+            "en": "Drawer boxes, hinges and moldings",
+            "es": "Cajones, bisagras y molduras"
+          },
+          "ask": {
+            "en": "Besides new doors and drawer fronts, do you want new soft-close drawer boxes, pull-out shelves, or crown molding?",
+            "es": "Además de puertas y frentes nuevos, ¿desea cajas de cajón con cierre suave, repisas deslizable o moldura superior?"
+          },
+          "why_public": {
+            "en": "Upgrading old roller drawer boxes to dovetail soft-close glides and adding crown or island panels significantly changes materials and carpentry time.",
+            "es": "Cambiar cajas de cajón viejas por cierre suave y añadir molduras o paneles de isla modifica el alcance de carpintería."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Doors drawer fronts and soft-close hinges only",
+                "es": "Solo puertas, frentes y bisagras de cierre suave"
+              },
+              {
+                "en": "Also replace drawer boxes with soft-close glides",
+                "es": "También cambiar cajas de cajón con correderas"
+              },
+              {
+                "en": "Full upgrade with crown molding and pull-outs",
+                "es": "Paquete completo con molduras y organizadores"
+              },
+              {
+                "en": "Please itemize drawer boxes separately",
+                "es": "Desglosar cajas de cajón por separado"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "refacing_scope_boundary",
+          "label": {
+            "en": "Keeping existing counters or modifying layout",
+            "es": "Cubiertas existentes o cambios de trazo"
+          },
+          "ask": {
+            "en": "Are you keeping your existing countertops and layout, or adding new cabinet boxes or counters too?",
+            "es": "¿Conservará sus cubiertas y distribución actuales, o agregará muebles o cubiertas nuevas también?"
+          },
+          "why_public": {
+            "en": "Coordinating countertop replacement or adding pantry/island boxes requires sequencing so backsplash and cabinet edges align cleanly.",
+            "es": "Coordinar cubiertas nuevas o muebles adicionales requiere secuencia precisa para alinear bordes y salpicaderos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Refacing only keeping existing counters and layout",
+                "es": "Solo revestimiento conservando cubiertas actuales"
+              },
+              {
+                "en": "Refacing plus adding pantry or island cabinets",
+                "es": "Revestimiento más alacena o muebles nuevos"
+              },
+              {
+                "en": "Coordinating refacing with new countertops",
+                "es": "Coordinando revestimiento con cubiertas nuevas"
+              },
+              {
+                "en": "Bathroom vanities or multiple rooms",
+                "es": "Muebles de baño o varias áreas"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "countertop_plumbing_electrical_and_interiors",
+          "public_text": {
+            "en": "Countertop or tile backsplash replacement, plumbing/electrical relocation, appliance swaps, and refacing inside cabinet interiors (usually left original unless upgraded)",
+            "es": "Cambio de cubiertas o azulejo, reubicación de plomería o electricidad, cambio de electrodomésticos y revestimiento del interior de cajas, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are cabinet end panels, toe-kicks, soft-close hinges, pulls/knobs, and old-door haul-away all included in your written scope?",
+            "es": "¿Están incluidos en su alcance escrito los paneles laterales, zoclos, bisagras de cierre suave, jaladeras y retiro de puertas viejas?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "heat_shield_and_delamination_exclusions",
+          "public_text": {
+            "en": "Heat-deflector strips next to self-cleaning ovens (critical for thermofoil finishes) and structural repair of hidden water-rotted sink-base boxes unless explicitly itemized",
+            "es": "Deflectores térmicos junto a hornos (clave en acabados termofoil) y reparación estructural de cajas podridas bajo tarja, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Do your composite-wood doors/veneers meet EPA TSCA Title VI formaldehyde standards, and does your written warranty cover veneer peeling or delamination?",
+            "es": "¿Sus puertas y chapas cumplen la norma federal EPA TSCA Título VI y su garantía escrita cubre desprendimiento de chapa?"
+          },
+          "source_ids": [
+            "epa_formaldehyde_composite_wood",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_formaldehyde_composite_wood",
+          "title": "US EPA: Formaldehyde Emission Standards for Composite Wood Products (TSCA Title VI)",
+          "publisher": "",
+          "url": "https://www.epa.gov/formaldehyde/formaldehyde-emission-standards-composite-wood-products",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_40_770_composite_wood",
+          "title": "40 CFR Part 770: Formaldehyde Standards for Composite Wood Products",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-770",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_rrp_lead",
+          "title": "US EPA: Lead Renovation, Repair and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: Lead-Based Paint Poisoning Prevention in Certain Residential Structures",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "carpet.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "trade": {
+        "public_slug": "carpet-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "stretch_in_broadloom_with_pad",
+          "label": {
+            "en": "Wall-to-Wall Stretch-In Broadloom Carpet + Cushion Pad",
+            "es": "Alfombra de muro a muro tensada con bajalfombra"
+          },
+          "description": {
+            "en": "Installing tack strips around room perimeters, stapling/gluing specified rebond or moisture-barrier cushion pad, hot-melt seaming with matched nap direction, power-stretching wall-to-wall, and tucking cleanly along baseboards and transitions.",
+            "es": "Colocación de tiras perimetrales de anclaje, bajalfombra especificada, unión termofusionada en la misma dirección de pelo, tensado mecánico y remetido limpio en zoclos."
+          },
+          "key_specs": [
+            "Meets 16 CFR Part 1630 federal surface flammability standard",
+            "Mechanical power-stretching in every room to prevent buckles and protect mill warranty",
+            "Low-VOC cushion/seam-tape ventilation practices (EPA IAQ)"
+          ],
+          "best_for": {
+            "en": "Bedrooms, hallways, living areas, and closets seeking warm, quiet residential flooring",
+            "es": "Recámaras, pasillos, salas y clósets que buscan confort térmico y acústico"
+          },
+          "source_ids": [
+            "cpsc_carpet_flammability_16cfr1630",
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "staircase_upholstered_or_runner",
+          "label": {
+            "en": "Staircase Carpet (Waterfall, Hollywood Cap-and-Band, or Wood-Reveal Runner)",
+            "es": "Alfombra en escaleras (cascada, contorneada o tapete corredor)"
+          },
+          "description": {
+            "en": "Custom stair installation specifying waterfall vs tailored cap-and-band wrapping, box/pie-step turns, tight staple-hidden riser anchoring, dense stair-rated pad (to prevent nosing wear), and optional bound wood-reveal runner borders.",
+            "es": "Instalación especializada en escalones especificando estilo cascada o contorneado, descansos en abanico, bajalfombra densa para nariz de escalón y opción de corredor con orilla visible de madera."
+          },
+          "key_specs": [
+            "Uses firmer high-density stair-rated cushion pad (never thick squishy pad on stair noses)",
+            "Clearly specifies spindle/open-edge wrapping and bound-edge finishing for runners",
+            "Matches pile direction running down the staircase for wear resistance"
+          ],
+          "best_for": {
+            "en": "Slip-resistant residential staircases, curved landings, and custom stair runners",
+            "es": "Escaleras residenciales antiderrapantes, descansos curvos y corredores personalizados"
+          },
+          "source_ids": [
+            "cpsc_carpet_flammability_16cfr1630",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "basement_direct_glue_or_carpet_tile",
+          "label": {
+            "en": "Basement Slab Direct-Glue Low-Pile Carpet or Modular Carpet Tiles",
+            "es": "Alfombra de tráfico bajo pegada directo o alfombra modular en losetas para sótano"
+          },
+          "description": {
+            "en": "Moisture-checked concrete-slab prep, low-VOC pressure-sensitive adhesive or direct-glue commercial/modular carpet tiles that allow single-square replacement if basement dampness or spills occur.",
+            "es": "Preparación de losa de concreto con revisión de humedad y colocación de alfombra de bajo pelo o losetas modulares con adhesivo de bajo VOC fáciles de reemplazar por pieza."
+          },
+          "key_specs": [
+            "Checks concrete slab for visible dampness/efflorescence prior to adhesive application",
+            "Low-VOC adhesive and room ventilation per EPA indoor air guidance",
+            "Modular tiles let homeowners swap individual stained or damp squares later"
+          ],
+          "best_for": {
+            "en": "Finished basements, home gyms, playrooms, and concrete-slab rec rooms",
+            "es": "Sótanos terminados, cuartos de juegos y estancias sobre losa de concreto"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_indoor_air_paint",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk through each room to be carpeted showing closets, doorway transitions, furniture density, and any staircases or curved landings.",
+          "es": "Recorra cada habitación a alfombrar mostrando clósets, transiciones de puertas, muebles y cualquier escalera o descanso."
+        },
+        "why_pro_needs_these": {
+          "en": "Flooring estimators calculate 12-foot roll waste/seam layout, count open-edge stairs, and gauge furniture-moving and tear-out effort before quoting.",
+          "es": "Los instaladores calculan desperdicio de rollos, uniones, escalones con borde abierto y esfuerzo de retiro y muebles antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "wide_room_and_doorways",
+          "label": {
+            "en": "Wide view of rooms and doorways",
+            "es": "Vista amplia de cuartos y puertas"
+          },
+          "ask": {
+            "en": "Take a wide photo of each room showing closet openings, doorway transitions, and furniture currently in place.",
+            "es": "Tome una foto amplia de cada habitación mostrando clósets, transiciones de puertas y muebles presentes."
+          }
+        },
+        {
+          "id": "stairs_and_spindles",
+          "label": {
+            "en": "Staircase and spindles (if applicable)",
+            "es": "Escaleras y barandales (si aplica)"
+          },
+          "ask": {
+            "en": "If carpeting stairs, photograph the steps from the bottom showing open edges, spindles, or pie-shaped turns.",
+            "es": "Si se alfombran escaleras, fotografíe desde abajo mostrando bordes abiertos, balaustres o descansos."
+          }
+        },
+        {
+          "id": "transitions_and_vents",
+          "label": {
+            "en": "Floor transitions and vents",
+            "es": "Transiciones de piso y rejillas"
+          },
+          "ask": {
+            "en": "Add a close-up where carpet meets tile or wood flooring, plus any floor vents or low-hanging doors.",
+            "es": "Agregue un acercamiento donde la alfombra se une con loseta o madera y las rejillas de piso."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "carpet_floor_area_sqft",
+          "label": {
+            "en": "Approximate floor area to carpet",
+            "es": "Superficie aproximada de piso a alfombrar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Multiply each room's length by width in feet (including closets) and sum them; installers verify roll widths on site.",
+            "es": "Multiplique largo por ancho en pies de cada cuarto (incluyendo clósets) y sume el total."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "stair_step_count",
+          "label": {
+            "en": "Number of stair steps (if any)",
+            "es": "Cantidad de escalones (si aplica)"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Count individual stair treads plus any mid-stair landings.",
+            "es": "Cuente cada escalón individual más los descansos intermedios."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "carpet_fiber_pad_spec_and_flammability",
+          "public_text": {
+            "en": "Exact carpet brand/style/color, fiber type (nylon, triexta, solution-dyed polyester, or wool), face weight, federal surface flammability compliance (16 CFR Part 1630), and exact cushion/pad density (e.g., 8 lb rebond or moisture-barrier pet pad) + thickness matching manufacturer warranty limits",
+            "es": "Marca, estilo y color exacto de alfombra, tipo de fibra, cumplimiento federal de inflamabilidad superficial (16 CFR Parte 1630) y densidad/espesor exacto de bajalfombra conforme a garantía del fabricante"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "carpet_style_and_pad",
+          "source_ids": [
+            "cpsc_carpet_flammability_16cfr1630",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "power_stretching_seam_map_and_transitions",
+          "public_text": {
+            "en": "Installation using a mechanical power stretcher (not knee-kicker alone) across every room to prevent rippling, pre-authorized seam-placement diagram keeping nap direction uniform, fresh tack strips/staples as needed, and metal/wood transition bars at hard-surface doorways",
+            "es": "Instalación con tensor mecánico (power stretcher) en cada habitación para evitar ondas, plano aprobado de uniones en una misma dirección de pelo, tiras de anclaje y transiciones en puertas"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "rooms_and_stairs_scope",
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "old_carpet_haulaway_furniture_and_iaq",
+          "public_text": {
+            "en": "Clear boundary for old carpet/pad tear-out and haul-away, subfloor vacuuming/staple pulling, furniture moving (and fragile/electronics exclusions), plus low-VOC seam adhesives and post-install room ventilation (EPA IAQ)",
+            "es": "Definición clara del retiro y acarreo de alfombra y bajalfombra viejas, aspirado de subpiso, movimiento de muebles y ventilación con adhesivos de bajo VOC (EPA IAQ)"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "old_carpet_and_furniture_plan",
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "door_clearance_written_terms_and_warranty",
+          "public_text": {
+            "en": "Written disclosure of interior door bottom-clearance trimming (if thicker pad/carpet rubs), written contract terms (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ), and separate manufacturer vs installation/re-stretch warranties (16 CFR Part 701)",
+            "es": "Aclaración escrita sobre ajuste de puertas interiores si rozan, términos escritos del contrato y garantías separadas del fabricante y de instalación/retensado (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "subfloor_type_and_issues",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "rooms_and_stairs_scope",
+          "label": {
+            "en": "Rooms and stairs to carpet",
+            "es": "Habitaciones y escaleras"
+          },
+          "ask": {
+            "en": "Which spaces are getting new carpet, and are any staircases included?",
+            "es": "¿Qué áreas llevarán alfombra nueva e incluye escaleras?"
+          },
+          "why_public": {
+            "en": "Stairs, landings, closets, and angled hallways require extra labor, bullnose wrapping, and precise seam planning.",
+            "es": "Las escaleras, descansos, clósets y pasillos requieren mayor mano de obra y planeación exacta de cortes y uniones."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Bedrooms and closets only",
+                "es": "Solo recámaras y clósets"
+              },
+              {
+                "en": "Living room family room or basement",
+                "es": "Sala, estancia o sótano"
+              },
+              {
+                "en": "Rooms plus carpeted staircase or landings",
+                "es": "Habitaciones más escalera o descansos"
+              },
+              {
+                "en": "Staircase runner or stairs only",
+                "es": "Solo escalera o tapete corredor en escalera"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "carpet_style_and_pad",
+          "label": {
+            "en": "Carpet style and pet or traffic needs",
+            "es": "Estilo de alfombra y uso"
+          },
+          "ask": {
+            "en": "What carpet style fits your rooms, and do you want a spill/pet moisture-barrier pad?",
+            "es": "¿Qué estilo de alfombra prefiere y desea bajalfombra con barrera contra derrames o mascotas?"
+          },
+          "why_public": {
+            "en": "Patterned loops, thick plush piles, and moisture-barrier pads affect seam visibility, pad density, and door clearance.",
+            "es": "Los tejidos con patrón, pelo alto y bajalfombras con barrera cambian las uniones y la holgura de puertas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Soft plush or textured cut-pile",
+                "es": "Pelo cortado suave o texturizado"
+              },
+              {
+                "en": "Durable Berber loop or patterned carpet",
+                "es": "Tipo Berber de rizo o con patrón"
+              },
+              {
+                "en": "Pet-resistant carpet with moisture-barrier pad",
+                "es": "Resistente a mascotas con barrera de humedad"
+              },
+              {
+                "en": "Homeowner already bought carpet labor only",
+                "es": "Ya compré la alfombra solo necesito instalación"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "cpsc_carpet_flammability_16cfr1630",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "old_carpet_and_furniture_plan",
+          "label": {
+            "en": "Old carpet removal and furniture",
+            "es": "Retiro de alfombra y muebles"
+          },
+          "ask": {
+            "en": "Will the rooms be empty, or do installers need to rip out old carpet and move standard furniture?",
+            "es": "¿Las habitaciones estarán vacías o el instalador deberá retirar la alfombra vieja y mover muebles?"
+          },
+          "why_public": {
+            "en": "Old carpet/pad tear-out, disposal, and furniture shifting must be explicitly scoped so bids stay comparable.",
+            "es": "El retiro de alfombra vieja, acarreo y movimiento de muebles deben quedar explícitos para comparar cotizaciones."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Empty rooms bare subfloor ready",
+                "es": "Habitaciones vacías con subpiso limpio"
+              },
+              {
+                "en": "Empty rooms need old carpet removed",
+                "es": "Habitaciones vacías retirar alfombra vieja"
+              },
+              {
+                "en": "Furnished rooms need removal and moving",
+                "es": "Amuebladas retirar alfombra y mover muebles"
+              },
+              {
+                "en": "Homeowner removes old carpet before install",
+                "es": "El propietario retira la alfombra vieja antes"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_indoor_air_paint",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "subfloor_type_and_issues",
+          "label": {
+            "en": "Subfloor surface and squeaks",
+            "es": "Tipo de subpiso y rechinidos"
+          },
+          "ask": {
+            "en": "Is the subfloor wood plywood or a concrete slab, and are there squeaky spots or past pet odors?",
+            "es": "¿El subpiso es de madera o losa de concreto, y existen zonas que rechinan o manchas previas?"
+          },
+          "why_public": {
+            "en": "Concrete requires masonry tack strips or glue, while wood subfloors may need screw-down squeak repair or odor-sealing primer before new pad goes down.",
+            "es": "El concreto requiere fijación especial y la madera puede requerir atornillado contra rechinidos o sellador de olores antes de instalar."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Wood subfloor solid no squeaks",
+                "es": "Subpiso de madera firme sin rechinidos"
+              },
+              {
+                "en": "Wood subfloor with squeaks or soft spots",
+                "es": "Subpiso de madera con rechinidos o zonas flojas"
+              },
+              {
+                "en": "Concrete slab or basement floor",
+                "es": "Losa de concreto o piso de sótano"
+              },
+              {
+                "en": "Unsure what is under current floor",
+                "es": "No estoy seguro qué hay debajo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "specialty_furniture_and_subfloor_rebuild",
+          "public_text": {
+            "en": "Moving pianos, pool tables, safes, waterbeds, electronics, or closet contents; structural subfloor rot replacement; pet-urine subfloor sealing; and trimming rubbed interior doors unless itemized",
+            "es": "Movimiento de pianos, cajas fuertes, electrónicos o contenido de clósets; reconstrucción de subpiso dañado; sellado de olores y cepillado de puertas, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will you power-stretch every room (not knee-kick only), haul away old carpet/pad, and show the seam layout before cutting?",
+            "es": "¿Utilizará tensor mecánico (power stretcher) en cada cuarto, retirará la alfombra vieja y mostrará el plano de uniones antes de cortar?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "baseboard_repainting_and_asbestos_tile",
+          "public_text": {
+            "en": "Baseboard touch-up painting (minor scuffing can occur during carpet tucking) and disturbing/abating legacy vinyl-asbestos floor tiles found beneath old carpet",
+            "es": "Retoque de pintura en zoclos tras el remetido y remoción de loseta vinílica antigua con asbesto descubierta bajo la alfombra"
+          },
+          "ask_bidder": {
+            "en": "What exact pad density/thickness is included, and how long is your installation/re-stretching labor warranty?",
+            "es": "¿Qué densidad y espesor exacto de bajalfombra incluye y qué duración tiene su garantía de instalación y retensado?"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "cpsc_carpet_flammability_16cfr1630",
+          "title": "16 CFR Part 1630 (CPSC): Standard for the Surface Flammability of Carpets and Rugs",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1630",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
         }
       ]

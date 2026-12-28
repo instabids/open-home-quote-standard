@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Open Home Quote Standard (OHQS v1.9.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
-    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.9.0): RFC 0001, Draft 2020-12 JSON Schemas, 55 bilingual residential scope forms, 53 live 5-module trade packs, and 67 flagship municipal .gov permit overlays across 45 U.S. states + DC by InstaBids Labs, Inc." />
+    <title>Open Home Quote Standard (OHQS v1.10.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
+    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.10.0): RFC 0001, Draft 2020-12 JSON Schemas, 59 bilingual residential scope forms, 57 live 5-module trade packs, and 71 flagship municipal .gov permit overlays across 45 U.S. states + DC by InstaBids Labs, Inc." />
     <style>
       :root { --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; --ink: #0f172a; --muted: #475569; --accent: #0f172a; --notice-bg: #fffbeb; --notice-border: #f59e0b; --notice-ink: #78350f; }
       * { box-sizing: border-box; }
@@ -46,7 +46,7 @@
   <body>
     <header>
       <div class="wrap">
-        <h1>Open Home Quote Standard (OHQS v1.9.0)</h1>
+        <h1>Open Home Quote Standard (OHQS v1.10.0)</h1>
         <p>
           An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms, 5-module trade packs, and dated municipal <code>.gov</code> permit overlays.
           Founded and maintained by <strong>InstaBids Labs, Inc.</strong>
@@ -56,7 +56,7 @@
           <a href="https://instabids.ai/us/scope-checklists/coverage" rel="nofollow noopener noreferrer">Live Coverage Matrix</a>
           <a href="https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder" rel="nofollow noopener noreferrer">Written Scope &amp; Change-Order Builder</a>
           <a href="https://github.com/instabids/open-home-quote-standard" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.9.0" rel="noopener noreferrer">Release v1.9.0 (npm / Python)</a>
+          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.10.0" rel="noopener noreferrer">Release v1.10.0 (npm / Python)</a>
           <a href="https://github.com/instabids/open-home-quote-standard/blob/main/docs/RFC-0001.md" rel="noopener noreferrer">Read RFC 0001</a>
           <a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json" rel="nofollow noopener noreferrer">Hosted data.json Feed</a>
         </div>
@@ -65,9 +65,9 @@
 
     <main class="wrap">
       <div class="grid">
-        <div class="stat"><strong>55</strong><span>Trade &times; Job-Mode Forms</span></div>
-        <div class="stat"><strong>53</strong><span>Live 5-Module Trade Packs</span></div>
-        <div class="stat"><strong>67</strong><span>Flagship City Overlays (45 States + DC)</span></div>
+        <div class="stat"><strong>59</strong><span>Trade &times; Job-Mode Forms</span></div>
+        <div class="stat"><strong>57</strong><span>Live 5-Module Trade Packs</span></div>
+        <div class="stat"><strong>71</strong><span>Flagship City Overlays (45 States + DC)</span></div>
         <div class="stat"><strong>Draft 2020-12</strong><span>Closed Form &amp; Pack JSON Schemas</span></div>
         <div class="stat"><strong>MIT + CC BY 4.0</strong><span>Offline, Zero Keys, Zero Telemetry</span></div>
       </div>
@@ -75,7 +75,7 @@
       <section class="card">
         <h2 style="margin-top:0;">Interactive Bilingual Form Explorer</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Select any of the 55 canonical packs, toggle English or Spanish, and test live RFC 0001 conditional <code>when</code> branching locally in your browser.
+          Select any of the 59 canonical packs, toggle English or Spanish, and test live RFC 0001 conditional <code>when</code> branching locally in your browser.
         </p>
         <div class="toolbar">
           <select id="mode-filter" aria-label="Filter by job mode">
@@ -96,9 +96,9 @@
       </section>
 
       <section class="card" id="city-overlays">
-        <h2 style="margin-top:0;">Flagship City Permit Overlays (67 Published · 45 States + DC)</h2>
+        <h2 style="margin-top:0;">Flagship City Permit Overlays (71 Published · 45 States + DC)</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Published municipal permit overlays grounded in dated official <code>.gov</code> records across 53 U.S. cities in 45 states + DC (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; plus 48 U.S. metros).
+          Published municipal permit overlays grounded in dated official <code>.gov</code> records across 57 U.S. cities in 45 states + DC (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; plus 52 U.S. metros).
         </p>
         <div class="toolbar">
           <select id="overlay-select" aria-label="Select flagship city overlay"></select>
@@ -107,9 +107,9 @@
       </section>
 
       <section class="card" id="five-module-packs">
-        <h2 style="margin-top:0;">Published 5-Module Trade Packs (53 Live)</h2>
+        <h2 style="margin-top:0;">Published 5-Module Trade Packs (57 Live)</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Inspect material-system variants, photo/media guidance, site measurements, scope items, and explicit exclusions across all 53 live 5-module trade packs.
+          Inspect material-system variants, photo/media guidance, site measurements, scope items, and explicit exclusions across all 57 live 5-module trade packs.
         </p>
         <div class="toolbar">
           <select id="five-pack-select" aria-label="Select 5-module trade pack"></select>

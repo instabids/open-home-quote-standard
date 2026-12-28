@@ -518,6 +518,159 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "asphalt_driveway.replacement",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "replacement",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "asphalt-driveway-contractor"
+    },
+    "questions": [
+      {
+        "id": "current_driveway_condition",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current driveway surface",
+          "es": "Estado actual del acceso"
+        },
+        "ask": {
+          "en": "What is on the driveway right now, and how severe is the cracking or sinking?",
+          "es": "¿Qué superficie tiene actualmente su entrada y qué tan severo es el agrietamiento o hundimiento?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Severely cracked rutted or sunken asphalt",
+              "es": "Asfalto muy agrietado o hundido"
+            },
+            {
+              "en": "Sound older asphalt with minor surface wear",
+              "es": "Asfalto firme con desgaste superficial menor"
+            },
+            {
+              "en": "Gravel or dirt driveway converting to asphalt",
+              "es": "Grava o tierra para pavimentar con asfalto"
+            },
+            {
+              "en": "Old broken concrete replacing with asphalt",
+              "es": "Concreto dañado cambiando a asfalto"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asphalt_replacement_method",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Full rebuild or overlay",
+          "es": "Reconstrucción o sobrecarpeta"
+        },
+        "ask": {
+          "en": "Are you looking for a full tear-out and new stone base, or resurfacing over an existing solid base?",
+          "es": "¿Busca retiro completo con base nueva de grava o recarpeteo sobre una base sólida existente?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Full tear-out new stone base and hot-mix asphalt",
+              "es": "Retiro total, base nueva y asfalto caliente"
+            },
+            {
+              "en": "Resurface overlay over solid existing asphalt",
+              "es": "Sobrecarpeta sobre asfalto firme existente"
+            },
+            {
+              "en": "Permeable porous asphalt for drainage",
+              "es": "Asfalto permeable para drenaje pluvial"
+            },
+            {
+              "en": "Need contractor assessment of base stability",
+              "es": "Necesito evaluación técnica de la base"
+            }
+          ]
+        }
+      },
+      {
+        "id": "drainage_or_apron_issues",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water pooling or garage apron",
+          "es": "Encharcamientos o acceso de cochera"
+        },
+        "ask": {
+          "en": "Does rainwater currently pool near your garage door, foundation, or street apron?",
+          "es": "¿Se acumula agua de lluvia cerca de la cochera, cimientos o acceso a la calle?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Water drains away cleanly already",
+              "es": "El agua escurre bien actualmente"
+            },
+            {
+              "en": "Puddles form in middle or low spots",
+              "es": "Se forman charcos en zonas bajas"
+            },
+            {
+              "en": "Water runs toward garage or foundation",
+              "es": "El agua corre hacia la cochera o muro"
+            },
+            {
+              "en": "Street culvert or curb apron needs work",
+              "es": "Requiere trabajo en alcantarilla o guarnición"
+            }
+          ]
+        }
+      },
+      {
+        "id": "heavy_vehicles_or_widening",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Heavy vehicles or layout expansion",
+          "es": "Vehículos pesados o ampliación"
+        },
+        "ask": {
+          "en": "Will heavy trucks, RVs, or boats park on the driveway, or are you widening the footprint?",
+          "es": "¿Se estacionarán camiones pesados, casas rodantes o lanchas, o planea ampliar el ancho?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard passenger cars same footprint",
+              "es": "Autos estándar en el mismo trazo"
+            },
+            {
+              "en": "Widening or adding turnaround parking pad",
+              "es": "Ampliación o bahía adicional de estacionamiento"
+            },
+            {
+              "en": "Heavy RV boat or work truck parking",
+              "es": "Estacionamiento de vehículos pesados o RV"
+            },
+            {
+              "en": "Steep hill or long rural lane",
+              "es": "Pendiente pronunciada o acceso largo"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "basement_waterproofing.installation",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -939,6 +1092,447 @@
             {
               "en": "Not sure yet",
               "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "brick_masonry.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "brick-masonry-contractor"
+    },
+    "questions": [
+      {
+        "id": "masonry_repair_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Type of brick repair needed",
+          "es": "Tipo de reparación en ladrillo"
+        },
+        "ask": {
+          "en": "What kind of brick or mortar problem are you seeing?",
+          "es": "¿Qué tipo de daño observa en el ladrillo o las juntas de mortero?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Crumbling or missing mortar joints tuckpointing",
+              "es": "Juntas de mortero desmoronadas o faltantes"
+            },
+            {
+              "en": "Cracked spalled or loose bricks to replace",
+              "es": "Ladrillos agrietados, despostillados o sueltos"
+            },
+            {
+              "en": "Stair-step wall cracks or rusted window lintel",
+              "es": "Grietas escalonadas o dintel metálico oxidado"
+            },
+            {
+              "en": "Brick steps porch piers or garden wall rebuild",
+              "es": "Escalones, columnas de porche o barda de ladrillo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "brick_structure_location",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where the brickwork is located",
+          "es": "Ubicación del ladrillo"
+        },
+        "ask": {
+          "en": "Which part of the home or yard has the brick damage?",
+          "es": "¿En qué parte de la casa o patio se encuentra el daño en ladrillo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Exterior house brick wall or facade",
+              "es": "Muro exterior o fachada de ladrillo"
+            },
+            {
+              "en": "Front steps porch or stoop masonry",
+              "es": "Escalones frontales, porche o entrada"
+            },
+            {
+              "en": "Window or garage door brick lintel area",
+              "es": "Área de dintel sobre ventana o cochera"
+            },
+            {
+              "en": "Mailbox column retaining or garden wall",
+              "es": "Columna, muro de contención o barda"
+            }
+          ]
+        }
+      },
+      {
+        "id": "moisture_or_crack_pattern",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water leaks or active movement",
+          "es": "Filtraciones o movimiento activo"
+        },
+        "ask": {
+          "en": "Is water leaking inside, or are cracks widening across the wall or foundation?",
+          "es": "¿Hay filtración de agua al interior o las grietas siguen abriéndose?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Weathered mortar only no interior leaks",
+              "es": "Solo mortero desgastado sin filtraciones"
+            },
+            {
+              "en": "White powdery staining or flaking bricks",
+              "es": "Manchas blancas salitrosas o ladrillo descascarado"
+            },
+            {
+              "en": "Active water leak or bulging wall",
+              "es": "Filtración activa o muro abombado"
+            },
+            {
+              "en": "Unsure please inspect root cause",
+              "es": "No estoy seguro revisar causa raíz"
+            }
+          ]
+        }
+      },
+      {
+        "id": "work_height_and_home_age",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Height access and historic brick",
+          "es": "Altura y antigüedad del ladrillo"
+        },
+        "ask": {
+          "en": "Is the damaged brick above ground level requiring scaffolding, or on an older historic brick home?",
+          "es": "¿El daño está en planta alta requiriendo andamio o pertenece a una casa histórica de ladrillo antiguo?"
+        },
+        "answer": {
+          "type": "yes_no",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "cabinet_refacing.renovation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "renovation",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "cabinet-refacing-contractor"
+    },
+    "questions": [
+      {
+        "id": "existing_box_condition",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Condition of existing cabinet boxes",
+          "es": "Estado de las cajas actuales"
+        },
+        "ask": {
+          "en": "Are your current cabinet boxes sturdy and dry, or do any sink/base cabinets have water swelling or broken frames?",
+          "es": "¿Sus cajas de gabinete actuales están firmes y secas, o alguna presenta hinchazón por agua o marcos dañados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "All cabinet boxes are solid and dry",
+              "es": "Todas las cajas están sólidas y secas"
+            },
+            {
+              "en": "Mostly solid sink base has minor moisture wear",
+              "es": "Sólidas en general salvo desgaste bajo tarja"
+            },
+            {
+              "en": "Older painted wood cabinets in vintage home",
+              "es": "Gabinetes antiguos de madera pintada"
+            },
+            {
+              "en": "Unsure please inspect box frames first",
+              "es": "No estoy seguro inspeccionar cajas primero"
+            }
+          ]
+        }
+      },
+      {
+        "id": "refacing_finish_material",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Door style and veneer finish",
+          "es": "Estilo de puerta y acabado"
+        },
+        "ask": {
+          "en": "Which door style and refacing finish are you targeting?",
+          "es": "¿Qué estilo de puertas y acabado de revestimiento prefiere?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Real wood veneer with solid wood doors",
+              "es": "Chapa de madera real con puertas de madera"
+            },
+            {
+              "en": "Factory-painted Shaker wood or MDF doors",
+              "es": "Puertas Shaker pintadas de fábrica"
+            },
+            {
+              "en": "Rigid thermofoil or modern matte acrylic",
+              "es": "Termofoil rígido o acrílico mate moderno"
+            },
+            {
+              "en": "Open to durable kitchen recommendations",
+              "es": "Abierto a recomendaciones duraderas"
+            }
+          ]
+        }
+      },
+      {
+        "id": "drawer_boxes_and_trim_addons",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Drawer boxes, hinges and moldings",
+          "es": "Cajones, bisagras y molduras"
+        },
+        "ask": {
+          "en": "Besides new doors and drawer fronts, do you want new soft-close drawer boxes, pull-out shelves, or crown molding?",
+          "es": "Además de puertas y frentes nuevos, ¿desea cajas de cajón con cierre suave, repisas deslizable o moldura superior?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Doors drawer fronts and soft-close hinges only",
+              "es": "Solo puertas, frentes y bisagras de cierre suave"
+            },
+            {
+              "en": "Also replace drawer boxes with soft-close glides",
+              "es": "También cambiar cajas de cajón con correderas"
+            },
+            {
+              "en": "Full upgrade with crown molding and pull-outs",
+              "es": "Paquete completo con molduras y organizadores"
+            },
+            {
+              "en": "Please itemize drawer boxes separately",
+              "es": "Desglosar cajas de cajón por separado"
+            }
+          ]
+        }
+      },
+      {
+        "id": "refacing_scope_boundary",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Keeping existing counters or modifying layout",
+          "es": "Cubiertas existentes o cambios de trazo"
+        },
+        "ask": {
+          "en": "Are you keeping your existing countertops and layout, or adding new cabinet boxes or counters too?",
+          "es": "¿Conservará sus cubiertas y distribución actuales, o agregará muebles o cubiertas nuevas también?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Refacing only keeping existing counters and layout",
+              "es": "Solo revestimiento conservando cubiertas actuales"
+            },
+            {
+              "en": "Refacing plus adding pantry or island cabinets",
+              "es": "Revestimiento más alacena o muebles nuevos"
+            },
+            {
+              "en": "Coordinating refacing with new countertops",
+              "es": "Coordinando revestimiento con cubiertas nuevas"
+            },
+            {
+              "en": "Bathroom vanities or multiple rooms",
+              "es": "Muebles de baño o varias áreas"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "carpet.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "carpet-installer"
+    },
+    "questions": [
+      {
+        "id": "rooms_and_stairs_scope",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Rooms and stairs to carpet",
+          "es": "Habitaciones y escaleras"
+        },
+        "ask": {
+          "en": "Which spaces are getting new carpet, and are any staircases included?",
+          "es": "¿Qué áreas llevarán alfombra nueva e incluye escaleras?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Bedrooms and closets only",
+              "es": "Solo recámaras y clósets"
+            },
+            {
+              "en": "Living room family room or basement",
+              "es": "Sala, estancia o sótano"
+            },
+            {
+              "en": "Rooms plus carpeted staircase or landings",
+              "es": "Habitaciones más escalera o descansos"
+            },
+            {
+              "en": "Staircase runner or stairs only",
+              "es": "Solo escalera o tapete corredor en escalera"
+            }
+          ]
+        }
+      },
+      {
+        "id": "carpet_style_and_pad",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Carpet style and pet or traffic needs",
+          "es": "Estilo de alfombra y uso"
+        },
+        "ask": {
+          "en": "What carpet style fits your rooms, and do you want a spill/pet moisture-barrier pad?",
+          "es": "¿Qué estilo de alfombra prefiere y desea bajalfombra con barrera contra derrames o mascotas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Soft plush or textured cut-pile",
+              "es": "Pelo cortado suave o texturizado"
+            },
+            {
+              "en": "Durable Berber loop or patterned carpet",
+              "es": "Tipo Berber de rizo o con patrón"
+            },
+            {
+              "en": "Pet-resistant carpet with moisture-barrier pad",
+              "es": "Resistente a mascotas con barrera de humedad"
+            },
+            {
+              "en": "Homeowner already bought carpet labor only",
+              "es": "Ya compré la alfombra solo necesito instalación"
+            }
+          ]
+        }
+      },
+      {
+        "id": "old_carpet_and_furniture_plan",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Old carpet removal and furniture",
+          "es": "Retiro de alfombra y muebles"
+        },
+        "ask": {
+          "en": "Will the rooms be empty, or do installers need to rip out old carpet and move standard furniture?",
+          "es": "¿Las habitaciones estarán vacías o el instalador deberá retirar la alfombra vieja y mover muebles?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Empty rooms bare subfloor ready",
+              "es": "Habitaciones vacías con subpiso limpio"
+            },
+            {
+              "en": "Empty rooms need old carpet removed",
+              "es": "Habitaciones vacías retirar alfombra vieja"
+            },
+            {
+              "en": "Furnished rooms need removal and moving",
+              "es": "Amuebladas retirar alfombra y mover muebles"
+            },
+            {
+              "en": "Homeowner removes old carpet before install",
+              "es": "El propietario retira la alfombra vieja antes"
+            }
+          ]
+        }
+      },
+      {
+        "id": "subfloor_type_and_issues",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Subfloor surface and squeaks",
+          "es": "Tipo de subpiso y rechinidos"
+        },
+        "ask": {
+          "en": "Is the subfloor wood plywood or a concrete slab, and are there squeaky spots or past pet odors?",
+          "es": "¿El subpiso es de madera o losa de concreto, y existen zonas que rechinan o manchas previas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Wood subfloor solid no squeaks",
+              "es": "Subpiso de madera firme sin rechinidos"
+            },
+            {
+              "en": "Wood subfloor with squeaks or soft spots",
+              "es": "Subpiso de madera con rechinidos o zonas flojas"
+            },
+            {
+              "en": "Concrete slab or basement floor",
+              "es": "Losa de concreto o piso de sótano"
+            },
+            {
+              "en": "Unsure what is under current floor",
+              "es": "No estoy seguro qué hay debajo"
             }
           ]
         }
