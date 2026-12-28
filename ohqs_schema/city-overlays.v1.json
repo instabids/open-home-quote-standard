@@ -1,0 +1,578 @@
+{
+  "schema_version": "1.0",
+  "license": "CC-BY-4.0",
+  "checked_on": "2026-12-28",
+  "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+  "total_overlays": 12,
+  "overlays": [
+    {
+      "overlay_id": "fl-lighthouse-point__artificial-turf",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "artificial-turf-installer",
+      "pack_ids": [
+        "artificial_turf.installation",
+        "artificial_turf.repair"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "Requirements for Synthetic Turf Residence Permits (citing Ord. 2017-0957 — verify any subsequent Lighthouse Point code amendments directly with Building & Zoning; FL F.S. § 125.572 & FDEP 62-308.100 eff. 2026-05-19)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Lighthouse Point publishes an 8-item residential synthetic turf permit submittal checklist; confirm current local enforcement alongside Florida's May 2026 statewide F.S. § 125.572 / FDEP Rule 62-308.100 standards for <=1-acre single-family lots.",
+        "es": "Lighthouse Point publica una lista de 8 requisitos para permiso residencial de pasto sintético; confirme vigencia junto con la norma estatal de Florida F.S. § 125.572 / Regla FDEP 62-308.100 de mayo de 2026."
+      },
+      "submittal_checklist": [
+        "2 sets of landscape plans showing synthetic turf area, living plant material area, and separation method",
+        "2 sets of existing and proposed irrigation details proximate to turf",
+        "2 sets of turf brand, type, manufacturer specifications, and warranties",
+        "2 sets of scaled cross-sections and details (subgrade, drainage base/leveling layer, infill)",
+        "2 property surveys depicting all utility and drainage easements (+ easement releases if within easement)",
+        "Completed city building permit application & zoning affidavit if survey is more than 1 year old"
+      ],
+      "technical_rules": [
+        "Minimum 3-inch compacted porous crushed rock aggregate over positive-drainage subgrade",
+        "Anchored at all edges and seams with tight, non-visible seams and permeable backing",
+        "Front-yard synthetic turf requires living plant beds (>=2 types) separated by concrete mow strip or >=3/8-inch bender board",
+        "Proximate irrigation systems capped, directed, or treated so no water affects synthetic turf",
+        "FL Rule 62-308.100 (eff. 2026-05-19): zero heavy metals or intentionally added PFAS; washed porous subgrade; natural/coated silica infill (rubber playground-only); 10-ft waterbody buffer where no local buffer is set unless a physical barrier such as a seawall/bulkhead separates them; no install inside tree drip lines without certified arborist"
+      ],
+      "prohibited_areas": [
+        "Public rights-of-way or swales",
+        "Unplanned filler outside a planned landscaping element",
+        "Ditches, stormwater ponds, littoral zones, or dune systems (FL Rule 62-308.100)"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_synthetic_turf_permit_pdf",
+          "quote": "Synthetic turf in the public rights-of-way or swales."
+        },
+        {
+          "source_id": "lhp_fl_synthetic_turf_permit_pdf",
+          "quote": "Be installed over a subgrade prepared to provide positive drainage and an evenly graded mass of compacted, porous crushed rock aggregate material that is a minimum of three (3) inches in depth."
+        },
+        {
+          "source_id": "fl_stat_125_572_synthetic_turf",
+          "quote": "The Department of Environmental Protection shall adopt minimum standards for the installation of synthetic turf on single-family residential properties 1 acre or less in size."
+        },
+        {
+          "source_id": "fl_fdep_rule_62_308_100_doc",
+          "quote": "Synthetic turf, including backing material and infill, must not contain heavy metals or intentionally added per- and polyfluoroalkyl substances."
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/429/Requirements-for-Synthetic-Turf-Residence-Permit-PDF",
+        "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199/0125/Sections/0125.572.html",
+        "https://flrules.org/gateway/readFile.asp?sid=0&tid=30839130&type=1&file=62-308.100.doc"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_synthetic_turf_permit_pdf": "878c3575be154c8a3a69419976926df9ff1611398dc25f742200075f393a16a0",
+        "fl_stat_125_572_synthetic_turf": "5d147643921c518d30a9c969c3d033dd85d2abda4e8da17a4209e1c408f4d805",
+        "fl_fdep_rule_62_308_100_doc": "49c97b4b3bf172c25c1129c3e97910663ca6ddd071fa32cd21cd408349a8a113"
+      },
+      "public_disclaimer": "State statute, agency rule, and local permit examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local permit office or consult a qualified local professional. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-lighthouse-point__roof",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "roofing_insulation.installation"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "City of Lighthouse Point Roof-Permit Requirements (HVHZ / Miami-Dade NOA / Florida Building Code)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Single-family re-roofs and new roofs in Lighthouse Point (Broward County HVHZ) require two identical sets of the HVHZ roofing form, highlighted Product Approvals (NOA), Notice of Commencement, an approved asbestos responsibility statement, and Single-Family Re-Roofing Affidavits.",
+        "es": "Los techos nuevos y retejados unifamiliares en Lighthouse Point (zona HVHZ del condado de Broward) requieren dos juegos idénticos del formulario HVHZ, aprobaciones de producto (NOA) resaltadas, aviso de inicio, declaración de asbesto y declaraciones juradas de retejado."
+      },
+      "submittal_checklist": [
+        "Building application including scope of work, address, and job value",
+        "Two identical sets of HVHZ roofing form (all applicable sections completed)",
+        "All required Product Approvals (NOA) with applicable sections highlighted",
+        "Notice of Commencement (for new roofs / applicable threshold jobs)",
+        "Approved Statement of Responsibilities Regarding Asbestos form",
+        "Single-Family Re-Roofing Affidavits (roof-to-wall connection check for qualifying older/threshold dwellings)"
+      ],
+      "technical_rules": [
+        "High-Velocity Hurricane Zone (HVHZ) roofing assembly & highlighted NOA product approvals required",
+        "Roof-to-wall connection retrofit verification applies to qualifying older / threshold-value single-family re-roofs under the city affidavit packet (F.S. 553.844 / FBC 8th Ed. Sec. 708.8 — note city checklist cites pre-1973 while attached affidavit asks pre-1994; confirm applicability directly with Lighthouse Point Building Department)."
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_roof_permit_pdf",
+          "quote": "Two identical sets of HVHZ roofing form, (all applicable sections completed), and all required Products approvals (NOA) with applicable sections highlighted"
+        },
+        {
+          "source_id": "lhp_fl_roof_permit_pdf",
+          "quote": "Approved Statement of responsibilities regarding asbestos form"
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/1391/Roof-Permit-Requirements-PDF"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_roof_permit_pdf": "62fdd03e200612e08422a455064088af2f234446315e39cf14b9d2c69dcda75f"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Lighthouse Point Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-lighthouse-point__hvac",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "hvac.repair"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "Broward County Uniform Data Form for Residential A/C Replacements (Board Policy 19-02, Revised 2026-11-06)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Residential air-conditioning replacements in Lighthouse Point use Broward County's Uniform A/C Replacement Data Form (Board Policy 19-02, rev. 11-06-2026), requiring one form per system, AHRI Certificate, and ACCA Manual J/N sizing calculation when existing unit data is unavailable.",
+        "es": "Los reemplazos residenciales de aire acondicionado en Lighthouse Point utilizan el formulario uniforme del condado de Broward (Política 19-02, rev. 11-06-2026), exigiendo un formulario por sistema, certificado AHRI y cálculo de carga ACCA Manual J/N cuando no existan datos del equipo previo."
+      },
+      "submittal_checklist": [
+        "One Broward County Uniform A/C Replacement Data Form per system",
+        "AHRI Certificate matching new condensing unit and AHU/package model numbers (SEER/SEER2/EER)",
+        "Equipment sizing calculation (ACCA Manual J/N) if existing unit data is unavailable",
+        "Electrical specs: Minimum Circuit Amps (MCA), Maximum Overcurrent Protection (MOP), disconnect size, and line-side work check",
+        "Refrigerant sensor declaration (Yes/No; refrigerant quantity in lbs if No), stand/curb adapter check, duct smoke detector & flood-replacement check"
+      ],
+      "technical_rules": [
+        "Each replaced HVAC system requires its own Uniform Data Form and AHRI efficiency certificate",
+        "Explicit disclosure of refrigerant sensor, new stand/curb/curb adapter, flood-caused replacement, and electrical line-side work"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_ac_replacement_pdf",
+          "quote": "Broward County Uniform Data Form for Residential and Light Commercial Air Conditioning Replacements"
+        },
+        {
+          "source_id": "lhp_fl_ac_replacement_pdf",
+          "quote": "Provide equipment sizing calculation if existing unit data is not available (ACCA Manual N, J, etc.)"
+        },
+        {
+          "source_id": "lhp_fl_ac_replacement_pdf",
+          "quote": "Provide AHRI Certificate"
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/1680/AC-Replacements-Form-PDF-11-25-2026"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_ac_replacement_pdf": "f10c59955b5522c78a480df55a203469fb012f735b8b30ae56335d16cff06cb1"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Lighthouse Point Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-lighthouse-point__water-heater",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "water-heater-contractor",
+      "pack_ids": [
+        "water_heater.replacement",
+        "water_heater.repair"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "Broward County Dwelling Unit Water Heater Replacement Data Form (Board Policy #22-02)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Water heater replacements in Lighthouse Point use Broward County Board Policy #22-02 supplement form, requiring existing vs. new electrical/gas specs, an AHRI Certificate verifying Uniform Energy Factor (UEF), and manufacturer's electrical installation instructions.",
+        "es": "Los reemplazos de calentadores de agua en Lighthouse Point utilizan el formulario suplementario de la Política #22-02 del condado de Broward, exigiendo especificaciones del equipo anterior y nuevo, certificado AHRI (UEF) e instrucciones eléctricas del fabricante."
+      },
+      "submittal_checklist": [
+        "Broward County Dwelling Unit Water Heater Replacement Data Form (noting same location vs relocated)",
+        "Existing & new water heater specs (Electric: kW, voltage, wire size, breaker size, hardwired vs cord; Gas: pipe size, flue size/type, BTUHs, natural vs LP)",
+        "AHRI Certificate verifying Uniform Energy Factor (UEF)",
+        "Manufacturer's Electrical Installation Instructions submitted with permit application"
+      ],
+      "technical_rules": [
+        "Electric water heaters must follow manufacturer installation instructions and current National Electrical Code",
+        "AHRI Certificate required to verify UEF efficiency rating"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_water_heater_pdf",
+          "quote": "DWELLING UNIT WATER HEATER REPLACEMENT DATA FORM"
+        },
+        {
+          "source_id": "lhp_fl_water_heater_pdf",
+          "quote": "Air-Conditioning, Heating & Refrigeration Institute. (AHRI Certificate) shall be provided to verify (UEF) Uniform Energy Factor."
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/943/Water-Heater-Replacement-Data-Form-PDF"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_water_heater_pdf": "5bccd140f65e84395ea493a1a3c922d0efdc683a1fad0d8ccffc340189e114e8"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Lighthouse Point Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-lighthouse-point__fence",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "fence.repair"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "City of Lighthouse Point Fence Permit Requirements",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Fences in Lighthouse Point require a building application, two property surveys (+ zoning affidavit if >12 months old), exact fence style description, highlighted product approvals or signed/sealed engineer plans for horizontal wood/aluminum/metal/PVC, and 54-inch self-closing/latching gates around pools.",
+        "es": "Las cercas en Lighthouse Point requieren solicitud de construcción, dos planos topográficos (+ declaración de zonificación si supera 12 meses), estilo exacto de cerca, aprobaciones de producto o planos sellados para madera horizontal/aluminio/metal/PVC y portones con cierre automático y pestillo a mínimo 54 pulgadas alrededor de albercas."
+      },
+      "submittal_checklist": [
+        "Building application including Lot, Block, Subdivision, and job value",
+        "Two copies of property survey marking fence footprint and size (+ Zoning Affidavit if survey >12 months old)",
+        "Specific fence style (shadowbox, board-on-board, horizontal wood, PVC, aluminum, etc.)",
+        "For horizontal wood, aluminum, decorative metal, or PVC: 2 copies of current product approvals with components/connections/anchorage highlighted OR 2 sets of signed/sealed engineer plans"
+      ],
+      "technical_rules": [
+        "Pool/spa barrier fences require self-closing, self-latching gates with latches at least 54 inches above adjacent floor"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_fence_permit_pdf",
+          "quote": "If the fence is around a swimming pool/spa, it shall have self-closing/Latching gates with the latches being a minimum height of 54” from adjacent floor."
+        },
+        {
+          "source_id": "lhp_fl_fence_permit_pdf",
+          "quote": "If the fence is horizontal wood, aluminum, decorative metal, or PVC, two copies of the current product approvals, with all components, connections, and method of anchorage HIGHLIGHTED"
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/123/Fence-Permit-Requirements-PDF"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_fence_permit_pdf": "abfa41b1ce2c16fb6817c82464e6d9fd0654f512870e8f9ab6866096471b10d2"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Lighthouse Point Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-lighthouse-point__driveway",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "concrete-contractor",
+      "pack_ids": [
+        "concrete.installation",
+        "concrete.repair"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "City of Lighthouse Point Driveway Permit Requirements (Sec. 42-383)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Residential driveways in Lighthouse Point require a building application, two property surveys showing dimensions at both the property line and street line, and compliance with Sec. 42-383 width and separation caps.",
+        "es": "Las entradas vehiculares en Lighthouse Point requieren solicitud de construcción, dos planos con dimensiones en el límite de propiedad y línea de calle y cumplimiento de los topes de ancho y separación de la Sec. 42-383."
+      },
+      "submittal_checklist": [
+        "Building application including Lot, Block, Subdivision, and job value",
+        "Two copies of survey showing area of proposed driveway work",
+        "Exact driveway dimensions at both property line and street line (side-lot setbacks, driveway widths, and clear separation for circular drives)"
+      ],
+      "technical_rules": [
+        "Sec. 42-383: single-family/duplex lots fronting one street may have up to 2 driveways with max combined width 40% of front property line and at least 20 feet clear distance between driveways"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_driveway_permit_pdf",
+          "quote": "Indicate the dimensions of the driveway. These dimensions will be required at the property line and the street line."
+        },
+        {
+          "source_id": "lhp_fl_driveway_permit_pdf",
+          "quote": "There shall always be maintained a clear distance of at least 20 feet between driveways."
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/1053/Driveway-Permit-Requirements-PDF"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_driveway_permit_pdf": "128ac5c738bbd46af9a807e6a156d54eedf72dc4551907f8153a96f59da705fa"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Lighthouse Point Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-lighthouse-point__solar",
+      "city": "Lighthouse Point",
+      "state": "FL",
+      "county": "Broward",
+      "trade_slug": "solar-installer",
+      "pack_ids": [
+        "residential_solar.installation"
+      ],
+      "local_building_department": "City of Lighthouse Point Building Department",
+      "ordinance_or_packet": "City of Lighthouse Point Solar Installation Homeowner Authorization Form",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Roof-mounted solar installations in Lighthouse Point require a notarized Solar Installation Homeowner Authorization Form acknowledging roof penetrations, potential roof warranty impact, and Special Inspector supervision alongside City inspections.",
+        "es": "Las instalaciones solares sobre techo en Lighthouse Point requieren un formulario notarizado de autorización del propietario reconociendo perforaciones en el techo, posible impacto en garantías de techo y supervisión de un inspector especial junto con las inspecciones municipales."
+      },
+      "submittal_checklist": [
+        "Notarized Solar Installation Homeowner Authorization Form",
+        "Designated Special Inspector performing supervision and inspections in conjunction with City inspections"
+      ],
+      "technical_rules": [
+        "Homeowner written acknowledgment of roof penetrations and potential roof warranty impact prior to solar install",
+        "Special Inspector oversight required alongside City building/electrical inspections"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "lhp_fl_solar_roof_pdf",
+          "quote": "I also acknowledge that a special inspector will also be utilized to oversee the installation of this type of solar and perform inspections in conjunction with the required inspections from the City."
+        }
+      ],
+      "source_urls": [
+        "https://www.lighthousepointfl.gov/DocumentCenter/View/1062/Solar-Roof-Installation-Form-PDF"
+      ],
+      "capture_sha256s": {
+        "lhp_fl_solar_roof_pdf": "f7f05bcd61219babea19c245dd18df6753ffd8936f4bcdea0dce336d3641e93b"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Lighthouse Point Building Department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "va-fairfax-county__deck",
+      "city": "Fairfax County",
+      "state": "VA",
+      "county": "Fairfax",
+      "trade_slug": "deck-builder",
+      "pack_ids": [
+        "deck.installation",
+        "deck.repair"
+      ],
+      "local_building_department": "Fairfax County Land Development Services",
+      "ordinance_or_packet": "Fairfax County Land Development Services: Residential Deck Construction Details (IRC)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Fairfax County publishes standardized Residential Deck Construction Details specifying ledger attachment, flashing, frost-depth footings, post-to-footing connectors, joist/beam spans, guards, and stairs.",
+        "es": "El condado de Fairfax publica detalles estandarizados de construcción de tarimas residenciales especificando fijación y botaguas de viga cargadora, zapatas, conectores de postes, barandales y escaleras."
+      },
+      "submittal_checklist": [
+        "Deck permit application with site plat showing setback compliance",
+        "Standardized Fairfax County Residential Deck Details or custom structural drawings",
+        "Footing, framing/ledger, and final inspections"
+      ],
+      "technical_rules": [
+        "Continuous flashing at ledger board connections",
+        "Code-compliant post-to-footing connections, structural guards, and stair geometry"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "fairfax_va_deck_details",
+          "quote": "Flashing at ledger board connections (see Page 15)"
+        },
+        {
+          "source_id": "fairfax_va_deck_details",
+          "quote": "Post-to-Footing Connection"
+        }
+      ],
+      "source_urls": [
+        "https://www.fairfaxcounty.gov/landdevelopment/sites/landdevelopment/files/assets/documents/pdf/publications/deck-details.pdf"
+      ],
+      "capture_sha256s": {
+        "fairfax_va_deck_details": "f58edca4588245d26f653cb307d4c5e08f5f8deb6a9fb3253d1130deca2a06b8"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Fairfax County Land Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ca-hayward__water-heater",
+      "city": "Hayward",
+      "state": "CA",
+      "county": "Alameda",
+      "trade_slug": "water-heater-contractor",
+      "pack_ids": [
+        "water_heater.replacement",
+        "water_heater.repair"
+      ],
+      "local_building_department": "City of Hayward Building Division",
+      "ordinance_or_packet": "City of Hayward Residential Water Heater Replacement Guide (California Plumbing Code)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Hayward requires a plumbing permit to install, remove, replace, or relocate a residential water heater, enforcing California Plumbing Code seismic strapping, drain pans, expansion tanks, and garage ignition elevation.",
+        "es": "Hayward exige permiso de plomería para instalar, retirar, reemplazar o reubicar un calentador de agua residencial, aplicando flejes sísmicos, charola de drenaje, tanque de expansión y elevación de encendido en cochera."
+      },
+      "submittal_checklist": [
+        "Plumbing permit before replacing or relocating water heater",
+        "Final plumbing inspection verifying seismic strapping, pan/drain, T&P relief discharge, and venting"
+      ],
+      "technical_rules": [
+        "Seismic restraint straps in upper and lower 1/3 of tank (lower strap min 4 in above controls)",
+        "Drain pan required when located over space where leakage could cause damage",
+        "Expansion tank required on systems with check valve, backflow preventer, or pressure regulator"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "hayward_wh_guide",
+          "quote": "Permit Requirements: A plumbing permit is required to install, remove, replace or relocate a water"
+        },
+        {
+          "source_id": "hayward_wh_guide",
+          "quote": "EARTHQUAKE STRAPS: Seismic restraint straps in upper and lower 1/3 of tank."
+        },
+        {
+          "source_id": "hayward_wh_guide",
+          "quote": "An expansion tank is required for any system with a check valve, backflow preventer or pressure regulator"
+        }
+      ],
+      "source_urls": [
+        "https://www.hayward-ca.gov/sites/default/files/documents/005-Residential-Water-Heater-Replacement.pdf"
+      ],
+      "capture_sha256s": {
+        "hayward_wh_guide": "69997aa7ba5e8cd88f7288b5d6085ae8af3aa5de5cc04327f805f5d9375d74ee"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Hayward Building Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "az-chandler__fence",
+      "city": "Chandler",
+      "state": "AZ",
+      "county": "Maricopa",
+      "trade_slug": "fence-contractor",
+      "pack_ids": [
+        "fence.installation",
+        "fence.repair"
+      ],
+      "local_building_department": "City of Chandler Development Services",
+      "ordinance_or_packet": "City of Chandler Homeowner's Building Permit Manual",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Chandler's Homeowner Building Permit Manual outlines fence setback clearances from fire hydrants/utilities and permit thresholds for masonry walls, fences, and pool barriers.",
+        "es": "El manual de permisos de Chandler detalla las distancias libres de cercas respecto a hidrantes y servicios públicos, así como umbrales de permiso para cercas y barreras de alberca."
+      },
+      "submittal_checklist": [
+        "Site plan marking fence location, height, and utility/hydrant clearances",
+        "Permit verification where wall height or pool barrier rules apply"
+      ],
+      "technical_rules": [
+        "All fences must maintain a minimum 3-foot clearance from fire hydrants or utilities"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "chandler_az_permit_manual",
+          "quote": "All fences must be maintained a minimum of 3 feet from fire hydrants or utilities."
+        }
+      ],
+      "source_urls": [
+        "https://www.chandleraz.gov/sites/default/files/departments/development-services/City-of-Chandler-Home-Owners-Building-Permit-Manual.pdf"
+      ],
+      "capture_sha256s": {
+        "chandler_az_permit_manual": "efa5ac143cac53440d66d382328defe4ae39b8ce98008bc7b04c429b130d1ecf"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Chandler Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "va-richmond__foundation",
+      "city": "Richmond",
+      "state": "VA",
+      "county": "Independent City",
+      "trade_slug": "foundation-repair",
+      "pack_ids": [
+        "foundation.repair"
+      ],
+      "local_building_department": "City of Richmond Permits and Inspections",
+      "ordinance_or_packet": "City of Richmond Building Plan Requirements (Residential 2021 VRC)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Richmond requires formal Footing/Foundation Plans for new homes, additions, and structural alterations under the 2021 Virginia Residential Code.",
+        "es": "Richmond exige planos formales de zapatas y cimentación para viviendas nuevas, ampliaciones y alteraciones estructurales bajo el Código Residencial de Virginia 2021."
+      },
+      "submittal_checklist": [
+        "Footing / Foundation Plan detailing structural alterations",
+        "Building permit application and structural inspections"
+      ],
+      "technical_rules": [
+        "Structural foundation alterations require formal footing/foundation plan submittal"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "rva_va_residential_plan_reqs",
+          "quote": "Footing /Foundation Plan: (Required for new homes, additions, and structural alterations)"
+        }
+      ],
+      "source_urls": [
+        "https://www.rva.gov/sites/default/files/2025-02/Building%20Plan%20Requirements%20Residential%202021%20VRC%20_Updated.pdf"
+      ],
+      "capture_sha256s": {
+        "rva_va_residential_plan_reqs": "494dd8f9106e7b4b8850ff8939f8003e0a6d1567fe5b3818e037e8c449a37bcc"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Richmond Permits and Inspections. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-odessa__electrical-panel",
+      "city": "Odessa",
+      "state": "TX",
+      "county": "Ector",
+      "trade_slug": "electrical-panel-upgrade",
+      "pack_ids": [
+        "electrical_panel.replacement",
+        "electrical_panel.repair",
+        "ev_charger.installation"
+      ],
+      "local_building_department": "City of Odessa Building Inspection",
+      "ordinance_or_packet": "City of Odessa Electrical Contractor Packet (NEC Service & Grounding)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Odessa's Building Inspection Division enforces NEC grounding electrode requirements (250.52(A)), service address labeling on multi-meter bases, and electrical permit inspections.",
+        "es": "La División de Inspecciones de Odessa exige electrodos de tierra conforme a NEC 250.52(A), rotulación de dirección en bases con múltiples medidores e inspecciones eléctricas."
+      },
+      "submittal_checklist": [
+        "Electrical permit application prior to service/panel modification",
+        "NEC 250.52(A) grounding electrode & meter-base labeling compliance"
+      ],
+      "technical_rules": [
+        "Grounding electrodes must comply with NEC 250.52(A)",
+        "Multi-meter bases must clearly display building/unit service address"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "odessa_tx_electrical_packet",
+          "quote": "250.52(A). Electrodes Permitted for Grounding."
+        },
+        {
+          "source_id": "odessa_tx_electrical_packet",
+          "quote": "Address on Service: On any building, structure or property on which there is more than one meter base"
+        }
+      ],
+      "source_urls": [
+        "https://www.odessa-tx.gov/DocumentCenter/View/124/Electrical-Contractor-Packet-PDF"
+      ],
+      "capture_sha256s": {
+        "odessa_tx_electrical_packet": "96c44673a52fba5823ef5aa1da2ddfb9d91a67e0b97bf49ebd56fdc949d936fe"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Odessa Building Inspection. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

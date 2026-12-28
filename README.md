@@ -1,10 +1,13 @@
 # Open Home Quote Standard (OHQS)
 
-An open, offline-first specification for structured bilingual (English and Spanish) residential home-project scope forms. Founded and maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
+An open, offline-first specification for structured bilingual (English and Spanish) residential home-project scope forms and dated municipal `.gov` permit overlays. Founded and maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
-Use the same bilingual questions in a web form, a local planning tool, an AI coding-agent workflow, or a printed project brief. This `v1.0.0` snapshot contains **47 trade × job-mode form definitions and 152 bilingual questions** across five canonical job modes (`repair`, `replacement`, `installation`, `renovation`, `maintenance`), paired with Draft 2020-12 JSON Schemas for both closed form exchange and compatible source-pack reading.
+Use the same bilingual questions in a web form, a local planning tool, an AI coding-agent workflow, or a printed project brief. This `v1.1.0` snapshot contains:
+- **47 trade × job-mode form definitions and 152 bilingual questions** across five canonical job modes (`repair`, `replacement`, `installation`, `renovation`, `maintenance`), paired with Draft 2020-12 JSON Schemas for both closed form exchange and compatible source-pack reading.
+- **12 published flagship municipal permit overlays** (`ohqs_schema/city-overlays.v1.json`) sourced from official municipal, county, and state `.gov` records: 7 trades in Lighthouse Point, FL (artificial turf, roof, HVAC, water heater, fence, driveway, solar) plus 5 U.S. metros (Fairfax County, VA; Hayward, CA; Chandler, AZ; Richmond, VA; Odessa, TX).
 
 - **Live Reference Implementation:** [InstaBids Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder)
+- **Interactive GitHub Pages Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
 - **Specification:** [RFC 0001 — OHQS v1 Form Exchange](docs/RFC-0001.md)
 - **Example Pack:** [`examples/roof.replacement.json`](examples/roof.replacement.json)
 - **Hosted Public Feed:** [`data.json`](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json) *(has its own release cycle; match `pack_id` and `pack_version` before linking a specific hosted form)*
@@ -15,10 +18,17 @@ The bundled snapshot works completely offline with zero API keys, zero network r
 
 ### JavaScript / TypeScript (`@ohqs/schema`)
 
-Install from the [GitHub Release `v1.0.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.0.0) tarball (or run directly from this repository):
+Install from the [GitHub Release `v1.1.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.1.0) tarball (or run directly from this repository):
 
 ```js
-import { getForm, listForms, getSchema, visibleQuestions } from "./index.mjs";
+import {
+  getForm,
+  listForms,
+  getSchema,
+  visibleQuestions,
+  listCityOverlays,
+  getCityOverlay,
+} from "./index.mjs";
 
 const form = getForm("roof.replacement");
 console.log(form.questions[0].ask.en);
@@ -28,20 +38,34 @@ const active = visibleQuestions("water_heater.repair", {
   repair_symptom: "Fuga de agua",
 });
 console.log(active.map((q) => q.id));
+
+const overlays = listCityOverlays();
+const lhpRoof = getCityOverlay("fl-lighthouse-point__roof");
+console.log(overlays.length, lhpRoof.local_building_department);
 ```
 
 ### Python (`ohqs-schema`)
 
-Install the wheel (`ohqs_schema-1.0.0-py3-none-any.whl`) or source distribution from the [GitHub Release `v1.0.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.0.0), or run directly from this checkout:
+Install the wheel (`ohqs_schema-1.1.0-py3-none-any.whl`) or source distribution from the [GitHub Release `v1.1.0`](https://github.com/instabids/open-home-quote-standard/releases/tag/v1.1.0), or run directly from this checkout:
 
 ```python
-from ohqs_schema import get_form, list_forms, get_schema, visible_questions
+from ohqs_schema import (
+    get_form,
+    list_forms,
+    get_schema,
+    visible_questions,
+    list_city_overlays,
+    get_city_overlay,
+)
 
 form = get_form("roof.replacement")
 print(form["questions"][0]["ask"]["en"])
 
 active = visible_questions("water_heater.repair", {"repair_symptom": "Fuga de agua"})
 print([q["id"] for q in active])
+
+overlay = get_city_overlay("va-fairfax-county__deck")
+print(len(list_city_overlays()), overlay["local_building_department"])
 ```
 
 ## API Surface
@@ -54,6 +78,14 @@ Both packages read the same UTF-8 snapshot in `ohqs_schema/` and return a fresh 
 | `getForm(packId)` | `get_form(pack_id)` | Returns a single bilingual form (`RangeError` / `KeyError` on unknown `pack_id`). |
 | `getSchema(kind = "form")` | `get_schema(kind="form")` | Returns Draft 2020-12 JSON Schema (`"form"` closed profile or `"pack"` compatibility profile). |
 | `visibleQuestions(packId, answers)` | `visible_questions(pack_id, answers)` | Resolves conditional `when` branching in memory across English or Spanish answers. |
+| `listCityOverlays()` | `list_city_overlays()` | Returns catalog metadata for all 12 published flagship municipal permit overlays. |
+| `getCityOverlay(overlayId)` | `get_city_overlay(overlay_id)` | Returns one municipal permit overlay with primary `.gov` links, verbatim quotes, and its required public disclaimer (`RangeError` / `KeyError` on unknown `overlay_id`). |
+
+## Municipal Permit Overlay Notice
+
+Every record in `ohqs_schema/city-overlays.v1.json` carries a `public_disclaimer` field that must be displayed alongside any rendered municipal permit overlay:
+
+> Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.
 
 ## Validation & Tests
 
@@ -69,10 +101,11 @@ Validate any form record as JSON Schema Draft 2020-12 with `format: date` assert
 ## Related Open-Source Repositories
 
 - **Calculators SDK & MCP CLI (`MIT`):** [instabids/home-calculators](https://github.com/instabids/home-calculators) · `@instabids/home-calculators`
+- **GitHub Action & CLI Validator (`MIT`):** [instabids/ohqs-validate-action](https://github.com/instabids/ohqs-validate-action)
 - **WordPress Block Plugin (`GPL-2.0-or-later`):** [instabids/wordpress-home-calculators](https://github.com/instabids/wordpress-home-calculators)
 - **Full Calculator Directory & Open Data (`CC BY 4.0`):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [instabids.ai/us/data](https://instabids.ai/us/data)
 
 ## Licenses
 
 - **Code, JSON Schemas, and Documentation:** [MIT License](LICENSE)
-- **Bilingual Question Wording and Examples:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](DATA-LICENSE.md)
+- **Bilingual Question Wording, Examples, and Municipal Overlay Snapshots:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](DATA-LICENSE.md)

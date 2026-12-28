@@ -1,12 +1,19 @@
-"""Read-only Open Home Quote Standard form definitions, without network requests."""
+"""Read-only Open Home Quote Standard form definitions and city overlays, without network requests."""
 
 import json
 import re
 from copy import deepcopy
 from importlib.resources import files
 
-__all__ = ["get_form", "list_forms", "get_schema", "visible_questions"]
-__version__ = "1.0.0"
+__all__ = [
+    "get_form",
+    "list_forms",
+    "get_schema",
+    "visible_questions",
+    "list_city_overlays",
+    "get_city_overlay",
+]
+__version__ = "1.1.0"
 
 
 def _read(name):
@@ -14,6 +21,7 @@ def _read(name):
 
 
 _CATALOG = {record["pack_id"]: record for record in _read("forms.json")}
+_OVERLAYS = {record["overlay_id"]: record for record in _read("city-overlays.v1.json")["overlays"]}
 
 
 def get_schema(kind="form"):
@@ -34,6 +42,28 @@ def get_form(pack_id):
     if not isinstance(pack_id, str) or pack_id not in _CATALOG:
         raise KeyError("Unknown pack_id")
     return deepcopy(_CATALOG[pack_id])
+
+
+def list_city_overlays():
+    """Return metadata for published flagship municipal permit overlays."""
+    names = (
+        "overlay_id",
+        "city",
+        "state",
+        "county",
+        "trade_slug",
+        "pack_ids",
+        "local_building_department",
+        "checked_on",
+    )
+    return [{k: deepcopy(row[k]) for k in names} for row in _OVERLAYS.values()]
+
+
+def get_city_overlay(overlay_id):
+    """Return a copy of one published municipal permit overlay."""
+    if not isinstance(overlay_id, str) or overlay_id not in _OVERLAYS:
+        raise KeyError("Unknown overlay_id")
+    return deepcopy(_OVERLAYS[overlay_id])
 
 
 def _tokens(value):

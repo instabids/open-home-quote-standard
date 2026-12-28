@@ -3,33 +3,41 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Open Home Quote Standard (OHQS v1) — Specification &amp; JSON Schema Explorer</title>
-    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1): RFC 0001, Draft 2020-12 JSON Schemas, and 47 bilingual residential scope forms by InstaBids Labs, Inc." />
+    <title>Open Home Quote Standard (OHQS v1.1.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
+    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.1.0): RFC 0001, Draft 2020-12 JSON Schemas, 47 bilingual residential scope forms, and 12 flagship municipal .gov permit overlays by InstaBids Labs, Inc." />
     <style>
-      :root { --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; --ink: #0f172a; --muted: #475569; --accent: #0f172a; }
+      :root { --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; --ink: #0f172a; --muted: #475569; --accent: #0f172a; --notice-bg: #fffbeb; --notice-border: #f59e0b; --notice-ink: #78350f; }
       * { box-sizing: border-box; }
       body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
       header { background: #0f172a; color: #f8fafc; padding: 2.25rem 1.25rem; }
       .wrap { max-width: 1080px; margin: 0 auto; }
       header h1 { margin: 0; font-size: 1.85rem; letter-spacing: -0.02em; }
-      header p { margin: 0.6rem 0 0; color: #cbd5e1; max-width: 72ch; }
+      header p { margin: 0.6rem 0 0; color: #cbd5e1; max-width: 74ch; }
       .links { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.15rem; }
       .links a { display: inline-block; padding: 0.45rem 0.85rem; border-radius: 8px; text-decoration: none; font-size: 0.88rem; font-weight: 500; background: #1e293b; color: #f8fafc; border: 1px solid #334155; }
       .links a.primary { background: #ffffff; color: #0f172a; border-color: #ffffff; }
       main { padding: 1.75rem 1.25rem 3rem; }
-      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
       .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.15rem; }
       .stat strong { display: block; font-size: 1.45rem; }
       .stat span { color: var(--muted); font-size: 0.85rem; }
       section.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.35rem; margin-top: 1.25rem; }
       .toolbar { display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; margin: 0.85rem 0 1rem; }
-      select, input[type="search"] { padding: 0.5rem 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.92rem; background: #fff; color: var(--ink); }
+      select, input[type="search"] { padding: 0.5rem 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.92rem; background: #fff; color: var(--ink); max-width: 100%; }
       button { border: 1px solid #cbd5e1; background: #fff; color: #334155; border-radius: 8px; padding: 0.42rem 0.8rem; cursor: pointer; font-size: 0.86rem; font-weight: 500; }
       button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
       .q-card { border: 1px solid var(--border); border-radius: 10px; background: #f8fafc; padding: 0.9rem 1rem; margin-top: 0.75rem; }
       .q-meta { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
       .q-ask { margin: 0.25rem 0 0.5rem; font-weight: 600; }
       .opts { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+      .overlay-box { border: 1px solid var(--border); border-radius: 10px; background: #f8fafc; padding: 1rem 1.15rem; margin-top: 0.75rem; }
+      .overlay-box h3 { margin: 0 0 0.35rem; font-size: 1.1rem; }
+      .overlay-box h4 { margin: 0.9rem 0 0.35rem; font-size: 0.92rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+      .overlay-box ul { margin: 0.25rem 0 0.5rem; padding-left: 1.25rem; }
+      .overlay-box li { margin: 0.2rem 0; font-size: 0.93rem; }
+      .quote { border-left: 3px solid #94a3b8; padding-left: 0.75rem; color: #334155; margin: 0.45rem 0; font-size: 0.9rem; }
+      .disclaimer { margin-top: 1rem; padding: 0.8rem 0.95rem; border-radius: 8px; background: var(--notice-bg); border: 1px solid var(--notice-border); color: var(--notice-ink); font-size: 0.85rem; }
+      .badge { display: inline-block; background: #e2e8f0; color: #1e293b; border-radius: 6px; padding: 0.15rem 0.5rem; font-size: 0.78rem; margin-right: 0.35rem; }
       pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: 10px; overflow: auto; max-height: 460px; font-size: 0.82rem; }
       footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
       footer a { color: var(--ink); }
@@ -38,15 +46,15 @@
   <body>
     <header>
       <div class="wrap">
-        <h1>Open Home Quote Standard (OHQS v1.0.0)</h1>
+        <h1>Open Home Quote Standard (OHQS v1.1.0)</h1>
         <p>
-          An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms.
+          An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms and dated municipal <code>.gov</code> permit overlays.
           Founded and maintained by <strong>InstaBids Labs, Inc.</strong>
         </p>
         <div class="links">
           <a class="primary" href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder" rel="noopener noreferrer">Live Reference Bid-Sheet Builder</a>
           <a href="https://github.com/instabids/open-home-quote-standard" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.0.0" rel="noopener noreferrer">Release v1.0.0 (npm / Python)</a>
+          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.1.0" rel="noopener noreferrer">Release v1.1.0 (npm / Python)</a>
           <a href="https://github.com/instabids/open-home-quote-standard/blob/main/docs/RFC-0001.md" rel="noopener noreferrer">Read RFC 0001</a>
           <a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json" rel="noopener noreferrer">Hosted data.json Feed</a>
         </div>
@@ -55,8 +63,9 @@
 
     <main class="wrap">
       <div class="grid">
-        <div class="stat"><strong>47</strong><span>Trade &times; Job-Mode Forms (v1.0.0)</span></div>
+        <div class="stat"><strong>47</strong><span>Trade &times; Job-Mode Forms</span></div>
         <div class="stat"><strong>152</strong><span>Bilingual EN / ES Questions</span></div>
+        <div class="stat"><strong>12</strong><span>Flagship City Permit Overlays</span></div>
         <div class="stat"><strong>Draft 2020-12</strong><span>Closed Form &amp; Pack JSON Schemas</span></div>
         <div class="stat"><strong>MIT + CC BY 4.0</strong><span>Offline, Zero Keys, Zero Telemetry</span></div>
       </div>
@@ -84,10 +93,22 @@
         <div id="questions-host"></div>
       </section>
 
+      <section class="card" id="city-overlays">
+        <h2 style="margin-top:0;">Flagship City Permit Overlays (12 Published)</h2>
+        <p style="color:var(--muted);margin-top:0.25rem;">
+          Published municipal permit overlays grounded in dated official <code>.gov</code> records (seven Lighthouse Point, FL trades and five U.S. metros).
+        </p>
+        <div class="toolbar">
+          <select id="overlay-select" aria-label="Select flagship city overlay"></select>
+        </div>
+        <div id="overlay-host">Loading municipal permit overlays...</div>
+      </section>
+
       <section class="card">
-        <h2 style="margin-top:0;">JSON Schema &amp; Pack Inspector</h2>
+        <h2 style="margin-top:0;">JSON Schema &amp; Snapshot Inspector</h2>
         <div class="toolbar">
           <button type="button" data-view="pack" class="active">Selected Form JSON</button>
+          <button type="button" data-view="overlay">Selected City Overlay JSON</button>
           <button type="button" data-view="form-schema">form.v1.schema.json</button>
           <button type="button" data-view="pack-schema">pack.v1.schema.json</button>
         </div>
@@ -95,7 +116,7 @@
       </section>
 
       <footer>
-        Code, JSON Schemas, and docs: <strong>MIT License</strong>. Bilingual question wording: <strong>CC BY 4.0</strong> by InstaBids Labs, Inc.
+        Code, JSON Schemas, and docs: <strong>MIT License</strong>. Bilingual question wording and municipal overlay snapshots: <strong>CC BY 4.0</strong> by InstaBids Labs, Inc.
         (<a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder">instabids.ai</a>).
         The hosted feed has its own release cycle; match <code>pack_id</code> and <code>pack_version</code> before linking a specific hosted form.
       </footer>
@@ -103,7 +124,18 @@
 
     <script>
       const NOT_SURE = { en: "Not sure", es: "No estoy seguro" };
-      const state = { forms: [], formSchema: null, packSchema: null, packId: "roof.replacement", lang: "en", mode: "all", answers: {}, view: "pack" };
+      const state = {
+        forms: [],
+        overlays: [],
+        formSchema: null,
+        packSchema: null,
+        packId: "roof.replacement",
+        overlayId: "fl-lighthouse-point__roof",
+        lang: "en",
+        mode: "all",
+        answers: {},
+        view: "pack",
+      };
 
       function tokens(v) {
         return " " + v.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
@@ -111,6 +143,10 @@
 
       function currentForm() {
         return state.forms.find((f) => f.pack_id === state.packId) || state.forms[0];
+      }
+
+      function currentOverlay() {
+        return state.overlays.find((o) => o.overlay_id === state.overlayId) || state.overlays[0];
       }
 
       function visibleQuestions(form) {
@@ -146,10 +182,113 @@
         sel.value = state.packId;
       }
 
+      function populateOverlays() {
+        const sel = document.getElementById("overlay-select");
+        sel.innerHTML = "";
+        for (const o of state.overlays) {
+          const opt = document.createElement("option");
+          opt.value = o.overlay_id;
+          opt.textContent = `${o.city}, ${o.state} — ${o.trade_slug} (${o.overlay_id})`;
+          sel.append(opt);
+        }
+        if (!state.overlays.some((o) => o.overlay_id === state.overlayId) && state.overlays.length) {
+          state.overlayId = state.overlays[0].overlay_id;
+        }
+        sel.value = state.overlayId;
+      }
+
+      function renderOverlay() {
+        const host = document.getElementById("overlay-host");
+        const ov = currentOverlay();
+        if (!ov) {
+          host.textContent = "No overlay selected.";
+          return;
+        }
+        host.innerHTML = "";
+        const box = document.createElement("div");
+        box.className = "overlay-box";
+
+        const title = document.createElement("h3");
+        title.textContent = `${ov.city}, ${ov.state} (${ov.county}) — ${ov.ordinance_or_packet}`;
+        box.append(title);
+
+        const meta = document.createElement("div");
+        meta.style.marginBottom = "0.5rem";
+        for (const pid of ov.pack_ids) {
+          const b = document.createElement("span");
+          b.className = "badge";
+          b.textContent = pid;
+          meta.append(b);
+        }
+        const dateBadge = document.createElement("span");
+        dateBadge.className = "badge";
+        dateBadge.textContent = `checked_on: ${ov.checked_on}`;
+        meta.append(dateBadge);
+        box.append(meta);
+
+        const summary = document.createElement("p");
+        summary.textContent = typeof ov.permit_required_summary === "string"
+          ? ov.permit_required_summary
+          : (ov.permit_required_summary[state.lang] || ov.permit_required_summary.en || "");
+        box.append(summary);
+
+        function addList(heading, items) {
+          if (!items || !items.length) return;
+          const h = document.createElement("h4");
+          h.textContent = heading;
+          const ul = document.createElement("ul");
+          for (const item of items) {
+            const li = document.createElement("li");
+            li.textContent = item;
+            ul.append(li);
+          }
+          box.append(h, ul);
+        }
+
+        addList("Submittal Checklist", ov.submittal_checklist);
+        addList("Technical Notes", ov.technical_rules);
+        addList("Prohibited Areas / Restrictions", ov.prohibited_areas);
+
+        if (ov.verbatim_quotes && ov.verbatim_quotes.length) {
+          const qh = document.createElement("h4");
+          qh.textContent = "Verbatim Official Source Quotes";
+          box.append(qh);
+          for (const q of ov.verbatim_quotes) {
+            const div = document.createElement("div");
+            div.className = "quote";
+            div.textContent = typeof q === "string" ? q : `“${q.quote}” (${q.source_id})`;
+            box.append(div);
+          }
+        }
+
+        const sh = document.createElement("h4");
+        sh.textContent = `Primary Official Sources (${ov.local_building_department})`;
+        const sul = document.createElement("ul");
+        for (const u of ov.source_urls) {
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          a.href = u;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = u;
+          li.append(a);
+          sul.append(li);
+        }
+        box.append(sh, sul);
+
+        const disc = document.createElement("div");
+        disc.className = "disclaimer";
+        disc.textContent = ov.public_disclaimer;
+        box.append(disc);
+
+        host.append(box);
+      }
+
       function renderJson() {
         const pre = document.getElementById("json-view");
         if (state.view === "form-schema") pre.textContent = JSON.stringify(state.formSchema, null, 2);
         else if (state.view === "pack-schema") pre.textContent = JSON.stringify(state.packSchema, null, 2);
+        else if (state.view === "overlay") pre.textContent = JSON.stringify(currentOverlay(), null, 2);
         else pre.textContent = JSON.stringify(currentForm(), null, 2);
       }
 
@@ -208,24 +347,29 @@
           card.append(row);
           host.append(card);
         }
+        renderOverlay();
         renderJson();
       }
 
       async function boot() {
-        const [forms, formSchema, packSchema] = await Promise.all([
+        const [forms, overlaysDoc, formSchema, packSchema] = await Promise.all([
           fetch("./forms.json").then((r) => r.json()),
+          fetch("./city-overlays.v1.json").then((r) => r.json()),
           fetch("./form.v1.schema.json").then((r) => r.json()),
           fetch("./pack.v1.schema.json").then((r) => r.json()),
         ]);
         state.forms = forms;
+        state.overlays = overlaysDoc.overlays || [];
         state.formSchema = formSchema;
         state.packSchema = packSchema;
         populatePacks();
+        populateOverlays();
         render();
       }
 
       document.getElementById("mode-filter").addEventListener("change", (e) => { state.mode = e.target.value; populatePacks(); render(); });
       document.getElementById("pack-select").addEventListener("change", (e) => { state.packId = e.target.value; state.answers = {}; render(); });
+      document.getElementById("overlay-select").addEventListener("change", (e) => { state.overlayId = e.target.value; renderOverlay(); renderJson(); });
       document.getElementById("lang-en").onclick = () => { state.lang = "en"; document.getElementById("lang-en").className = "active"; document.getElementById("lang-es").className = ""; render(); };
       document.getElementById("lang-es").onclick = () => { state.lang = "es"; document.getElementById("lang-es").className = "active"; document.getElementById("lang-en").className = ""; render(); };
       document.getElementById("reset-btn").onclick = () => { state.answers = {}; render(); };

@@ -1,5 +1,13 @@
 from unittest import TestCase
-from ohqs_schema import get_form, get_schema, list_forms, visible_questions
+from urllib.parse import urlparse
+from ohqs_schema import (
+    get_city_overlay,
+    get_form,
+    get_schema,
+    list_city_overlays,
+    list_forms,
+    visible_questions,
+)
 
 
 class Forms(TestCase):
@@ -40,3 +48,35 @@ class Forms(TestCase):
             self.assertTrue(visible(value))
         for value in ("bleak", "No hot water or lukewarm", None, ""):
             self.assertFalse(visible(value))
+
+    def test_city_overlays(self):
+        overlays = list_city_overlays()
+        self.assertEqual(len(overlays), 12)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 12)
+        pack_ids = {f["pack_id"] for f in list_forms()}
+        allowed_states = {"FL", "VA", "CA", "AZ", "TX"}
+        lhp_count = sum(1 for o in overlays if o["city"] == "Lighthouse Point" and o["state"] == "FL")
+        self.assertEqual(lhp_count, 7)
+
+        for row in overlays:
+            self.assertIn(row["state"], allowed_states)
+            overlay = get_city_overlay(row["overlay_id"])
+            self.assertEqual(overlay["license"], "CC-BY-4.0")
+            self.assertTrue(overlay["permit_required_summary"]["en"] and overlay["permit_required_summary"]["es"])
+            self.assertTrue(all(q.get("source_id") and q.get("quote") for q in overlay["verbatim_quotes"]))
+            self.assertGreaterEqual(len(overlay["source_urls"]), 1)
+            for u in overlay["source_urls"]:
+                host = urlparse(u).hostname or ""
+                self.assertTrue(host.endswith(".gov") or host.endswith(".fl.us") or host == "flrules.org")
+            for pid in overlay["pack_ids"]:
+                self.assertIn(pid, pack_ids)
+            self.assertIn("not legal advice", overlay["public_disclaimer"])
+            self.assertIn(
+                "InstaBids does not check, verify, or require contractor licenses or insurance.",
+                overlay["public_disclaimer"],
+            )
+            overlay["submittal_checklist"].clear()
+            self.assertTrue(get_city_overlay(row["overlay_id"])["submittal_checklist"])
+
+        with self.assertRaises(KeyError):
+            get_city_overlay("unknown")

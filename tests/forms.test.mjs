@@ -1,6 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { getSchema, getForm, listForms, visibleQuestions } from "../index.mjs";
+import {
+  getSchema,
+  getForm,
+  listForms,
+  visibleQuestions,
+  listCityOverlays,
+  getCityOverlay,
+} from "../index.mjs";
 
 test("catalog integrity, unique order, parent links, translations and copies", () => {
   const forms = listForms();
@@ -34,4 +41,33 @@ test("a changed answer hides the conditional field again", () => {
   const visible = a => visibleQuestions("water_heater.repair", {repair_symptom:a}).some(q => q.id === "leak_source_area");
   for (const answer of ["Fuga de agua","Leaking water","WATER ON THE FLOOR!"]) assert.ok(visible(answer));
   for (const answer of ["bleak","No hot water or lukewarm",null,undefined,""]) assert.ok(!visible(answer));
+});
+
+test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
+  const overlays = listCityOverlays();
+  assert.equal(overlays.length, 12);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 12);
+  const packIds = new Set(listForms().map(f => f.pack_id));
+  const allowedStates = new Set(["FL", "VA", "CA", "AZ", "TX"]);
+  const lhpCount = overlays.filter(o => o.city === "Lighthouse Point" && o.state === "FL").length;
+  assert.equal(lhpCount, 7);
+
+  for (const summary of overlays) {
+    assert.ok(allowedStates.has(summary.state), `Unexpected state ${summary.state}`);
+    const overlay = getCityOverlay(summary.overlay_id);
+    assert.equal(overlay.license, "CC-BY-4.0");
+    assert.ok(overlay.permit_required_summary.en && overlay.permit_required_summary.es);
+    assert.ok(overlay.verbatim_quotes.every(q => q.source_id && q.quote));
+    assert.ok(overlay.source_urls.length >= 1);
+    for (const u of overlay.source_urls) {
+      const host = new URL(u).hostname;
+      assert.ok(host.endsWith(".gov") || host.endsWith(".fl.us") || host === "flrules.org", `Unexpected host ${host}`);
+    }
+    for (const pid of overlay.pack_ids) assert.ok(packIds.has(pid), `Unknown pack_id ${pid}`);
+    assert.ok(overlay.public_disclaimer.includes("not legal advice"));
+    assert.ok(overlay.public_disclaimer.includes("InstaBids does not check, verify, or require contractor licenses or insurance."));
+    overlay.submittal_checklist.length = 0;
+    assert.ok(getCityOverlay(summary.overlay_id).submittal_checklist.length > 0);
+  }
+  assert.throws(() => getCityOverlay("no.overlay"), RangeError);
 });

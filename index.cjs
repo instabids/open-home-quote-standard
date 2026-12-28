@@ -4,7 +4,9 @@
 const forms = structuredClone(require("./ohqs_schema/forms.json"));
 const formSchema = structuredClone(require("./ohqs_schema/form.v1.schema.json"));
 const packSchema = structuredClone(require("./ohqs_schema/pack.v1.schema.json"));
+const cityOverlaysDoc = structuredClone(require("./ohqs_schema/city-overlays.v1.json"));
 const catalog = new Map(forms.map(form => [form.pack_id, form]));
+const overlayCatalog = new Map(cityOverlaysDoc.overlays.map(item => [item.overlay_id, item]));
 
 function getSchema(kind = "form") {
   if (kind !== "form" && kind !== "pack") throw new RangeError("Expected form or pack");
@@ -20,6 +22,19 @@ function getForm(packId) {
   const form = catalog.get(packId);
   if (!form) throw new RangeError("Unknown pack_id");
   return structuredClone(form);
+}
+
+function listCityOverlays() {
+  return cityOverlaysDoc.overlays.map(
+    ({overlay_id, city, state, county, trade_slug, pack_ids, local_building_department, checked_on}) =>
+      ({overlay_id, city, state, county, trade_slug, pack_ids: [...pack_ids], local_building_department, checked_on})
+  );
+}
+
+function getCityOverlay(overlayId) {
+  const overlay = overlayCatalog.get(overlayId);
+  if (!overlay) throw new RangeError("Unknown overlay_id");
+  return structuredClone(overlay);
 }
 
 function tokens(value) {
@@ -46,4 +61,5 @@ function visibleQuestions(packId, answers = {}) {
     return true;
   });
 }
-module.exports = {getForm, listForms, getSchema, visibleQuestions};
+
+module.exports = {getForm, listForms, getSchema, visibleQuestions, listCityOverlays, getCityOverlay};
