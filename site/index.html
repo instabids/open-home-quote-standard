@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Open Home Quote Standard (OHQS v1.3.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
-    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.3.0): RFC 0001, Draft 2020-12 JSON Schemas, 47 bilingual residential scope forms, 22 live 5-module trade packs, and 28 flagship municipal .gov permit overlays by InstaBids Labs, Inc." />
+    <title>Open Home Quote Standard (OHQS v1.4.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
+    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.4.0): RFC 0001, Draft 2020-12 JSON Schemas, 47 bilingual residential scope forms, 34 live 5-module trade packs, and 40 flagship municipal .gov permit overlays across 19 U.S. states by InstaBids Labs, Inc." />
     <style>
       :root { --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; --ink: #0f172a; --muted: #475569; --accent: #0f172a; --notice-bg: #fffbeb; --notice-border: #f59e0b; --notice-ink: #78350f; }
       * { box-sizing: border-box; }
@@ -46,7 +46,7 @@
   <body>
     <header>
       <div class="wrap">
-        <h1>Open Home Quote Standard (OHQS v1.3.0)</h1>
+        <h1>Open Home Quote Standard (OHQS v1.4.0)</h1>
         <p>
           An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms, 5-module trade packs, and dated municipal <code>.gov</code> permit overlays.
           Founded and maintained by <strong>InstaBids Labs, Inc.</strong>
@@ -56,7 +56,7 @@
           <a href="https://instabids.ai/us/scope-checklists/coverage" rel="noopener noreferrer">Live Coverage Matrix</a>
           <a href="https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder" rel="noopener noreferrer">Written Scope &amp; Change-Order Builder</a>
           <a href="https://github.com/instabids/open-home-quote-standard" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.3.0" rel="noopener noreferrer">Release v1.3.0 (npm / Python)</a>
+          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.4.0" rel="noopener noreferrer">Release v1.4.0 (npm / Python)</a>
           <a href="https://github.com/instabids/open-home-quote-standard/blob/main/docs/RFC-0001.md" rel="noopener noreferrer">Read RFC 0001</a>
           <a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json" rel="noopener noreferrer">Hosted data.json Feed</a>
         </div>
@@ -66,8 +66,8 @@
     <main class="wrap">
       <div class="grid">
         <div class="stat"><strong>47</strong><span>Trade &times; Job-Mode Forms</span></div>
-        <div class="stat"><strong>22</strong><span>Live 5-Module Trade Packs</span></div>
-        <div class="stat"><strong>28</strong><span>Flagship City Permit Overlays</span></div>
+        <div class="stat"><strong>34</strong><span>Live 5-Module Trade Packs</span></div>
+        <div class="stat"><strong>40</strong><span>Flagship City Overlays (19 States)</span></div>
         <div class="stat"><strong>Draft 2020-12</strong><span>Closed Form &amp; Pack JSON Schemas</span></div>
         <div class="stat"><strong>MIT + CC BY 4.0</strong><span>Offline, Zero Keys, Zero Telemetry</span></div>
       </div>
@@ -96,9 +96,9 @@
       </section>
 
       <section class="card" id="city-overlays">
-        <h2 style="margin-top:0;">Flagship City Permit Overlays (28 Published)</h2>
+        <h2 style="margin-top:0;">Flagship City Permit Overlays (40 Published · 19 States)</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Published municipal permit overlays grounded in dated official <code>.gov</code> records (all 8 Lighthouse Point, FL trades, 3 Austin, TX, 4 Seattle, WA, 2 Las Vegas, NV, and 11 U.S. metros).
+          Published municipal permit overlays grounded in dated official <code>.gov</code> records across 26 U.S. cities in 19 states (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; plus 21 U.S. metros).
         </p>
         <div class="toolbar">
           <select id="overlay-select" aria-label="Select flagship city overlay"></select>
@@ -107,9 +107,9 @@
       </section>
 
       <section class="card" id="five-module-packs">
-        <h2 style="margin-top:0;">Published 5-Module Trade Packs (22 Live)</h2>
+        <h2 style="margin-top:0;">Published 5-Module Trade Packs (34 Live)</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Inspect material-system variants, photo/media guidance, site measurements, scope items, and explicit exclusions across all 22 live 5-module trade packs.
+          Inspect material-system variants, photo/media guidance, site measurements, scope items, and explicit exclusions across all 34 live 5-module trade packs.
         </p>
         <div class="toolbar">
           <select id="five-pack-select" aria-label="Select 5-module trade pack"></select>

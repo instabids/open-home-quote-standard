@@ -10,7 +10,7 @@ url: "https://instabids.github.io/open-home-quote-standard/"
 license:
   - "MIT"
   - "CC-BY-4.0"
-version: "1.3.0"
+version: "1.4.0"
 date-released: "2026-12-28"
 keywords:
   - "open-home-quote-standard"
@@ -23,6 +23,6 @@ keywords:
   - "open-standard"
 abstract: >-
   An open, offline-first specification for structured bilingual (English and Spanish)
-  residential home-project scope forms, Draft 2020-12 JSON Schemas, 22 live 5-module trade
-  packs, and 28 published flagship municipal permit overlays grounded in dated official .gov
-  records. Founded and maintained by InstaBids Labs, Inc.
+  residential home-project scope forms, Draft 2020-12 JSON Schemas, 34 live 5-module trade
+  packs, and 40 published flagship municipal permit overlays across 19 U.S. states grounded in
+  dated official .gov records. Founded and maintained by InstaBids Labs, Inc.

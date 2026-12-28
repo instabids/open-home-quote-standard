@@ -47,18 +47,24 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 28);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 28);
+  assert.equal(overlays.length, 40);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 40);
   const packIds = new Set(listForms().map(f => f.pack_id));
-  const allowedStates = new Set(["FL", "VA", "CA", "AZ", "TX", "MN", "WA", "OR", "NV", "GA"]);
+  const allowedStates = new Set([
+    "AZ", "CA", "CO", "FL", "GA", "IL", "MA", "MD", "MN", "NC",
+    "NM", "NV", "NY", "OH", "OR", "TX", "VA", "WA", "WI",
+  ]);
+  assert.equal(new Set(overlays.map(o => o.state)).size, 19);
   const lhpCount = overlays.filter(o => o.city === "Lighthouse Point" && o.state === "FL").length;
   const austinCount = overlays.filter(o => o.city === "Austin" && o.state === "TX").length;
   const seattleCount = overlays.filter(o => o.city === "Seattle" && o.state === "WA").length;
   const vegasCount = overlays.filter(o => o.city === "Las Vegas" && o.state === "NV").length;
+  const rochesterCount = overlays.filter(o => o.city === "Rochester" && o.state === "NY").length;
   assert.equal(lhpCount, 8);
   assert.equal(austinCount, 3);
   assert.equal(seattleCount, 4);
   assert.equal(vegasCount, 2);
+  assert.equal(rochesterCount, 2);
 
   for (const summary of overlays) {
     assert.ok(allowedStates.has(summary.state), `Unexpected state ${summary.state}`);
@@ -82,8 +88,8 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
 
 test("published 5-module trade packs integrity and defensive copies", () => {
   const packs = listFiveModulePacks();
-  assert.equal(packs.length, 22);
-  assert.equal(new Set(packs.map(p => p.pack_id)).size, 22);
+  assert.equal(packs.length, 34);
+  assert.equal(new Set(packs.map(p => p.pack_id)).size, 34);
   for (const summary of packs) {
     assert.ok(summary.variants_count > 0);
     const pack = getFiveModulePack(summary.pack_id);

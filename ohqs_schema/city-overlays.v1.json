@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 28,
+  "total_overlays": 40,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -88,7 +88,7 @@
       "ordinance_or_packet": "City of Lighthouse Point Roof-Permit Requirements (HVHZ / Miami-Dade NOA / Florida Building Code)",
       "checked_on": "2026-12-28",
       "permit_required_summary": {
-        "en": "Single-family re-roofs and new roofs in Lighthouse Point (Broward County HVHZ) require two identical sets of the HVHZ roofing form, highlighted Product Approvals (NOA), Notice of Commencement, an approved asbestos responsibility statement, and Single-Family Re-Roofing Affidavits.",
+        "en": "Single-family re-roofs and new roofs in Lighthouse Point (Broward County HVHZ) require two identical sets of the HVHZ roofing form, highlighted Product Approvals (NOA), Notice of Commencement, an authorized asbestos responsibility statement, and Single-Family Re-Roofing Affidavits.",
         "es": "Los techos nuevos y retejados unifamiliares en Lighthouse Point (zona HVHZ del condado de Broward) requieren dos juegos idénticos del formulario HVHZ, aprobaciones de producto (NOA) resaltadas, aviso de inicio, declaración de asbesto y declaraciones juradas de retejado."
       },
       "submittal_checklist": [
@@ -96,7 +96,7 @@
         "Two identical sets of HVHZ roofing form (all applicable sections completed)",
         "All required Product Approvals (NOA) with applicable sections highlighted",
         "Notice of Commencement (for new roofs / applicable threshold jobs)",
-        "Approved Statement of Responsibilities Regarding Asbestos form",
+        "Authorized Statement of Responsibilities Regarding Asbestos form",
         "Single-Family Re-Roofing Affidavits (roof-to-wall connection check for qualifying older/threshold dwellings)"
       ],
       "technical_rules": [
@@ -1436,6 +1436,694 @@
         "savannah_ga_when_permit_pdf": "646500eded69d97bb6751b6dc92ab67b9100c8decc95a38804f7db456e5a1a1d"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Savannah Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "md-baltimore__building-permits-and-exemptions",
+      "city": "Baltimore",
+      "state": "MD",
+      "county": "Independent City",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "drywall.repair",
+        "flooring.installation",
+        "kitchen.renovation",
+        "bathroom.renovation"
+      ],
+      "local_building_department": "Baltimore City Department of Housing & Community Development",
+      "ordinance_or_packet": "Baltimore City Building, Fire, and Related Codes (2024 Edition) — Part II IBC Ch. 1, Section 105 (Permits)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Baltimore City Code Section 105 (2024 Ed.) requires permits before constructing, altering, repairing, demolishing, excavating, or installing regulated equipment (with separate permits per independent structure and CHAP historic review under Article 6 § 8-2 for historic districts/landmarks), while explicitly exempting replacing roof shingles, replacing roof tarring, minor drywall/plaster patching, interior painting/tiling/carpeting/cabinets/countertops, and non-demolition debris removal.",
+        "es": "La Sección 105 del Código de Construcción de Baltimore (ed. 2024) exige permiso antes de construir, alterar, reparar, demoler, excavar o instalar equipos regulados (con revisión histórica CHAP bajo Artículo 6 § 8-2 en distritos históricos), pero exime expresamente el reemplazo de tejas de techo, impermeabilización asfáltica de techo, resane menor de tablaroca/yeso y acabados interiores como pintura, loseta, alfombra, gabinetes y cubiertas."
+      },
+      "submittal_checklist": [
+        "Check Historical and Architectural Preservation District / Landmark status (CHAP review required under Baltimore City Code Article 6 § 8-2)",
+        "Include existing-condition photos if replacing any existing structure, and a detailed disposal plan when required for demolition (proof of disposal required before permit finalization under § 105.11)",
+        "Begin work within 180 days of issuance and avoid 180-day suspension (separate permit required per independent structure under § 105.8)"
+      ],
+      "technical_rules": [
+        "§ 105.2 Building exemptions (which do not authorize work violating other laws, including Art. 6 CHAP historic review for historic districts, Landmark List, Potential-Landmark List, and Public Interiors): replacing roof shingles, replacing roof tarring, minor drywall/plaster repair or patching, and interior painting, papering, tiling, carpeting, cabinets, and countertops",
+        "§ 105.2 Gas and Mechanical IBC exemptions are NOT adopted locally (verify permit requirements before any gas or HVAC mechanical work)",
+        "§ 105.5.1 Permits expire if work is not started within 180 days or is suspended/abandoned for 180+ days (§ 105.5.2 sets 30/90-day limits for condemnation/demolition orders)"
+      ],
+      "prohibited_areas": [
+        "Historical and Architectural Preservation Districts, Landmark List, Potential-Landmark List, and Public Interiors require CHAP review under Art. 6 § 8-2"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "baltimore_md_building_code_105",
+          "quote": "7. Interior painting, papering, tiling, carpeting, cabinets, counter tops, and similar interior finish work."
+        },
+        {
+          "source_id": "baltimore_md_building_code_105",
+          "quote": "16. Minor repair or patching of drywall or plaster."
+        },
+        {
+          "source_id": "baltimore_md_building_code_105",
+          "quote": "17. Replacing roof shingles."
+        }
+      ],
+      "source_urls": [
+        "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/building-codes/II/105"
+      ],
+      "capture_sha256s": {
+        "baltimore_md_building_code_105": "b69e4f3c53fa662c29617185216b1201969d5beda8af277523f7c93e3c8966f0"
+      },
+      "public_disclaimer": "State statute, agency rule, and local permit examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local permit office or consult a qualified local professional. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ny-rochester__roof-deck-fence-windows-and-exterior",
+      "city": "Rochester",
+      "state": "NY",
+      "county": "Monroe",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "deck.installation",
+        "fence.installation",
+        "fence.repair",
+        "windows_and_doors.replacement"
+      ],
+      "local_building_department": "City of Rochester Bureau of Zoning and Permitting",
+      "ordinance_or_packet": "City of Rochester Bureau of Zoning and Permitting: Building Permits Guidelines",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Rochester requires permits for complete roof tear-offs over conditioned space, changing roofing type (e.g., asphalt to metal), adding a roof layer over >50% of roof area, decks >18 in above grade, new fences or repairs >50% of a permitted fence, window/door size changes, structural porch/stair rebuilds (>50%), and sheds >144 sq ft. Exempt work includes roof repairs <50% (and open-porch tear-offs), decks <18 in, fence repairs <50% (on legally permitted fences), and same-size window/door swaps in existing legal openings (Preservation Districts may still require a Certificate of Appropriateness).",
+        "es": "Rochester exige permiso para retiro completo de techo sobre espacios acondicionados, cambio de material de techo, capa adicional >50%, tarimas >18 pulgadas, cercas nuevas o reparaciones >50%, cambios de tamaño de ventanas/puertas y cobertizos >144 pies cuadrados. Están exentos reparaciones de techo <50%, tarimas <18 pulgadas, reparaciones de cerca <50% (en cercas con permiso) y reemplazo de ventanas/puertas del mismo tamaño en aberturas existentes (los distritos históricos pueden exigir Certificado de Adecuación)."
+      },
+      "submittal_checklist": [
+        "Check Preservation District or Building of Historic Value designation (Certificate of Appropriateness may apply even when a building permit is not required)",
+        "Submit online application with drawings and site plan via Rochester's online permit portal; post issued permit visibly on-site",
+        "Schedule required building inspections through completion"
+      ],
+      "technical_rules": [
+        "Roofing: permit required for complete tear-offs on conditioned structures, structural roof framing, changing roof material type, or overlaying >50% of roof area; repairs <50% and unconditioned porch/shed tear-offs are exempt",
+        "Decks & Fences: permits required for decks >18 in above grade and new fences or >50% fence replacements; decks <18 in and <50% repairs on legally permitted fences are exempt",
+        "Windows & Doors: permit required when changing opening size or adding/removing openings; same-size replacements in existing legal openings are exempt"
+      ],
+      "prohibited_areas": [
+        "Preservation Districts and Buildings of Historic Value may require a Certificate of Appropriateness even for permit-exempt work"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "rochester_ny_building_permits",
+          "quote": "Complete tear-offs on structures containing conditioned space"
+        },
+        {
+          "source_id": "rochester_ny_building_permits",
+          "quote": "Decks more than 18 inches above grade"
+        },
+        {
+          "source_id": "rochester_ny_building_permits",
+          "quote": "Repairs to existing fencing when more than 50 percent of the fence is being replaced and the fence has a valid permit"
+        }
+      ],
+      "source_urls": [
+        "https://www.cityofrochester.gov/departments/neighborhood-and-business-development/building-permits"
+      ],
+      "capture_sha256s": {
+        "rochester_ny_building_permits": "d8a89d3311b4a6a40ce91e50a0a909fc65e2337af16c1d6aa612023cffe0015e"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Rochester Bureau of Zoning and Permitting. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ny-rochester__mep-panel-hvac-water-heater",
+      "city": "Rochester",
+      "state": "NY",
+      "county": "Monroe",
+      "trade_slug": "electrical-panel-upgrade",
+      "pack_ids": [
+        "electrical_panel.replacement",
+        "ev_charger.installation",
+        "water_heater.replacement",
+        "hvac.replacement",
+        "plumbing.replacement"
+      ],
+      "local_building_department": "City of Rochester Bureau of Zoning and Permitting",
+      "ordinance_or_packet": "City of Rochester Bureau of Zoning and Permitting: Electrical, Plumbing & HVAC Permit Guidelines",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Rochester requires permits for electrical service/panel/meter/disconnect replacement, new wiring, or extending circuits; plumbing water/sewer/DWV lines, new fixtures, backflow devices, and non-like-kind water heaters; and new or non-like-kind HVAC systems. Like-kind water heater and heating-unit replacements (same type, size, and venting), heat duct repairs, and directly interchangeable electrical devices without disturbing fixed wiring are exempt.",
+        "es": "Rochester exige permiso para reemplazo o alteración de servicio/tablero/medidor eléctrico, cableado nuevo o ampliación de circuitos; líneas de agua/drenaje, nuevos muebles, dispositivos antirretorno y calentadores que no sean del mismo tipo; y sistemas HVAC nuevos o distintos. Están exentos reemplazos idénticos de calentador o calefacción (mismo tipo, tamaño y ventilación) y dispositivos eléctricos intercambiables sin alterar el cableado fijo."
+      },
+      "submittal_checklist": [
+        "Apply via Rochester's online permit portal for service panel upgrades, new circuits, water/sewer piping, or non-like-kind water heater/HVAC replacements",
+        "Confirm whether replacement water heater or heating unit is truly like-kind (exact same fuel type, size, and venting) before assuming exemption",
+        "Post permit visibly on-site and complete required trade inspections"
+      ],
+      "technical_rules": [
+        "Electrical: permit required for panel, meter, riser cable, or disconnect replacement, new wiring, or adding outlets/circuits; directly interchangeable switches/receptacles/breakers without disturbing fixed wiring are exempt",
+        "Plumbing: permit required for water/sewer/DWV lines, new fixtures, backflow devices, and non-like-kind water heaters; like-kind water heaters (same type, size, venting) and minor faucet/trap repairs are exempt",
+        "HVAC: permit required for new or non-like-kind HVAC replacements; like-kind heating unit replacements (same type, size, venting) and duct/vent-connector repairs are exempt"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "rochester_ny_building_permits",
+          "quote": "Replacement, repair, or alteration of electrical service (panel, meter, riser cable, or disconnect)"
+        },
+        {
+          "source_id": "rochester_ny_building_permits",
+          "quote": "Repair or replacement of an existing water heater with a like-kind unit (same type, size, and venting requirements)"
+        },
+        {
+          "source_id": "rochester_ny_building_permits",
+          "quote": "New installations or replacement of heating, ventilation, or air conditioning systems that are not like-kind replacements"
+        }
+      ],
+      "source_urls": [
+        "https://www.cityofrochester.gov/departments/neighborhood-and-business-development/building-permits"
+      ],
+      "capture_sha256s": {
+        "rochester_ny_building_permits": "d8a89d3311b4a6a40ce91e50a0a909fc65e2337af16c1d6aa612023cffe0015e"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Rochester Bureau of Zoning and Permitting. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "wi-green-bay__residential-mep-and-building",
+      "city": "Green Bay",
+      "state": "WI",
+      "county": "Brown",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "water_heater.replacement",
+        "electrical_panel.replacement",
+        "ev_charger.installation",
+        "plumbing.replacement",
+        "landscaping.installation"
+      ],
+      "local_building_department": "City of Green Bay Building Permits & Inspections",
+      "ordinance_or_packet": "City of Green Bay Building Permits & Inspections: Residential Permits (Building, Electrical, HVAC & Plumbing)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Green Bay requires City permits and final inspections for residential building/remodeling projects, electrical work paired with a building permit or adding more than three outlets/lights/switches, HVAC heating/furnace/air-conditioning replacements, and plumbing work including water heater replacements, turf watering/irrigation systems, and sanitary/storm sewers.",
+        "es": "Green Bay exige permisos municipales e inspección final para proyectos residenciales de construcción o remodelación, trabajo eléctrico con permiso de construcción o al agregar más de tres contactos/luminarias/apagadores, reemplazos de hornos y aire acondicionado (HVAC) y plomería incluyendo calentadores de agua, sistemas de riego y drenajes."
+      },
+      "submittal_checklist": [
+        "Obtain required Building, Electrical, HVAC, or Plumbing permits before work begins (no inspections can be scheduled before permit & fee receipt)",
+        "Owner-occupants performing their own electrical wiring must schedule an in-person City Hall inspector appointment with a floor plan showing receptacles, lights, and switches",
+        "Schedule mandatory City completion inspection for all permitted residential work"
+      ],
+      "technical_rules": [
+        "Electrical: permit required with any building permit, OR standalone when adding more than three outlets (receptacles, lights, switches)",
+        "HVAC: permits required for any heating work, furnace replacements, and air-conditioning replacements",
+        "Plumbing: permits required for water heater replacements, turf watering/irrigation systems, sanitary sewers, and storm sewers"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "greenbay_wi_residential_permits",
+          "quote": "If no building permit is required, and more than three outlets (receptacles, lights, switches, etc.) are added, an electrical permit is required (this usually excludes minor repairs)."
+        },
+        {
+          "source_id": "greenbay_wi_residential_permits",
+          "quote": "Permits are required for furnace replacements, air conditioning replacements, etc."
+        },
+        {
+          "source_id": "greenbay_wi_residential_permits",
+          "quote": "Permits are required for turf watering systems, sanitary sewers, storm sewers, and water heater replacement, etc."
+        }
+      ],
+      "source_urls": [
+        "https://www.greenbaywi.gov/322/Residential-Permits"
+      ],
+      "capture_sha256s": {
+        "greenbay_wi_residential_permits": "2bebdde58ba82e81b69e2239f3f9f501550ae3165ebcd092643aa83d4dacd71d"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Green Bay Building Permits & Inspections. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "az-lake-havasu-city__residential-permits-and-exemptions",
+      "city": "Lake Havasu City",
+      "state": "AZ",
+      "county": "Mohave",
+      "trade_slug": "pool-builder",
+      "pack_ids": [
+        "swimming_pool.installation",
+        "electrical_panel.replacement",
+        "residential_solar.installation",
+        "roof.replacement",
+        "hvac.replacement",
+        "water_heater.replacement",
+        "fence.installation"
+      ],
+      "local_building_department": "Lake Havasu City Development Services",
+      "ordinance_or_packet": "Lake Havasu City Development Services: Residential Building Permits & 2024 Adopted Codes",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Lake Havasu City (2024 I-Codes) requires permits for swimming pools/spas (including above-ground), electrical panel change-outs/rewires, solar photovoltaic systems, gas lines, roof sheathing replacement, drywall, window size changes, water re-pipes, adding/relocating plumbing fixtures, and retaining walls >2 ft 6 in (sloped) or >3 ft (flat). Exempt items include replacing roof covering (without sheathing), replacing existing water heaters, like-for-like A/C replacements (without increasing weight, capacity, location, or ampacity), privacy walls <=6 ft, minor drywall hole patching, flooring, and paint.",
+        "es": "Lake Havasu City (códigos 2024) exige permiso para albercas/spas (incluyendo elevadas), cambios de tablero eléctrico, sistemas solares fotovoltaicos, líneas de gas, cambio de entablado de techo, tablaroca, cambios de tamaño de ventanas, retuberías y muros de contención >2 pies 6 pulgadas (con pendiente) o >3 pies (planos). Están exentos reemplazo de cubierta de techo, calentadores de agua existentes, aires acondicionados sin aumentar peso/capacidad/ubicación/amperaje, bardas <=6 pies, resane menor de tablaroca, pisos y pintura."
+      },
+      "submittal_checklist": [
+        "Submit complete plans via Lake Havasu City online customer portal (plan review turnaround ~10 business days for pools, MEP, driveways, retaining walls, and residential grading; 5 business days for resubmittals)",
+        "Include ADEQ Asbestos Form, Driveway/Encroachment Agreement (for colored/stamped concrete or pavers in city ROW/easements), or PV Solar Submittal Packet where applicable",
+        "Confirm Mohave County Health Department or floodplain approvals if applicable before permit issuance"
+      ],
+      "technical_rules": [
+        "Permits REQUIRED: swimming pools/spas (incl. above-ground), electrical panel change-outs/rewires, PV solar systems, gas lines, roof sheathing replacement, drywall, window size alterations, water re-pipes, retaining walls >2'6\" (sloped) or >3'0\" (no slope), and detached structures >200 sq ft",
+        "Permits NOT REQUIRED: replacing roof covering, replacing existing water heaters, repairing/replacing existing A/C units without increasing unit weight/capacity/location/ampacity, privacy walls <=6 ft, minor drywall hole patching, water softeners/RO systems, floor covering, and paint"
+      ],
+      "prohibited_areas": [
+        "Color/stamped concrete or driveway pavers inside city right-of-way or utility/drainage easements require an Encroachment Agreement"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "lakehavasu_az_building_permits",
+          "quote": "Repair or Replace existing Air Conditioners (without increasing the unit weight, capacity, location, or ampacity.)"
+        },
+        {
+          "source_id": "lakehavasu_az_building_permits",
+          "quote": "Retaining walls exceeding 2 feet 6 inches, with slope, or 3 feet 0 inches, no slope"
+        },
+        {
+          "source_id": "lakehavasu_az_building_permits",
+          "quote": "Replacement of existing water heater"
+        }
+      ],
+      "source_urls": [
+        "https://www.lhcaz.gov/229/Building-Permits"
+      ],
+      "capture_sha256s": {
+        "lakehavasu_az_building_permits": "b41c69bdb2ad134837ca0404d8e2be18ded7a674df4d537035001f0edb825567"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Lake Havasu City Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "oh-cleveland__residential-exterior-interior-and-mep",
+      "city": "Cleveland",
+      "state": "OH",
+      "county": "Cuyahoga",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "siding.replacement",
+        "gutter.replacement",
+        "windows_and_doors.replacement",
+        "deck.installation",
+        "electrical_panel.replacement",
+        "plumbing.replacement",
+        "hvac.replacement"
+      ],
+      "local_building_department": "City of Cleveland Department of Building & Housing",
+      "ordinance_or_packet": "City of Cleveland Department of Building & Housing: Residential Permitting FAQs & Portal",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Cleveland exempts painting and minor maintenance/repairs, while requiring a residential permit to reroof, apply siding, install gutters, doors, and windows, build decks/porches/ramps, finish basements and attics, or perform electrical, plumbing, and HVAC work.",
+        "es": "Cleveland exime la pintura y el mantenimiento o reparaciones menores, pero exige permiso residencial para retejar, colocar revestimiento exterior, instalar canaletas, puertas y ventanas, construir tarimas/porches/rampas, terminar sótanos o áticos y realizar trabajos eléctricos, de plomería y HVAC."
+      },
+      "submittal_checklist": [
+        "Apply, submit plans/scope, and track inspections through Cleveland's online Accela Permit Portal",
+        "Include an Affidavit for a Homeowner's Permit when a homeowner applies directly for residential work",
+        "Confirm contractor registration status directly on public city records before work starts (informational only)"
+      ],
+      "technical_rules": [
+        "Permits NOT required: painting and minor maintenance or repairs",
+        "Residential permits REQUIRED: reroofing, siding, gutters, doors, windows, decks, porches, ramps, finishing basements/attics, electrical, plumbing, and HVAC work"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "cleveland_oh_building_housing",
+          "quote": "While a permit is not needed to paint and perform minor maintenance or repairs, a residential permit is required to reroof, apply siding, install gutters, doors, and windows, or build decks, porches, and ramps. A residential permit is also required to finish basements and attics and to perform electrical, plumbing, and HVAC work."
+        }
+      ],
+      "source_urls": [
+        "https://www.clevelandohio.gov/city-hall/departments/building-housing"
+      ],
+      "capture_sha256s": {
+        "cleveland_oh_building_housing": "dfaf70c3bb43de3591952e51dde0b30d3bbca3c7be83f86efd991ce3e5e6b922"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Cleveland Department of Building & Housing. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "il-chicago__residential-permits-express-and-sewer",
+      "city": "Chicago",
+      "state": "IL",
+      "county": "Cook",
+      "trade_slug": "plumber",
+      "pack_ids": [
+        "plumbing.repair",
+        "plumbing.replacement",
+        "roof.repair",
+        "kitchen.renovation",
+        "bathroom.renovation"
+      ],
+      "local_building_department": "City of Chicago Department of Buildings",
+      "ordinance_or_packet": "City of Chicago Department of Buildings: Permits Overview (Express Permit Program, Standard Plan Review & Sewer Permits)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Chicago Department of Buildings requires a permit before most construction, demolition, and repair work, offering the online Express Permit Program for most building repairs and small improvements, Standard Plan Review for projects needing architectural plans, and Sewer/Water Service Permits for subsurface storm/sanitary sewer and water service work.",
+        "es": "El Departamento de Edificaciones de Chicago exige permiso antes de la mayoría de las obras de construcción, demolición y reparación, ofreciendo el programa Express Permit en línea para reparaciones y mejoras menores, revisión estándar de planos para obras arquitectónicas y permisos de drenaje o servicio de agua."
+      },
+      "submittal_checklist": [
+        "Use Chicago's web-enabled Express Permit Program for eligible repair work and small residential improvements",
+        "Use Standard Plan Review when architectural drawings are required for structural or major remodel work",
+        "Obtain dedicated Sewer Permits or Water Service Permits for subsurface storm/sanitary sewer work or water-service alterations"
+      ],
+      "technical_rules": [
+        "Express Permit Program covers online applications, status tracking, and inspections for most building repair work and small improvements",
+        "Sewer permits apply to construction, repair, adjustment, rodding, or cleaning of subsurface storm/sanitary waste structures on private property or in the public way",
+        "Limited minor repairs and alterations are exempt per Chicago's 'When is a Building Permit NOT Required?' schedule"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "chicago_il_permits_overview",
+          "quote": "The Express Permit Program provides a fully web-enabled platform for customers to apply, check status, pay fees, and view inspection status for building permits for most types of building repair work, some small improvement projects, and administrative changes to issued building permits."
+        },
+        {
+          "source_id": "chicago_il_permits_overview",
+          "quote": "A sewer permit is required for the construction, repair, adjustment, rodding or cleaning of any subsurface structure designed to collect or transport storm and/or sanitary waste water, either in private property or in the public way."
+        },
+        {
+          "source_id": "chicago_il_permits_overview",
+          "quote": "For a limited range of repairs and minor alterations to existing buildings, a building permit is not required by the City of Chicago."
+        }
+      ],
+      "source_urls": [
+        "https://www.chicago.gov/city/en/depts/bldgs/provdrs/permits.html"
+      ],
+      "capture_sha256s": {
+        "chicago_il_permits_overview": "31f059757c8fba5379d41cc7fc4b357e9bbb503d786e20128b38b52593b16849"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Chicago Department of Buildings. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "ma-boston__short-form-minor-alterations-and-repairs",
+      "city": "Boston",
+      "state": "MA",
+      "county": "Suffolk",
+      "trade_slug": "kitchen-remodeler",
+      "pack_ids": [
+        "kitchen.renovation",
+        "bathroom.renovation",
+        "drywall.repair",
+        "roof.repair"
+      ],
+      "local_building_department": "City of Boston Inspectional Services Department (ISD)",
+      "ordinance_or_packet": "City of Boston Inspectional Services Department (ISD): Short-Form Building Permit Guide",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Boston Inspectional Services Department (ISD) issues Short-Form Permits for minor alterations, repairs, replacements, or wall openings that do not change a building's structure or use (while structural or use changes require a Long-Form building permit); applications require a written scope, materials, rooms/floors involved, and related trade permit numbers.",
+        "es": "El Departamento de Servicios de Inspección de Boston (ISD) emite permisos Short-Form para alteraciones menores, reparaciones, reemplazos o apertura de muros que no cambian la estructura o uso del edificio (los cambios estructurales requieren permiso Long-Form), exigiendo alcance escrito, materiales, habitaciones/pisos y números de permisos relacionados."
+      },
+      "submittal_checklist": [
+        "Submit Short-Form application through Boston ISD online portal with written scope of work, materials, floors/rooms involved, and any related trade permit numbers",
+        "Verify Record of Occupancy is on file with ISD (property owner must request Confirmation of Occupancy inspection if flagged before any permit issues)",
+        "Check whether Long-Form building permit or planning/zoning agency sign-off is required for structural or use changes"
+      ],
+      "technical_rules": [
+        "Short-Form Permit covers minor alterations, wall openings, repairs, and replacements not changing structure or use",
+        "Long-Form building permit is required for major alterations or renovations that change structure or use",
+        "Confirm current Boston ISD rules for multi-unit condominium buildings (3+ dwellings) before applying"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "boston_ma_short_form_permit",
+          "quote": "A Short-Form Permit covers minor alterations that don’t change a building’s structure or use. Homeowners and contractors can apply."
+        },
+        {
+          "source_id": "boston_ma_short_form_permit",
+          "quote": "You may need a Short-Form Permit if you are opening up a wall, or working on minor alterations, repairs, or replacements that do not change the structure or use of a home, building, or lot."
+        },
+        {
+          "source_id": "boston_ma_short_form_permit",
+          "quote": "Short description of the work: Include your scope of work, materials, floors and rooms involved, and any related permits (include permit numbers)."
+        }
+      ],
+      "source_urls": [
+        "https://www.boston.gov/boston-permitting/permits/short-form-permit"
+      ],
+      "capture_sha256s": {
+        "boston_ma_short_form_permit": "850f3c6cbf6bb41502d9ebaf93edc5c6c54396602b30dab2516eb5bf1121a49a"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Boston Inspectional Services Department (ISD). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "co-boulder__residential-exemptions-and-mep-permits",
+      "city": "Boulder",
+      "state": "CO",
+      "county": "Boulder",
+      "trade_slug": "plumber",
+      "pack_ids": [
+        "plumbing.repair",
+        "plumbing.replacement",
+        "fence.installation",
+        "drywall.repair",
+        "swimming_pool.installation",
+        "concrete.installation"
+      ],
+      "local_building_department": "City of Boulder Planning & Development Services",
+      "ordinance_or_packet": "City of Boulder Planning & Development Services: Building Permits and Inspections (Work Exempt From Permit)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Boulder exempts finish work (painting, flooring, cabinets, countertops, tiling outside shower enclosures), drywall repairs under 32 sq ft, fences <=7 ft, retaining walls <=3 ft, detached sheds <=120 sq ft (<=10 ft high, no utilities), flatwork <=30 in above grade, above-ground pools <24 in deep / <=5,000 gal, and minor plumbing leak/stoppage fixes; replacing defective concealed drain/water/vent pipes requires a permit and inspection.",
+        "es": "Boulder exime acabados (pintura, pisos, gabinetes, encimeras, azulejo fuera de regadera), resanes de tablaroca <32 pies cuadrados, cercas <=7 pies, muros de contención <=3 pies, cobertizos <=120 pies cuadrados sin servicios, pisos exteriores <=30 pulgadas de altura, albercas elevadas <24 pulgadas / <=5,000 gal y reparaciones menores de fugas; reemplazar tuberías ocultas defectuosas sí exige permiso e inspección."
+      },
+      "submittal_checklist": [
+        "Apply via Boulder Customer Self-Service (CSS) portal for one-/two-family living units, townhomes, or accessory structures",
+        "Check floodplain, wetland, historic district, or landmark overlays — additional approvals apply even when building permit is exempt",
+        "Close permits by completing all required inspections and conditions before requesting Letter of Completion"
+      ],
+      "technical_rules": [
+        "Exempt: finish work (tiling outside shower enclosure), drywall <1 sheet (32 sq ft), fences <=7 ft, retaining walls <=3 ft (no surcharge), flatwork <=30 in above grade, sheds <=120 sq ft without utilities",
+        "Exempt plumbing: clearing stoppages, stopping exposed leaks, and replacing toilets without rearranging valves/pipes",
+        "Permit REQUIRED: removing and replacing defective concealed trap, drain, water, soil, waste, or vent piping with new material"
+      ],
+      "prohibited_areas": [
+        "Floodplain, wetland, historic district, or landmark properties require additional approvals even for permit-exempt work"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "boulder_co_building_permits",
+          "quote": "Minor drywall repairs that are less than one sheet or 32 square feet"
+        },
+        {
+          "source_id": "boulder_co_building_permits",
+          "quote": "Fences not over 7 feet high"
+        },
+        {
+          "source_id": "boulder_co_building_permits",
+          "quote": "Retaining walls which are not over 3 feet in height measured from the bottom of the footing to the top of the wall, unless supporting a surcharge or impounding Class I, II, or III-A flammable liquids"
+        },
+        {
+          "source_id": "boulder_co_building_permits",
+          "quote": "The stopping of leaks in drains, water, soil, waste, or vent pipe; provided, however, that if any concealed trap, drain pipe, water, soil, waste, or vent pipe becomes defective and it becomes necessary to remove and replace the same with new material, such work shall be considered as new work and a permit shall be obtained and inspection made as provided in this code."
+        }
+      ],
+      "source_urls": [
+        "https://bouldercolorado.gov/services/building-permits-and-inspections"
+      ],
+      "capture_sha256s": {
+        "boulder_co_building_permits": "baee4c95cc2cf279ae80ee82a074405f46a635b5b7b05e2c1ac3ecd690a974ed"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Boulder Planning & Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "nm-albuquerque__residential-building-roof-solar-fence-and-mep",
+      "city": "Albuquerque",
+      "state": "NM",
+      "county": "Bernalillo",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "residential_solar.installation",
+        "fence.installation",
+        "electrical_panel.replacement",
+        "hvac.replacement",
+        "plumbing.replacement",
+        "water_heater.replacement"
+      ],
+      "local_building_department": "City of Albuquerque Planning Department Building Safety Division",
+      "ordinance_or_packet": "City of Albuquerque Planning Department Building Safety Division: Building & Trade Permits (ABQ-PLAN)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Albuquerque Building Safety requires building permits for re-roofing, PV solar systems, additions, and walls/fences over 6 ft (walls/fences under 6 ft require a Zoning Counter permit), electrical permits for wiring/equipment alterations or replacements, and plumbing/mechanical permits for HVAC, ductwork, water heaters, exhaust hoods, kitchen/bath piping, and exterior sewer/water services.",
+        "es": "Building Safety de Albuquerque exige permisos de construcción para retejado, sistemas solares fotovoltaicos, ampliaciones y bardas/cercas mayores a 6 pies (menores a 6 pies requieren permiso de Zonificación), permisos eléctricos para cableado o equipos y permisos de plomería/mecánica para HVAC, ductos, calentadores, tuberías y drenaje/agua exterior."
+      },
+      "submittal_checklist": [
+        "Apply, upload plans, review comments, and track inspections online via Albuquerque's ABQ-PLAN portal",
+        "Obtain HOA architectural approval before applying if your subdivision has HOA covenants (City does not enforce HOA rules)",
+        "Obtain Zoning Counter permit for walls and fences under 6 ft; Building Permit for walls and fences over 6 ft"
+      ],
+      "technical_rules": [
+        "Building Permit required: re-roofing, PV solar systems, additions, and walls/fences over 6 ft high",
+        "Zoning Counter permit required: walls and fences under 6 ft high",
+        "Electrical & Plumbing/Mechanical permits required for wiring/equipment changes, HVAC heating/cooling, ductwork, water heaters, bath/kitchen piping, and exterior house sewer/water services"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "albuquerque_nm_permits",
+          "quote": "Walls and fences over six (6) feet high. Note: Walls and fences under six (6) feet require a permit from the Zoning Counter ."
+        },
+        {
+          "source_id": "albuquerque_nm_permits",
+          "quote": "Re-Roofing – general permits are required for re-roof"
+        },
+        {
+          "source_id": "albuquerque_nm_permits",
+          "quote": "Additions, alterations, or replacements in existing appliances, devices, wiring or equipment"
+        },
+        {
+          "source_id": "albuquerque_nm_permits",
+          "quote": "Installation or alteration of house sewer or water service outside of structure"
+        }
+      ],
+      "source_urls": [
+        "https://www.cabq.gov/planning/building-safety-division/permits"
+      ],
+      "capture_sha256s": {
+        "albuquerque_nm_permits": "a659224524389873c085cfc5909c84599c3f211190c566109d45888eea77b1b4"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Albuquerque Planning Department Building Safety Division. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "nc-charlotte-mecklenburg__residential-building-and-trade-permits",
+      "city": "Charlotte",
+      "state": "NC",
+      "county": "Mecklenburg",
+      "trade_slug": "hvac",
+      "pack_ids": [
+        "hvac.replacement",
+        "plumbing.replacement",
+        "electrical_panel.replacement",
+        "roof.replacement",
+        "foundation.repair"
+      ],
+      "local_building_department": "Mecklenburg County Code Enforcement",
+      "ordinance_or_packet": "Mecklenburg County Code Enforcement: Permitting Overview (Charlotte & Mecklenburg County)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Mecklenburg County Code Enforcement requires separate building, electrical, heating/air-conditioning, and plumbing permits; even below North Carolina's statutory project-value threshold, permits remain mandatory for load-bearing structural work, plumbing/HVAC/electrical system additions or replacements, non-code materials, and roofing additions (excluding like-grade fire-resistance replacement).",
+        "es": "Mecklenburg County Code Enforcement exige permisos separados de construcción, electricidad, calefacción/aire acondicionado y plomería; incluso por debajo del umbral estatal de valor de obra, siguen siendo obligatorios para estructuras de carga, cambios de plomería/HVAC/electricidad y techos que no sean reemplazo equivalente de resistencia al fuego."
+      },
+      "submittal_checklist": [
+        "Submit separate permit applications for building, electrical, heating/air conditioning, and plumbing scopes (grouped by project)",
+        "Use Trade Internet Permitting (TIP) for qualifying instant residential trade changeouts without plan review, or Homeowner Internet Permitting (HIP) where applicable",
+        "Submit architectural/structural plans for residential additions and new construction requiring plan review"
+      ],
+      "technical_rules": [
+        "Permits required regardless of project value for: load-bearing structure addition/repair/replacement; plumbing design changes; HVAC or electrical system addition, replacement, or design changes; and roofing additions (excluding like-grade fire-resistance replacement)",
+        "Separate permits are issued for building, electrical, heating, air conditioning, and plumbing trades"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "mecklenburg_nc_permitting",
+          "quote": "The addition, repair, or replacement of load bearing structures"
+        },
+        {
+          "source_id": "mecklenburg_nc_permitting",
+          "quote": "The addition or change in the design of a plumbing system"
+        },
+        {
+          "source_id": "mecklenburg_nc_permitting",
+          "quote": "The addition, replacement or change in the design of a heating or air conditioning system"
+        },
+        {
+          "source_id": "mecklenburg_nc_permitting",
+          "quote": "The addition, replacement or change in the design of an electrical system"
+        },
+        {
+          "source_id": "mecklenburg_nc_permitting",
+          "quote": "The addition of roofing, excluding replacement of like grade fire resistance material"
+        },
+        {
+          "source_id": "mecklenburg_nc_permitting",
+          "quote": "Separate permits are required for building, electrical, heating, air conditioning and plumbing work."
+        }
+      ],
+      "source_urls": [
+        "https://code.mecknc.gov/permitting"
+      ],
+      "capture_sha256s": {
+        "mecklenburg_nc_permitting": "500be64c0e85fdcc4eedd22c1dd6ebc89bb2931b1ca067e0ce16dbd35bb72bd7"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with Mecklenburg County Code Enforcement. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "tx-corpus-christi__roof-foundation-pool-deck-and-fence",
+      "city": "Corpus Christi",
+      "state": "TX",
+      "county": "Nueces",
+      "trade_slug": "foundation-repair",
+      "pack_ids": [
+        "foundation.repair",
+        "roof.replacement",
+        "roof.repair",
+        "swimming_pool.installation",
+        "deck.installation",
+        "fence.installation",
+        "garage_door.replacement"
+      ],
+      "local_building_department": "City of Corpus Christi Development Services",
+      "ordinance_or_packet": "City of Corpus Christi Development Services: Homeowner Guide to Zoning, Platting & Building Permits",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "Corpus Christi requires permits for replacing shingles over 100 sq ft or changing roof slope/decking/material, foundation pier/footing/sill/beam repairs (with engineer design documents), in-ground pools/spas and above-ground pools >5,000 gal or >24 in deep, decks >200 sq ft / >30 in high / attached / serving an exit door, garage door replacements, and fences >7 ft (requiring Texas registered engineer design); fences <=7 ft and sheds <=200 sq ft are exempt.",
+        "es": "Corpus Christi exige permiso para reemplazar tejas en más de 100 pies cuadrados o cambiar pendiente/entablado/material de techo, reparar pilotes/zapatas/vigas de cimentación (con planos de ingeniero), albercas enterradas o elevadas >5,000 gal o >24 pulgadas, tarimas >200 pies cuadrados / >30 pulgadas / adosadas, reemplazo de portones de cochera y cercas >7 pies (diseñadas por ingeniero registrado en Texas); cercas <=7 pies y cobertizos <=200 pies cuadrados están exentos."
+      },
+      "submittal_checklist": [
+        "Building Permit Application + required project drawings/site plan",
+        "Foundation repairs: design documents or drawings from an engineer",
+        "Decks: construction details covering anchorage, beam sizing, footing details, decking material, stair design, and guardrail details",
+        "Fences over 7 ft: site plan and design by a Texas registered engineer"
+      ],
+      "technical_rules": [
+        "Re-roofing: permit required when replacing >100 sq ft of shingles, changing roof slope, removing/replacing roof decking, or changing roofing material",
+        "Foundation: permit + engineer design drawings required when repairing/replacing piers, footings, or wood sills and beams",
+        "Pools: permit (building + electrical) for in-ground pools, hot tubs/spas, and above-ground pools >5,000 gal or >24 in high",
+        "Decks & Garage Doors: permit required for decks >200 sq ft, >30 in high, attached to dwelling, or serving exit door, and for replacing a garage door",
+        "Exempt: fences <=7 ft high, accessory structures <=200 sq ft, playground equipment, and prefabricated pools <24 in deep and <5,000 gal"
+      ],
+      "prohibited_areas": [],
+      "verbatim_quotes": [
+        {
+          "source_id": "corpuschristi_tx_homeowner_guide_pdf",
+          "quote": "Replacing shingles in excess of 100 square feet."
+        },
+        {
+          "source_id": "corpuschristi_tx_homeowner_guide_pdf",
+          "quote": "Repairing/replacing piers"
+        },
+        {
+          "source_id": "corpuschristi_tx_homeowner_guide_pdf",
+          "quote": "Building an in-ground pool"
+        },
+        {
+          "source_id": "corpuschristi_tx_homeowner_guide_pdf",
+          "quote": "Fences 7 feet or less in height"
+        },
+        {
+          "source_id": "corpuschristi_tx_homeowner_guide_pdf",
+          "quote": "Replacing a garage door"
+        }
+      ],
+      "source_urls": [
+        "https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf"
+      ],
+      "capture_sha256s": {
+        "corpuschristi_tx_homeowner_guide_pdf": "855f1176a77e3719e1b9cebd0be2e246b9f3e3ef0c38ab2b2c2af13703e65c32"
+      },
+      "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with City of Corpus Christi Development Services. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     }
   ]
