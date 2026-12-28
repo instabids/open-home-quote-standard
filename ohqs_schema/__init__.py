@@ -15,7 +15,7 @@ __all__ = [
     "list_five_module_packs",
     "get_five_module_pack",
 ]
-__version__ = "1.16.0"
+__version__ = "1.17.0"
 
 
 def _read(name):

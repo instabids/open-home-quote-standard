@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 89,
+  "total_packs": 93,
   "packs": [
     {
       "schema_version": "1.0",
@@ -19689,6 +19689,471 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "gas_line.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "gas-line-installation"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "indoor_black_iron_or_bonded_csst_branch",
+          "label": {
+            "en": "Indoor Schedule 40 Black Iron Steel or Bonded CSST Gas Branch Line",
+            "es": "Línea interior de gas en acero negro Cédula 40 o tubería flexible CSST aterrizada"
+          },
+          "description": {
+            "en": "BTU-sized interior branch run from the main gas manifold to a kitchen range, dryer, fireplace, or mechanical appliance using rigid threaded black iron or properly bonded CSST with shutoff valve, drip leg, and pressure-tested permit inspection.",
+            "es": "Ramal interior dimensionado en BTU desde el colector principal hacia estufa, secadora o chimenea en acero negro roscado o CSST con puesta a tierra, llave de corte, trampa de sedimentos y prueba de presión."
+          },
+          "key_specs": [
+            "Calculates total household BTU load so existing furnaces/water heaters are never starved",
+            "Includes accessible quarter-turn shutoff valve and sediment trap per local code",
+            "Mandatory manometer pressure-hold test and municipal gas inspection sign-off"
+          ],
+          "best_for": {
+            "en": "Switching electric ranges/dryers to gas, adding indoor gas fireplaces, or upsizing mechanical rooms",
+            "es": "Cambiar estufa/secadora eléctrica a gas, chimeneas interiores o cuartos de máquinas"
+          },
+          "source_ids": [
+            "ready_gov_gas_safety",
+            "epa_co_iaq",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "underground_pe_yard_gas_line_outdoor",
+          "label": {
+            "en": "Underground Polyethylene (PE) Gas Line with Tracer Wire & Risers (Outdoor Kitchen / Pool / Generator)",
+            "es": "Línea subterránea de gas en polietileno PE con alambre trazador y elevadores"
+          },
+          "description": {
+            "en": "811-located deep yard trench running yellow PE underground gas tubing with continuous copper tracer wire, warning tape, anodized steel risers above grade, outdoor shutoff/quick-disconnect, and pressure-tested inspection.",
+            "es": "Zanja con localización 811 tendiendo tubería subterránea de polietileno amarillo PE con alambre trazador de cobre, cinta de aviso, elevadores metálicos, llave exterior y prueba de presión."
+          },
+          "key_specs": [
+            "Never buries bare un-coated black steel directly in soil (corrosion hazard)",
+            "Code burial depth + warning tape + continuous tracer wire allow future safe locating",
+            "Sized for peak outdoor BTU load (especially 250K–400K BTU pool heaters or standby generators)"
+          ],
+          "best_for": {
+            "en": "Built-in BBQ islands, backyard fire pits, pool heaters, detached ADUs, and standby generators",
+            "es": "Asadores fijos, fogateros, calentadores de piscina, ADU y generadores de respaldo"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation",
+            "ready_gov_gas_safety"
+          ]
+        },
+        {
+          "id": "gas_manifold_upsize_and_multi_branch",
+          "label": {
+            "en": "Main Gas Trunk Upsize / Multi-Appliance Distribution Manifold",
+            "es": "Ampliación de troncal principal / colector de distribución multi-equipo"
+          },
+          "description": {
+            "en": "Upgrading an undersized main basement/exterior gas header or adding a multi-port distribution manifold when adding multiple high-BTU appliances (such as tankless water heater + generator + outdoor kitchen).",
+            "es": "Ampliación del cabezal principal de gas o instalación de colector multipuerto cuando se suman varios equipos de alto consumo BTU."
+          },
+          "key_specs": [
+            "Audits full gas-meter CFH capacity and flags utility meter upgrade upfront if needed",
+            "Labels every individual appliance shutoff valve clearly at the manifold",
+            "Full-system pressure test and written workmanship warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Homes adding multiple high-BTU gas appliances simultaneously",
+            "es": "Viviendas que incorporan varios equipos a gas de alta demanda al mismo tiempo"
+          },
+          "source_ids": [
+            "ready_gov_gas_safety",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Without touching any gas valves, regulators, or pilot lights (evacuate immediately and call 911/utility from outside if you ever smell gas), film your outdoor gas meter or basement manifold, walk the planned piping or yard path, and finish at the destination appliance spot.",
+          "es": "Sin tocar llaves de gas, reguladores ni pilotos (evacue de inmediato y llame al 911 desde afuera si huele a gas), grabe el medidor o colector, recorra la ruta planeada y termine en la ubicación del equipo."
+        },
+        "why_pro_needs_these": {
+          "en": "Gas-fitters estimate pipe run length, diameter upsizing needs, concrete crossings, and meter accessibility before quoting.",
+          "es": "Los técnicos estiman longitud de tubería, diámetro necesario, cruces bajo concreto y acceso al medidor antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "gas_meter_or_manifold_safe",
+          "label": {
+            "en": "Outdoor gas meter or basement manifold",
+            "es": "Medidor exterior o colector de gas"
+          },
+          "ask": {
+            "en": "Without touching any gas valves, regulators, or pilot lights (if you ever smell rotten eggs or gas, leave immediately and call emergency services or your gas utility from outside), photograph your outdoor gas meter or exposed basement gas manifold.",
+            "es": "Sin tocar llaves de gas, reguladores ni pilotos (si alguna vez huele a gas, salga de inmediato y llame a emergencias o a su compañía desde afuera), fotografíe el medidor exterior o colector expuesto."
+          }
+        },
+        {
+          "id": "appliance_destination_spot",
+          "label": {
+            "en": "Planned appliance or grill location",
+            "es": "Ubicación prevista del equipo o asador"
+          },
+          "ask": {
+            "en": "Photograph the exact spot where the range, dryer, fireplace, grill, or heater will sit so the installer sees clearance and shutoff placement.",
+            "es": "Fotografíe el punto exacto donde irá la estufa, secadora, chimenea, asador o calentador para ubicar la válvula de corte."
+          }
+        },
+        {
+          "id": "routing_path_between_meter_and_spot",
+          "label": {
+            "en": "Path between meter and appliance",
+            "es": "Ruta entre el medidor y el equipo"
+          },
+          "ask": {
+            "en": "Show the basement joists, exterior wall, or backyard trench path connecting the meter/manifold to the destination.",
+            "es": "Muestre las vigas del sótano, muro exterior o ruta en el patio entre el medidor y el destino."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "estimated_gas_run_length_lf",
+          "label": {
+            "en": "Approximate pipe run distance from meter/manifold",
+            "es": "Distancia aproximada desde el medidor o colector"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Pace from the gas meter or main indoor gas pipe along the planned route to the new appliance spot.",
+            "es": "Estime en pies lineales la ruta desde el medidor o troncal principal de gas hasta el punto del nuevo equipo."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "btu_load_sizing_and_pipe_material_spec",
+          "public_text": {
+            "en": "Total connected household BTU load & longest-run pressure-drop sizing naming exact pipe material and diameter—Schedule 40 black iron steel, properly bonded corrugated stainless steel tubing (CSST), or outdoor underground polyethylene (PE) gas pipe with anodized transition risers",
+            "es": "Cálculo total de carga BTU del hogar y caída de presión especificando material y diámetro exacto: acero negro Cédula 40, tubería flexible inoxidable CSST con puesta a tierra o polietileno subterráneo PE con elevadores certificados"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "gas_appliance_and_fuel_type",
+          "source_ids": [
+            "epa_co_iaq",
+            "ready_gov_gas_safety"
+          ]
+        },
+        {
+          "id": "routing_trench_depth_tracer_and_811",
+          "public_text": {
+            "en": "Mandatory 811 underground utility locate prior to digging (MN DPS 811), OSHA safe trenching to code-required burial depth (typically >=18 inches for underground PE gas piping with yellow warning tape and continuous copper tracer wire), and proper indoor support hangers & nail-plate stud protection",
+            "es": "Localización subterránea obligatoria 811 antes de excavar, zanjeo seguro OSHA a la profundidad exigida por código (con cinta amarilla de advertencia y alambre trazador continuo en tramos enterrados) y soportes/placas protectoras en interiores"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "gas_routing_indoor_or_buried",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "shutoff_valve_sediment_trap_and_pressure_test",
+          "public_text": {
+            "en": "Accessible quarter-turn appliance shutoff valve, sediment trap (drip leg) where required by local fuel-gas code, appliance connector hookup (when included), certified pressure-gauge/manometer leak hold test witnessed by inspector, and CO/combustion safety check (EPA CO / Ready.gov)",
+            "es": "Llave de corte de cuarto de vuelta accesible, trampa de sedimentos donde lo exija el código local, conexión del equipo cuando se incluya, prueba manométrica de hermeticidad ante inspector y verificación segura de combustión (EPA / Ready.gov)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "gas_hookup_and_access_status",
+          "source_ids": [
+            "ready_gov_gas_safety",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "permits_inspection_and_piping_warranty",
+          "public_text": {
+            "en": "Local fuel-gas/plumbing permit and municipal pressure-test inspection sign-off, explicit drywall/trench-backfill restoration boundaries, and written workmanship warranty covering joints, fittings, and valves (16 CFR Part 701)",
+            "es": "Permiso municipal de gas/plomería con inspección de prueba de presión, límites claros de resane de muros o zanjas y garantía escrita de mano de obra sobre uniones, conexiones y válvulas (16 CFR Parte 701)"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "gas_appliance_and_fuel_type",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "gas_appliance_and_fuel_type",
+          "label": {
+            "en": "Appliance and gas fuel type",
+            "es": "Equipo a alimentar y tipo de gas"
+          },
+          "ask": {
+            "en": "What appliance are you running gas to (kitchen range, dryer, fireplace, outdoor grill/fire pit, pool heater, tankless water heater, or standby generator), and is your home on natural gas or propane?",
+            "es": "¿Qué equipo alimentará la línea de gas (estufa, secadora, chimenea, asador/fogatero exterior, calentador de piscina, calentador de paso o generador) y usa gas natural o propano?"
+          },
+          "why_public": {
+            "en": "High-BTU appliances like pool heaters, tankless water heaters, and whole-house generators require much larger pipe diameters and sometimes meter capacity upgrades compared to a kitchen range or grill.",
+            "es": "Equipos de alto consumo BTU como calentadores de piscina, tankless o generadores requieren diámetros mayores y revisión de capacidad del medidor."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Natural gas - indoor kitchen range, dryer, or fireplace",
+                "es": "Gas natural - estufa, secadora o chimenea interior"
+              },
+              {
+                "en": "Natural gas - outdoor BBQ grill, fire pit, or patio heater",
+                "es": "Gas natural - asador exterior, fogatero o calefactor"
+              },
+              {
+                "en": "Natural gas - high-BTU pool heater, tankless, or generator",
+                "es": "Gas natural - calentador de piscina, tankless o generador"
+              },
+              {
+                "en": "Propane tank tie-in (indoor or outdoor appliance)",
+                "es": "Conexión a tanque de gas propano (interior o exterior)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "ready_gov_gas_safety",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "gas_routing_indoor_or_buried",
+          "label": {
+            "en": "Indoor piping vs underground trench",
+            "es": "Recorrido interior o zanja subterránea"
+          },
+          "ask": {
+            "en": "Will the new gas line run indoors (through open basement/crawlspace/attic or finished walls) or underground across the yard to an outdoor patio or detached structure?",
+            "es": "¿La nueva línea correrá por interiores (sótano abierto, espacio bajo piso, ático o muros terminados) o enterrada en zanja por el patio hacia un área exterior?"
+          },
+          "why_public": {
+            "en": "Underground yard runs require 811 locates, deep trenching, yellow PE pipe with tracer wire, and risers, whereas open basement runs route faster in black iron or bonded CSST.",
+            "es": "Las líneas enterradas requieren localización 811, zanjeo profundo, tubería PE con alambre trazador y elevadores, mientras sótanos abiertos facilitan acero negro o CSST."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Indoor through open basement, crawlspace, or attic",
+                "es": "Interior por sótano abierto, espacio bajo piso o ático"
+              },
+              {
+                "en": "Indoor through finished drywall ceilings or walls",
+                "es": "Interior atravesando muros o plafones terminados"
+              },
+              {
+                "en": "Underground yard trench to grill, fire pit, or pool pad",
+                "es": "Zanja subterránea por patio hacia asador, fogatero o piscina"
+              },
+              {
+                "en": "Exterior wall-mounted run from gas meter",
+                "es": "Recorrido exterior sobre muro desde el medidor"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "gas_hookup_and_access_status",
+          "label": {
+            "en": "Stub-out only vs full appliance hookup",
+            "es": "Solo salida con llave o conexión final"
+          },
+          "ask": {
+            "en": "Do you need a capped gas stub-out with shutoff valve ready for future installation, or full final appliance connection and leak/ignition check?",
+            "es": "¿Necesita solo dejar la salida con llave de corte lista para instalación futura o conexión final del equipo y prueba completa de hermeticidad?"
+          },
+          "why_public": {
+            "en": "Clarifying stub-out vs final appliance hookup (plus quick-disconnect fittings for patio grills) ensures every quote includes the exact valves and flex connectors needed.",
+            "es": "Definir si es solo salida con válvula o conexión final del equipo (o acople rápido para asador) asegura presupuestos comparables."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full line install + final appliance hookup & test",
+                "es": "Instalación de línea + conexión final del equipo y prueba"
+              },
+              {
+                "en": "Gas stub-out with shutoff valve/quick-disconnect only",
+                "es": "Solo salida con llave de corte o acople rápido"
+              },
+              {
+                "en": "Replacing/relocating an existing gas line",
+                "es": "Reemplazo o reubicación de una línea de gas existente"
+              },
+              {
+                "en": "Emergency leak check - note: evacuate & call utility if smelling gas",
+                "es": "Revisión por sospecha - si huele a gas evacue y llame a emergencias"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "ready_gov_gas_safety",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hardscape_or_meter_distance",
+          "label": {
+            "en": "Hardscape crossings and meter proximity",
+            "es": "Cruces de concreto y distancia al medidor"
+          },
+          "ask": {
+            "en": "Is the outdoor path open lawn/soil, or must the gas line bore beneath a concrete patio, driveway, or walkway - and is your gas meter accessible?",
+            "es": "¿La ruta exterior es jardín abierto o debe cruzar por debajo de un patio, cochera o banqueta de concreto, y su medidor de gas está accesible?"
+          },
+          "why_public": {
+            "en": "Boring under concrete slabs or coordinating a gas utility meter upgrade adds equipment and scheduling lead time.",
+            "es": "Cruzar bajo losas de concreto o coordinar ampliación de medidor con la compañía de gas agrega equipo y tiempo de programación."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Short straightforward indoor or open-lawn run",
+                "es": "Recorrido corto directo en interior o jardín abierto"
+              },
+              {
+                "en": "Long run across house or yard",
+                "es": "Recorrido largo cruzando casa o patio"
+              },
+              {
+                "en": "Must cross beneath concrete patio, walkway, or driveway",
+                "es": "Debe cruzar por debajo de concreto o cochera"
+              },
+              {
+                "en": "Unsure where tie-in manifold is located",
+                "es": "No estoy seguro dónde está la toma de conexión"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "utility_meter_upgrade_and_drywall_finish",
+          "public_text": {
+            "en": "Gas-utility meter/regulator capacity upgrades, drywall/plaster patching & painting after interior chases, and cutting/patching concrete patios or pavers unless itemized",
+            "es": "Ampliación de medidor o regulador por la compañía de gas, resane/pintura de tablaroca tras accesos interiores y corte/resane de concreto o adoquines, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will you verify total household BTU capacity against my current gas meter before sizing the branch, and is the municipal pressure-test permit included?",
+            "es": "¿Verificarán la capacidad total en BTU respecto a mi medidor actual antes de dimensionar e incluyen el permiso y prueba de presión municipal?"
+          },
+          "source_ids": [
+            "ready_gov_gas_safety",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "appliance_purchase_and_propane_conversion",
+          "public_text": {
+            "en": "Purchasing the grill/range/heater itself, LP-to-NG orifice conversion kits, and heavy rock excavation or private sprinkler repairs unless separately quoted",
+            "es": "Compra del equipo (asador/estufa/calentador), kits de conversión de gas propano a natural y excavación en roca o reparación de líneas privadas de riego, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "If using CSST indoors, is code-compliant electrical bonding included—and for buried yard runs, are tracer wire and anodized steel risers included?",
+            "es": "Si usan tubería CSST en interiores, ¿incluyen puesta a tierra conforme a norma, y en tramos enterrados incluyen alambre trazador y elevadores?"
+          },
+          "source_ids": [
+            "epa_co_iaq",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "ready_gov_gas_safety",
+          "title": "Ready.gov (FEMA): Utility & Natural Gas Safety Skills",
+          "publisher": "",
+          "url": "https://www.ready.gov/safety-skills",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide's Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_trenching_excavation",
+          "title": "OSHA: Trenching and Excavation Safety",
+          "publisher": "",
+          "url": "https://www.osha.gov/trenching-excavation",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "gutter.repair",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -21585,6 +22050,500 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "home_addition.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "home-addition-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "ground_floor_turnkey_room_or_suite_addition",
+          "label": {
+            "en": "Ground-Floor Turnkey Room / Primary Suite Addition (Slab, Crawlspace, or Basement)",
+            "es": "Ampliación llave en mano en planta baja (cuarto o recámara principal)"
+          },
+          "description": {
+            "en": "Full design-build or build-from-plans ground-floor expansion including engineered footings/foundation, structural wall tie-in, matched roof & exterior cladding, MEP systems, and interior finishes ready for occupancy.",
+            "es": "Ampliación completa en planta baja con cimentación estructural, enlace de muros y techo igualados, redes eléctricas/HVAC/plomería y acabados interiores listos para habitar."
+          },
+          "key_specs": [
+            "Itemizes design/engineering, foundation, framing/roof tie-in, MEP systems, and finish allowances",
+            "Continuous thermal/air-sealing envelope meeting local DOE energy codes",
+            "All rough-in and final municipal building/MEP inspections included"
+          ],
+          "best_for": {
+            "en": "Adding primary bedrooms, family rooms, expanded kitchens, or multi-generational suites on lots with yard setback room",
+            "es": "Agregar recámara principal, sala familiar o cocina ampliada en terrenos con espacio disponible"
+          },
+          "source_ids": [
+            "doe_energy_codes",
+            "energystar_seal_insulate",
+            "cpsc_pub_5133_afci_gfci_pdf"
+          ]
+        },
+        {
+          "id": "second_story_or_over_garage_addition",
+          "label": {
+            "en": "Upper-Story / Over-Garage Structural Addition",
+            "es": "Ampliación en segundo piso o sobre el garaje"
+          },
+          "description": {
+            "en": "Vertical expansion engineered to verify and reinforce existing garage/first-floor footings, headers, and shear walls, adding new stair access, framed second-story rooms, matched roofline, and upgraded MEP capacity.",
+            "es": "Ampliación vertical con verificación y refuerzo estructural de cimientos y trabes existentes, escalera nueva, habitaciones superiores, techo integrado y ampliación de instalaciones."
+          },
+          "key_specs": [
+            "Mandatory structural-engineer footing & load-path verification before framing",
+            "Includes weatherproofing plan while existing roof is opened",
+            "Hardwired interconnected smoke & CO alarms across new and existing levels (USFA / EPA)"
+          ],
+          "best_for": {
+            "en": "Tight urban/suburban lots where zoning setbacks prevent expanding outward",
+            "es": "Terrenos con espacio reducido donde no es posible crecer hacia el patio"
+          },
+          "source_ids": [
+            "doe_energy_codes",
+            "usfa_smoke_alarms_home",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "dried_in_structural_shell_addition",
+          "label": {
+            "en": "Weather-Tight Dried-In Structural Shell Addition (Foundation + Framing + Roof + Exterior)",
+            "es": "Obra gris hermética (cimentación, estructura, techo, ventanas y fachada)"
+          },
+          "description": {
+            "en": "General structural construction through foundation, framing, roof tie-in, windows/exterior doors, and siding/weather barrier—leaving interior trades/finishes clearly phased or separate.",
+            "es": "Construcción completa hasta estructura hermética con cimentación, techo enlazado, ventanas y recubrimiento exterior, separando claramente las etapas de acabados interiores."
+          },
+          "key_specs": [
+            "Defines exact inspection handoff milestone (foundation, framing, and weather-barrier sign-offs)",
+            "Clarifies temporary structural protection and MEP rough-in boundaries upfront",
+            "Written structural & roof-tie-in workmanship warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Phased budgets or homeowners coordinating specialized interior cabinetry/finish trades",
+            "es": "Proyectos por etapas o propietarios que gestionan acabados interiores por separado"
+          },
+          "source_ids": [
+            "energystar_seal_insulate",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From the ground only (never climb a ladder or roof), walk outside filming the wall and roofline where the addition attaches, pan across yard setbacks and driveway access, then step inside to show the connecting room wall and closed main electrical panel.",
+          "es": "Únicamente desde el suelo (nunca suba a escaleras ni techos), grabe el muro exterior y techo donde se unirá la ampliación, muestre el patio y acceso vehicular, y adentro grabe el muro de unión y el tablero eléctrico cerrado."
+        },
+        "why_pro_needs_these": {
+          "en": "Builders assess roofline complexity, foundation elevation, tree/utility obstacles, and truck access before estimating design and construction scope.",
+          "es": "Los constructores evalúan complejidad de techado, desniveles de cimentación, obstáculos y acceso de obra antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "exterior_tiein_wall_and_yard",
+          "label": {
+            "en": "Exterior wall and build footprint",
+            "es": "Muro de unión y espacio exterior"
+          },
+          "ask": {
+            "en": "From the ground only (never climb onto the roof or a ladder), photograph the exterior wall, roofline, and yard area where the addition will connect.",
+            "es": "Únicamente desde el suelo (nunca suba al techo ni a una escalera), fotografíe el muro exterior, la línea del techo y el patio donde se conectará la ampliación."
+          }
+        },
+        {
+          "id": "interior_breakthrough_wall",
+          "label": {
+            "en": "Interior wall where rooms connect",
+            "es": "Muro interior de conexión"
+          },
+          "ask": {
+            "en": "Photograph the interior room wall where the doorway or structural opening will join the new addition.",
+            "es": "Fotografíe el muro interior donde se abrirá la puerta o claro estructural hacia la ampliación."
+          }
+        },
+        {
+          "id": "closed_panel_and_equipment_access",
+          "label": {
+            "en": "Closed main panel and yard access",
+            "es": "Tablero eléctrico cerrado y acceso"
+          },
+          "ask": {
+            "en": "With the electrical panel cover strictly closed (never open covers or touch wiring), photograph the outside of your main panel plus the driveway/side-yard construction access.",
+            "es": "Con la cubierta del tablero eléctrico estrictamente cerrada (nunca abra cubiertas ni toque cables), fotografíe el exterior del tablero principal y el acceso vehicular de obra."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "planned_addition_sqft",
+          "label": {
+            "en": "Target addition floor area",
+            "es": "Área prevista de la ampliación"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Multiply planned exterior length × width in feet (e.g., 16 × 20 ft = 320 sq ft).",
+            "es": "Multiplique el largo por el ancho previsto en pies (p. ej., 16 × 20 pies = 320 pies²)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "stamped_plans_setbacks_and_foundation_tie",
+          "public_text": {
+            "en": "Explicit ownership of architectural & structural-engineered drawings, zoning setback/lot-coverage verification, municipal building permits, 811 underground locate (MN DPS 811), and engineered foundation/footing tie-in (slab, crawlspace, or basement) matched to existing floor elevation",
+            "es": "Responsabilidad explícita de planos arquitectónicos y estructurales, verificación de remetimientos y zonificación, permisos municipales, localización subterránea 811 y cimentación estructural (losa, sótano o plataforma) nivelada con el piso existente"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "addition_type_and_plans_status",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "framing_roof_tiein_and_weather_envelope",
+          "public_text": {
+            "en": "Structural framing and load-bearing beam/header tie-in to the existing house, weather-tight roof valley/ridge flashing integration, exterior siding/brick/window matching, and continuous air-sealed thermal envelope meeting local energy codes (DOE Energy Codes / ENERGY STAR)",
+            "es": "Estructura y trabes de carga enlazadas a la casa existente, empalme hermético de techo y tapajuntas, igualación de fachada/ventanas y envolvente térmica sellada conforme al código energético local (DOE / ENERGY STAR)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "roof_tiein_and_exterior_match",
+          "source_ids": [
+            "doe_energy_codes",
+            "energystar_seal_insulate"
+          ]
+        },
+        {
+          "id": "mep_tieins_alarms_and_interior_finishes",
+          "public_text": {
+            "en": "Mechanical, electrical, and plumbing tie-ins: HVAC load check (duct extension vs dedicated mini-split), AFCI/GFCI protected copper circuits (CPSC Pub. 5133 / OSHA Electrical), hardwired interconnected smoke & CO alarms (USFA / EPA CO), drywall/flooring/trim blending, and all rough/final municipal inspections",
+            "es": "Conexiones mecánicas, eléctricas y de plomería: cálculo HVAC (extensión de ductos o minisplit dedicado), circuitos protegidos AFCI/GFCI (CPSC Pub. 5133 / OSHA), detectores cableados de humo y monóxido (USFA / EPA), acabados integrados e inspecciones municipales"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "mep_plumbing_and_hvac_scope",
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards",
+            "usfa_smoke_alarms_home",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "draw_schedule_allowances_and_warranty",
+          "public_text": {
+            "en": "Itemized finish-allowance table (windows, flooring, cabinetry, tile, fixtures), milestone draw schedule tied to passed municipal inspections, written change-order terms, and separate structural/roof-tie-in/workmanship warranty (16 CFR Part 701)",
+            "es": "Tabla detallada de asignaciones de acabados (ventanas, pisos, muebles, cancelería), calendario de pagos vinculado a inspecciones aprobadas, órdenes de cambio escritas y garantía estructural y de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "addition_type_and_plans_status",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "addition_type_and_plans_status",
+          "label": {
+            "en": "Addition type and architectural plans",
+            "es": "Tipo de ampliación y planos"
+          },
+          "ask": {
+            "en": "What kind of home addition are you building (bump-out room, primary bedroom suite, kitchen expansion, or upper-story addition), and do you already have stamped architectural plans?",
+            "es": "¿Qué tipo de ampliación construirá (extensión de cuarto, recámara principal con baño, ampliación de cocina o segundo piso) y ya cuenta con planos arquitectónicos sellados?"
+          },
+          "why_public": {
+            "en": "Ground-floor bump-outs need new footings and roof tie-ins, while upper-story additions require structural engineering checks on existing walls and footings.",
+            "es": "Las ampliaciones en planta baja requieren cimentación nueva y empate de techo, mientras un segundo piso exige revisión estructural de muros y cimientos actuales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Ground-floor room or suite addition - need design-build plans",
+                "es": "Ampliación en planta baja - necesito diseño y planos"
+              },
+              {
+                "en": "Ground-floor addition - already have permit-ready plans",
+                "es": "Ampliación en planta baja - ya tengo planos listos"
+              },
+              {
+                "en": "Upper-story or over-garage addition",
+                "es": "Ampliación en piso superior o sobre el garaje"
+              },
+              {
+                "en": "Kitchen or family-room bump-out with structural wall removal",
+                "es": "Extensión de cocina o sala abriendo muro estructural"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "doe_energy_codes",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "roof_tiein_and_exterior_match",
+          "label": {
+            "en": "Foundation style and exterior matching",
+            "es": "Cimentación e igualación exterior"
+          },
+          "ask": {
+            "en": "Should the addition sit on a concrete slab, crawlspace, or full basement, and must the roof shingles/metal and exterior siding or brick match your existing home?",
+            "es": "¿La ampliación irá sobre losa de concreto, espacio bajo piso o sótano completo, y el techo y fachada exterior deben igualar exactamente a la casa actual?"
+          },
+          "why_public": {
+            "en": "Full basements, brick/stone veneer matching, and complex roof valley tie-ins materially change foundation and exterior trade scope.",
+            "es": "Excavar sótano completo, igualar ladrillo/piedra y empatar techos complejos cambian de forma importante el alcance estructural y exterior."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Concrete slab or crawlspace - match existing siding & roof",
+                "es": "Losa o espacio bajo piso - igualar fachada y techo"
+              },
+              {
+                "en": "Full basement foundation matching existing home",
+                "es": "Cimentación con sótano completo"
+              },
+              {
+                "en": "Brick, stone, or stucco exterior matching required",
+                "es": "Requiere igualación de ladrillo, piedra o estuco"
+              },
+              {
+                "en": "Modern contrasting exterior finish (open to design options)",
+                "es": "Acabado exterior moderno contrastante"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "energystar_seal_insulate",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "mep_plumbing_and_hvac_scope",
+          "label": {
+            "en": "Plumbing, kitchen, and HVAC needs",
+            "es": "Plomería, cocina y climatización HVAC"
+          },
+          "ask": {
+            "en": "Does the new space include wet plumbing (bathroom, laundry, or kitchen) and will it extend existing HVAC ducts or add a dedicated mini-split zone?",
+            "es": "¿El nuevo espacio incluirá plomería (baño, lavandería o cocina) y extenderá los ductos HVAC actuales o añadirá un minisplit dedicado?"
+          },
+          "why_public": {
+            "en": "Adding bathrooms or kitchens triggers sewer-slope/venting and water-heater checks, and older HVAC units often lack spare capacity for large additions.",
+            "es": "Agregar baños o cocina exige drenaje sanitario y ventilación, y equipos HVAC existentes a menudo no alcanzan para enfriar o calentar una ampliación grande."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Dry living/bedroom space - extend HVAC or add mini-split",
+                "es": "Cuarto/sala sin plomería - extender HVAC o minisplit"
+              },
+              {
+                "en": "Includes new full bathroom or laundry room",
+                "es": "Incluye baño completo o cuarto de lavandería nuevo"
+              },
+              {
+                "en": "Includes kitchen expansion or wet bar plumbing",
+                "es": "Incluye ampliación de cocina o barra húmeda"
+              },
+              {
+                "en": "Need builder to evaluate HVAC & electrical panel capacity",
+                "es": "Necesito que evalúen capacidad HVAC y eléctrica"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "occupancy_and_finish_level",
+          "label": {
+            "en": "Living onsite and finish tier",
+            "es": "Ocupación durante obra y acabados"
+          },
+          "ask": {
+            "en": "Will your family live in the main house during construction (needing temporary dust walls), and what interior finish level do you want?",
+            "es": "¿Su familia vivirá en la casa durante la obra (requiriendo barreras temporales de polvo) y qué nivel de acabados interiores desea?"
+          },
+          "why_public": {
+            "en": "Occupied additions require temporary weather/dust barrier walls until breakthrough day, and finish allowances explain major bid spread.",
+            "es": "Construir con la casa habitada requiere muros temporales contra polvo y clima hasta el día de conexión, y los acabados definen gran parte del presupuesto."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Living onsite - builder-grade / mid-range finishes",
+                "es": "Viviendo en casa - acabados gama media"
+              },
+              {
+                "en": "Living onsite - custom architectural finishes",
+                "es": "Viviendo en casa - acabados a medida"
+              },
+              {
+                "en": "Home vacant during construction",
+                "es": "Casa deshabitada durante la construcción"
+              },
+              {
+                "en": "Weather-tight dried-in shell only (owner finishes interior)",
+                "es": "Solo obra gris hermética (acabados por mi cuenta)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "landscaping_septic_and_boundary_survey",
+          "public_text": {
+            "en": "Property-line boundary surveys, septic-system capacity expansion (if adding bedrooms on septic), municipal impact fees, and final landscaping/fencing restoration unless itemized",
+            "es": "Levantamientos topográficos de lindero, ampliación de fosa séptica si se agregan recámaras, derechos de impacto municipal y jardinería/cercas finales, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are stamped structural drawings, energy calculations, temporary dust barriers, and roof-valley flashing included in your fixed scope?",
+            "es": "¿Su alcance fijo incluye planos estructurales sellados, cálculo energético, barreras temporales de polvo y empalme completo de techado?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "doe_energy_codes"
+          ]
+        },
+        {
+          "id": "existing_home_code_upgrades_and_decor",
+          "public_text": {
+            "en": "Upgrading unrelated existing-home electrical/plumbing systems (unless mandated by local code trigger), whole-house repainting/re-roofing beyond the tie-in plane, and window treatments/decor",
+            "es": "Actualización de sistemas existentes no relacionados (salvo exigencia local), pintura o retejado de toda la casa fuera de la unión y cortinas/decoración"
+          },
+          "ask_bidder": {
+            "en": "How are finish allowances tracked if I pick upgraded tile/windows, and what are your separate structural and workmanship warranty lengths?",
+            "es": "¿Cómo se ajustan las asignaciones si elijo acabados superiores y qué duración tienen sus garantías estructural y de mano de obra?"
+          },
+          "source_ids": [
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "doe_energy_codes",
+          "title": "US DOE Building Energy Codes Program",
+          "publisher": "",
+          "url": "https://www.energycodes.gov/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "energystar_seal_insulate",
+          "title": "ENERGY STAR (US EPA): Seal and Insulate with ENERGY STAR",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/seal_insulate",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "usfa_smoke_alarms_home",
+          "title": "US Fire Administration (FEMA): Smoke Alarms & Residential Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide's Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cpsc_pub_5133_afci_gfci_pdf",
+          "title": "US Consumer Product Safety Commission (CPSC Pub. 5133): Preventing Home Fires — Arc Fault Circuit Interrupters (AFCIs) & GFCIs",
+          "publisher": "",
+          "url": "https://www.cpsc.gov/s3fs-public/5133.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_trenching_excavation",
+          "title": "OSHA: Trenching and Excavation Safety",
+          "publisher": "",
+          "url": "https://www.osha.gov/trenching-excavation",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -28469,6 +29428,470 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "paver_patio.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "paver-patio-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "traditional_concrete_pavers_compacted_base",
+          "label": {
+            "en": "Interlocking Concrete Pavers over Geotextile, Compacted Crushed Base & Polymeric Sand",
+            "es": "Adoquín entrelazado de concreto sobre geotextil, base compactada y arena polimérica"
+          },
+          "description": {
+            "en": "Excavated subgrade lined with non-woven geotextile, 4–6+ inches of compacted dense-graded aggregate base, 1-inch screeded coarse sand bed, >=60mm architectural concrete pavers with soldier-course border, rigid perimeter edging, and activated polymeric joint sand.",
+            "es": "Subrasante excavada con geotextil no tejido, 4–6+ pulgadas de base triturada compactada, cama nivelada de arena gruesa, adoquines arquitectónicos >=60 mm con borde perimetral, confinamiento rígido y arena polimérica."
+          },
+          "key_specs": [
+            "Freeze-thaw resilient modular pavers repair easily without cracking like poured slabs",
+            "Specifies exact base depth, paver manufacturer/thickness, rigid edging, and polymeric sand",
+            "Wet/HEPA silica dust control on perimeter cuts (OSHA)"
+          ],
+          "best_for": {
+            "en": "Most backyard patios, fire-pit lounges, and walkways seeking long-term durability and design variety",
+            "es": "Patios traseros, áreas de fogatero y andadores buscando durabilidad y gran variedad estética"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_silica_construction",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "permeable_interlocking_paver_system",
+          "label": {
+            "en": "Permeable Interlocking Concrete Pavers (PICP) over Open-Graded Drainage Stone Reservoir",
+            "es": "Adoquines permeables sobre base reservorio de grava graduada abierta"
+          },
+          "description": {
+            "en": "Stormwater-infiltrating patio built with geotextile separation, deeper clean washed open-graded crushed-stone reservoir (#2/#57 stone with zero fines), washed #8 bedding chip, permeable spacer-lug pavers, and clean chip joints allowing rainwater to soak straight through (EPA Soak Up the Rain).",
+            "es": "Patio de infiltración pluvial con geotextil, reservorio de grava lavada sin finos, cama de gravilla limpia y adoquines con juntas drenantes permitiendo absorción directa de lluvia (EPA)."
+          },
+          "key_specs": [
+            "Eliminates surface puddles and can satisfy strict municipal impervious-lot-coverage caps",
+            "Uses clean washed angular stone (#57/#8) instead of sand or dusty screenings",
+            "Discloses periodic joint-debris vacuuming to preserve infiltration rate"
+          ],
+          "best_for": {
+            "en": "Yards with strict impervious-surface zoning limits, heavy rain runoff, or eco-friendly drainage goals",
+            "es": "Terrenos con límite municipal de superficie impermeable o zonas con lluvias intensas"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "epa_soak_up_rain",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "natural_flagstone_or_travertine_patio",
+          "label": {
+            "en": "Natural Flagstone, Bluestone, or Travertine Patio (Dry-Laid Base or Mortared Concrete Bed)",
+            "es": "Patio de piedra laja natural, cantera o travertino (base seca o sobre firme)"
+          },
+          "description": {
+            "en": "Hand-selected natural stone slabs or tumbled travertine pavers installed either dry-laid on compacted open-graded aggregate (freeze-thaw climates) or wet-set on a poured reinforced concrete slab (frost-protected/pool surrounds).",
+            "es": "Piezas seleccionadas de piedra natural o travertino colocadas en seco sobre base compactada drenante o asentadas con mortero sobre firme de concreto armado."
+          },
+          "key_specs": [
+            "Cooler underfoot around sun-baked pool decks (especially light tumbled travertine)",
+            "Specifies stone thickness tolerance, joint material, and wet-set vs dry-laid base clearly",
+            "Includes wet saw silica dust control and positive drainage away from foundations"
+          ],
+          "best_for": {
+            "en": "Pool decks, upscale garden terraces, and organic architectural stonework",
+            "es": "Andadores de piscina, terrazas residenciales y patios de estética natural"
+          },
+          "source_ids": [
+            "osha_silica_construction",
+            "epa_soak_up_rain",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk around the planned patio area showing door step height, ground slope, nearby downspouts or A/C units, then walk out to the side-yard gate and driveway to show equipment and pallet access.",
+          "es": "Recorra el área prevista del patio mostrando la altura de la puerta, pendiente del terreno, bajantes y equipos cercanos, y luego muestre la puerta lateral y cochera para acceso de maquinaria y tarimas."
+        },
+        "why_pro_needs_these": {
+          "en": "Hardscape estimators verify excavation depth, gate clearance for compact loaders, downspout drainage conflicts, and step/wall elevation needs.",
+          "es": "Los instaladores confirman excavación, paso de maquinaria por la puerta lateral, drenaje de bajantes y altura de escalones o bordes."
+        }
+      },
+      "photos": [
+        {
+          "id": "backyard_patio_footprint_wide",
+          "label": {
+            "en": "Full planned patio area",
+            "es": "Vista amplia del área del patio"
+          },
+          "ask": {
+            "en": "Stand back to capture the entire planned patio space, the house door threshold height, and any slope across the yard.",
+            "es": "Retroceda para mostrar toda el área prevista del patio, la altura del umbral de la puerta y cualquier pendiente del jardín."
+          }
+        },
+        {
+          "id": "house_foundation_and_downspouts",
+          "label": {
+            "en": "House wall, threshold, and downspouts",
+            "es": "Muro de casa, umbral y bajantes"
+          },
+          "ask": {
+            "en": "Photograph where the patio will meet the house foundation, sliding door step, A/C condenser, and nearby roof downspouts.",
+            "es": "Fotografíe donde se unirá el patio con la casa, escalón de salida, condensadora de A/C y bajantes de lluvia cercanos."
+          }
+        },
+        {
+          "id": "side_gate_and_staging_access",
+          "label": {
+            "en": "Gate width and material drop area",
+            "es": "Ancho de puerta y zona de descarga"
+          },
+          "ask": {
+            "en": "Show the side-yard gate width and driveway space where paver pallets and crushed-stone deliveries can be staged.",
+            "es": "Muestre el ancho de la puerta lateral y espacio en cochera donde puedan descargarse las tarimas de adoquín y grava."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "planned_patio_area_sqft",
+          "label": {
+            "en": "Approximate patio area",
+            "es": "Área aproximada del patio"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure length × width of the planned patio footprint in feet (e.g., 15 × 20 ft = 300 sq ft).",
+            "es": "Mida el largo por el ancho previsto del patio en pies (p. ej., 15 × 20 pies = 300 pies²)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "excavation_geotextile_and_compacted_base",
+          "public_text": {
+            "en": "811 underground locate (MN DPS 811), full topsoil/sod excavation to proper frost/soil depth (typically 7–9+ inches total for pedestrian patios), non-woven geotextile separation fabric over native subgrade, compacted crushed-aggregate base (4–6+ inches compacted in thin lifts with plate compactor), and 1-inch screeded coarse bedding sand (or open-graded clean stone base for permeable pavers per EPA)",
+            "es": "Localización subterránea 811, excavación completa de capa vegetal a profundidad adecuada, tela geotextil no tejida sobre suelo firme, base de grava triturada compactada en capas (4–6+ pulgadas) y cama nivelada de arena gruesa (o base drenante abierta en adoquín permeable según EPA)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "paver_site_slope_and_existing",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "epa_soak_up_rain_permeable_pavement"
+          ]
+        },
+        {
+          "id": "paver_spec_edge_restraint_and_polymeric",
+          "public_text": {
+            "en": "Named paver brand/series, material, and thickness (typically >=60mm / 2-3/8 in concrete pavers, clay brick, or natural flagstone/travertine), wet/HEPA-controlled masonry saw cutting for tight borders (OSHA silica), rigid spiked/concrete edge restraint around the full perimeter, and plate-compacted polymeric joint sand activated cleanly to lock joints against weeds and washout",
+            "es": "Marca, serie, material y espesor exacto de adoquín (concreto >=60 mm, ladrillo o piedra natural), corte húmedo/HEPA contra polvo de sílice (OSHA), confinamiento rígido en todo el perímetro y arena polimérica vibrada y activada en juntas para evitar maleza y deslave"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "paver_material_and_features",
+          "source_ids": [
+            "osha_silica_construction",
+            "epa_soak_up_rain_permeable_pavement"
+          ]
+        },
+        {
+          "id": "drainage_grade_spoil_haul_and_cleanup",
+          "public_text": {
+            "en": "Laser-checked positive surface drainage slope (typically 1/8 to 1/4 inch per foot) pitching water away from house foundations and door thresholds (EPA Soak Up the Rain), full haul-away disposal of excavated spoils and old concrete/deck debris, and clean washdown",
+            "es": "Pendiente superficial positiva verificada con láser alejando el agua de la cimentación y umbrales de puertas (EPA), retiro total de tierra excavada y escombro y limpieza completa del jardín"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "paver_access_and_drainage",
+          "source_ids": [
+            "epa_soak_up_rain",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "settling_warranty_and_sealer_boundary",
+          "public_text": {
+            "en": "Explicit optional paver-sealer boundary (waiting for efflorescence cure if sealing), itemized add-ons (seat walls, steps, fire pit), and written workmanship warranty defining allowable settling/lippage limits and freeze/root exclusions (16 CFR Part 701)",
+            "es": "Definición clara de sellador opcional (respetando tiempo de curado contra eflorescencia), extras desglosados (bancas, escalones, fogatero) y garantía escrita contra hundimiento aclarando tolerancias y exclusiones (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "paver_material_and_features",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "paver_site_slope_and_existing",
+          "label": {
+            "en": "Current patio area and yard slope",
+            "es": "Estado actual del área y pendiente"
+          },
+          "ask": {
+            "en": "Is the planned patio area open flat lawn, sloped ground needing steps or a low retaining border, or replacing an old cracked concrete slab or wood deck?",
+            "es": "¿El área prevista es jardín plano, terreno inclinado que requiere escalones o muro bajo, o reemplaza una losa de concreto agrietada o deck de madera viejo?"
+          },
+          "why_public": {
+            "en": "Demolishing old concrete or building landing steps and retaining edges on sloped yards adds significant excavation and base-wall labor.",
+            "es": "Demoler concreto viejo o construir escalones y muros de contención en terrenos inclinados añade excavación y mano de obra considerable."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Flat open lawn or dirt - ready for excavation",
+                "es": "Jardín plano o tierra - listo para excavar"
+              },
+              {
+                "en": "Sloped yard needing steps or low retaining edge",
+                "es": "Terreno inclinado con escalones o borde de contención"
+              },
+              {
+                "en": "Demolish and haul away old concrete patio or wood deck",
+                "es": "Demoler y retirar patio de concreto o deck viejo"
+              },
+              {
+                "en": "Overlay pavers over sound existing concrete slab",
+                "es": "Colocar adoquín delgado sobre losa existente firme"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "epa_soak_up_rain"
+          ]
+        },
+        {
+          "id": "paver_material_and_features",
+          "label": {
+            "en": "Paver style and outdoor features",
+            "es": "Tipo de adoquín y elementos extra"
+          },
+          "ask": {
+            "en": "Which paving material do you prefer (interlocking concrete pavers, permeable stormwater pavers, natural stone/travertine, or clay brick), and do you want a built-in seat wall, fire pit, or steps?",
+            "es": "¿Qué material prefiere (adoquín de concreto, adoquín permeable, piedra natural/travertino o ladrillo) y desea incluir banca perimetral, fogatero o escalones?"
+          },
+          "why_public": {
+            "en": "Permeable pavers use deeper open-graded stone drainage reservoirs, natural stone needs selective hand-fitting, and seat walls/fire pits add structural masonry.",
+            "es": "Los adoquines permeables llevan base drenante de grava abierta, la piedra natural exige ajuste artesanal y bancas o fogateros añaden albañilería."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard interlocking concrete pavers with border",
+                "es": "Adoquín entrelazado de concreto con cenefa perimetral"
+              },
+              {
+                "en": "Permeable stormwater pavers (open-graded stone base)",
+                "es": "Adoquín permeable para infiltración pluvial"
+              },
+              {
+                "en": "Natural flagstone, bluestone, or travertine pavers",
+                "es": "Piedra laja natural, cantera o travertino"
+              },
+              {
+                "en": "Paver patio plus built-in seat wall, steps, or fire pit",
+                "es": "Patio de adoquín más banca, escalones o fogatero"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "osha_silica_construction"
+          ]
+        },
+        {
+          "id": "paver_access_and_drainage",
+          "label": {
+            "en": "Yard gate access and water drainage",
+            "es": "Acceso de maquinaria y drenaje"
+          },
+          "ask": {
+            "en": "Can a compact loader/bobcat reach the backyard through an open gate, and do roof downspouts or yard drainage currently empty across the patio footprint?",
+            "es": "¿Puede entrar maquinaria compacta por la puerta lateral del patio y actualmente caen bajantes de lluvia o escurrimientos sobre el área del patio?"
+          },
+          "why_public": {
+            "en": "Narrow gates require wheelbarrow hand-haul of tons of crushed stone and pavers, and roof downspouts under patios must be piped out to avoid base washout.",
+            "es": "Puertas angostas exigen acarreo manual con carretilla de toneladas de grava y adoquín, y los bajantes bajo el patio deben entubarse para evitar hundimientos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Wide gate access - dry level drainage path",
+                "es": "Acceso amplio - drenaje despejado"
+              },
+              {
+                "en": "Narrow side gate - compact or wheelbarrow access only",
+                "es": "Puerta lateral angosta - equipo compacto o carretilla"
+              },
+              {
+                "en": "Roof downspouts need underground pipe routing under patio",
+                "es": "Bajantes de techo requieren tubería bajo el patio"
+              },
+              {
+                "en": "Heavy clay soil or existing pooling near house",
+                "es": "Suelo arcilloso o encharcamiento actual cerca de casa"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_soak_up_rain",
+            "epa_soak_up_rain_permeable_pavement"
+          ]
+        },
+        {
+          "id": "paver_sealing_and_lighting_options",
+          "label": {
+            "en": "Optional sealing and low-voltage lighting",
+            "es": "Sellador y luces de bajo voltaje"
+          },
+          "ask": {
+            "en": "Do you want the base patio installation only, or optional add-ons like breathable paver sealing, step/seat-wall lighting, or adjacent walkway tie-in?",
+            "es": "¿Desea únicamente la instalación base del patio o incluir opcionalmente sellador transpirable, luces de bajo voltaje en escalones o andador conectado?"
+          },
+          "why_public": {
+            "en": "Running low-voltage lighting conduit underneath pavers during base prep is inexpensive compared to lifting finished pavers afterward.",
+            "es": "Dejar ductos de iluminación de bajo voltaje durante la preparación de base es mucho más económico que levantar adoquines después."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Paver patio installation only (polymeric sand included)",
+                "es": "Solo instalación de patio (arena polimérica incluida)"
+              },
+              {
+                "en": "Include breathable paver sealer (after cure period)",
+                "es": "Incluir sellador transpirable (tras curado)"
+              },
+              {
+                "en": "Include low-voltage step/seat-wall lighting conduit",
+                "es": "Incluir iluminación de bajo voltaje en escalones/banca"
+              },
+              {
+                "en": "Include connecting paver walkway to driveway/gate",
+                "es": "Incluir andador de adoquín hacia cochera o puerta"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "sprinkler_relocation_lighting_and_sod",
+          "public_text": {
+            "en": "Relocating private underground sprinkler heads/lines, gas lines for built-in grills/fire pits, electrical outlets, and broad surrounding lawn sod/landscaping repair beyond patio edges unless itemized",
+            "es": "Reubicación de tuberías privadas de riego, líneas de gas para asadores/fogateros, contactos eléctricos y reposición extensa de césped fuera del perímetro, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "How many inches of compacted crushed-stone base and geotextile fabric are included, and do you use rigid spiked edge restraints plus polymeric joint sand?",
+            "es": "¿Cuántas pulgadas de base compactada de grava y tela geotextil incluyen, y colocan confinamiento rígido perimetral más arena polimérica?"
+          },
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "impervious_lot_permits_and_efflorescence",
+          "public_text": {
+            "en": "Municipal impervious-coverage zoning variances/HOA fees (if lot coverage limits apply) and natural mineral efflorescence (temporary white haze on new concrete pavers)",
+            "es": "Trámites municipales por límite de superficie impermeable o cuotas de condominio (HOA) y eflorescencia mineral natural temporal en adoquines nuevos"
+          },
+          "ask_bidder": {
+            "en": "What is your settling and edge-separation workmanship warranty duration, and how will roof downspouts near the patio be routed?",
+            "es": "¿Cuál es la duración de su garantía contra hundimientos o separación de bordes y cómo manejarán los bajantes de lluvia cercanos?"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_permeable_pavement",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_soak_up_rain_permeable_pavement",
+          "title": "US EPA Soak Up the Rain: Permeable Pavement & Interlocking Paver Drainage",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-permeable-pavement",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain",
+          "title": "US EPA: Soak Up the Rain Stormwater Management Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -36971,6 +38394,482 @@
           "title": "California CSLB: Contracts and Binding Agreements",
           "publisher": "",
           "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "solar_battery.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "solar-battery-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "essential_load_single_battery_backup",
+          "label": {
+            "en": "Single-Unit Home Battery (~10–15 kWh) + Dedicated Critical-Load Subpanel",
+            "es": "Batería residencial individual (~10–15 kWh) + subtablero de cargas críticas"
+          },
+          "description": {
+            "en": "UL 9540 listed lithium-iron-phosphate (LFP) or lithium-ion battery paired with a dedicated critical-load backup subpanel keeping refrigerators, lighting, Wi-Fi, medical devices, furnace blower, and sump pump running seamlessly during grid outages and evening peak-rate hours.",
+            "es": "Batería certificada UL 9540 acoplada a un subtablero dedicado de cargas críticas para mantener refrigerador, iluminación, Wi-Fi, equipos médicos y bomba de sótano durante apagones y horarios pico."
+          },
+          "key_specs": [
+            "Lower upfront equipment count than whole-home stacked batteries",
+            "Lists every individual circuit relocated into the critical-load subpanel in writing",
+            "Includes anti-islanding automatic switchover, permits, and live outage test"
+          ],
+          "best_for": {
+            "en": "Essential outage resilience and evening Time-of-Use savings without backing up central A/C",
+            "es": "Respaldo de circuitos esenciales y ahorro nocturno sin respaldar aire acondicionado central"
+          },
+          "source_ids": [
+            "usfa_lithium_ion_battery_safety",
+            "doe_solar_inverters_grid",
+            "ready_gov_power_outages_generators"
+          ]
+        },
+        {
+          "id": "whole_home_stacked_battery_and_smart_mid",
+          "label": {
+            "en": "Whole-Home Multi-Battery Bank (~25–40+ kWh) + Automatic Transfer Switch / Smart Load Panel",
+            "es": "Banco multibatería para toda la casa (~25–40+ kWh) + transferencia automática inteligente"
+          },
+          "description": {
+            "en": "Stacked UL 9540 battery enclosures delivering high continuous and surge kW output paired with a whole-home microgrid interconnect device (MID) and optional smart load shedding to automatically pause non-essential 240V loads when battery state-of-charge drops.",
+            "es": "Varias baterías certificadas UL 9540 con alta potencia continua y pico, interruptor automático de transferencia para toda la casa y gestión inteligente de cargas pesadas."
+          },
+          "key_specs": [
+            "Handles heavy startup loads (A/C, heat pump, well pump) with confirmed surge-kW / soft-start spec",
+            "Verify local fire-code kWh aggregation & spacing limits (typically per fire-zone/wall)",
+            "Written cycle/capacity retention and workmanship warranties (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Whole-home blackout backup, off-grid-capable solar recharge, and multi-day storm resilience",
+            "es": "Respaldo total de la vivienda con recarga solar durante apagones prolongados"
+          },
+          "source_ids": [
+            "usfa_lithium_ion_battery_safety",
+            "doe_solar_homeowners_guide",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "dc_coupled_hybrid_solar_plus_storage",
+          "label": {
+            "en": "DC-Coupled Hybrid Inverter + Modular Battery Storage (New Solar or Inverter Upgrade)",
+            "es": "Inversor híbrido acoplado en CD + almacenamiento modular (solar nuevo o actualización)"
+          },
+          "description": {
+            "en": "Single hybrid inverter managing solar PV strings, modular battery blocks, grid export limits, and automatic backup switchover with fewer DC-to-AC conversion losses.",
+            "es": "Inversor híbrido único administrando paneles solares, módulos de batería, límites de inyección a red y respaldo automático con menos pérdidas por conversión."
+          },
+          "key_specs": [
+            "Higher round-trip solar-to-battery charging efficiency than AC-coupled retrofits",
+            "Clean single-app monitoring for solar generation, home consumption, and battery reserve",
+            "Full electrical/fire permitting and utility interconnection approval included"
+          ],
+          "best_for": {
+            "en": "New solar-plus-storage installations or replacing an aging central string inverter",
+            "es": "Instalaciones nuevas de solar más batería o reemplazo de inversor central antiguo"
+          },
+          "source_ids": [
+            "doe_solar_homeowners_guide",
+            "doe_solar_inverters_grid",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "With all electrical panel and solar inverter covers strictly closed (never open covers or touch wiring), film the outside of your main electrical panel and utility meter, pan along the planned garage or exterior battery wall showing clearances and vehicle paths, and show any existing closed solar equipment.",
+          "es": "Con todas las cubiertas de tableros e inversores estrictamente cerradas (nunca abra puertas ni toque cables), grabe el exterior del tablero principal y medidor, enfoque el muro previsto para baterías mostrando distancias y paso vehicular, y cualquier equipo solar existente cerrado."
+        },
+        "why_pro_needs_these": {
+          "en": "Storage engineers confirm wall spacing for fire codes, vehicle-bollard needs, conduit routing to the main panel, and compatibility with existing solar hardware.",
+          "es": "Los ingenieros confirman separaciones de código contra incendio, necesidad de bolardos, ruta eléctrica al tablero principal y compatibilidad solar."
+        }
+      },
+      "photos": [
+        {
+          "id": "closed_main_panel_and_meter_exterior",
+          "label": {
+            "en": "Closed main panel and utility meter",
+            "es": "Tablero principal cerrado y medidor"
+          },
+          "ask": {
+            "en": "With all electrical panel and disconnect covers strictly closed (never open panel doors or touch live components), photograph the outside of your main electrical panel and utility meter.",
+            "es": "Con todas las cubiertas de tableros y desconectadores estrictamente cerradas (nunca abra puertas ni toque cables), fotografíe el exterior del tablero principal y el medidor."
+          }
+        },
+        {
+          "id": "planned_battery_mounting_wall",
+          "label": {
+            "en": "Planned garage or exterior battery wall",
+            "es": "Muro previsto para las baterías"
+          },
+          "ask": {
+            "en": "Step back to photograph the wall where batteries will mount, showing floor clearance, parked vehicle path, windows, doors, or nearby gas meters.",
+            "es": "Retroceda para fotografiar el muro donde irán las baterías mostrando espacio libre, paso de vehículos, ventanas, puertas o medidores cercanos."
+          }
+        },
+        {
+          "id": "closed_existing_solar_inverter_if_any",
+          "label": {
+            "en": "Existing solar inverter exterior (if any)",
+            "es": "Exterior de inversor solar actual (si existe)"
+          },
+          "ask": {
+            "en": "If you already have solar, photograph the closed exterior of your solar inverter/combiner box and any outside nameplate label (without opening any cover).",
+            "es": "Si ya tiene paneles solares, fotografíe el exterior cerrado de su inversor o caja combinadora y su etiqueta exterior sin abrir ninguna cubierta."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "available_battery_wall_width_ft",
+          "label": {
+            "en": "Clear wall width available for battery units",
+            "es": "Ancho libre de muro disponible para baterías"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Measure the clear unobstructed wall width in feet near your main electrical panel (keeping clear of windows, doors, and gas meters).",
+            "es": "Mida en pies el ancho libre del muro cerca del tablero principal (lejos de ventanas, puertas y medidores de gas)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "battery_kwh_inverter_and_ul9540_spec",
+          "public_text": {
+            "en": "Named home battery storage brand/model, exact usable kWh capacity, continuous & peak surge kW output (matching A/C or well-pump startup loads), AC-coupled retrofit vs DC-coupled hybrid inverter spec, and UL 9540 / UL 9540A listed fire-safety certification (USFA Battery Safety / DOE Solar)",
+            "es": "Marca y modelo exacto de batería residencial, capacidad útil en kWh, potencia continua y pico en kW (para arranques de A/C o bombas), especificación de inversor híbrido o acoplado en CA y certificación de seguridad contra incendios UL 9540 / UL 9540A (USFA / DOE)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "battery_solar_pairing_and_goal",
+          "source_ids": [
+            "usfa_lithium_ion_battery_safety",
+            "doe_solar_homeowners_guide",
+            "doe_solar_inverters_grid"
+          ]
+        },
+        {
+          "id": "critical_load_subpanel_or_whole_home_switch",
+          "public_text": {
+            "en": "Explicit backup architecture: either a dedicated critical-load backup subpanel (listing every backed-up circuit) OR a whole-home automatic transfer switch / microgrid interconnect device (MID) with smart load-shedding relays and code anti-islanding protection (DOE Inverters / Ready.gov)",
+            "es": "Arquitectura de respaldo explícita: subtablero dedicado de cargas críticas (listando cada circuito respaldado) o interruptor automático de transferencia para toda la casa con desconexión inteligente de cargas y protección anti-isla (DOE / Ready.gov)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "battery_backup_coverage_level",
+          "source_ids": [
+            "doe_solar_inverters_grid",
+            "ready_gov_power_outages_generators",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "wall_clearance_bollard_and_interconnection",
+          "public_text": {
+            "en": "Code-compliant mounting clearance from windows/doors/gas meters, garage vehicle-impact protection bollard (if in vehicle path) & interconnected heat/smoke detector where required by local fire/building code (USFA), plus electrical permit, fire inspection, and utility interconnection / PTO filing (DOE Solar)",
+            "es": "Separaciones reglamentarias respecto a ventanas, puertas y medidores de gas, bolardo protector contra impacto vehicular en garaje y detector térmico/humo donde lo exija el código local (USFA), más permiso eléctrico, inspección y trámite de interconexión con la compañía eléctrica (DOE)"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "battery_mount_location_and_panel",
+          "source_ids": [
+            "usfa_lithium_ion_battery_safety",
+            "doe_solar_homeowners_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "commissioning_outage_test_and_warranty",
+          "public_text": {
+            "en": "Live simulated grid-outage transfer test verifying seamless islanding & solar recharge, mobile monitoring app & Time-of-Use (TOU) tariff programming handoff, and written warranty stating exact years, throughput/cycle retention percentage, and separate workmanship labor coverage (16 CFR Part 701)",
+            "es": "Prueba en vivo de corte simulado verificando respaldo automático y recarga solar, entrega configurada de aplicación móvil y tarifas horarias, y garantía escrita aclarando años, retención de capacidad por ciclos y mano de obra del instalador (16 CFR Parte 701)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "battery_solar_pairing_and_goal",
+          "source_ids": [
+            "doe_solar_inverters_grid",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "battery_solar_pairing_and_goal",
+          "label": {
+            "en": "Solar pairing and main battery goal",
+            "es": "Integración solar y objetivo principal"
+          },
+          "ask": {
+            "en": "Are you adding battery storage to existing rooftop solar panels, pairing with a brand-new solar install, or installing standalone grid-powered backup batteries?",
+            "es": "¿Agregará baterías a paneles solares ya existentes, las instalará junto con un sistema solar nuevo o busca respaldo independiente alimentado desde la red eléctrica?"
+          },
+          "why_public": {
+            "en": "Retrofitting existing solar often uses AC-coupled batteries or matching microinverter ecosystems, while new installs can pair DC-coupled hybrid inverters for higher efficiency.",
+            "es": "Adaptar baterías a paneles existentes suele requerir acoplamiento en CA o compatibilidad de microinversores, mientras sistemas nuevos permiten inversores híbridos en CD."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Retrofit battery onto existing solar panels",
+                "es": "Agregar batería a paneles solares existentes"
+              },
+              {
+                "en": "New solar plus battery bundle together",
+                "es": "Sistema nuevo combinado de paneles solares y batería"
+              },
+              {
+                "en": "Standalone backup battery without solar panels",
+                "es": "Batería de respaldo independiente sin paneles solares"
+              },
+              {
+                "en": "Primary goal is evening peak-hour shifting plus outages",
+                "es": "Objetivo principal ahorro en horario pico y respaldo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "doe_solar_homeowners_guide",
+            "doe_solar_inverters_grid"
+          ]
+        },
+        {
+          "id": "battery_backup_coverage_level",
+          "label": {
+            "en": "Backup circuits and heavy loads",
+            "es": "Nivel de respaldo y cargas pesadas"
+          },
+          "ask": {
+            "en": "During an outage, do you want essential circuits backed up (fridge, Wi-Fi, lights, medical devices, sump pump) or whole-home backup including central air conditioning or well pump?",
+            "es": "Durante un apagón, ¿desea respaldar únicamente circuitos esenciales (refrigerador, Wi-Fi, luces, equipos médicos) o toda la casa incluyendo aire acondicionado central o bomba de pozo?"
+          },
+          "why_public": {
+            "en": "Starting heavy motors like central A/C or submersible well pumps demands higher inverter surge kW, multiple stacked batteries, or soft-start kits.",
+            "es": "Arrancar motores pesados como A/C central o bomba de pozo exige mayor potencia pico de inversor, varias baterías o arrancadores suaves."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Essential loads subpanel (fridge, lights, Wi-Fi, outlets)",
+                "es": "Subtablero de cargas esenciales (refrigerador, luces, Wi-Fi)"
+              },
+              {
+                "en": "Whole-home backup with smart load-shedding for heavy loads",
+                "es": "Toda la casa con gestión inteligente de cargas pesadas"
+              },
+              {
+                "en": "Must run central A/C, heat pump, or deep well pump",
+                "es": "Debe operar A/C central, bomba de calor o bomba de pozo"
+              },
+              {
+                "en": "Open to sizing options by backup hours",
+                "es": "Abierto a opciones dimensionadas por horas de respaldo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "ready_gov_power_outages_generators",
+            "doe_solar_inverters_grid"
+          ]
+        },
+        {
+          "id": "battery_mount_location_and_panel",
+          "label": {
+            "en": "Mounting location and wall space",
+            "es": "Ubicación de montaje y espacio en muro"
+          },
+          "ask": {
+            "en": "Where will the battery units mount (attached garage wall, exterior shaded wall, or dedicated utility room), and is your main electrical panel right beside that wall?",
+            "es": "¿Dónde se montarán las baterías (muro del garaje, muro exterior con sombra o cuarto técnico) y el tablero eléctrico principal está junto a ese muro?"
+          },
+          "why_public": {
+            "en": "Local fire codes govern indoor vs garage battery spacing, vehicle-impact bollards, and outdoor temperature ratings (cold climates favor indoor/heated garage mounts).",
+            "es": "Los códigos locales regulan separaciones en garaje, bolardos contra vehículos y rangos de temperatura exterior para baterías de litio."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Attached garage wall near main electrical panel",
+                "es": "Muro interior de garaje cerca del tablero principal"
+              },
+              {
+                "en": "Shaded exterior wall beside meter and main panel",
+                "es": "Muro exterior con sombra junto al medidor y tablero"
+              },
+              {
+                "en": "Detached garage or long conduit run from main panel",
+                "es": "Garaje independiente o recorrido largo desde el tablero"
+              },
+              {
+                "en": "Unsure of code clearances - will show wall photos",
+                "es": "No sé las separaciones de código - subiré fotos"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "usfa_lithium_ion_battery_safety",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "existing_solar_inverter_brand",
+          "label": {
+            "en": "Existing solar equipment (if any)",
+            "es": "Equipo solar actual (si existe)"
+          },
+          "ask": {
+            "en": "If you already have solar panels, do you know the existing inverter brand/type (microinverters vs string inverter) and whether your utility uses net metering or peak-hour scheduling?",
+            "es": "Si ya tiene paneles solares, ¿conoce la marca/tipo de su inversor actual (microinversores o inversor central) y si su tarifa eléctrica varía por horario?"
+          },
+          "why_public": {
+            "en": "Knowing existing inverter architecture lets installers match compatible AC/DC battery hardware and configure tariff-saving automation cleanly.",
+            "es": "Conocer la arquitectura solar actual permite compatibilizar el inversor de batería y configurar ahorro en tarifas horarias."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Existing microinverter solar system",
+                "es": "Sistema solar existente con microinversores"
+              },
+              {
+                "en": "Existing central string inverter solar system",
+                "es": "Sistema solar existente con inversor central"
+              },
+              {
+                "en": "No existing solar panels yet",
+                "es": "Aún no cuento con paneles solares"
+              },
+              {
+                "en": "Unsure of inverter brand - will photograph exterior labels",
+                "es": "No sé la marca - fotografiaré etiquetas exteriores"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "doe_solar_homeowners_guide",
+            "doe_solar_inverters_grid"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "main_panel_upgrade_soft_start_and_trench",
+          "public_text": {
+            "en": "Main electrical service-panel upgrades (if busbar/service limits are exceeded), A/C compressor soft-start kits, underground conduit trenching to detached buildings, and drywall painting unless itemized",
+            "es": "Ampliación del tablero eléctrico principal si excede capacidad, arrancadores suaves para A/C, zanjeo subterráneo hacia estructuras separadas y pintura de muros, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are garage vehicle-impact bollards, interconnected heat detectors (if locally required), electrical/fire permits, and utility PTO filing all included in your bid?",
+            "es": "¿Su presupuesto incluye bolardo protector en garaje, detector térmico si la norma local lo exige, permisos eléctricos/bomberos y trámite de interconexión?"
+          },
+          "source_ids": [
+            "usfa_lithium_ion_battery_safety",
+            "doe_solar_homeowners_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "existing_solar_roof_repairs_and_tax_advice",
+          "public_text": {
+            "en": "Repairing unrelated existing rooftop solar panels/wiring, utility-side transformer upgrades, and tax-credit eligibility advice (verify any incentives independently with a qualified tax advisor)",
+            "es": "Reparación de paneles solares existentes no relacionados, transformadores de la compañía eléctrica y asesoría fiscal sobre incentivos (confirme de forma independiente)"
+          },
+          "ask_bidder": {
+            "en": "What is the exact usable kWh capacity and continuous/peak kW surge rating, and will you perform a live simulated outage switchover test at handoff?",
+            "es": "¿Cuál es la capacidad útil exacta en kWh y potencia continua/pico en kW, y realizarán prueba en vivo de corte eléctrico al entregar?"
+          },
+          "source_ids": [
+            "doe_solar_inverters_grid",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa_lithium_ion_battery_safety",
+          "title": "US Fire Administration (FEMA): Lithium-Ion Battery Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "doe_solar_homeowners_guide",
+          "title": "US DOE Solar Energy Technologies Office: Homeowner's Guide to Going Solar",
+          "publisher": "",
+          "url": "https://www.energy.gov/eere/solar/homeowners-guide-going-solar",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "doe_solar_inverters_grid",
+          "title": "US DOE Solar Energy Technologies Office: Solar Integration — Inverters and Grid Services Basics",
+          "publisher": "",
+          "url": "https://www.energy.gov/eere/solar/solar-integration-inverters-and-grid-services-basics",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ready_gov_power_outages_generators",
+          "title": "Ready.gov (FEMA): Power Outages & Home Backup Power Preparedness",
+          "publisher": "",
+          "url": "https://www.ready.gov/power-outages",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-28"
         }
       ]

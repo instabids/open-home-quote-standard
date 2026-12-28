@@ -5879,6 +5879,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "gas_line.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "gas-line-installation"
+    },
+    "questions": [
+      {
+        "id": "gas_appliance_and_fuel_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Appliance and gas fuel type",
+          "es": "Equipo a alimentar y tipo de gas"
+        },
+        "ask": {
+          "en": "What appliance are you running gas to (kitchen range, dryer, fireplace, outdoor grill/fire pit, pool heater, tankless water heater, or standby generator), and is your home on natural gas or propane?",
+          "es": "¿Qué equipo alimentará la línea de gas (estufa, secadora, chimenea, asador/fogatero exterior, calentador de piscina, calentador de paso o generador) y usa gas natural o propano?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Natural gas - indoor kitchen range, dryer, or fireplace",
+              "es": "Gas natural - estufa, secadora o chimenea interior"
+            },
+            {
+              "en": "Natural gas - outdoor BBQ grill, fire pit, or patio heater",
+              "es": "Gas natural - asador exterior, fogatero o calefactor"
+            },
+            {
+              "en": "Natural gas - high-BTU pool heater, tankless, or generator",
+              "es": "Gas natural - calentador de piscina, tankless o generador"
+            },
+            {
+              "en": "Propane tank tie-in (indoor or outdoor appliance)",
+              "es": "Conexión a tanque de gas propano (interior o exterior)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gas_routing_indoor_or_buried",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Indoor piping vs underground trench",
+          "es": "Recorrido interior o zanja subterránea"
+        },
+        "ask": {
+          "en": "Will the new gas line run indoors (through open basement/crawlspace/attic or finished walls) or underground across the yard to an outdoor patio or detached structure?",
+          "es": "¿La nueva línea correrá por interiores (sótano abierto, espacio bajo piso, ático o muros terminados) o enterrada en zanja por el patio hacia un área exterior?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Indoor through open basement, crawlspace, or attic",
+              "es": "Interior por sótano abierto, espacio bajo piso o ático"
+            },
+            {
+              "en": "Indoor through finished drywall ceilings or walls",
+              "es": "Interior atravesando muros o plafones terminados"
+            },
+            {
+              "en": "Underground yard trench to grill, fire pit, or pool pad",
+              "es": "Zanja subterránea por patio hacia asador, fogatero o piscina"
+            },
+            {
+              "en": "Exterior wall-mounted run from gas meter",
+              "es": "Recorrido exterior sobre muro desde el medidor"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gas_hookup_and_access_status",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Stub-out only vs full appliance hookup",
+          "es": "Solo salida con llave o conexión final"
+        },
+        "ask": {
+          "en": "Do you need a capped gas stub-out with shutoff valve ready for future installation, or full final appliance connection and leak/ignition check?",
+          "es": "¿Necesita solo dejar la salida con llave de corte lista para instalación futura o conexión final del equipo y prueba completa de hermeticidad?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Full line install + final appliance hookup & test",
+              "es": "Instalación de línea + conexión final del equipo y prueba"
+            },
+            {
+              "en": "Gas stub-out with shutoff valve/quick-disconnect only",
+              "es": "Solo salida con llave de corte o acople rápido"
+            },
+            {
+              "en": "Replacing/relocating an existing gas line",
+              "es": "Reemplazo o reubicación de una línea de gas existente"
+            },
+            {
+              "en": "Emergency leak check - note: evacuate & call utility if smelling gas",
+              "es": "Revisión por sospecha - si huele a gas evacue y llame a emergencias"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hardscape_or_meter_distance",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Hardscape crossings and meter proximity",
+          "es": "Cruces de concreto y distancia al medidor"
+        },
+        "ask": {
+          "en": "Is the outdoor path open lawn/soil, or must the gas line bore beneath a concrete patio, driveway, or walkway - and is your gas meter accessible?",
+          "es": "¿La ruta exterior es jardín abierto o debe cruzar por debajo de un patio, cochera o banqueta de concreto, y su medidor de gas está accesible?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Short straightforward indoor or open-lawn run",
+              "es": "Recorrido corto directo en interior o jardín abierto"
+            },
+            {
+              "en": "Long run across house or yard",
+              "es": "Recorrido largo cruzando casa o patio"
+            },
+            {
+              "en": "Must cross beneath concrete patio, walkway, or driveway",
+              "es": "Debe cruzar por debajo de concreto o cochera"
+            },
+            {
+              "en": "Unsure where tie-in manifold is located",
+              "es": "No estoy seguro dónde está la toma de conexión"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "gutter.repair",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -6459,6 +6614,161 @@
         "answer": {
           "type": "yes_no",
           "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "home_addition.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "home-addition-contractor"
+    },
+    "questions": [
+      {
+        "id": "addition_type_and_plans_status",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Addition type and architectural plans",
+          "es": "Tipo de ampliación y planos"
+        },
+        "ask": {
+          "en": "What kind of home addition are you building (bump-out room, primary bedroom suite, kitchen expansion, or upper-story addition), and do you already have stamped architectural plans?",
+          "es": "¿Qué tipo de ampliación construirá (extensión de cuarto, recámara principal con baño, ampliación de cocina o segundo piso) y ya cuenta con planos arquitectónicos sellados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Ground-floor room or suite addition - need design-build plans",
+              "es": "Ampliación en planta baja - necesito diseño y planos"
+            },
+            {
+              "en": "Ground-floor addition - already have permit-ready plans",
+              "es": "Ampliación en planta baja - ya tengo planos listos"
+            },
+            {
+              "en": "Upper-story or over-garage addition",
+              "es": "Ampliación en piso superior o sobre el garaje"
+            },
+            {
+              "en": "Kitchen or family-room bump-out with structural wall removal",
+              "es": "Extensión de cocina o sala abriendo muro estructural"
+            }
+          ]
+        }
+      },
+      {
+        "id": "roof_tiein_and_exterior_match",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Foundation style and exterior matching",
+          "es": "Cimentación e igualación exterior"
+        },
+        "ask": {
+          "en": "Should the addition sit on a concrete slab, crawlspace, or full basement, and must the roof shingles/metal and exterior siding or brick match your existing home?",
+          "es": "¿La ampliación irá sobre losa de concreto, espacio bajo piso o sótano completo, y el techo y fachada exterior deben igualar exactamente a la casa actual?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Concrete slab or crawlspace - match existing siding & roof",
+              "es": "Losa o espacio bajo piso - igualar fachada y techo"
+            },
+            {
+              "en": "Full basement foundation matching existing home",
+              "es": "Cimentación con sótano completo"
+            },
+            {
+              "en": "Brick, stone, or stucco exterior matching required",
+              "es": "Requiere igualación de ladrillo, piedra o estuco"
+            },
+            {
+              "en": "Modern contrasting exterior finish (open to design options)",
+              "es": "Acabado exterior moderno contrastante"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mep_plumbing_and_hvac_scope",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Plumbing, kitchen, and HVAC needs",
+          "es": "Plomería, cocina y climatización HVAC"
+        },
+        "ask": {
+          "en": "Does the new space include wet plumbing (bathroom, laundry, or kitchen) and will it extend existing HVAC ducts or add a dedicated mini-split zone?",
+          "es": "¿El nuevo espacio incluirá plomería (baño, lavandería o cocina) y extenderá los ductos HVAC actuales o añadirá un minisplit dedicado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Dry living/bedroom space - extend HVAC or add mini-split",
+              "es": "Cuarto/sala sin plomería - extender HVAC o minisplit"
+            },
+            {
+              "en": "Includes new full bathroom or laundry room",
+              "es": "Incluye baño completo o cuarto de lavandería nuevo"
+            },
+            {
+              "en": "Includes kitchen expansion or wet bar plumbing",
+              "es": "Incluye ampliación de cocina o barra húmeda"
+            },
+            {
+              "en": "Need builder to evaluate HVAC & electrical panel capacity",
+              "es": "Necesito que evalúen capacidad HVAC y eléctrica"
+            }
+          ]
+        }
+      },
+      {
+        "id": "occupancy_and_finish_level",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Living onsite and finish tier",
+          "es": "Ocupación durante obra y acabados"
+        },
+        "ask": {
+          "en": "Will your family live in the main house during construction (needing temporary dust walls), and what interior finish level do you want?",
+          "es": "¿Su familia vivirá en la casa durante la obra (requiriendo barreras temporales de polvo) y qué nivel de acabados interiores desea?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Living onsite - builder-grade / mid-range finishes",
+              "es": "Viviendo en casa - acabados gama media"
+            },
+            {
+              "en": "Living onsite - custom architectural finishes",
+              "es": "Viviendo en casa - acabados a medida"
+            },
+            {
+              "en": "Home vacant during construction",
+              "es": "Casa deshabitada durante la construcción"
+            },
+            {
+              "en": "Weather-tight dried-in shell only (owner finishes interior)",
+              "es": "Solo obra gris hermética (acabados por mi cuenta)"
+            }
+          ]
         }
       }
     ]
@@ -8482,6 +8792,161 @@
             {
               "en": "Not sure",
               "es": "No estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "paver_patio.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "paver-patio-contractor"
+    },
+    "questions": [
+      {
+        "id": "paver_site_slope_and_existing",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current patio area and yard slope",
+          "es": "Estado actual del área y pendiente"
+        },
+        "ask": {
+          "en": "Is the planned patio area open flat lawn, sloped ground needing steps or a low retaining border, or replacing an old cracked concrete slab or wood deck?",
+          "es": "¿El área prevista es jardín plano, terreno inclinado que requiere escalones o muro bajo, o reemplaza una losa de concreto agrietada o deck de madera viejo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Flat open lawn or dirt - ready for excavation",
+              "es": "Jardín plano o tierra - listo para excavar"
+            },
+            {
+              "en": "Sloped yard needing steps or low retaining edge",
+              "es": "Terreno inclinado con escalones o borde de contención"
+            },
+            {
+              "en": "Demolish and haul away old concrete patio or wood deck",
+              "es": "Demoler y retirar patio de concreto o deck viejo"
+            },
+            {
+              "en": "Overlay pavers over sound existing concrete slab",
+              "es": "Colocar adoquín delgado sobre losa existente firme"
+            }
+          ]
+        }
+      },
+      {
+        "id": "paver_material_and_features",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Paver style and outdoor features",
+          "es": "Tipo de adoquín y elementos extra"
+        },
+        "ask": {
+          "en": "Which paving material do you prefer (interlocking concrete pavers, permeable stormwater pavers, natural stone/travertine, or clay brick), and do you want a built-in seat wall, fire pit, or steps?",
+          "es": "¿Qué material prefiere (adoquín de concreto, adoquín permeable, piedra natural/travertino o ladrillo) y desea incluir banca perimetral, fogatero o escalones?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard interlocking concrete pavers with border",
+              "es": "Adoquín entrelazado de concreto con cenefa perimetral"
+            },
+            {
+              "en": "Permeable stormwater pavers (open-graded stone base)",
+              "es": "Adoquín permeable para infiltración pluvial"
+            },
+            {
+              "en": "Natural flagstone, bluestone, or travertine pavers",
+              "es": "Piedra laja natural, cantera o travertino"
+            },
+            {
+              "en": "Paver patio plus built-in seat wall, steps, or fire pit",
+              "es": "Patio de adoquín más banca, escalones o fogatero"
+            }
+          ]
+        }
+      },
+      {
+        "id": "paver_access_and_drainage",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Yard gate access and water drainage",
+          "es": "Acceso de maquinaria y drenaje"
+        },
+        "ask": {
+          "en": "Can a compact loader/bobcat reach the backyard through an open gate, and do roof downspouts or yard drainage currently empty across the patio footprint?",
+          "es": "¿Puede entrar maquinaria compacta por la puerta lateral del patio y actualmente caen bajantes de lluvia o escurrimientos sobre el área del patio?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Wide gate access - dry level drainage path",
+              "es": "Acceso amplio - drenaje despejado"
+            },
+            {
+              "en": "Narrow side gate - compact or wheelbarrow access only",
+              "es": "Puerta lateral angosta - equipo compacto o carretilla"
+            },
+            {
+              "en": "Roof downspouts need underground pipe routing under patio",
+              "es": "Bajantes de techo requieren tubería bajo el patio"
+            },
+            {
+              "en": "Heavy clay soil or existing pooling near house",
+              "es": "Suelo arcilloso o encharcamiento actual cerca de casa"
+            }
+          ]
+        }
+      },
+      {
+        "id": "paver_sealing_and_lighting_options",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Optional sealing and low-voltage lighting",
+          "es": "Sellador y luces de bajo voltaje"
+        },
+        "ask": {
+          "en": "Do you want the base patio installation only, or optional add-ons like breathable paver sealing, step/seat-wall lighting, or adjacent walkway tie-in?",
+          "es": "¿Desea únicamente la instalación base del patio o incluir opcionalmente sellador transpirable, luces de bajo voltaje en escalones o andador conectado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Paver patio installation only (polymeric sand included)",
+              "es": "Solo instalación de patio (arena polimérica incluida)"
+            },
+            {
+              "en": "Include breathable paver sealer (after cure period)",
+              "es": "Incluir sellador transpirable (tras curado)"
+            },
+            {
+              "en": "Include low-voltage step/seat-wall lighting conduit",
+              "es": "Incluir iluminación de bajo voltaje en escalones/banca"
+            },
+            {
+              "en": "Include connecting paver walkway to driveway/gate",
+              "es": "Incluir andador de adoquín hacia cochera o puerta"
             }
           ]
         }
@@ -11015,6 +11480,161 @@
         "answer": {
           "type": "yes_no",
           "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "solar_battery.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "solar-battery-installer"
+    },
+    "questions": [
+      {
+        "id": "battery_solar_pairing_and_goal",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Solar pairing and main battery goal",
+          "es": "Integración solar y objetivo principal"
+        },
+        "ask": {
+          "en": "Are you adding battery storage to existing rooftop solar panels, pairing with a brand-new solar install, or installing standalone grid-powered backup batteries?",
+          "es": "¿Agregará baterías a paneles solares ya existentes, las instalará junto con un sistema solar nuevo o busca respaldo independiente alimentado desde la red eléctrica?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Retrofit battery onto existing solar panels",
+              "es": "Agregar batería a paneles solares existentes"
+            },
+            {
+              "en": "New solar plus battery bundle together",
+              "es": "Sistema nuevo combinado de paneles solares y batería"
+            },
+            {
+              "en": "Standalone backup battery without solar panels",
+              "es": "Batería de respaldo independiente sin paneles solares"
+            },
+            {
+              "en": "Primary goal is evening peak-hour shifting plus outages",
+              "es": "Objetivo principal ahorro en horario pico y respaldo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "battery_backup_coverage_level",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Backup circuits and heavy loads",
+          "es": "Nivel de respaldo y cargas pesadas"
+        },
+        "ask": {
+          "en": "During an outage, do you want essential circuits backed up (fridge, Wi-Fi, lights, medical devices, sump pump) or whole-home backup including central air conditioning or well pump?",
+          "es": "Durante un apagón, ¿desea respaldar únicamente circuitos esenciales (refrigerador, Wi-Fi, luces, equipos médicos) o toda la casa incluyendo aire acondicionado central o bomba de pozo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Essential loads subpanel (fridge, lights, Wi-Fi, outlets)",
+              "es": "Subtablero de cargas esenciales (refrigerador, luces, Wi-Fi)"
+            },
+            {
+              "en": "Whole-home backup with smart load-shedding for heavy loads",
+              "es": "Toda la casa con gestión inteligente de cargas pesadas"
+            },
+            {
+              "en": "Must run central A/C, heat pump, or deep well pump",
+              "es": "Debe operar A/C central, bomba de calor o bomba de pozo"
+            },
+            {
+              "en": "Open to sizing options by backup hours",
+              "es": "Abierto a opciones dimensionadas por horas de respaldo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "battery_mount_location_and_panel",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Mounting location and wall space",
+          "es": "Ubicación de montaje y espacio en muro"
+        },
+        "ask": {
+          "en": "Where will the battery units mount (attached garage wall, exterior shaded wall, or dedicated utility room), and is your main electrical panel right beside that wall?",
+          "es": "¿Dónde se montarán las baterías (muro del garaje, muro exterior con sombra o cuarto técnico) y el tablero eléctrico principal está junto a ese muro?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Attached garage wall near main electrical panel",
+              "es": "Muro interior de garaje cerca del tablero principal"
+            },
+            {
+              "en": "Shaded exterior wall beside meter and main panel",
+              "es": "Muro exterior con sombra junto al medidor y tablero"
+            },
+            {
+              "en": "Detached garage or long conduit run from main panel",
+              "es": "Garaje independiente o recorrido largo desde el tablero"
+            },
+            {
+              "en": "Unsure of code clearances - will show wall photos",
+              "es": "No sé las separaciones de código - subiré fotos"
+            }
+          ]
+        }
+      },
+      {
+        "id": "existing_solar_inverter_brand",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Existing solar equipment (if any)",
+          "es": "Equipo solar actual (si existe)"
+        },
+        "ask": {
+          "en": "If you already have solar panels, do you know the existing inverter brand/type (microinverters vs string inverter) and whether your utility uses net metering or peak-hour scheduling?",
+          "es": "Si ya tiene paneles solares, ¿conoce la marca/tipo de su inversor actual (microinversores o inversor central) y si su tarifa eléctrica varía por horario?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Existing microinverter solar system",
+              "es": "Sistema solar existente con microinversores"
+            },
+            {
+              "en": "Existing central string inverter solar system",
+              "es": "Sistema solar existente con inversor central"
+            },
+            {
+              "en": "No existing solar panels yet",
+              "es": "Aún no cuento con paneles solares"
+            },
+            {
+              "en": "Unsure of inverter brand - will photograph exterior labels",
+              "es": "No sé la marca - fotografiaré etiquetas exteriores"
+            }
+          ]
         }
       }
     ]
