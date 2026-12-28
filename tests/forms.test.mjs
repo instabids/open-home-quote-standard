@@ -16,9 +16,13 @@ test("catalog integrity, unique order, parent links, translations and copies", (
   assert.equal(forms.length, 59);
   assert.equal(new Set(forms.map(f => f.pack_id)).size, 59);
   let count = 0;
-  for (const {pack_id} of forms) {
+  for (const {pack_id, complexity_tier, permit_relevance} of forms) {
+    assert.ok(["light", "standard", "heavy"].includes(complexity_tier), `Invalid complexity_tier on ${pack_id}`);
+    assert.ok(["none", "conditional", "typical"].includes(permit_relevance), `Invalid permit_relevance on ${pack_id}`);
     const form = getForm(pack_id);
     assert.equal(form.job_mode, pack_id.split(".")[1]);
+    assert.equal(form.complexity_tier, complexity_tier);
+    assert.equal(form.permit_relevance, permit_relevance);
     const seen = new Set();
     let order = 0;
     for (const q of form.questions) {
@@ -47,8 +51,10 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 75);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 75);
+  assert.equal(overlays.length, 76);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 76);
+  assert.ok(overlays.some(o => o.overlay_id === "fl-tampa__work-exempt-and-express-permits"));
+  assert.ok(!overlays.some(o => o.overlay_id === "az-phoenix__work-exempt-from-permit-building-and-electrical"));
   const packIds = new Set(listForms().map(f => f.pack_id));
   const allowedStates = new Set([
     "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",

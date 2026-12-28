@@ -37,6 +37,20 @@
         "maintenance"
       ]
     },
+    "complexity_tier": {
+      "enum": [
+        "light",
+        "standard",
+        "heavy"
+      ]
+    },
+    "permit_relevance": {
+      "enum": [
+        "none",
+        "conditional",
+        "typical"
+      ]
+    },
     "reviewed_on": {
       "type": "string",
       "format": "date",

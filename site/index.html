@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Open Home Quote Standard (OHQS v1.11.2) — Specification, City Overlays &amp; JSON Schema Explorer</title>
-    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.11.2): RFC 0001, Draft 2020-12 JSON Schemas, 59 bilingual residential scope forms, 57 live 5-module trade packs, and 75 flagship municipal .gov permit overlays across 45 U.S. states + DC by InstaBids Labs, Inc." />
+    <title>Open Home Quote Standard (OHQS v1.12.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
+    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.12.0): RFC 0001, Draft 2020-12 JSON Schemas with v1.1 adaptive complexity &amp; permit relevance fields, 59 bilingual residential scope forms, 57 live 5-module trade packs, and 76 flagship municipal .gov permit overlays across 45 U.S. states + DC by InstaBids Labs, Inc." />
     <style>
       :root { --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; --ink: #0f172a; --muted: #475569; --accent: #0f172a; --notice-bg: #fffbeb; --notice-border: #f59e0b; --notice-ink: #78350f; }
       * { box-sizing: border-box; }
@@ -38,17 +38,22 @@
       .quote { border-left: 3px solid #94a3b8; padding-left: 0.75rem; color: #334155; margin: 0.45rem 0; font-size: 0.9rem; }
       .disclaimer { margin-top: 1rem; padding: 0.8rem 0.95rem; border-radius: 8px; background: var(--notice-bg); border: 1px solid var(--notice-border); color: var(--notice-ink); font-size: 0.85rem; }
       .badge { display: inline-block; background: #e2e8f0; color: #1e293b; border-radius: 6px; padding: 0.15rem 0.5rem; font-size: 0.78rem; margin-right: 0.35rem; }
+      .badge.tier-light { background: #dcfce7; color: #166534; }
+      .badge.tier-standard { background: #e0f2fe; color: #075985; }
+      .badge.tier-heavy { background: #fef3c7; color: #92400e; }
+      .btn-primary { background: #0f766e; border-color: #0f766e; color: #ffffff; }
       pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: 10px; overflow: auto; max-height: 460px; font-size: 0.82rem; }
       footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
       footer a { color: var(--ink); }
+      @media print { header, .no-print, #five-module-packs, #json-section, footer { display: none !important; } body { background: #fff; } section.card { border: 1px solid #94a3b8; } }
     </style>
   </head>
   <body>
     <header>
       <div class="wrap">
-        <h1>Open Home Quote Standard (OHQS v1.11.2)</h1>
+        <h1>Open Home Quote Standard (OHQS v1.12.0)</h1>
         <p>
-          An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms, 5-module trade packs, and dated municipal <code>.gov</code> permit overlays.
+          An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms with v1.1 adaptive <code>complexity_tier</code> &amp; <code>permit_relevance</code> metadata, 5-module trade packs, and dated municipal <code>.gov</code> permit overlays.
           Founded and maintained by <strong>InstaBids Labs, Inc.</strong>
         </p>
         <div class="links">
@@ -56,7 +61,7 @@
           <a href="https://instabids.ai/us/scope-checklists/coverage" rel="nofollow noopener noreferrer">Live Coverage Matrix</a>
           <a href="https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder" rel="nofollow noopener noreferrer">Written Scope &amp; Change-Order Builder</a>
           <a href="https://github.com/instabids/open-home-quote-standard" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.11.2" rel="noopener noreferrer">Release v1.11.2 (npm / Python)</a>
+          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.12.0" rel="noopener noreferrer">Release v1.12.0 (npm / Python)</a>
           <a href="https://github.com/instabids/open-home-quote-standard/blob/main/docs/RFC-0001.md" rel="noopener noreferrer">Read RFC 0001</a>
           <a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json" rel="nofollow noopener noreferrer">Hosted data.json Feed</a>
         </div>
@@ -64,10 +69,10 @@
     </header>
 
     <main class="wrap">
-      <div class="grid">
-        <div class="stat"><strong>59</strong><span>Trade &times; Job-Mode Forms</span></div>
+      <div class="grid no-print">
+        <div class="stat"><strong>59</strong><span>Trade &times; Job-Mode Forms (v1.1 Adaptive)</span></div>
         <div class="stat"><strong>57</strong><span>Live 5-Module Trade Packs</span></div>
-        <div class="stat"><strong>75</strong><span>Flagship City Overlays (45 States + DC)</span></div>
+        <div class="stat"><strong>76</strong><span>Flagship City Overlays (45 States + DC / 62 Cities)</span></div>
         <div class="stat"><strong>Draft 2020-12</strong><span>Closed Form &amp; Pack JSON Schemas</span></div>
         <div class="stat"><strong>MIT + CC BY 4.0</strong><span>Offline, Zero Keys, Zero Telemetry</span></div>
       </div>
@@ -75,9 +80,9 @@
       <section class="card">
         <h2 style="margin-top:0;">Interactive Bilingual Form Explorer</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Select any of the 59 canonical packs, toggle English or Spanish, and test live RFC 0001 conditional <code>when</code> branching locally in your browser.
+          Select any of the 59 canonical packs, filter by job mode or <code>complexity_tier</code>, toggle English or Spanish, and export a 1-tap offline bid sheet to send to any contractor.
         </p>
-        <div class="toolbar">
+        <div class="toolbar no-print">
           <select id="mode-filter" aria-label="Filter by job mode">
             <option value="all">All 5 job modes</option>
             <option value="repair">repair</option>
@@ -86,21 +91,31 @@
             <option value="renovation">renovation</option>
             <option value="maintenance">maintenance</option>
           </select>
+          <select id="tier-filter" aria-label="Filter by complexity tier">
+            <option value="all">All complexity tiers</option>
+            <option value="light">light (routine / low-permit)</option>
+            <option value="standard">standard</option>
+            <option value="heavy">heavy (structural / multi-trade)</option>
+          </select>
           <select id="pack-select" aria-label="Select OHQS pack"></select>
           <button type="button" id="lang-en" class="active">English</button>
           <button type="button" id="lang-es">Español</button>
           <button type="button" id="reset-btn">Reset answers</button>
+          <button type="button" id="print-sheet-btn" class="btn-primary">Send to Any Contractor: Print / PDF</button>
+          <button type="button" id="export-md-btn">Download Markdown (.md)</button>
         </div>
+        <div id="pack-badges" style="margin-bottom:0.45rem;"></div>
         <div id="pack-meta" style="font-size:0.86rem;color:var(--muted);"></div>
         <div id="questions-host"></div>
       </section>
 
       <section class="card" id="city-overlays">
-        <h2 style="margin-top:0;">Flagship City Permit Overlays (75 Published · 45 States + DC)</h2>
+        <h2 style="margin-top:0;">Flagship City Permit Overlays (76 Published · 45 States + DC · 62 Cities)</h2>
         <p style="color:var(--muted);margin-top:0.25rem;">
-          Published municipal permit overlays grounded in dated official <code>.gov</code> records across 61 U.S. cities in 45 states + DC (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; plus 56 U.S. metros).
+          Published municipal permit overlays grounded in dated official <code>.gov</code> records across 62 U.S. cities in 45 states + DC (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; Tampa, FL; plus 56 U.S. metros).
         </p>
-        <div class="toolbar">
+        <div id="permit-adaptive-banner" style="display:none;" class="disclaimer no-print"></div>
+        <div id="overlay-controls" class="toolbar no-print">
           <select id="overlay-select" aria-label="Select flagship city overlay"></select>
         </div>
         <div id="overlay-host">Loading municipal permit overlays...</div>
@@ -117,7 +132,7 @@
         <div id="five-pack-host">Loading 5-module packs...</div>
       </section>
 
-      <section class="card">
+      <section class="card" id="json-section">
         <h2 style="margin-top:0;">JSON Schema &amp; Snapshot Inspector</h2>
         <div class="toolbar">
           <button type="button" data-view="pack" class="active">Selected Form JSON</button>
@@ -149,6 +164,8 @@
         fivePackId: "concrete.installation",
         lang: "en",
         mode: "all",
+        tier: "all",
+        forceShowOverlays: false,
         answers: {},
         view: "pack",
       };
@@ -187,17 +204,23 @@
 
       function populatePacks() {
         const sel = document.getElementById("pack-select");
-        const filtered = state.mode === "all" ? state.forms : state.forms.filter((f) => f.job_mode === state.mode);
+        const filtered = state.forms.filter(
+          (f) =>
+            (state.mode === "all" || f.job_mode === state.mode) &&
+            (state.tier === "all" || (f.complexity_tier || "standard") === state.tier)
+        );
         sel.textContent = "";
         for (const f of filtered) {
           const opt = document.createElement("option");
           opt.value = f.pack_id;
-          opt.textContent = `${f.pack_id} (${f.questions.length} q)`;
+          const tierTag = f.complexity_tier ? ` · ${f.complexity_tier}` : "";
+          opt.textContent = `${f.pack_id} (${f.questions.length} q${tierTag})`;
           sel.append(opt);
         }
         if (!filtered.some((f) => f.pack_id === state.packId) && filtered.length) {
           state.packId = filtered[0].pack_id;
           state.answers = {};
+          state.forceShowOverlays = false;
         }
         sel.value = state.packId;
       }
@@ -262,8 +285,72 @@
         host.append(box);
       }
 
+      function isLightOrNoPermit(form) {
+        return !!form && (form.complexity_tier === "light" || form.permit_relevance === "none");
+      }
+
+      function buildMarkdownSheet() {
+        const form = currentForm();
+        if (!form) return "";
+        const vis = visibleQuestions(form);
+        const lines = [
+          `# Written Home Project Scope (${form.pack_id})`,
+          "",
+          `- Standard: Open Home Quote Standard (OHQS v1.12.0)`,
+          `- Pack: \`${form.pack_id}\` v${form.pack_version} (\`${form.job_mode}\`)`,
+          `- Complexity Tier: \`${form.complexity_tier || "standard"}\` · Permit Relevance: \`${form.permit_relevance || "conditional"}\``,
+          `- Language: \`${state.lang}\``,
+          "",
+          "## Scope Answers",
+          "",
+        ];
+        for (const q of vis) {
+          const ans = (state.answers[q.id] || "").trim() || "(Not answered yet)";
+          lines.push(`- **${q.ask[state.lang]}** ${ans}`);
+        }
+        if (!isLightOrNoPermit(form) || state.forceShowOverlays) {
+          const ov = currentOverlay();
+          if (ov) {
+            lines.push("", "## Municipal Permit Reference", "", `- ${ov.city}, ${ov.state} — ${ov.ordinance_or_packet}`);
+            for (const u of ov.source_urls || []) lines.push(`- Source: ${u}`);
+            lines.push("", `> ${ov.public_disclaimer}`);
+          }
+        }
+        lines.push("", "> Send this same written scope to multiple contractors so written bids can be compared apples to apples before you pick. Zero invented prices.");
+        return lines.join("\n") + "\n";
+      }
+
       function renderOverlay() {
         const host = document.getElementById("overlay-host");
+        const banner = document.getElementById("permit-adaptive-banner");
+        const controls = document.getElementById("overlay-controls");
+        const form = currentForm();
+        const hideHeavy = isLightOrNoPermit(form) && !state.forceShowOverlays;
+
+        banner.textContent = "";
+        if (isLightOrNoPermit(form)) {
+          banner.style.display = "block";
+          const msg = document.createElement("span");
+          msg.textContent = hideHeavy
+            ? `Adaptive v1.1 UX: "${form.pack_id}" is classified as complexity_tier="${form.complexity_tier}" / permit_relevance="${form.permit_relevance}". Municipal permit clutter is hidden by default for routine jobs. `
+            : `Showing all 76 municipal permit overlays for "${form.pack_id}" (override active). `;
+          const toggle = document.createElement("button");
+          toggle.type = "button";
+          toggle.style.marginLeft = "0.5rem";
+          toggle.textContent = hideHeavy ? "Show municipal permit overlays anyway" : "Hide permit clutter";
+          toggle.onclick = () => { state.forceShowOverlays = !state.forceShowOverlays; renderOverlay(); };
+          banner.append(msg, toggle);
+        } else {
+          banner.style.display = "none";
+        }
+
+        if (hideHeavy) {
+          controls.style.display = "none";
+          host.textContent = "";
+          return;
+        }
+        controls.style.display = "flex";
+
         const ov = currentOverlay();
         if (!ov) {
           host.textContent = "No overlay selected.";
@@ -361,6 +448,17 @@
       function render() {
         const form = currentForm();
         if (!form) return;
+        const badgesHost = document.getElementById("pack-badges");
+        badgesHost.textContent = "";
+        const tier = form.complexity_tier || "standard";
+        const perm = form.permit_relevance || "conditional";
+        const tb = document.createElement("span");
+        tb.className = `badge tier-${tier}`;
+        tb.textContent = `complexity_tier: ${tier}`;
+        const pb = document.createElement("span");
+        pb.className = "badge";
+        pb.textContent = `permit_relevance: ${perm}`;
+        badgesHost.append(tb, pb);
         document.getElementById("pack-meta").textContent =
           `pack_id: ${form.pack_id} · pack_version: ${form.pack_version} · job_mode: ${form.job_mode} · reviewed_on: ${form.reviewed_on} · license: ${form.license}`;
         const host = document.getElementById("questions-host");
@@ -438,12 +536,25 @@
       }
 
       document.getElementById("mode-filter").addEventListener("change", (e) => { state.mode = e.target.value; populatePacks(); render(); });
-      document.getElementById("pack-select").addEventListener("change", (e) => { state.packId = e.target.value; state.answers = {}; render(); });
+      document.getElementById("tier-filter").addEventListener("change", (e) => { state.tier = e.target.value; populatePacks(); render(); });
+      document.getElementById("pack-select").addEventListener("change", (e) => { state.packId = e.target.value; state.answers = {}; state.forceShowOverlays = false; render(); });
       document.getElementById("overlay-select").addEventListener("change", (e) => { state.overlayId = e.target.value; renderOverlay(); renderJson(); });
       document.getElementById("five-pack-select").addEventListener("change", (e) => { state.fivePackId = e.target.value; renderFivePack(); renderJson(); });
       document.getElementById("lang-en").onclick = () => { state.lang = "en"; document.getElementById("lang-en").className = "active"; document.getElementById("lang-es").className = ""; render(); };
       document.getElementById("lang-es").onclick = () => { state.lang = "es"; document.getElementById("lang-es").className = "active"; document.getElementById("lang-en").className = ""; render(); };
       document.getElementById("reset-btn").onclick = () => { state.answers = {}; render(); };
+      document.getElementById("print-sheet-btn").onclick = () => window.print();
+      document.getElementById("export-md-btn").onclick = () => {
+        const blob = new Blob([buildMarkdownSheet()], { type: "text/markdown;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `ohqs-scope-${state.packId}-${state.lang}.md`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      };
       for (const btn of document.querySelectorAll("button[data-view]")) {
         btn.onclick = () => {
           for (const b of document.querySelectorAll("button[data-view]")) b.classList.remove("active");

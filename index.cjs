@@ -16,8 +16,8 @@ function getSchema(kind = "form") {
 }
 
 function listForms() {
-  return forms.map(({pack_id, pack_version, job_mode, reviewed_on, trade}) =>
-    ({pack_id, pack_version, job_mode, reviewed_on, trade: {...trade}}));
+  return forms.map(({pack_id, pack_version, job_mode, complexity_tier, permit_relevance, reviewed_on, trade}) =>
+    ({pack_id, pack_version, job_mode, complexity_tier, permit_relevance, reviewed_on, trade: {...trade}}));
 }
 
 function getForm(packId) {
@@ -41,11 +41,13 @@ function getCityOverlay(overlayId) {
 
 function listFiveModulePacks() {
   return fiveModulePacksDoc.packs.map(
-    ({pack_id, pack_version, blueprint_version, job_mode, trade, reviewed_on, material_system_variants, photos, site_measurements, scope_items, questions, exclusions}) => ({
+    ({pack_id, pack_version, blueprint_version, job_mode, complexity_tier, permit_relevance, trade, reviewed_on, material_system_variants, photos, site_measurements, scope_items, questions, exclusions}) => ({
       pack_id,
       pack_version,
       blueprint_version,
       job_mode,
+      complexity_tier,
+      permit_relevance,
       trade: {...trade},
       reviewed_on,
       variants_count: material_system_variants.length,

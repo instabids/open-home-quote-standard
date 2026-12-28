@@ -10,6 +10,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "appliance-repair"
       },
@@ -472,6 +474,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "artificial-turf-installer"
       },
@@ -1236,6 +1240,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "artificial-turf-installer"
       },
@@ -1790,6 +1796,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "asphalt-driveway-contractor"
       },
@@ -2251,6 +2259,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "basement-waterproofing"
       },
@@ -2799,6 +2809,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "basement-waterproofing"
       },
@@ -3292,6 +3304,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "renovation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "bathroom-remodeler"
       },
@@ -3889,6 +3903,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "brick-masonry-contractor"
       },
@@ -4340,6 +4356,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "renovation",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "cabinet-refacing-contractor"
       },
@@ -4832,6 +4850,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "carpet-installer"
       },
@@ -5308,6 +5328,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "chimney-repair"
       },
@@ -5790,6 +5812,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "concrete-contractor"
       },
@@ -6315,6 +6339,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "concrete-contractor"
       },
@@ -6808,6 +6834,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "countertop-installer"
       },
@@ -7293,6 +7321,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "deck-builder"
       },
@@ -7799,6 +7829,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "deck-builder"
       },
@@ -8284,6 +8316,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "drywall-contractor"
       },
@@ -8780,6 +8814,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "drywall-contractor"
       },
@@ -9289,6 +9325,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "electrical-panel-upgrade"
       },
@@ -9419,8 +9457,8 @@
         {
           "id": "main_breaker_amps",
           "label": {
-            "en": "Main breaker amperage (if known from records or exterior sticker)",
-            "es": "Amperaje del interruptor principal"
+            "en": "Main breaker / panel amperage (if known from records or outside label)",
+            "es": "Amperaje del tablero principal (si consta en documentos o etiqueta exterior)"
           },
           "unit": "amps",
           "required_to_bid": false,
@@ -9811,6 +9849,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "electrical-panel-upgrade"
       },
@@ -10350,6 +10390,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "ev-charger-contractor"
       },
@@ -10496,8 +10538,8 @@
         {
           "id": "main_panel_rating_amps",
           "label": {
-            "en": "Main breaker amperage (if known from records or exterior sticker)",
-            "es": "Amperaje del interruptor principal (si es visible)"
+            "en": "Main breaker / panel amperage (if known from records or outside label)",
+            "es": "Amperaje del tablero principal (si consta en documentos o etiqueta exterior)"
           },
           "unit": "amps",
           "required_to_bid": false,
@@ -10874,6 +10916,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "maintenance",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "painter"
       },
@@ -11370,6 +11414,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "fence-contractor"
       },
@@ -11876,6 +11922,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "fence-contractor"
       },
@@ -12354,6 +12402,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "flooring-installer"
       },
@@ -12857,6 +12907,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "flooring-installer"
       },
@@ -13358,6 +13410,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "foundation-repair"
       },
@@ -13902,6 +13956,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "garage-door-installer"
       },
@@ -14309,6 +14365,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "garage-door-installer"
       },
@@ -14799,6 +14857,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "gutter-installer"
       },
@@ -15276,6 +15336,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "gutter-installer"
       },
@@ -15791,6 +15853,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "handyman"
       },
@@ -16233,6 +16297,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "hvac"
       },
@@ -16701,6 +16767,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "hvac"
       },
@@ -17240,6 +17308,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "insulation-contractor"
       },
@@ -17761,6 +17831,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "insulation-contractor"
       },
@@ -18281,6 +18353,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "maintenance",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "painter"
       },
@@ -18796,6 +18870,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "renovation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "kitchen-remodeler"
       },
@@ -19384,6 +19460,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "landscaping-contractor"
       },
@@ -19929,6 +20007,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "maintenance",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "landscaping-contractor"
       },
@@ -20442,6 +20522,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "maintenance",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "lawn-mowing"
       },
@@ -21145,6 +21227,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "mold-remediation"
       },
@@ -21656,6 +21740,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "maintenance",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "pest-control"
       },
@@ -22132,6 +22218,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "plumber"
       },
@@ -22643,6 +22731,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "plumber"
       },
@@ -23184,6 +23274,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "solar-installer"
       },
@@ -23330,8 +23422,8 @@
         {
           "id": "main_panel_rating_amps",
           "label": {
-            "en": "Main electrical panel amperage (if known from records or exterior sticker)",
-            "es": "Capacidad en amperios del panel eléctrico principal"
+            "en": "Main electrical panel amperage (if known from records or outside label)",
+            "es": "Capacidad en amperios del panel eléctrico principal (si consta en documentos o etiqueta exterior)"
           },
           "unit": "amps",
           "required_to_bid": false,
@@ -23706,6 +23798,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "roofer"
       },
@@ -24203,6 +24297,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "roofer"
       },
@@ -24679,6 +24775,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "attic-insulation"
       },
@@ -25420,6 +25518,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "septic-system-replacement"
       },
@@ -25913,6 +26013,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "siding-contractor"
       },
@@ -26429,6 +26531,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "siding-contractor"
       },
@@ -26945,6 +27049,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "pool-builder"
       },
@@ -27494,6 +27600,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "renovation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
       "trade": {
         "public_slug": "pool-builder"
       },
@@ -27949,6 +28057,8 @@
       "pack_version": 3,
       "blueprint_version": "5-module",
       "job_mode": "maintenance",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "tree-service"
       },
@@ -28441,6 +28551,8 @@
       "pack_version": 1,
       "blueprint_version": "5-module",
       "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
       "trade": {
         "public_slug": "water-damage-restoration"
       },
@@ -28950,6 +29062,8 @@
       "pack_version": 2,
       "blueprint_version": "5-module",
       "job_mode": "replacement",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
       "trade": {
         "public_slug": "window-replacement"
       },

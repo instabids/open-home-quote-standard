@@ -5,6 +5,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "appliance-repair"
@@ -158,6 +160,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "artificial-turf-installer"
@@ -377,6 +381,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "artificial-turf-installer"
@@ -522,6 +528,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "asphalt-driveway-contractor"
@@ -675,6 +683,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "basement-waterproofing"
@@ -806,6 +816,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "basement-waterproofing"
@@ -955,6 +967,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "renovation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "bathroom-remodeler"
@@ -1104,6 +1118,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "brick-masonry-contractor"
@@ -1239,6 +1255,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "renovation",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "cabinet-refacing-contractor"
@@ -1392,6 +1410,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "carpet-installer"
@@ -1545,6 +1565,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "chimney-repair"
@@ -1680,6 +1702,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "concrete-contractor"
@@ -1833,6 +1857,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "concrete-contractor"
@@ -1986,6 +2012,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "countertop-installer"
@@ -2139,6 +2167,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "deck-builder"
@@ -2270,6 +2300,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "deck-builder"
@@ -2423,6 +2455,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "drywall-contractor"
@@ -2572,6 +2606,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "drywall-contractor"
@@ -2725,6 +2761,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "electrical-panel-upgrade"
@@ -2860,6 +2898,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "electrical-panel-upgrade"
@@ -3009,6 +3049,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "ev-charger-contractor"
@@ -3158,6 +3200,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "maintenance",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "painter"
@@ -3311,6 +3355,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "fence-contractor"
@@ -3460,6 +3506,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "fence-contractor"
@@ -3605,6 +3653,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "flooring-installer"
@@ -3754,6 +3804,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "flooring-installer"
@@ -3903,6 +3955,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "foundation-repair"
@@ -4034,6 +4088,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "garage-door-installer"
@@ -4148,6 +4204,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "garage-door-installer"
@@ -4275,6 +4333,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "gutter-installer"
@@ -4420,6 +4480,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "gutter-installer"
@@ -4565,6 +4627,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "handyman"
@@ -4700,6 +4764,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "hvac"
@@ -4835,6 +4901,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "hvac"
@@ -4970,6 +5038,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "insulation-contractor"
@@ -5119,6 +5189,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "insulation-contractor"
@@ -5272,6 +5344,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "maintenance",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "painter"
@@ -5421,6 +5495,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "renovation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "kitchen-remodeler"
@@ -5574,6 +5650,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "landscaping-contractor"
@@ -5727,6 +5805,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "maintenance",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "landscaping-contractor"
@@ -5876,6 +5956,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "maintenance",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "lawn-mowing"
@@ -6095,6 +6177,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "mold-remediation"
@@ -6240,6 +6324,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "maintenance",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "pest-control"
@@ -6375,6 +6461,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "plumber"
@@ -6510,6 +6598,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "plumber"
@@ -6645,6 +6735,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "solar-installer"
@@ -6798,6 +6890,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "roofer"
@@ -6951,6 +7045,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "roofer"
@@ -7064,6 +7160,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "attic-insulation"
@@ -7251,6 +7349,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "septic-system-replacement"
@@ -7400,6 +7500,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "siding-contractor"
@@ -7549,6 +7651,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "siding-contractor"
@@ -7702,6 +7806,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "pool-builder"
@@ -7855,6 +7961,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "renovation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "pool-builder"
@@ -7969,6 +8077,8 @@
     "pack_version": 3,
     "license": "CC-BY-4.0",
     "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "tree-service"
@@ -8122,6 +8232,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "water-damage-restoration"
@@ -8275,6 +8387,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-27",
     "trade": {
       "public_slug": "water-heater-contractor"
@@ -8423,6 +8537,8 @@
     "pack_version": 1,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
     "reviewed_on": "2026-12-27",
     "trade": {
       "public_slug": "water-heater-contractor"
@@ -8505,6 +8621,8 @@
     "pack_version": 2,
     "license": "CC-BY-4.0",
     "job_mode": "replacement",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
     "reviewed_on": "2026-12-28",
     "trade": {
       "public_slug": "window-replacement"

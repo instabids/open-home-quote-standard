@@ -11,10 +11,14 @@ export interface Question {
   answer: Answer;
   when?: {question: string, any_of: string[]};
 }
+export type ComplexityTier = "light" | "standard" | "heavy";
+export type PermitRelevance = "none" | "conditional" | "typical";
 export interface FormSummary {
   pack_id: string;
   pack_version: number;
   job_mode: "maintenance" | "repair" | "replacement" | "installation" | "renovation";
+  complexity_tier?: ComplexityTier;
+  permit_relevance?: PermitRelevance;
   trade: {public_slug: string};
   reviewed_on: string;
 }
@@ -50,6 +54,8 @@ export interface FiveModulePackSummary {
   pack_version: number;
   blueprint_version: string;
   job_mode: "maintenance" | "repair" | "replacement" | "installation" | "renovation";
+  complexity_tier?: ComplexityTier;
+  permit_relevance?: PermitRelevance;
   trade: {public_slug: string};
   reviewed_on: string;
   variants_count: number;
@@ -65,6 +71,8 @@ export interface FiveModulePack {
   pack_version: number;
   blueprint_version: string;
   job_mode: "maintenance" | "repair" | "replacement" | "installation" | "renovation";
+  complexity_tier?: ComplexityTier;
+  permit_relevance?: PermitRelevance;
   trade: {public_slug: string};
   reviewed_on: string;
   license: "CC-BY-4.0";

@@ -15,7 +15,7 @@ __all__ = [
     "list_five_module_packs",
     "get_five_module_pack",
 ]
-__version__ = "1.11.2"
+__version__ = "1.12.0"
 
 
 def _read(name):
@@ -36,8 +36,8 @@ def get_schema(kind="form"):
 
 def list_forms():
     """Return metadata, ordered by pack id."""
-    names = ("pack_id", "pack_version", "job_mode", "reviewed_on", "trade")
-    return [{k: deepcopy(row[k]) for k in names} for row in _CATALOG.values()]
+    names = ("pack_id", "pack_version", "job_mode", "complexity_tier", "permit_relevance", "reviewed_on", "trade")
+    return [{k: deepcopy(row[k]) for k in names if k in row} for row in _CATALOG.values()]
 
 
 def get_form(pack_id):
@@ -77,6 +77,8 @@ def list_five_module_packs():
             "pack_version": row["pack_version"],
             "blueprint_version": row["blueprint_version"],
             "job_mode": row["job_mode"],
+            "complexity_tier": row.get("complexity_tier"),
+            "permit_relevance": row.get("permit_relevance"),
             "trade": deepcopy(row["trade"]),
             "reviewed_on": row["reviewed_on"],
             "variants_count": len(row["material_system_variants"]),

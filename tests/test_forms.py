@@ -19,8 +19,12 @@ class Forms(TestCase):
         self.assertEqual(len({r["pack_id"] for r in records}), 59)
         count = 0
         for row in records:
+            self.assertIn(row["complexity_tier"], {"light", "standard", "heavy"})
+            self.assertIn(row["permit_relevance"], {"none", "conditional", "typical"})
             form = get_form(row["pack_id"])
             self.assertEqual(form["job_mode"], form["pack_id"].split(".")[1])
+            self.assertEqual(form["complexity_tier"], row["complexity_tier"])
+            self.assertEqual(form["permit_relevance"], row["permit_relevance"])
             order, seen = 0, set()
             for q in form["questions"]:
                 self.assertGreater(q["order"], order)
@@ -53,8 +57,10 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 75)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 75)
+        self.assertEqual(len(overlays), 76)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 76)
+        self.assertIn("fl-tampa__work-exempt-and-express-permits", {o["overlay_id"] for o in overlays})
+        self.assertNotIn("az-phoenix__work-exempt-from-permit-building-and-electrical", {o["overlay_id"] for o in overlays})
         pack_ids = {f["pack_id"] for f in list_forms()}
         allowed_states = {
             "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
@@ -149,5 +155,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.11.2"', cff)
+        self.assertIn('version: "1.12.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)
