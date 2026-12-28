@@ -1734,6 +1734,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "bathroom_exhaust_fan.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "bathroom-exhaust-fan-installer"
+    },
+    "questions": [
+      {
+        "id": "fan_install_type_and_features",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Replacement vs brand-new fan install",
+          "es": "Reemplazo o instalación nueva"
+        },
+        "ask": {
+          "en": "Are you replacing an old noisy bathroom exhaust fan in an existing ceiling spot, or installing a brand-new exhaust fan where none exists - and do you want a fan-only, fan plus LED light, or humidity-sensing switch?",
+          "es": "¿Reemplaza un extractor viejo y ruidoso en una ubicación existente o instala un extractor completamente nuevo, y lo desea solo extractor, con luz LED o con sensor de humedad?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Replace existing noisy fan - quiet ENERGY STAR fan only",
+              "es": "Reemplazar extractor viejo - solo extractor silencioso ENERGY STAR"
+            },
+            {
+              "en": "Replace existing fan - quiet fan plus LED light or humidity sensor",
+              "es": "Reemplazar extractor - extractor silencioso con luz LED o sensor"
+            },
+            {
+              "en": "Brand-new fan install where no fan currently exists",
+              "es": "Instalación completamente nueva donde no hay extractor"
+            },
+            {
+              "en": "Fix existing fan that currently vents improperly into attic",
+              "es": "Corregir extractor actual que descarga mal dentro del ático"
+            }
+          ]
+        }
+      },
+      {
+        "id": "attic_access_and_exterior_vent_path",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Above-ceiling access and vent exit",
+          "es": "Acceso sobre techo y salida exterior"
+        },
+        "ask": {
+          "en": "Is there open attic space directly above the bathroom ceiling, or is another finished floor above it - and will the duct exit through the roof or an exterior sidewall?",
+          "es": "¿Existe ático abierto justo encima del baño o hay otro piso terminado arriba, y el ducto saldrá por el techo o por un muro exterior lateral?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open attic directly above bathroom - vent through roof or gable",
+              "es": "Ático abierto encima del baño - salida por techo o muro"
+            },
+            {
+              "en": "Lower-floor bathroom with finished room above - sidewall exit",
+              "es": "Baño en planta baja con cuarto arriba - salida por muro lateral"
+            },
+            {
+              "en": "Existing exterior vent duct already installed",
+              "es": "Ya existe ducto hacia el exterior"
+            },
+            {
+              "en": "Unsure what is above the ceiling",
+              "es": "No estoy seguro qué hay encima del plafón"
+            }
+          ]
+        }
+      },
+      {
+        "id": "shower_location_and_heater_option",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Over-shower mount and heater feature",
+          "es": "Ubicación sobre regadera o calefactor"
+        },
+        "ask": {
+          "en": "Will the fan mount directly inside the shower/tub zone (requiring GFCI protection), and do you need a built-in ceiling heater (which usually needs a dedicated electrical circuit)?",
+          "es": "¿El extractor irá directamente sobre la regadera o tina (requiriendo protección GFCI) y desea calefactor integrado en el techo (que suele requerir circuito eléctrico dedicado)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Outside shower stall - standard quiet exhaust fan",
+              "es": "Fuera de la regadera - extractor silencioso estándar"
+            },
+            {
+              "en": "Directly over shower or tub (GFCI-protected rating needed)",
+              "es": "Directamente sobre regadera o tina (requiere protección GFCI)"
+            },
+            {
+              "en": "Want built-in ceiling heater combo (check dedicated circuit)",
+              "es": "Deseo combo con calefactor integrado (revisar circuito)"
+            },
+            {
+              "en": "Multiple bathrooms needing fan upgrades",
+              "es": "Varios baños requieren cambio o instalación de extractor"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ceiling_material_and_switch_wiring",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Ceiling type and wall switch setup",
+          "es": "Tipo de plafón y apagador"
+        },
+        "ask": {
+          "en": "Is the bathroom ceiling standard drywall or plaster/tile, and do you want the fan on its own separate timer/humidity switch or tied to the main light switch?",
+          "es": "¿El techo del baño es de tablaroca estándar o aplanado antiguo, y prefiere el extractor en un apagador/temporizador independiente o junto con la luz?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Drywall ceiling - separate humidity or timer switch preferred",
+              "es": "Tablaroca - prefiero apagador independiente o sensor de humedad"
+            },
+            {
+              "en": "Drywall ceiling - reuse existing switch wiring",
+              "es": "Tablaroca - reutilizar cableado del apagador actual"
+            },
+            {
+              "en": "Plaster ceiling or vaulted bathroom ceiling",
+              "es": "Techo de aplanado antiguo o techo inclinado"
+            },
+            {
+              "en": "Open to installer recommendation",
+              "es": "Abierto a recomendación del instalador"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "brick_masonry.repair",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -1865,6 +2020,161 @@
         "answer": {
           "type": "yes_no",
           "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "cabinet_painting.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "cabinet-painting"
+    },
+    "questions": [
+      {
+        "id": "existing_cabinet_material_and_grain",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current cabinet material and wood grain",
+          "es": "Material actual y veta de madera"
+        },
+        "ask": {
+          "en": "What are your current cabinets made of (stained maple/cherry, open-grain oak, previously painted wood, or laminate/thermofoil) - and if oak, do you want wood grain filled smooth or visible through paint?",
+          "es": "¿De qué material son sus gabinetes actuales (madera barnizada lisa, roble con veta abierta, madera ya pintada o laminado/termofoil) y si es roble desea rellenar la veta lisa o dejarla visible?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Stained smooth wood (maple, cherry, alder, birch)",
+              "es": "Madera barnizada de veta fina (maple, cerezo, abedul)"
+            },
+            {
+              "en": "Open-grain oak - keep natural grain texture visible",
+              "es": "Roble veta abierta - dejar textura natural visible"
+            },
+            {
+              "en": "Open-grain oak - skim/fill grain for smooth factory look",
+              "es": "Roble veta abierta - rellenar veta para acabado liso"
+            },
+            {
+              "en": "Already painted wood or laminate/thermofoil",
+              "es": "Madera ya pintada o laminado/termofoil"
+            }
+          ]
+        }
+      },
+      {
+        "id": "finish_method_and_scope_surfaces",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Color scope and inside-box painting",
+          "es": "Colores y pintura de interiores"
+        },
+        "ask": {
+          "en": "Are you painting all kitchen cabinets a single color or dual-color (such as a contrasting island), and should cabinet interiors stay natural or be painted (such as glass-front uppers)?",
+          "es": "¿Pintará todos los gabinetes de un solo color o bicolor (como isla contrastante), y los interiores quedarán naturales o se pintarán (por ejemplo en puertas con vidrio)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Single color - doors, drawers & exterior frames only",
+              "es": "Un solo color - puertas, cajones y marcos exteriores"
+            },
+            {
+              "en": "Contrasting island color + exterior frames/doors",
+              "es": "Isla en color contrastante + puertas y marcos exteriores"
+            },
+            {
+              "en": "Include interior boxes on glass-front cabinets",
+              "es": "Incluir interiores en gabinetes con puerta de vidrio"
+            },
+            {
+              "en": "Kitchen plus bathroom vanities or laundry cabinets",
+              "es": "Cocina más muebles de baño o lavandería"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hardware_and_door_repairs",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Hardware swaps and soft-close hinges",
+          "es": "Herrajes y bisagras cierre suave"
+        },
+        "ask": {
+          "en": "Are you keeping existing knobs/pulls in the same holes, filling old holes to drill new pulls, or upgrading to concealed soft-close hinges?",
+          "es": "¿Conservará sus jaladeras actuales en los mismos orificios, resanará orificios viejos para cambiar herrajes o actualizará a bisagras ocultas de cierre suave?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Keep existing holes & hinges (reinstall or same-size pulls)",
+              "es": "Conservar orificios y bisagras actuales"
+            },
+            {
+              "en": "Fill old holes & drill for brand-new pulls/knobs",
+              "es": "Resanar orificios viejos y perforar para jaladeras nuevas"
+            },
+            {
+              "en": "Upgrade hinges to concealed soft-close hinges too",
+              "es": "Actualizar también a bisagras ocultas de cierre suave"
+            },
+            {
+              "en": "Some doors have water damage or need minor wood repair",
+              "es": "Algunas puertas tienen daño por agua o requieren resane"
+            }
+          ]
+        }
+      },
+      {
+        "id": "kitchen_access_and_odor_sensitivity",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Low-VOC finish and kitchen downtime",
+          "es": "Bajo olor VOC y uso de cocina"
+        },
+        "ask": {
+          "en": "Will your household be living at home during the project (favoring low-VOC waterborne catalyzed enamel sprayed offsite for doors)?",
+          "es": "¿Su familia permanecerá en casa durante los trabajos (prefiriendo esmalte catalizado base agua de bajo VOC y puertas pintadas en taller)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Living at home - low-VOC waterborne cabinet enamel preferred",
+              "es": "Viviendo en casa - prefiero esmalte catalizado base agua bajo VOC"
+            },
+            {
+              "en": "Vacant home or away during spray days",
+              "es": "Casa vacía o fuera durante los días de aplicación"
+            },
+            {
+              "en": "Want offsite shop spraying for all doors & drawers",
+              "es": "Deseo que puertas y cajones se pinten en taller"
+            },
+            {
+              "en": "Open to pro coating recommendation",
+              "es": "Abierto a recomendación del especialista"
+            }
+          ]
         }
       }
     ]
@@ -3536,6 +3846,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "dryer_vent_cleaning.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "dryer-vent-cleaning"
+    },
+    "questions": [
+      {
+        "id": "vent_exit_location_and_run",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where the dryer vent exits outside",
+          "es": "Dónde sale el ducto al exterior"
+        },
+        "ask": {
+          "en": "Where does your dryer vent exit the house: ground-level side wall, upper-story exterior wall, or up through the roof?",
+          "es": "¿Dónde sale al exterior el ducto de su secadora: muro lateral en planta baja, muro en piso superior o por el techo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Ground-level exterior wall exit",
+              "es": "Salida en muro exterior de planta baja"
+            },
+            {
+              "en": "Upper-story exterior wall exit",
+              "es": "Salida en muro exterior de piso alto"
+            },
+            {
+              "en": "Exits through the roof (roof vent cap)",
+              "es": "Sale a través del techo (sombrero de techo)"
+            },
+            {
+              "en": "Unsure where the vent exits outside",
+              "es": "No estoy seguro dónde sale el ducto"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dryer_fuel_and_warning_signs",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Dryer type and clog symptoms",
+          "es": "Tipo de secadora y síntomas"
+        },
+        "ask": {
+          "en": "Is your dryer electric or gas, and are clothes taking multiple cycles to dry, feeling overly hot, or showing lint/bird nests at the exterior flap?",
+          "es": "¿Su secadora es eléctrica o a gas, y la ropa tarda varios ciclos en secar, se calienta demasiado o se ve pelusa/nidos en la salida exterior?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Electric dryer - routine preventive cleaning",
+              "es": "Secadora eléctrica - limpieza preventiva de rutina"
+            },
+            {
+              "en": "Gas dryer - routine preventive cleaning",
+              "es": "Secadora a gas - limpieza preventiva de rutina"
+            },
+            {
+              "en": "Long dry times, hot dryer top, or visible blockage",
+              "es": "Tarda mucho en secar, se calienta o hay obstrucción visible"
+            },
+            {
+              "en": "Suspected bird nest or damaged exterior vent cover",
+              "es": "Posible nido de aves o tapa exterior dañada"
+            }
+          ]
+        }
+      },
+      {
+        "id": "laundry_access_and_stacking",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Laundry room access and stacked units",
+          "es": "Acceso en lavandería y equipo apilado"
+        },
+        "ask": {
+          "en": "Is your dryer side-by-side with easy pull-out room, or stacked in a tight laundry closet?",
+          "es": "¿Su secadora está lado a lado con espacio para recorrerla o apilada dentro de un clóset estrecho?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Side-by-side dryer in open laundry room or garage",
+              "es": "Lado a lado en cuarto de lavado amplio o garaje"
+            },
+            {
+              "en": "Stacked washer/dryer or tight hallway closet",
+              "es": "Lavadora/secadora apilada o clóset estrecho"
+            },
+            {
+              "en": "Upper-floor laundry room (longer vent run)",
+              "es": "Lavandería en piso superior (ducto más largo)"
+            },
+            {
+              "en": "Basement laundry room with exposed ceiling duct",
+              "es": "Lavandería en sótano con ducto expuesto en techo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "transition_hose_upgrade_need",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Transition duct replacement check",
+          "es": "Cambio de manguera trasera"
+        },
+        "ask": {
+          "en": "Do you only need vent cleaning, or should the technician also replace an old crushed/vinyl transition hose with rigid or semi-rigid metal?",
+          "es": "¿Solo necesita limpieza del ducto o también cambiar una manguera vieja aplastada o de vinilo por ducto metálico semirrígido?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Full vent cleaning only (duct looks solid)",
+              "es": "Solo limpieza completa del ducto"
+            },
+            {
+              "en": "Clean vent plus replace transition hose with metal if needed",
+              "es": "Limpieza más cambio de manguera trasera a metal si hace falta"
+            },
+            {
+              "en": "Clean vent plus replace broken exterior damper cap",
+              "es": "Limpieza más cambio de tapa exterior dañada"
+            },
+            {
+              "en": "Inspect and recommend onsite before any extras",
+              "es": "Inspeccionar y recomendar antes de extras"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "drywall.installation",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -3834,6 +4299,161 @@
             {
               "en": "Not sure",
               "es": "No estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "electrical.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "electrician"
+    },
+    "questions": [
+      {
+        "id": "electrical_symptom_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Main electrical issue",
+          "es": "Problema eléctrico principal"
+        },
+        "ask": {
+          "en": "What electrical repair do you need: tripping breaker or dead outlets, flickering lights or warm switch, replacing GFCI outlets or fixtures, or adding a dedicated appliance circuit?",
+          "es": "¿Qué reparación eléctrica necesita: pastilla que se bota o contactos sin corriente, luces que parpadean o apagador tibio, cambio de contactos GFCI/luminarias o un circuito dedicado nuevo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Breaker keeps tripping or dead outlets/room",
+              "es": "Pastilla que se bota o contactos sin energía"
+            },
+            {
+              "en": "Flickering lights, buzzing dimmer, or warm switch/outlet",
+              "es": "Luces que parpadean, zumbido o apagador/contacto tibio"
+            },
+            {
+              "en": "Replace outlets, GFCI wet-area plugs, switches, or light fixtures",
+              "es": "Cambiar contactos, GFCI en baño/cocina, apagadores o luminarias"
+            },
+            {
+              "en": "Add new outlet, ceiling fan box, or dedicated appliance circuit",
+              "es": "Agregar contacto nuevo, soporte de ventilador o circuito dedicado"
+            }
+          ]
+        }
+      },
+      {
+        "id": "affected_rooms_and_home_age",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Affected areas and wiring era",
+          "es": "Zonas afectadas y antigüedad"
+        },
+        "ask": {
+          "en": "Is the issue isolated to a single device/room or affecting multiple rooms - and does the home have modern copper wiring or older legacy wiring?",
+          "es": "¿La falla está en un solo punto o habitación o afecta varias áreas, y su casa tiene cableado moderno de cobre o cableado antiguo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Single outlet, switch, or light fixture - modern home",
+              "es": "Un solo contacto, apagador o lámpara - casa moderna"
+            },
+            {
+              "en": "Multiple outlets or rooms on the same circuit",
+              "es": "Varios contactos o habitaciones en el mismo circuito"
+            },
+            {
+              "en": "Older home (ungrounded outlets or possible aluminum wiring)",
+              "es": "Casa antigua (contactos sin tierra o posible aluminio)"
+            },
+            {
+              "en": "Outdoor circuit, garage, or pool/landscape electrical fault",
+              "es": "Circuito exterior, garaje o área de jardín"
+            }
+          ]
+        }
+      },
+      {
+        "id": "safety_urgency_and_burn_signs",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Safety warning signs",
+          "es": "Señales de alerta eléctrica"
+        },
+        "ask": {
+          "en": "Are there any scorching marks, burning plastic smell, sparks, or intermittent power loss (if active smoke/sparks occur, shut off power only if safe and call emergency services)?",
+          "es": "¿Hay marcas de quemadura, olor a plástico quemado, chispas o pérdida intermitente de energía (si hay humo o chispas activas, llame a emergencias de inmediato)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "No burning smell or sparks - routine repair",
+              "es": "Sin olor a quemado ni chispas - reparación programada"
+            },
+            {
+              "en": "Warm outlet, buzzing sound, or scorch mark - urgent check",
+              "es": "Contacto tibio, zumbido o marca quemada - revisión urgente"
+            },
+            {
+              "en": "Repeated AFCI/GFCI tripping with unknown cause",
+              "es": "Disparo repetido de AFCI/GFCI por causa desconocida"
+            },
+            {
+              "en": "Fixture or fan replacement - power works normally",
+              "es": "Cambio de lámpara o ventilador - la corriente funciona bien"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ceiling_height_and_fixture_supply",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Access height and who supplies fixtures",
+          "es": "Altura y suministro de luminarias"
+        },
+        "ask": {
+          "en": "If installing or swapping light fixtures/fans, are ceilings standard height or high vaulted - and do you already have the replacement fixtures onsite?",
+          "es": "Si se cambiarán lámparas o ventiladores, ¿los techos son de altura estándar o muy altos, y ya cuenta con los equipos de reemplazo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard ceiling height - electrician supplies standard parts",
+              "es": "Altura estándar - el electricista provee refacciones básicas"
+            },
+            {
+              "en": "Standard ceiling height - I already have the new fixtures",
+              "es": "Altura estándar - ya compré las luminarias o ventiladores"
+            },
+            {
+              "en": "High vaulted ceiling or tall stairwell fixture",
+              "es": "Techo muy alto o escalera de doble altura"
+            },
+            {
+              "en": "Troubleshooting/repair only - no new fixtures",
+              "es": "Solo diagnóstico y reparación - sin luminarias nuevas"
             }
           ]
         }
@@ -11035,6 +11655,161 @@
             {
               "en": "Unsure exact sewer path across yard",
               "es": "No conozco la ruta exacta"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "shower_tile.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "shower-tile-and-waterproofing-contractor"
+    },
+    "questions": [
+      {
+        "id": "shower_type_and_valve_scope",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Shower layout and plumbing valve",
+          "es": "Tipo de regadera y válvula mezcladora"
+        },
+        "ask": {
+          "en": "Are you tiling a walk-in tiled shower (curbed or curbless), a bathtub-to-shower conversion, or tub-surround walls - and does the plumbing mixing valve need replacement while walls are open?",
+          "es": "¿Instalará azulejo en una regadera con piso de azulejo (con o sin sardinel), conversión de tina a regadera o muros sobre tina existente, y se cambiará la válvula mezcladora con los muros abiertos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard curbed walk-in tiled shower (pan + walls)",
+              "es": "Regadera estándar con sardinel (piso y muros de azulejo)"
+            },
+            {
+              "en": "Tub-to-walk-in-shower conversion (new drain & pan)",
+              "es": "Conversión de tina a regadera (coladera y base nuevas)"
+            },
+            {
+              "en": "Curbless / flush-entry walk-in shower (recessed floor)",
+              "es": "Regadera sin sardinel al ras de piso"
+            },
+            {
+              "en": "Tub-surround tiled walls over existing or new bathtub",
+              "es": "Muros de azulejo rodeando tina nueva o existente"
+            }
+          ]
+        }
+      },
+      {
+        "id": "shower_pan_and_waterproofing_type",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Shower floor pan and waterproofing",
+          "es": "Base de regadera e impermeabilización"
+        },
+        "ask": {
+          "en": "Do you want a custom tiled shower floor pan (adhered sheet-membrane or traditional mortar bed with flood test) or an acrylic/cast-iron base with tiled walls?",
+          "es": "¿Desea piso de regadera en azulejo con membrana impermeable continua y prueba de inundación, o charola prefabricada con muros de azulejo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Adhered sheet-membrane waterproof system + tiled floor",
+              "es": "Sistema de membrana laminar impermeable continua + piso en azulejo"
+            },
+            {
+              "en": "Traditional mud-bed pan with liner + liquid waterproofing",
+              "es": "Base tradicional de mortero con membrana + impermeabilizante"
+            },
+            {
+              "en": "Prefab acrylic/composite base with waterproofed tiled walls",
+              "es": "Base prefabricada con muros impermeabilizados de azulejo"
+            },
+            {
+              "en": "Open to installer waterproof system recommendation",
+              "es": "Abierto a recomendación de sistema impermeable"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tile_material_and_features",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Tile style, niches, and bench",
+          "es": "Tipo de azulejo, nichos y banca"
+        },
+        "ask": {
+          "en": "What tile are you installing (porcelain/ceramic, large-format slabs, glass/mosaic, or natural marble/stone) - and do you want recessed shampoo niches, a built-in bench, or a linear drain?",
+          "es": "¿Qué material colocará (porcelanato/cerámica, gran formato, mosaico/vidrio o piedra/mármol natural) y desea nichos empotrados, banca fija o coladera lineal?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard ceramic or porcelain wall tile + mosaic floor",
+              "es": "Cerámica o porcelanato estándar + mosaico en piso"
+            },
+            {
+              "en": "Large-format porcelain tile + recessed niche/bench",
+              "es": "Porcelanato de gran formato + nicho o banca empotrada"
+            },
+            {
+              "en": "Natural marble, travertine, or stone tile (needs sealing)",
+              "es": "Mármol, travertino o piedra natural (requiere sellado)"
+            },
+            {
+              "en": "Custom pattern (herringbone/chevron) or linear drain",
+              "es": "Diseño especial (espiga) o coladera lineal"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tile_supply_and_glass_door_boundary",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Tile supply and shower glass door",
+          "es": "Compra de azulejo y cancel de vidrio"
+        },
+        "ask": {
+          "en": "Are you supplying the finish tile yourself (contractor provides waterproofing, mortar, and grout), and should a frameless glass shower door be handled separately or included?",
+          "es": "¿Comprará usted el azulejo decorativo (el contratista aporta membrana, adhesivo y boquilla) y el cancel de vidrio templado se cotiza aparte o incluido?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "I supply finish tile; contractor supplies waterproofing/mortar/grout",
+              "es": "Yo compro azulejo; el contratista aporta membrana, pegamento y boquilla"
+            },
+            {
+              "en": "Contractor supplies all materials (with written tile allowance)",
+              "es": "El contratista aporta todo (con asignación escrita de azulejo)"
+            },
+            {
+              "en": "Tile & waterproofing only (glass door handled separately)",
+              "es": "Solo azulejo e impermeabilización (cancel de vidrio aparte)"
+            },
+            {
+              "en": "Include frameless glass enclosure coordination in scope",
+              "es": "Incluir coordinación de cancel de vidrio en el alcance"
             }
           ]
         }

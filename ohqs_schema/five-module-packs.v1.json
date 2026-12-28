@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 93,
+  "total_packs": 98,
   "packs": [
     {
       "schema_version": "1.0",
@@ -5850,6 +5850,488 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "bathroom_exhaust_fan.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "bathroom-exhaust-fan-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "energystar_quiet_dc_fan_swap",
+          "label": {
+            "en": "Ultra-Quiet ENERGY STAR DC-Motor Bath Fan Replacement (<=1.0 Sone, Existing Exterior Duct)",
+            "es": "Reemplazo por extractor ultrasilencioso ENERGY STAR con motor CD (ducto existente)"
+          },
+          "description": {
+            "en": "Swapping an old rattling contractor-grade fan for a quiet multi-speed ENERGY STAR DC-motor unit, air-sealing the housing perimeter, verifying clear airflow through the existing exterior duct, and optionally adding a humidity/countdown switch.",
+            "es": "Cambio de extractor ruidoso por unidad ultrasilenciosa ENERGY STAR de motor CD, sellado perimetral contra fugas de aire, verificación del ducto exterior existente y sensor/temporizador opcional."
+          },
+          "key_specs": [
+            "Ultra-quiet <=1.0 sone operation encourages consistent use during every shower",
+            "Checks existing attic duct to confirm it terminates outdoors with intact insulation",
+            "GFCI circuit verification if located over a tub/shower (CPSC Pub. 5133)"
+          ],
+          "best_for": {
+            "en": "Upgrading noisy older fans where a sound exterior vent duct already exists",
+            "es": "Sustituir extractores viejos y ruidosos donde ya existe ducto al exterior"
+          },
+          "source_ids": [
+            "energystar_bath_fans",
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "cpsc_pub_5133_afci_gfci_pdf"
+          ]
+        },
+        {
+          "id": "new_fan_plus_insulated_roof_or_wall_vent",
+          "label": {
+            "en": "Brand-New ENERGY STAR Bath Fan + Insulated Exterior Roof/Wall Duct & Flashed Cap",
+            "es": "Instalación nueva de extractor ENERGY STAR + ducto aislado y salida sellada al exterior"
+          },
+          "description": {
+            "en": "Cutting ceiling opening, mounting fan housing to framing, running new switched electrical power, routing smooth/insulated ducting outdoors through a properly flashed roof or wall backdraft cap, and air-sealing ceiling penetrations.",
+            "es": "Corte de plafón, fijación a estructura, alimentación eléctrica con apagador, tendido de ducto aislado hacia tapa exterior hermética en techo o muro y sellado contra fugas."
+          },
+          "key_specs": [
+            "Eliminates steam-driven bathroom mold and peeling paint (EPA Mold Guide)",
+            "Never vents moist air into attic spaces or under perforated soffits (DOE/PNNL)",
+            "Includes weatherproof roof/wall flashing and written leak/labor warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Older bathrooms lacking any exhaust fan or correcting fans wrongly vented into an attic",
+            "es": "Baños sin extractor o corrección de ductos descargando dentro del ático"
+          },
+          "source_ids": [
+            "energystar_bath_fans",
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "epa_mold_brief_guide",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "humidity_sensing_fan_led_or_heater_combo",
+          "label": {
+            "en": "Humidity-Sensing ENERGY STAR Fan + Integrated LED Light (or Dedicated-Circuit Heater)",
+            "es": "Extractor con sensor de humedad + luz LED integrada (o calefactor dedicado)"
+          },
+          "description": {
+            "en": "Installing an automatic humidity-sensing quiet fan with dimmable LED trim—or a fan/heater combo paired with a dedicated circuit check—ensuring automatic moisture removal after every shower.",
+            "es": "Instalación de extractor silencioso con encendido automático por humedad y luz LED integrada (o combo con calefactor verificando circuito dedicado)."
+          },
+          "key_specs": [
+            "Built-in humidity sensor runs fan automatically until bathroom moisture drops safely",
+            "Verifies separate dedicated circuit requirement upfront before adding ceiling heaters",
+            "Includes air-sealed housing and exterior backdraft damper check"
+          ],
+          "best_for": {
+            "en": "Kids/guest baths where fans get forgotten and primary baths wanting warm-comfort upgrades",
+            "es": "Baños familiares o de visitas donde suele olvidarse encender el extractor"
+          },
+          "source_ids": [
+            "energystar_bath_fans",
+            "osha_3075_electrical_hazards",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "helpful",
+        "video_walkthrough_prompt": {
+          "en": "Film the bathroom ceiling, shower/tub location, and wall switches, then (from solid floor/ground only — never crawl into unfloored attics or climb ladders) show the attic access hatch or nearby exterior wall.",
+          "es": "Grabe el techo del baño, la ubicación de la regadera y los apagadores, y luego desde piso firme o el suelo (nunca entre a áticos sin piso ni suba escaleras) muestre el acceso al ático o muro exterior."
+        },
+        "why_pro_needs_these": {
+          "en": "Installers confirm ceiling height, shower GFCI zone, switch wiring layout, and shortest insulated exterior duct path before quoting.",
+          "es": "Los técnicos confirman altura, zona GFCI sobre regadera, apagadores y la ruta más corta del ducto aislado al exterior."
+        }
+      },
+      "photos": [
+        {
+          "id": "bathroom_ceiling_and_existing_fan",
+          "label": {
+            "en": "Bathroom ceiling and current fan/light",
+            "es": "Plafón del baño y extractor actual"
+          },
+          "ask": {
+            "en": "Photograph the bathroom ceiling showing the existing fan (if any), shower/tub boundary, and ceiling texture.",
+            "es": "Fotografíe el techo del baño mostrando el extractor actual (si existe), la zona de regadera/tina y la textura del plafón."
+          }
+        },
+        {
+          "id": "bathroom_wall_switches",
+          "label": {
+            "en": "Bathroom wall switch plate",
+            "es": "Apagadores en el muro del baño"
+          },
+          "ask": {
+            "en": "Without removing the cover plate, photograph the bathroom wall switches to show how many switches control lights and fans.",
+            "es": "Sin quitar la placa, fotografíe los apagadores del baño para mostrar cuántos controles hay."
+          }
+        },
+        {
+          "id": "attic_hatch_or_exterior_wall_safe",
+          "label": {
+            "en": "Attic hatch or exterior wall (safe view)",
+            "es": "Acceso al ático o muro exterior"
+          },
+          "ask": {
+            "en": "From solid floor or ground level (never crawl into unfloored attics or climb onto the roof), photograph the attic access hatch or the exterior wall/roof area outside the bathroom.",
+            "es": "Desde piso firme o el suelo (nunca entre a áticos sin piso ni suba al techo), fotografíe el acceso al ático o el muro/techo exterior junto al baño."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "bathroom_floor_area_sqft",
+          "label": {
+            "en": "Approximate bathroom floor area",
+            "es": "Área aproximada del baño"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure bathroom length × width in feet (minimum ~1 CFM per sq ft, typically >=80 CFM for full baths).",
+            "es": "Mida largo por ancho del baño en pies para dimensionar correctamente el caudal en CFM."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "cfm_sone_sizing_and_energystar_fan_spec",
+          "public_text": {
+            "en": "Proper bathroom airflow sizing (minimum ~1 CFM per sq ft, typically 80–110+ CFM for showers/tubs) naming exact ENERGY STAR quiet low-sone model (<=1.5 sones), optional integrated LED light or humidity-sensing/countdown timer switch (ENERGY STAR Ventilating Fans)",
+            "es": "Dimensionamiento correcto de caudal (CFM según tamaño del baño) nombrando modelo exacto silencioso certificado ENERGY STAR (bajos sones), con opción de luz LED o sensor automático de humedad/temporizador"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "fan_install_type_and_features",
+          "source_ids": [
+            "energystar_bath_fans",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "insulated_exterior_duct_and_roof_wall_cap",
+          "public_text": {
+            "en": "Smooth rigid or properly supported insulated 4-inch (or 6-inch for high-CFM) exhaust duct vented completely outdoors through a flashed weatherproof roof or exterior-wall damper cap—NEVER discharging moist bathroom air into an unconditioned attic or soffit cavity (DOE/PNNL / EPA Mold)",
+            "es": "Ducto aislado de 4 o 6 pulgadas conducido completamente hasta el exterior mediante salida hermética con compuerta antirretorno en techo o muro — NUNCA descargando humedad dentro del ático (DOE/PNNL / EPA Moho)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "attic_access_and_exterior_vent_path",
+          "source_ids": [
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "electrical_gfci_air_seal_and_ceiling_fit",
+          "public_text": {
+            "en": "Safe electrical hookup (including GFCI circuit protection where mounted directly over a tub/shower per CPSC Pub. 5133 / OSHA 3075), air-sealing the fan housing flange to the ceiling drywall to block attic air leaks, and clean drywall cutout trim",
+            "es": "Conexión eléctrica segura (incluyendo protección GFCI si se instala sobre regadera/tina según CPSC Pub. 5133 / OSHA 3075), sellado hermético del cuerpo del extractor contra el plafón para evitar fugas al ático y recorte limpio"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "fan_install_type_and_features",
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards",
+            "pnnl_basc_attic_air_seal_ice_dam"
+          ]
+        },
+        {
+          "id": "airflow_backdraft_test_and_warranty",
+          "public_text": {
+            "en": "Live exhaust airflow & quiet-operation check confirming exterior damper opens freely and seals shut when off, plus written warranty separating manufacturer motor/fan coverage from contractor roof-flashing and labor warranty (16 CFR Part 701)",
+            "es": "Prueba en vivo de extracción silenciosa confirmando apertura y cierre hermético de la compuerta exterior, más garantía escrita separando motor de fábrica y mano de obra/sellado del techo (16 CFR Parte 701)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "attic_access_and_exterior_vent_path",
+          "source_ids": [
+            "energystar_bath_fans",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "fan_install_type_and_features",
+          "label": {
+            "en": "Replacement vs brand-new fan install",
+            "es": "Reemplazo o instalación nueva"
+          },
+          "ask": {
+            "en": "Are you replacing an old noisy bathroom exhaust fan in an existing ceiling spot, or installing a brand-new exhaust fan where none exists - and do you want a fan-only, fan plus LED light, or humidity-sensing switch?",
+            "es": "¿Reemplaza un extractor viejo y ruidoso en una ubicación existente o instala un extractor completamente nuevo, y lo desea solo extractor, con luz LED o con sensor de humedad?"
+          },
+          "why_public": {
+            "en": "Brand-new installations require running new switched electrical power and cutting a new flashed exterior roof or wall vent penetration.",
+            "es": "Las instalaciones nuevas requieren llevar alimentación eléctrica con apagador y abrir una nueva salida sellada en techo o muro exterior."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Replace existing noisy fan - quiet ENERGY STAR fan only",
+                "es": "Reemplazar extractor viejo - solo extractor silencioso ENERGY STAR"
+              },
+              {
+                "en": "Replace existing fan - quiet fan plus LED light or humidity sensor",
+                "es": "Reemplazar extractor - extractor silencioso con luz LED o sensor"
+              },
+              {
+                "en": "Brand-new fan install where no fan currently exists",
+                "es": "Instalación completamente nueva donde no hay extractor"
+              },
+              {
+                "en": "Fix existing fan that currently vents improperly into attic",
+                "es": "Corregir extractor actual que descarga mal dentro del ático"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "energystar_bath_fans",
+            "pnnl_basc_attic_air_seal_ice_dam"
+          ]
+        },
+        {
+          "id": "attic_access_and_exterior_vent_path",
+          "label": {
+            "en": "Above-ceiling access and vent exit",
+            "es": "Acceso sobre techo y salida exterior"
+          },
+          "ask": {
+            "en": "Is there open attic space directly above the bathroom ceiling, or is another finished floor above it - and will the duct exit through the roof or an exterior sidewall?",
+            "es": "¿Existe ático abierto justo encima del baño o hay otro piso terminado arriba, y el ducto saldrá por el techo o por un muro exterior lateral?"
+          },
+          "why_public": {
+            "en": "Open attics allow easy insulated duct routing and roof-cap flashing; lower-level bathrooms between finished floors require joist-bay routing to a sidewall.",
+            "es": "Un ático abierto facilita el ducto aislado hacia el techo; baños en planta baja entre pisos requieren salir por vigas hacia un muro lateral."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Open attic directly above bathroom - vent through roof or gable",
+                "es": "Ático abierto encima del baño - salida por techo o muro"
+              },
+              {
+                "en": "Lower-floor bathroom with finished room above - sidewall exit",
+                "es": "Baño en planta baja con cuarto arriba - salida por muro lateral"
+              },
+              {
+                "en": "Existing exterior vent duct already installed",
+                "es": "Ya existe ducto hacia el exterior"
+              },
+              {
+                "en": "Unsure what is above the ceiling",
+                "es": "No estoy seguro qué hay encima del plafón"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "shower_location_and_heater_option",
+          "label": {
+            "en": "Over-shower mount and heater feature",
+            "es": "Ubicación sobre regadera o calefactor"
+          },
+          "ask": {
+            "en": "Will the fan mount directly inside the shower/tub zone (requiring GFCI protection), and do you need a built-in ceiling heater (which usually needs a dedicated electrical circuit)?",
+            "es": "¿El extractor irá directamente sobre la regadera o tina (requiriendo protección GFCI) y desea calefactor integrado en el techo (que suele requerir circuito eléctrico dedicado)?"
+          },
+          "why_public": {
+            "en": "Bathroom fan-heaters draw high amperage and normally cannot share a standard bathroom lighting circuit without tripping.",
+            "es": "Los extractores con calefactor consumen alto amperaje y normalmente requieren circuito dedicado independiente."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Outside shower stall - standard quiet exhaust fan",
+                "es": "Fuera de la regadera - extractor silencioso estándar"
+              },
+              {
+                "en": "Directly over shower or tub (GFCI-protected rating needed)",
+                "es": "Directamente sobre regadera o tina (requiere protección GFCI)"
+              },
+              {
+                "en": "Want built-in ceiling heater combo (check dedicated circuit)",
+                "es": "Deseo combo con calefactor integrado (revisar circuito)"
+              },
+              {
+                "en": "Multiple bathrooms needing fan upgrades",
+                "es": "Varios baños requieren cambio o instalación de extractor"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "ceiling_material_and_switch_wiring",
+          "label": {
+            "en": "Ceiling type and wall switch setup",
+            "es": "Tipo de plafón y apagador"
+          },
+          "ask": {
+            "en": "Is the bathroom ceiling standard drywall or plaster/tile, and do you want the fan on its own separate timer/humidity switch or tied to the main light switch?",
+            "es": "¿El techo del baño es de tablaroca estándar o aplanado antiguo, y prefiere el extractor en un apagador/temporizador independiente o junto con la luz?"
+          },
+          "why_public": {
+            "en": "Separate humidity-sensing or countdown timer switches clear steam after showers without running the vanity lights unnecessarily.",
+            "es": "Un temporizador o sensor independiente desaloja el vapor después de bañarse sin dejar las luces encendidas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Drywall ceiling - separate humidity or timer switch preferred",
+                "es": "Tablaroca - prefiero apagador independiente o sensor de humedad"
+              },
+              {
+                "en": "Drywall ceiling - reuse existing switch wiring",
+                "es": "Tablaroca - reutilizar cableado del apagador actual"
+              },
+              {
+                "en": "Plaster ceiling or vaulted bathroom ceiling",
+                "es": "Techo de aplanado antiguo o techo inclinado"
+              },
+              {
+                "en": "Open to installer recommendation",
+                "es": "Abierto a recomendación del instalador"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "energystar_bath_fans",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "drywall_retexture_and_dedicated_heater_run",
+          "public_text": {
+            "en": "Ceiling drywall texture-matching/painting beyond the fan grille footprint, pulling a new dedicated home-run circuit for high-wattage fan-heaters, and remediating existing attic mold unless itemized",
+            "es": "Texturizado/pintura de plafón fuera del marco de la rejilla, tendido de circuito dedicado nuevo para calefactores y remediación de moho previo en el ático, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will the exhaust duct be insulated and vented all the way through a flashed roof or exterior-wall cap (never terminated inside the attic)?",
+            "es": "¿El ducto irá aislado y conectado hasta una salida sellada en techo o muro exterior (nunca suelto dentro del ático)?"
+          },
+          "source_ids": [
+            "pnnl_basc_attic_air_seal_ice_dam",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "metal_tile_roof_penetration_specialty",
+          "public_text": {
+            "en": "Specialty slate, clay-tile, or standing-seam metal roof flashing kits if roof termination is chosen over an exterior gable/wall vent",
+            "es": "Tapajuntas especiales para techos de pizarra, teja de barro o lámina metálica engargolada si se elige salida por techo en lugar de muro"
+          },
+          "ask_bidder": {
+            "en": "What is the exact ENERGY STAR CFM and sone noise rating of the fan you are quoting, and is roof/wall flashing leak warranty included?",
+            "es": "¿Cuál es el caudal exacto en CFM y nivel de ruido en sones del extractor cotizado e incluye garantía contra filtraciones en la salida exterior?"
+          },
+          "source_ids": [
+            "energystar_bath_fans",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "energystar_bath_fans",
+          "title": "ENERGY STAR (US EPA): Certified Residential Ventilating Fans",
+          "publisher": "",
+          "url": "https://www.energystar.gov/products/ventilation_fans",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "pnnl_basc_attic_air_seal_ice_dam",
+          "title": "DOE/PNNL Building America Solution Center: Attic Air Sealing, Insulating, and Ventilating",
+          "publisher": "",
+          "url": "https://basc.pnnl.gov/information/attic-air-sealing-insulating-and-ventilating-ice-dam-prevention",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cpsc_pub_5133_afci_gfci_pdf",
+          "title": "US Consumer Product Safety Commission (CPSC Pub. 5133): Preventing Home Fires — Arc Fault Circuit Interrupters (AFCIs) & GFCIs",
+          "publisher": "",
+          "url": "https://www.cpsc.gov/s3fs-public/5133.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Safe Use of Extension Ladders in Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "brick_masonry.repair",
       "pack_version": 1,
       "blueprint_version": "5-module",
@@ -6298,6 +6780,462 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "cabinet_painting.maintenance",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "complexity_tier": "standard",
+      "permit_relevance": "none",
+      "trade": {
+        "public_slug": "cabinet-painting"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "catalyzed_2k_waterborne_hvlp_factory_finish",
+          "label": {
+            "en": "Factory-Grade 2K Catalyzed Waterborne Polyurethane Enamel (Offsite Booth Sprayed Doors)",
+            "es": "Esmalte catalizado 2K de poliuretano base agua (puertas pintadas en cabina de taller)"
+          },
+          "description": {
+            "en": "Degreased, HEPA-sanded, stain-blocked with high-adhesion primer, and fine-finish sprayed with KCMA-rated 2K catalyzed waterborne polyurethane—delivering factory-smooth, chemical- and scratch-resistant durability with low indoor VOCs (EPA IAQ).",
+            "es": "Desengrasado, lijado HEPA, primario bloqueador y aplicación fina con esmalte poliuretano catalizado 2K base agua de alta dureza química y bajo VOC (EPA IAQ)."
+          },
+          "key_specs": [
+            "Hard catalyzed cross-linked finish resists kitchen grease, fingernails, and yellowing",
+            "Doors & drawer fronts sprayed flat in dust-controlled offsite shop booth",
+            "Low indoor VOC odor suitable for occupied homes (EPA IAQ / Safer Choice)"
+          ],
+          "best_for": {
+            "en": "Homeowners wanting the closest match to a brand-new factory-painted kitchen finish",
+            "es": "Hogares que buscan el acabado más cercano a gabinetes nuevos de fábrica"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_saferchoice_home",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "grain_filled_smooth_oak_refinishing",
+          "label": {
+            "en": "Full Grain-Fill Prep + Stain-Block Primer + Sprayed Cabinet Enamel (for Oak Cabinets)",
+            "es": "Relleno completo de veta de roble + primario bloqueador + esmalte aplicado con pistola"
+          },
+          "description": {
+            "en": "Multi-pass skim-coating and fine sanding of porous red/white oak grain with dedicated grain filler, heavy tannin-blocking primer to stop orange bleed-through, and two sprayed topcoats of cabinet enamel.",
+            "es": "Aplicación y lijado fino en varias pasadas de rellenador de poro sobre roble, primario bloqueador de taninos contra manchas amarillas y dos capas de esmalte para gabinetes."
+          },
+          "key_specs": [
+            "Eliminates deep 1990s oak grain lines for a smooth modern painted look",
+            "Requires true tannin-blocking primer so oak acids never yellow white/light paint",
+            "Itemizes grain-fill labor clearly so bids compare accurately"
+          ],
+          "best_for": {
+            "en": "Solid oak kitchens transitioning to sleek modern white, greige, or colored finishes",
+            "es": "Cocinas de roble sólido que buscan un acabado moderno totalmente liso"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "urethane_trim_enamel_brush_roll_or_hybrid",
+          "label": {
+            "en": "Hybrid Finish: Sprayed Doors + Fine-Finish Urethane Enamel Frames (Standard Refresh)",
+            "es": "Acabado híbrido: puertas con pistola y marcos con esmalte de uretano fino"
+          },
+          "description": {
+            "en": "Removing doors/drawers for fine sprayed finishing while prepping, priming, and applying self-leveling waterborne urethane-alkyd enamel to face frames onsite with minimal kitchen masking disruption.",
+            "es": "Retiro de puertas y cajones para pintado con pistola mientras se preparan y pintan los marcos fijos en sitio con esmalte autonivelante de uretano y mínima interrupción en cocina."
+          },
+          "key_specs": [
+            "Uses hard self-leveling urethane cabinet enamel—never soft acrylic wall paint",
+            "Shortens onsite kitchen containment downtime while keeping doors glass-smooth",
+            "Follows EPA RRP lead-safe prep on pre-1978 painted cabinetry (40 CFR Part 745)"
+          ],
+          "best_for": {
+            "en": "Occupied kitchens wanting shorter onsite disruption and durable cabinet-grade enamel",
+            "es": "Cocinas habitadas que buscan menor tiempo de cierre con esmalte duradero"
+          },
+          "source_ids": [
+            "ecfr_40_745_rrp",
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Pan slowly around the entire kitchen showing every upper, lower, pantry, and island cabinet bank, open a door to show wood grain and hinges, and highlight any peeling or water-worn spots near the sink.",
+          "es": "Grabe despacio toda la cocina mostrando todos los muebles altos, bajos, alacena e isla, abra una puerta para mostrar veta y bisagras y enfoque cualquier desgaste cerca de la tarja."
+        },
+        "why_pro_needs_these": {
+          "en": "Painters count exact doors/drawers, confirm open-grain oak vs smooth maple, spot hinge styles, and plan masking around countertops and appliances.",
+          "es": "Los pintores cuentan exactamente puertas y cajones, confirman veta de madera, bisagras y protección de cubiertas y electrodomésticos."
+        }
+      },
+      "photos": [
+        {
+          "id": "wide_kitchen_cabinets_all_walls",
+          "label": {
+            "en": "Wide views of all cabinet walls",
+            "es": "Vistas amplias de todos los gabinetes"
+          },
+          "ask": {
+            "en": "Take wide photos showing every upper, lower, pantry, and island cabinet run in the kitchen.",
+            "es": "Tome fotos amplias mostrando todos los gabinetes altos, bajos, alacena e isla de la cocina."
+          }
+        },
+        {
+          "id": "door_profile_hinges_and_wood_grain",
+          "label": {
+            "en": "Door style, grain, and hinge type",
+            "es": "Diseño de puerta, veta y bisagras"
+          },
+          "ask": {
+            "en": "Open a single cabinet door and photograph the wood grain texture, door panel profile, and hinge style.",
+            "es": "Abra una puerta de gabinete y fotografíe la textura de la veta, el diseño del marco y el tipo de bisagra."
+          }
+        },
+        {
+          "id": "wear_around_sink_or_stove",
+          "label": {
+            "en": "Wear near sink, trash, or stove",
+            "es": "Desgaste cerca de tarja o estufa"
+          },
+          "ask": {
+            "en": "Photograph any peeling finish, grease buildup, or water swelling around the sink base, dishwasher, or range hood.",
+            "es": "Fotografíe cualquier desgaste, grasa o humedad alrededor del mueble de la tarja, lavavajillas o campana."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "cabinet_doors_and_drawers_count",
+          "label": {
+            "en": "Total cabinet doors plus drawer fronts",
+            "es": "Total de puertas y frentes de cajón"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count every individual door and every drawer front (including false sink fronts and island panels).",
+            "es": "Cuente cada puerta individual y cada frente de cajón (incluyendo frentes falsos de tarja e isla)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "door_removal_degreasing_sanding_and_rrp",
+          "public_text": {
+            "en": "Numbered removal of all cabinet doors, drawer fronts, and hinges; heavy kitchen-grease cleaning with residue-free degreaser; mechanical sanding/deglossing with HEPA dust extraction; wood-grain/dent filling if specified; and EPA RRP lead-safe containment on pre-1978 painted wood cabinets (40 CFR Part 745)",
+            "es": "Desmontaje numerado de puertas, frentes de cajón y bisagras; desengrasado profundo; lijado mecánico con aspiración HEPA; resane de poros/golpes si se especifica y contención segura EPA RRP en gabinetes pintados previos a 1978 (40 CFR Parte 745)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "existing_cabinet_material_and_grain",
+          "source_ids": [
+            "ecfr_40_745_rrp",
+            "epa_saferchoice_home"
+          ]
+        },
+        {
+          "id": "stain_blocking_primer_and_factory_enamel",
+          "public_text": {
+            "en": "Named stain-/tannin-blocking bonding primer (shellac or high-adhesion urethane primer preventing oak/knot bleed-through) plus 2 fine-finish HVLP/airless-sprayed coats of true cabinet-grade catalyzed urethane/2K waterborne enamel (never soft wall latex paint) with low-VOC active ventilation (EPA IAQ VOCs)",
+            "es": "Primario sellador bloqueador de taninos y manchas especificado más dos capas aplicadas con pistola HVLP/airless de esmalte catalizado/uretano grado gabinete (nunca pintura vinílica de muro) con ventilación activa contra VOC (EPA IAQ)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "finish_method_and_scope_surfaces",
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_saferchoice_home"
+          ]
+        },
+        {
+          "id": "kitchen_masking_offsite_spray_and_rehang",
+          "public_text": {
+            "en": "Full poly-zipwall kitchen containment masking countertops, appliances, backsplash, and floors; offsite shop spraying of doors/drawers (or ventilated onsite spray booth); precision door re-hanging/alignment with fresh bumpers; and written dry-to-touch vs full-cure care rules",
+            "es": "Contención total con plástico protegiendo cubiertas, electrodomésticos y pisos; pintado en taller con cabina o área ventilada para puertas y cajones; reinstalación nivelada con topes nuevos e instrucciones escritas de curado"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "finish_method_and_scope_surfaces",
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hardware_count_and_adhesion_warranty",
+          "public_text": {
+            "en": "Exact door/drawer count, interior-box exclusion/inclusion, and hinge/pull drilling scope itemized in writing, plus written adhesion/peeling/yellowing workmanship warranty clearly separating impact chips from coating failure (16 CFR Part 701)",
+            "es": "Conteo exacto de puertas y cajones, inclusión/exclusión de interiores y perforación de jaladeras por escrito, más garantía escrita contra desprendimiento o amarilleo separando golpes mecánicos (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "hardware_and_door_repairs",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "existing_cabinet_material_and_grain",
+          "label": {
+            "en": "Current cabinet material and wood grain",
+            "es": "Material actual y veta de madera"
+          },
+          "ask": {
+            "en": "What are your current cabinets made of (stained maple/cherry, open-grain oak, previously painted wood, or laminate/thermofoil) - and if oak, do you want wood grain filled smooth or visible through paint?",
+            "es": "¿De qué material son sus gabinetes actuales (madera barnizada lisa, roble con veta abierta, madera ya pintada o laminado/termofoil) y si es roble desea rellenar la veta lisa o dejarla visible?"
+          },
+          "why_public": {
+            "en": "Filling open-grain oak smooth adds multi-pass grain-filler labor, peeling thermofoil needs door replacement, and previously painted older wood may need lead-safe prep.",
+            "es": "Rellenar la veta abierta del roble añade varias manos de resane, el termofoil despegado requiere puertas nuevas y pintura vieja puede exigir manejo seguro contra plomo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Stained smooth wood (maple, cherry, alder, birch)",
+                "es": "Madera barnizada de veta fina (maple, cerezo, abedul)"
+              },
+              {
+                "en": "Open-grain oak - keep natural grain texture visible",
+                "es": "Roble veta abierta - dejar textura natural visible"
+              },
+              {
+                "en": "Open-grain oak - skim/fill grain for smooth factory look",
+                "es": "Roble veta abierta - rellenar veta para acabado liso"
+              },
+              {
+                "en": "Already painted wood or laminate/thermofoil",
+                "es": "Madera ya pintada o laminado/termofoil"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "ecfr_40_745_rrp",
+            "epa_saferchoice_home"
+          ]
+        },
+        {
+          "id": "finish_method_and_scope_surfaces",
+          "label": {
+            "en": "Color scope and inside-box painting",
+            "es": "Colores y pintura de interiores"
+          },
+          "ask": {
+            "en": "Are you painting all kitchen cabinets a single color or dual-color (such as a contrasting island), and should cabinet interiors stay natural or be painted (such as glass-front uppers)?",
+            "es": "¿Pintará todos los gabinetes de un solo color o bicolor (como isla contrastante), y los interiores quedarán naturales o se pintarán (por ejemplo en puertas con vidrio)?"
+          },
+          "why_public": {
+            "en": "Painting cabinet interiors and glass-front boxes requires emptying every shelf and adds substantial masking and drying time.",
+            "es": "Pintar interiores y vitrinas exige vaciar totalmente las repisas y suma mucho tiempo de enmascarado y secado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Single color - doors, drawers & exterior frames only",
+                "es": "Un solo color - puertas, cajones y marcos exteriores"
+              },
+              {
+                "en": "Contrasting island color + exterior frames/doors",
+                "es": "Isla en color contrastante + puertas y marcos exteriores"
+              },
+              {
+                "en": "Include interior boxes on glass-front cabinets",
+                "es": "Incluir interiores en gabinetes con puerta de vidrio"
+              },
+              {
+                "en": "Kitchen plus bathroom vanities or laundry cabinets",
+                "es": "Cocina más muebles de baño o lavandería"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hardware_and_door_repairs",
+          "label": {
+            "en": "Hardware swaps and soft-close hinges",
+            "es": "Herrajes y bisagras cierre suave"
+          },
+          "ask": {
+            "en": "Are you keeping existing knobs/pulls in the same holes, filling old holes to drill new pulls, or upgrading to concealed soft-close hinges?",
+            "es": "¿Conservará sus jaladeras actuales en los mismos orificios, resanará orificios viejos para cambiar herrajes o actualizará a bisagras ocultas de cierre suave?"
+          },
+          "why_public": {
+            "en": "Filling old hardware holes with two-part wood filler and boring new concealed soft-close hinge cups must happen before primer and topcoat.",
+            "es": "Resanar perforaciones viejas y barrenar para bisagras ocultas de cierre suave debe realizarse antes del primario y la pintura final."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Keep existing holes & hinges (reinstall or same-size pulls)",
+                "es": "Conservar orificios y bisagras actuales"
+              },
+              {
+                "en": "Fill old holes & drill for brand-new pulls/knobs",
+                "es": "Resanar orificios viejos y perforar para jaladeras nuevas"
+              },
+              {
+                "en": "Upgrade hinges to concealed soft-close hinges too",
+                "es": "Actualizar también a bisagras ocultas de cierre suave"
+              },
+              {
+                "en": "Some doors have water damage or need minor wood repair",
+                "es": "Algunas puertas tienen daño por agua o requieren resane"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "kitchen_access_and_odor_sensitivity",
+          "label": {
+            "en": "Low-VOC finish and kitchen downtime",
+            "es": "Bajo olor VOC y uso de cocina"
+          },
+          "ask": {
+            "en": "Will your household be living at home during the project (favoring low-VOC waterborne catalyzed enamel sprayed offsite for doors)?",
+            "es": "¿Su familia permanecerá en casa durante los trabajos (prefiriendo esmalte catalizado base agua de bajo VOC y puertas pintadas en taller)?"
+          },
+          "why_public": {
+            "en": "Waterborne 2K polyurethane enamels deliver factory-hard durability with far lower indoor odor and VOCs than solvent conversion varnishes.",
+            "es": "Los esmaltes catalizados base agua ofrecen gran dureza con mucho menos olor y emisiones VOC que las lacas solventes."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Living at home - low-VOC waterborne cabinet enamel preferred",
+                "es": "Viviendo en casa - prefiero esmalte catalizado base agua bajo VOC"
+              },
+              {
+                "en": "Vacant home or away during spray days",
+                "es": "Casa vacía o fuera durante los días de aplicación"
+              },
+              {
+                "en": "Want offsite shop spraying for all doors & drawers",
+                "es": "Deseo que puertas y cajones se pinten en taller"
+              },
+              {
+                "en": "Open to pro coating recommendation",
+                "es": "Abierto a recomendación del especialista"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_saferchoice_home"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "new_cabinet_doors_and_hardware_purchase",
+          "public_text": {
+            "en": "Fabricating new replacement wood doors/drawer fronts (cabinet refacing), purchasing decorative pulls/knobs, and emptying dishware/pantry items from inside boxes unless itemized",
+            "es": "Fabricación de puertas o frentes nuevos (refacing), compra de jaladeras decorativas y vaciado de vajillas/alacena, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "What exact brand and coating chemistry (e.g., 2K waterborne catalyzed urethane) will you spray, and are doors sprayed offsite in a controlled booth?",
+            "es": "¿Qué marca y química exacta de recubrimiento aplicarán (p. ej., poliuretano catalizado 2K base agua) y pintan las puertas en cabina de taller?"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "peeling_thermofoil_and_impact_chips",
+          "public_text": {
+            "en": "Repairing delaminated thermofoil vinyl wraps (should be stripped/replaced rather than painted over) and mechanical impact chips from heavy cookware or standing sink water",
+            "es": "Recubrimiento sobre termofoil despegado (debe retirarse o cambiarse la puerta) y despostilladuras por golpes fuertes o agua estancada constante"
+          },
+          "ask_bidder": {
+            "en": "Is stain-blocking primer included to prevent wood-tannin bleed-through, and how many days until full scrub/cure hardness?",
+            "es": "¿Incluye primario bloqueador de taninos para evitar manchas amarillas y cuántos días toma alcanzar curado total?"
+          },
+          "source_ids": [
+            "ecfr_16_701_warranty",
+            "epa_saferchoice_home"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_saferchoice_home",
+          "title": "US EPA Safer Choice: Safer Chemical Products and Home Application Guidance",
+          "publisher": "",
+          "url": "https://www.epa.gov/saferchoice",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: EPA Lead Renovation, Repair, and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -11679,6 +12617,468 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "dryer_vent_cleaning.maintenance",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
+      "trade": {
+        "public_slug": "dryer-vent-cleaning"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "standard_wall_exit_full_rotary_clean",
+          "label": {
+            "en": "Full-Length Rotary Brush & Vacuum Cleaning (Wall-Terminated Dryer Vent)",
+            "es": "Limpieza completa con cepillo rotatorio y aspiración (salida en muro)"
+          },
+          "description": {
+            "en": "Disconnecting the dryer safely, rotary-brushing and vacuuming the entire metal duct run to the exterior wall hood, cleaning behind the appliance, checking the damper flap, and verifying strong restored airflow.",
+            "es": "Desconexión segura de la secadora, cepillado rotatorio y aspiración de todo el ducto hasta la tapa exterior en muro, limpieza trasera y comprobación de flujo restaurado."
+          },
+          "key_specs": [
+            "Clears hidden elbow lint plugs—not just vacuuming the front lint trap",
+            "Checks exterior flap opens cleanly without lint-trapping screens (USFA)",
+            "Includes before/after airflow check and clean floor/dryer reset"
+          ],
+          "best_for": {
+            "en": "Annual fire-prevention cleaning on ground- or 2nd-story wall-vented dryers",
+            "es": "Mantenimiento anual preventivo contra incendios en secadoras con salida en muro"
+          },
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "usfa_appliance_electrical_fire"
+          ]
+        },
+        {
+          "id": "roof_exit_or_long_run_vent_cleaning",
+          "label": {
+            "en": "Roof-Terminated or Long-Run Dryer Vent Clearing + Bird-Nest Removal",
+            "es": "Limpieza de ducto largo o con salida por techo + retiro de nidos"
+          },
+          "description": {
+            "en": "Safe OSHA ladder/roof cap clearing paired with extended rotary rods from both laundry and roof ends to clear vertical condensation lint cakes or bird nests, plus installing a lint-safe pest hood.",
+            "es": "Acceso seguro al sombrero del techo combinado con varillas rotatorias desde ambos extremos para retirar tapones húmedos o nidos de aves y colocar tapa antiplagas apta para pelusa."
+          },
+          "key_specs": [
+            "Clears vertical roof-cap damper clogs that single-end vacuums miss",
+            "Uses OSHA ladder safety and never leaves wire mesh over dryer caps",
+            "Flags disconnected attic duct joints immediately if detected"
+          ],
+          "best_for": {
+            "en": "2nd-floor interior laundry rooms venting up through attic and roof",
+            "es": "Lavanderías interiores en planta alta con salida vertical por techo"
+          },
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "cleaning_plus_metal_transition_upgrade",
+          "label": {
+            "en": "Full Vent Cleaning + UL-Listed Rigid/Semi-Rigid Metal Transition Duct & Cap Upgrade",
+            "es": "Limpieza total + cambio a ducto metálico certificado y tapa exterior nueva"
+          },
+          "description": {
+            "en": "Complete duct cleaning plus replacing crushed plastic/vinyl/foil accordion hoses behind the dryer with smooth UL-listed semi-rigid or rigid aluminum ducting and a tight-sealing exterior backdraft damper.",
+            "es": "Limpieza completa más sustitución de mangueras inflamables de plástico/aluminio por ducto metálico semirrígido certificado y tapa exterior nueva con cierre antirretorno."
+          },
+          "key_specs": [
+            "Eliminates flammable plastic/foil behind-dryer transition hoses (USFA)",
+            "Seals joints with UL 181 foil tape rather than lint-snagging interior screws",
+            "Written parts & labor guarantee clearly itemized (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Older laundry hookups with crushed foil/vinyl hoses or broken outdoor vent flaps",
+            "es": "Instalaciones antiguas con manguera aplastada o tapa exterior rota"
+          },
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "helpful",
+        "video_walkthrough_prompt": {
+          "en": "Show your dryer setup in the laundry room (without pulling a gas dryer or touching gas valves), then walk outside at ground level only (never climb a ladder) to show where the exterior dryer vent exits.",
+          "es": "Muestre su secadora en el cuarto de lavado (sin mover una secadora a gas ni tocar llaves) y luego salga a nivel del suelo (nunca suba a escaleras) para mostrar la salida exterior del ducto."
+        },
+        "why_pro_needs_these": {
+          "en": "Seeing stacked vs side-by-side layout and wall vs roof exit lets techs bring the right ladder, rods, and metal transition parts on trip one.",
+          "es": "Ver si el equipo está apilado y si la salida es en muro o techo permite llevar escalera, varillas y ducto metálico adecuados."
+        }
+      },
+      "photos": [
+        {
+          "id": "laundry_area_and_dryer_front",
+          "label": {
+            "en": "Laundry room and dryer setup",
+            "es": "Cuarto de lavado y secadora"
+          },
+          "ask": {
+            "en": "Photograph your dryer in place showing whether it is stacked or side-by-side and floor clearance to pull it forward.",
+            "es": "Fotografíe su secadora mostrando si está apilada o lado a lado y el espacio disponible para moverla."
+          }
+        },
+        {
+          "id": "exterior_vent_exit_from_ground",
+          "label": {
+            "en": "Exterior dryer vent exit (from ground)",
+            "es": "Salida exterior del ducto (desde el suelo)"
+          },
+          "ask": {
+            "en": "From the ground only (never climb a ladder or roof), photograph the exterior wall damper or roofline where the dryer vent exits.",
+            "es": "Únicamente desde el suelo (nunca suba a escaleras ni techos), fotografíe la salida exterior en el muro o techo."
+          }
+        },
+        {
+          "id": "behind_dryer_duct_if_visible",
+          "label": {
+            "en": "Behind-dryer hose (if easily visible)",
+            "es": "Ducto trasero (si es visible fácilmente)"
+          },
+          "ask": {
+            "en": "Without pulling a gas dryer or touching gas valves/connectors, snap a photo behind the dryer if the transition hose is easily visible.",
+            "es": "Sin jalar una secadora a gas ni tocar llaves de gas, tome una foto del ducto trasero solo si es visible fácilmente."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "dryer_units_count",
+          "label": {
+            "en": "Number of clothes dryer vents to clean",
+            "es": "Cantidad de ductos de secadora a limpiar"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count how many residential clothes dryers need vent cleaning.",
+            "es": "Cuente cuántas secadoras domésticas requieren limpieza de ducto."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "full_duct_lint_clearing_and_airflow_check",
+          "public_text": {
+            "en": "Full-length mechanical rotary-brush & high-CFM vacuum clearing from laundry wall box all the way through the exterior wall/roof termination cap (USFA Clothes Dryer Fire Safety), plus cleaning behind the dryer, lint-trap housing, and before/after exhaust airflow verification",
+            "es": "Limpieza mecánica de punta a punta con cepillo rotatorio y aspiración desde la salida de lavandería hasta la tapa exterior de muro o techo (USFA), más limpieza detrás de la secadora y verificación de flujo de aire antes y después"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "vent_exit_location_and_run",
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "usfa_appliance_electrical_fire"
+          ]
+        },
+        {
+          "id": "transition_hose_and_damper_safety_inspection",
+          "public_text": {
+            "en": "Inspection of the behind-dryer transition duct (flagging flammable crushed plastic/vinyl/foil ducts for upgrade to UL-listed rigid or semi-rigid metal per USFA), checking that the exterior damper flap opens freely without lint-trapping wire mesh screens, and checking gas-dryer exhaust integrity (EPA CO)",
+            "es": "Inspección del ducto flexible trasero (señalando ductos inflamables de plástico/vinilo para cambio a metal rígido o semirrígido certificado según USFA), verificación de compuerta exterior libre sin mallas que atrapen pelusa y revisión segura en secadoras a gas (EPA CO)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "dryer_fuel_and_warning_signs",
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "safe_reconnection_and_laundry_cleanup",
+          "public_text": {
+            "en": "Careful pulling and resetting of washer/dryer (protecting laundry flooring and gas flex connector), sealed foil-tape metal duct reconnection (never duct screws protruding inside the pipe that snag lint), and full lint cleanup indoors and outdoors",
+            "es": "Desplazamiento y recolocación cuidadosa de la secadora protegiendo el piso y la conexión de gas, reconexión sellada con cinta metálica (sin tornillos internos que atoren pelusa) y limpieza total de pelusa"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "laundry_access_and_stacking",
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "upfront_add_ons_and_service_guarantee",
+          "public_text": {
+            "en": "Written upfront pricing approval before optional repairs (replacing plastic transition hose, installing pest-proof exterior louver cap, or clearing bird nests) and written workmanship guarantee stating airflow verification and lint-reaccumulation boundaries (16 CFR Part 701)",
+            "es": "Autorización escrita previa antes de extras opcionales (cambio de manguera de plástico, tapa exterior antiplagas o retiro de nidos) y garantía escrita de servicio y flujo verificado (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "vent_exit_location_and_run",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "vent_exit_location_and_run",
+          "label": {
+            "en": "Where the dryer vent exits outside",
+            "es": "Dónde sale el ducto al exterior"
+          },
+          "ask": {
+            "en": "Where does your dryer vent exit the house: ground-level side wall, upper-story exterior wall, or up through the roof?",
+            "es": "¿Dónde sale al exterior el ducto de su secadora: muro lateral en planta baja, muro en piso superior o por el techo?"
+          },
+          "why_public": {
+            "en": "Roof-terminated and upper-story vents require tall-ladder or roof safety access and longer rotary-brush rods than ground-level wall exits.",
+            "es": "Las salidas por techo o pisos altos requieren escalera alta/acceso seguro y varillas más largas que una salida a nivel del suelo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Ground-level exterior wall exit",
+                "es": "Salida en muro exterior de planta baja"
+              },
+              {
+                "en": "Upper-story exterior wall exit",
+                "es": "Salida en muro exterior de piso alto"
+              },
+              {
+                "en": "Exits through the roof (roof vent cap)",
+                "es": "Sale a través del techo (sombrero de techo)"
+              },
+              {
+                "en": "Unsure where the vent exits outside",
+                "es": "No estoy seguro dónde sale el ducto"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "dryer_fuel_and_warning_signs",
+          "label": {
+            "en": "Dryer type and clog symptoms",
+            "es": "Tipo de secadora y síntomas"
+          },
+          "ask": {
+            "en": "Is your dryer electric or gas, and are clothes taking multiple cycles to dry, feeling overly hot, or showing lint/bird nests at the exterior flap?",
+            "es": "¿Su secadora es eléctrica o a gas, y la ropa tarda varios ciclos en secar, se calienta demasiado o se ve pelusa/nidos en la salida exterior?"
+          },
+          "why_public": {
+            "en": "Blocked gas-dryer vents carry both lint-fire and carbon-monoxide backdraft risks, and bird nests need safe nest removal plus a lint-safe pest guard.",
+            "es": "Un ducto tapado en secadora a gas implica riesgo de incendio y retorno de monóxido de carbono, y los nidos de aves requieren retiro y tapa adecuada."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Electric dryer - routine preventive cleaning",
+                "es": "Secadora eléctrica - limpieza preventiva de rutina"
+              },
+              {
+                "en": "Gas dryer - routine preventive cleaning",
+                "es": "Secadora a gas - limpieza preventiva de rutina"
+              },
+              {
+                "en": "Long dry times, hot dryer top, or visible blockage",
+                "es": "Tarda mucho en secar, se calienta o hay obstrucción visible"
+              },
+              {
+                "en": "Suspected bird nest or damaged exterior vent cover",
+                "es": "Posible nido de aves o tapa exterior dañada"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "epa_co_iaq"
+          ]
+        },
+        {
+          "id": "laundry_access_and_stacking",
+          "label": {
+            "en": "Laundry room access and stacked units",
+            "es": "Acceso en lavandería y equipo apilado"
+          },
+          "ask": {
+            "en": "Is your dryer side-by-side with easy pull-out room, or stacked in a tight laundry closet?",
+            "es": "¿Su secadora está lado a lado con espacio para recorrerla o apilada dentro de un clóset estrecho?"
+          },
+          "why_public": {
+            "en": "Stacked units in narrow closets sometimes need extra care or specialized rear-access tools to reconnect rigid/semi-rigid metal venting cleanly.",
+            "es": "Los equipos apilados en clósets reducidos requieren maniobra especial para desconectar y volver a sellar el ducto trasero."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Side-by-side dryer in open laundry room or garage",
+                "es": "Lado a lado en cuarto de lavado amplio o garaje"
+              },
+              {
+                "en": "Stacked washer/dryer or tight hallway closet",
+                "es": "Lavadora/secadora apilada o clóset estrecho"
+              },
+              {
+                "en": "Upper-floor laundry room (longer vent run)",
+                "es": "Lavandería en piso superior (ducto más largo)"
+              },
+              {
+                "en": "Basement laundry room with exposed ceiling duct",
+                "es": "Lavandería en sótano con ducto expuesto en techo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "transition_hose_upgrade_need",
+          "label": {
+            "en": "Transition duct replacement check",
+            "es": "Cambio de manguera trasera"
+          },
+          "ask": {
+            "en": "Do you only need vent cleaning, or should the technician also replace an old crushed/vinyl transition hose with rigid or semi-rigid metal?",
+            "es": "¿Solo necesita limpieza del ducto o también cambiar una manguera vieja aplastada o de vinilo por ducto metálico semirrígido?"
+          },
+          "why_public": {
+            "en": "USFA warns against plastic or foil accordion ducts that trap lint and burn easily; upgrading during cleaning is fast and inexpensive.",
+            "es": "La USFA advierte contra ductos de plástico o aluminio delgado que acumulan pelusa y arden fácil; cambiarlo durante la visita es rápido."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Full vent cleaning only (duct looks solid)",
+                "es": "Solo limpieza completa del ducto"
+              },
+              {
+                "en": "Clean vent plus replace transition hose with metal if needed",
+                "es": "Limpieza más cambio de manguera trasera a metal si hace falta"
+              },
+              {
+                "en": "Clean vent plus replace broken exterior damper cap",
+                "es": "Limpieza más cambio de tapa exterior dañada"
+              },
+              {
+                "en": "Inspect and recommend onsite before any extras",
+                "es": "Inspeccionar y recomendar antes de extras"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "drywall_rerouting_and_appliance_repair",
+          "public_text": {
+            "en": "Opening drywall ceilings/walls to repair disconnected hidden duct joints, internal dryer heating-element/thermostat repair, and full new duct rerouting unless separately authorized",
+            "es": "Abrir tablaroca para reconectar ductos desconectados ocultos, reparación interna de la secadora y tendido de ducto completamente nuevo, salvo autorización aparte"
+          },
+          "ask_bidder": {
+            "en": "Do you clean the full duct run all the way to the exterior cap (including roof exits if applicable) and measure airflow before and after?",
+            "es": "¿Limpian todo el ducto hasta la tapa exterior (incluyendo salidas en techo si aplica) y miden el flujo de aire antes y después?"
+          },
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "recurring_lint_buildup_and_screens",
+          "public_text": {
+            "en": "Future lint re-accumulation from regular household use (annual cleaning recommended by USFA) and installing wire mesh screens over dryer caps (prohibited—traps lint)",
+            "es": "Acumulación futura normal de pelusa por uso diario (se recomienda limpieza anual) y colocación de mallas de alambre sobre la salida (prohibidas por atrapar pelusa)"
+          },
+          "ask_bidder": {
+            "en": "Do you check behind the dryer for crushed foil/vinyl transition hoses and verify gas-dryer flex connectors safely?",
+            "es": "¿Revisan si el ducto trasero es de plástico/aluminio aplastado y verifican con seguridad la conexión en secadoras a gas?"
+          },
+          "source_ids": [
+            "usfa_clothes_dryer_fire_pdf",
+            "epa_co_iaq"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa_clothes_dryer_fire_pdf",
+          "title": "US Fire Administration (FEMA): Clothes Dryer Fire Safety Flyer",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "usfa_appliance_electrical_fire",
+          "title": "US Fire Administration (FEMA): Appliance and Electrical Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_co_iaq",
+          "title": "US EPA: Carbon Monoxide's Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Safe Use of Extension Ladders in Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "drywall.installation",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -12683,6 +14083,478 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "electrical.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "electrician"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "fault_troubleshooting_and_circuit_repair",
+          "label": {
+            "en": "Circuit Fault Troubleshooting, Loose-Connection Repair & AFCI/GFCI Upgrade",
+            "es": "Diagnóstico de fallas, corrección de falsos contactos y mejora AFCI/GFCI"
+          },
+          "description": {
+            "en": "Meter/continuity diagnostics tracing tripping breakers, open neutrals, flickering lights, or warm receptacles back to the root fault, replacing failed devices with commercial-grade copper pigtails and proper AFCI/GFCI protection (CPSC Pub. 5133).",
+            "es": "Diagnóstico con instrumentos rastreando disparos de pastillas, neutros abiertos o contactos tibios hasta el origen, reemplazando dispositivos dañados con empalmes seguros y protección AFCI/GFCI."
+          },
+          "key_specs": [
+            "Finds and fixes root loose/arcing connection rather than masking symptoms",
+            "Checks for legacy aluminum wiring hazards when present (CPSC Pub. 516)",
+            "Verifies grounding, polarity, and AFCI/GFCI trip response before sign-off"
+          ],
+          "best_for": {
+            "en": "Tripping breakers, dead outlets, flickering lights, and warm switches",
+            "es": "Pastillas que se botan, contactos muertos, parpadeos y apagadores tibios"
+          },
+          "source_ids": [
+            "usfa_appliance_electrical_fire",
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "cpsc_aluminum_wiring_pdf"
+          ]
+        },
+        {
+          "id": "fixture_fan_dimmer_and_device_upgrades",
+          "label": {
+            "en": "Light Fixture, Ceiling Fan (Fan-Rated Box), Smart Dimmer & GFCI Outlet Installations",
+            "es": "Instalación de luminarias, ventiladores con caja reforzada, atenuadores y contactos GFCI"
+          },
+          "description": {
+            "en": "Safely mounting ceiling fans on UL fan-rated support boxes, upgrading kitchen/bath/outdoor outlets to tamper- and weather-resistant GFCIs, installing LED recessed wafers or chandeliers, and replacing worn switches/dimmers.",
+            "es": "Montaje seguro de ventiladores en cajas reforzadas certificadas, actualización de contactos GFCI en áreas húmedas/exteriores y colocación de luminarias o atenuadores modernos."
+          },
+          "key_specs": [
+            "Never hangs heavy ceiling fans on standard light-duty plastic boxes",
+            "Confirms neutral-wire availability for smart switches/dimmers upfront",
+            "Includes clean testing and written workmanship warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Lighting refreshes, ceiling fan installs, and kitchen/bath GFCI safety upgrades",
+            "es": "Renovación de iluminación, ventiladores de techo y contactos GFCI"
+          },
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "dedicated_circuit_or_appliance_outlet_add",
+          "label": {
+            "en": "New Dedicated 120V/240V Circuit & Outlet Run (Appliance, Workshop, or Outdoor)",
+            "es": "Nuevo circuito dedicado de 120 V o 240 V para equipo, taller o exterior"
+          },
+          "description": {
+            "en": "Pulling a new dedicated grounded copper circuit from the main panel with properly sized breaker, AFCI/GFCI protection, conduit/cable protection, and local electrical permit where required.",
+            "es": "Tendido de circuito nuevo dedicado en cobre con tierra física desde el tablero principal, interruptor adecuado, protección AFCI/GFCI y permiso municipal cuando aplique."
+          },
+          "key_specs": [
+            "Verifies available panel spaces and service load capacity before adding circuit",
+            "Prevents nuisance tripping on microwaves, sump pumps, garage freezers, or dryers",
+            "Clarifies wall-access patching and local permit inspection responsibility upfront"
+          ],
+          "best_for": {
+            "en": "Overloaded kitchen/garage circuits, new 240V ranges/dryers, and outdoor GFCI circuits",
+            "es": "Circuitos sobrecargados en cocina o garaje, equipos de 240 V y tomas exteriores"
+          },
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "usfa_appliance_electrical_fire",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Without opening electrical panel covers or touching loose wires, film the affected outlet, switch, or ceiling spot, step back to show room/ceiling height, and finish by showing the strictly closed exterior of your main electrical panel.",
+          "es": "Sin abrir cubiertas del tablero eléctrico ni tocar cables sueltos, grabe el contacto, apagador o techo afectado, retroceda para mostrar la altura del cuarto y termine mostrando el exterior estrictamente cerrado del tablero principal."
+        },
+        "why_pro_needs_these": {
+          "en": "Electricians spot box types, ceiling ladder height, device age, and panel proximity before bringing exact breakers, fan boxes, or diagnostic gear.",
+          "es": "Los electricistas identifican tipo de dispositivo, altura de escalera y cercanía al tablero antes de llevar refacciones exactas."
+        }
+      },
+      "photos": [
+        {
+          "id": "affected_outlet_switch_or_fixture",
+          "label": {
+            "en": "Affected outlet, switch, or fixture",
+            "es": "Contacto, apagador o luminaria afectada"
+          },
+          "ask": {
+            "en": "Without removing cover plates or touching loose wires, photograph the affected outlet, switch, GFCI, or light fixture.",
+            "es": "Sin quitar tapas ni tocar cables sueltos, fotografíe el contacto, apagador, GFCI o luminaria afectada."
+          }
+        },
+        {
+          "id": "closed_electrical_panel_exterior",
+          "label": {
+            "en": "Closed main electrical panel exterior",
+            "es": "Exterior del tablero eléctrico cerrado"
+          },
+          "ask": {
+            "en": "With the electrical panel cover strictly closed (never open panel doors or touch breakers/wiring), photograph the outside of your main electrical panel to show location and clearance.",
+            "es": "Con la cubierta del tablero eléctrico estrictamente cerrada (nunca abra puertas ni toque cables), fotografíe el exterior del tablero principal mostrando su ubicación."
+          }
+        },
+        {
+          "id": "room_ceiling_or_routing_context",
+          "label": {
+            "en": "Room height or wall path",
+            "es": "Altura del cuarto o ruta de muro"
+          },
+          "ask": {
+            "en": "Step back to show ceiling height (for fixtures/fans) or wall/attic access between the affected room and panel.",
+            "es": "Retroceda para mostrar la altura del techo o el acceso en muros entre el área afectada y el tablero."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "affected_devices_or_circuits_count",
+          "label": {
+            "en": "Number of outlets, fixtures, or circuits needing work",
+            "es": "Cantidad de contactos, luminarias o circuitos a atender"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count each malfunctioning outlet/switch, fixture to swap, or new circuit requested.",
+            "es": "Cuente cada contacto, apagador, luminaria a cambiar o circuito nuevo solicitado."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "circuit_diagnostic_and_fault_isolation",
+          "public_text": {
+            "en": "Systematic electrical troubleshooting isolating tripping breakers, dead outlets, flickering lights, warm switches, or loose backstabbed/legacy aluminum terminations (USFA Electrical Fire Safety / CPSC Pub. 516 / OSHA 3075)",
+            "es": "Diagnóstico eléctrico sistemático identificando pastillas que se botan, contactos muertos, luces que parpadean, apagadores tibios o empalmes flojos/aluminio antiguo (USFA / CPSC Pub. 516 / OSHA 3075)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "electrical_symptom_type",
+          "source_ids": [
+            "usfa_appliance_electrical_fire",
+            "cpsc_aluminum_wiring_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "afci_gfci_device_and_fixture_repair",
+          "public_text": {
+            "en": "Named UL-listed replacement parts (GFCI shock-protection outlets in wet areas, AFCI arc-fault breakers where required per CPSC Pub. 5133, commercial-grade switches/receptacles, proper pigtail wire connectors, or fan-rated junction boxes for heavy fixtures)",
+            "es": "Refacciones certificadas especificadas (contactos GFCI contra descargas en zonas húmedas, interruptores AFCI contra arcos según CPSC Pub. 5133, apagadores de grado comercial y cajas reforzadas para ventiladores o luminarias)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "electrical_symptom_type",
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "grounding_polarity_test_and_safe_cleanup",
+          "public_text": {
+            "en": "Post-repair voltage, grounding, polarity, and GFCI/AFCI trip-button functional testing across affected circuits, circuit-directory labeling, and clean floor/work-zone pickup",
+            "es": "Pruebas finales de voltaje, tierra física, polaridad y disparo de GFCI/AFCI en los circuitos reparados, etiquetado del directorio y limpieza del área de trabajo"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "affected_rooms_and_home_age",
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "usfa_appliance_electrical_fire"
+          ]
+        },
+        {
+          "id": "upfront_approval_permits_and_warranty",
+          "public_text": {
+            "en": "Written upfront repair approval before expanding beyond the initial fault (noting when a local electrical permit is triggered for new circuits vs like-for-like device swaps) and written workmanship warranty (16 CFR Part 701)",
+            "es": "Autorización escrita previa antes de ampliar la reparación más allá de la falla inicial (aclarando cuándo un circuito nuevo requiere permiso local) y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "electrical_symptom_type",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "electrical_symptom_type",
+          "label": {
+            "en": "Main electrical issue",
+            "es": "Problema eléctrico principal"
+          },
+          "ask": {
+            "en": "What electrical repair do you need: tripping breaker or dead outlets, flickering lights or warm switch, replacing GFCI outlets or fixtures, or adding a dedicated appliance circuit?",
+            "es": "¿Qué reparación eléctrica necesita: pastilla que se bota o contactos sin corriente, luces que parpadean o apagador tibio, cambio de contactos GFCI/luminarias o un circuito dedicado nuevo?"
+          },
+          "why_public": {
+            "en": "Warm outlets, burning odors, or repeated breaker trips require immediate diagnostic fault tracing rather than simply swapping a breaker.",
+            "es": "Los contactos tibios, olor a quemado o disparos repetidos exigen diagnosticar la falla en el cableado y no solo cambiar la pastilla."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Breaker keeps tripping or dead outlets/room",
+                "es": "Pastilla que se bota o contactos sin energía"
+              },
+              {
+                "en": "Flickering lights, buzzing dimmer, or warm switch/outlet",
+                "es": "Luces que parpadean, zumbido o apagador/contacto tibio"
+              },
+              {
+                "en": "Replace outlets, GFCI wet-area plugs, switches, or light fixtures",
+                "es": "Cambiar contactos, GFCI en baño/cocina, apagadores o luminarias"
+              },
+              {
+                "en": "Add new outlet, ceiling fan box, or dedicated appliance circuit",
+                "es": "Agregar contacto nuevo, soporte de ventilador o circuito dedicado"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "usfa_appliance_electrical_fire",
+            "cpsc_pub_5133_afci_gfci_pdf"
+          ]
+        },
+        {
+          "id": "affected_rooms_and_home_age",
+          "label": {
+            "en": "Affected areas and wiring era",
+            "es": "Zonas afectadas y antigüedad"
+          },
+          "ask": {
+            "en": "Is the issue isolated to a single device/room or affecting multiple rooms - and does the home have modern copper wiring or older legacy wiring?",
+            "es": "¿La falla está en un solo punto o habitación o afecta varias áreas, y su casa tiene cableado moderno de cobre o cableado antiguo?"
+          },
+          "why_public": {
+            "en": "Older homes with ungrounded two-prong circuits or legacy aluminum branch wiring require special UL-listed remediation methods.",
+            "es": "Las casas antiguas sin tierra física o con cableado de aluminio requieren procedimientos y conectores certificados específicos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Single outlet, switch, or light fixture - modern home",
+                "es": "Un solo contacto, apagador o lámpara - casa moderna"
+              },
+              {
+                "en": "Multiple outlets or rooms on the same circuit",
+                "es": "Varios contactos o habitaciones en el mismo circuito"
+              },
+              {
+                "en": "Older home (ungrounded outlets or possible aluminum wiring)",
+                "es": "Casa antigua (contactos sin tierra o posible aluminio)"
+              },
+              {
+                "en": "Outdoor circuit, garage, or pool/landscape electrical fault",
+                "es": "Circuito exterior, garaje o área de jardín"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "cpsc_aluminum_wiring_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "safety_urgency_and_burn_signs",
+          "label": {
+            "en": "Safety warning signs",
+            "es": "Señales de alerta eléctrica"
+          },
+          "ask": {
+            "en": "Are there any scorching marks, burning plastic smell, sparks, or intermittent power loss (if active smoke/sparks occur, shut off power only if safe and call emergency services)?",
+            "es": "¿Hay marcas de quemadura, olor a plástico quemado, chispas o pérdida intermitente de energía (si hay humo o chispas activas, llame a emergencias de inmediato)?"
+          },
+          "why_public": {
+            "en": "Scorch marks, arcing sounds, or flickering across the whole house signal urgent connection hazards that need immediate priority service.",
+            "es": "Las marcas de quemadura, chispazos o parpadeo en toda la casa indican fallas urgentes que requieren atención prioritaria."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "No burning smell or sparks - routine repair",
+                "es": "Sin olor a quemado ni chispas - reparación programada"
+              },
+              {
+                "en": "Warm outlet, buzzing sound, or scorch mark - urgent check",
+                "es": "Contacto tibio, zumbido o marca quemada - revisión urgente"
+              },
+              {
+                "en": "Repeated AFCI/GFCI tripping with unknown cause",
+                "es": "Disparo repetido de AFCI/GFCI por causa desconocida"
+              },
+              {
+                "en": "Fixture or fan replacement - power works normally",
+                "es": "Cambio de lámpara o ventilador - la corriente funciona bien"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "usfa_appliance_electrical_fire",
+            "cpsc_pub_5133_afci_gfci_pdf"
+          ]
+        },
+        {
+          "id": "ceiling_height_and_fixture_supply",
+          "label": {
+            "en": "Access height and who supplies fixtures",
+            "es": "Altura y suministro de luminarias"
+          },
+          "ask": {
+            "en": "If installing or swapping light fixtures/fans, are ceilings standard height or high vaulted - and do you already have the replacement fixtures onsite?",
+            "es": "Si se cambiarán lámparas o ventiladores, ¿los techos son de altura estándar o muy altos, y ya cuenta con los equipos de reemplazo?"
+          },
+          "why_public": {
+            "en": "High foyer chandeliers and vaulted ceiling fans require tall A-frame ladders or scaffolding and sometimes extra crew hands.",
+            "es": "Las lámparas en doble altura o techos muy altos requieren escaleras especiales o andamio y personal adicional."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard ceiling height - electrician supplies standard parts",
+                "es": "Altura estándar - el electricista provee refacciones básicas"
+              },
+              {
+                "en": "Standard ceiling height - I already have the new fixtures",
+                "es": "Altura estándar - ya compré las luminarias o ventiladores"
+              },
+              {
+                "en": "High vaulted ceiling or tall stairwell fixture",
+                "es": "Techo muy alto o escalera de doble altura"
+              },
+              {
+                "en": "Troubleshooting/repair only - no new fixtures",
+                "es": "Solo diagnóstico y reparación - sin luminarias nuevas"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "drywall_patching_and_full_panel_swap",
+          "public_text": {
+            "en": "Drywall/plaster patching and painting if hidden wiring chases are opened, full main-panel replacements, and whole-house rewiring unless separately quoted",
+            "es": "Resane y pintura de tablaroca si se requieren accesos para cableado oculto, cambio total de tablero principal y recableado completo, salvo cotización aparte"
+          },
+          "ask_bidder": {
+            "en": "Do you quote a flat diagnostic + upfront written repair approval before replacing breakers, outlets, or hidden wiring faults?",
+            "es": "¿Ofrecen tarifa de diagnóstico clara y autorización escrita previa antes de cambiar pastillas, contactos o cableado oculto?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "utility_side_service_and_appliance_internals",
+          "public_text": {
+            "en": "Utility-company overhead/underground service drops (utility responsibility) and internal appliance circuit-board repairs when the wall outlet tests healthy",
+            "es": "Acometidas de la compañía eléctrica (responsabilidad de la empresa de luz) y reparación interna de electrodomésticos cuando el contacto funciona bien"
+          },
+          "ask_bidder": {
+            "en": "Will you test grounding, polarity, and AFCI/GFCI trip response across the affected circuit after repair?",
+            "es": "¿Probarán tierra física, polaridad y disparo AFCI/GFCI en todo el circuito afectado al terminar?"
+          },
+          "source_ids": [
+            "cpsc_pub_5133_afci_gfci_pdf",
+            "osha_3075_electrical_hazards"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa_appliance_electrical_fire",
+          "title": "US Fire Administration (FEMA): Appliance and Electrical Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cpsc_pub_5133_afci_gfci_pdf",
+          "title": "US Consumer Product Safety Commission (CPSC Pub. 5133): Preventing Home Fires — Arc Fault Circuit Interrupters (AFCIs) & GFCIs",
+          "publisher": "",
+          "url": "https://www.cpsc.gov/s3fs-public/5133.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cpsc_aluminum_wiring_pdf",
+          "title": "US Consumer Product Safety Commission (CPSC Pub. 516): Repairing Aluminum Wiring",
+          "publisher": "",
+          "url": "https://www.cpsc.gov/s3fs-public/516.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/osha3075.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "usfa_smoke_alarms_home",
+          "title": "US Fire Administration (FEMA): Smoke Alarms & Residential Fire Safety",
+          "publisher": "",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -36931,6 +38803,471 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "shower_tile.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "shower-tile-and-waterproofing-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "bonded_sheet_membrane_waterproof_shower",
+          "label": {
+            "en": "Surface-Bonded Waterproof Sheet Membrane System (Foam/Mortar Pan + 24-Hr Flood Test)",
+            "es": "Sistema impermeable laminar adherido en superficie (base sellada + prueba 24 h)"
+          },
+          "description": {
+            "en": "Modern surface-applied waterproof membrane (or waterproof foam backerboard with sealed seams/corners) creating a vapor-tight envelope directly beneath the tile—drying quickly, preventing mold inside mortar beds, and flood-tested for 24 hours before tiling.",
+            "es": "Membrana laminar impermeable continua (o paneles impermeables con juntas selladas) justo debajo del azulejo que seca rápido, previene moho interno y se prueba con 24 horas de inundación."
+          },
+          "key_specs": [
+            "Continuous sealed waterproofing across walls, niches, bench, curb, and integrated flange drain",
+            "Mandatory 24-hour standing-water flood test before installing finish tile (EPA WaterSense)",
+            "Full >=95% thin-set coverage and 100% silicone movement joints at all corners"
+          ],
+          "best_for": {
+            "en": "Walk-in tiled showers, steam-prone primary baths, and curbless installations",
+            "es": "Regaderas de azulejo, baños principales con mucho vapor y diseños sin sardinel"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_watersense_leaks",
+            "osha_silica_construction"
+          ]
+        },
+        {
+          "id": "traditional_mortar_pan_and_liquid_membrane",
+          "label": {
+            "en": "Traditional Pre-Sloped Mortar Shower Pan + Clamped Drain + Liquid-Applied Wall Membrane",
+            "es": "Base tradicional de mortero con doble pendiente + coladera + membrana líquida en muros"
+          },
+          "description": {
+            "en": "Pre-sloped dry-pack mortar base, PVC/CPE pan liner folded into corners and clamped to a weeping drain (with open weep holes), top mortar setting bed, cement backerboard walls coated with two continuous coats of ANSI-rated liquid waterproofing, and 24-hour flood test.",
+            "es": "Mortero con pendiente previa, membrana impermeable en charola con drenaje de lloraderos despejados, cama superior de mortero, tablero de cemento impermeabilizado con doble capa líquida y prueba de inundación."
+          },
+          "key_specs": [
+            "Requires true pre-slope beneath the PVC liner (never flat on subfloor) and clear drain weep holes",
+            "Liquid waterproofing rolled to manufacturer mil-thickness across all wall seams and niches",
+            "Never penetrates the horizontal top of the shower curb with fasteners"
+          ],
+          "best_for": {
+            "en": "Custom-shaped shower footprints and classic mud-bed durability",
+            "es": "Regaderas con formas irregulares y base tradicional de mortero"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "tub_surround_or_prefab_pan_waterproof_tile",
+          "label": {
+            "en": "Waterproofed Tiled Walls Over Cast-Iron/Acrylic Tub or Prefab Shower Base",
+            "es": "Muros impermeabilizados con azulejo sobre tina o base prefabricada"
+          },
+          "description": {
+            "en": "Gutting old failing tub walls, checking framing/plumbing valve, installing waterproofed backerboard overlapping the tub/pan integral tiling flange cleanly, setting wall tile + niche, and sealing the tub joint with 100% silicone.",
+            "es": "Retiro de muros dañados, revisión de válvula, tableros impermeabilizados traslapados sobre la pestaña de la tina o base, colocación de azulejo y nicho, y sellado con silicón 100 %."
+          },
+          "key_specs": [
+            "Waterproofing overlaps tub/base flange cleanly so water sheds into the basin",
+            "Zero-grout maintenance on the shower floor while delivering custom tiled walls",
+            "Written workmanship & waterproofing warranty clearly stated (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Guest/hallway bath refreshes and low-maintenance shower bases with custom tiled walls",
+            "es": "Renovación de baños secundarios buscando mínimo mantenimiento en piso con muros en azulejo"
+          },
+          "source_ids": [
+            "epa_watersense_showerheads",
+            "epa_mold_brief_guide",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From dry footing, film the existing shower or tub from floor to ceiling, show the valve/showerhead wall, drain position, any cracked grout or damp trim, and the adjacent bathroom floor and ceiling fan.",
+          "es": "Desde superficie seca, grabe la regadera o tina actual de piso a techo, enfoque el muro de la mezcladora, la coladera, cualquier grieta o humedad y el piso y extractor cercanos."
+        },
+        "why_pro_needs_these": {
+          "en": "Tile pros verify shower dimensions, curb/niche framing space, drain type, and moisture damage risk before quoting waterproofing and tile labor.",
+          "es": "Los instaladores confirman medidas, espacio para nichos o banca, ubicación de coladera y posibles daños por humedad antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "existing_shower_or_tub_full_view",
+          "label": {
+            "en": "Current shower or bathtub alcove",
+            "es": "Regadera o tina actual completa"
+          },
+          "ask": {
+            "en": "Photograph the entire existing shower stall or bathtub surround from floor to ceiling, including the showerhead and valve wall.",
+            "es": "Fotografíe toda la regadera o tina actual de piso a techo, incluyendo el muro de la mezcladora y regadera."
+          }
+        },
+        {
+          "id": "shower_floor_drain_and_curb",
+          "label": {
+            "en": "Shower floor, drain, and curb",
+            "es": "Piso, coladera y sardinel"
+          },
+          "ask": {
+            "en": "From dry footing, show the shower floor/tub base, drain location, and any cracked grout, loose tiles, or soft spots.",
+            "es": "Desde superficie seca, muestre el piso o base de tina, ubicación de coladera y cualquier boquilla agrietada o azulejo flojo."
+          }
+        },
+        {
+          "id": "adjacent_bathroom_floor_and_ceiling",
+          "label": {
+            "en": "Adjacent floor, ceiling, and exhaust fan",
+            "es": "Piso cercano, techo y extractor"
+          },
+          "ask": {
+            "en": "Show the bathroom floor right outside the shower, ceiling height, and whether a ceiling exhaust fan is present.",
+            "es": "Muestre el piso junto a la regadera, altura del techo y si existe extractor de vapor en el plafón."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "shower_tiled_wall_and_floor_sqft",
+          "label": {
+            "en": "Approximate tiled shower wall and floor area",
+            "es": "Área aproximada de muros y piso a cubrir"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure width × height of each shower wall plus floor footprint (a standard 3×5 ft shower to 8 ft ceiling is roughly 100–120 sq ft).",
+            "es": "Mida ancho por alto de cada muro de regadera más el piso (una regadera típica mide cerca de 100–120 pies cuadrados)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "demo_substrate_and_continuous_waterproofing",
+          "public_text": {
+            "en": "Full tear-out to framing/subfloor (replacing damp studs/subfloor as needed per EPA Mold), proper pre-slope shower pan or bonded waterproof foam pan, continuous waterproof sheet or liquid-applied membrane across walls, curb, bench, and niches (never bare cement board alone), and 24-hour flood test verifying zero leaks before tiling (EPA WaterSense)",
+            "es": "Demolición hasta estructura (reemplazando madera húmeda según EPA Moho), pendiente previa correcta o charola impermeable sellada, membrana impermeable continua en muros, sardinel, banca y nichos (nunca solo tablero de cemento sin impermeabilizar) y prueba de inundación de 24 horas antes de colocar azulejo (EPA WaterSense)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "shower_pan_and_waterproofing_type",
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "tile_setting_mortar_grout_and_silica_control",
+          "public_text": {
+            "en": "ANSI-matched polymer-modified thin-set mortar (full >=95% wet-area coverage, never spot-bonding), wet tile-saw silica dust capture (OSHA), flat lippage-controlled layout across walls/floor/niches, exact grout type (high-performance stain-resistant cementitious or epoxy grout), and 100% silicone sealant at every change-of-plane corner",
+            "es": "Adhesivo delgado modificado con polímeros de cobertura completa (>=95 % en zona húmeda), corte húmedo contra polvo de sílice (OSHA), nivelación sin cejas en muros/piso/nichos, boquilla de alto desempeño o epóxica y silicón 100 % en todas las esquinas y cambios de plano"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "tile_material_and_features",
+          "source_ids": [
+            "osha_silica_construction",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "valve_drain_integration_and_protection",
+          "public_text": {
+            "en": "Coordinated rough-in shower mixing valve & WaterSense showerhead/trim fitment (clarifying whether plumbing valve replacement is included), clamped or integrated flange drain alignment, floor/hallway dust protection, and full demolition debris haul-away",
+            "es": "Integración coordinada con válvula mezcladora y regadera WaterSense (aclarando si el cambio de válvula de plomería está incluido), alineación hermética de coladera, protección de pisos y retiro total de escombro"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "shower_type_and_valve_scope",
+          "source_ids": [
+            "epa_watersense_showerheads",
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "written_scope_tile_allowance_and_warranty",
+          "public_text": {
+            "en": "Written separation of tile/trim material allowance vs setting materials & labor, explicit glass-door exclusion/inclusion, and written waterproofing & tile-adhesion workmanship warranty (16 CFR Part 701)",
+            "es": "Separación escrita entre compra de azulejo/mármol y materiales de colocación/mano de obra, aclaración sobre cancel de vidrio y garantía escrita de impermeabilización y adherencia (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "tile_material_and_features",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "shower_type_and_valve_scope",
+          "label": {
+            "en": "Shower layout and plumbing valve",
+            "es": "Tipo de regadera y válvula mezcladora"
+          },
+          "ask": {
+            "en": "Are you tiling a walk-in tiled shower (curbed or curbless), a bathtub-to-shower conversion, or tub-surround walls - and does the plumbing mixing valve need replacement while walls are open?",
+            "es": "¿Instalará azulejo en una regadera con piso de azulejo (con o sin sardinel), conversión de tina a regadera o muros sobre tina existente, y se cambiará la válvula mezcladora con los muros abiertos?"
+          },
+          "why_public": {
+            "en": "Replacing an aging shower valve while walls are gutted avoids tearing out brand-new tile later, and curbless walk-in showers require recessed subfloor framing.",
+            "es": "Cambiar una válvula vieja con los muros abiertos evita romper azulejo nuevo después, y las regaderas sin sardinel requieren rebaje estructural del piso."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard curbed walk-in tiled shower (pan + walls)",
+                "es": "Regadera estándar con sardinel (piso y muros de azulejo)"
+              },
+              {
+                "en": "Tub-to-walk-in-shower conversion (new drain & pan)",
+                "es": "Conversión de tina a regadera (coladera y base nuevas)"
+              },
+              {
+                "en": "Curbless / flush-entry walk-in shower (recessed floor)",
+                "es": "Regadera sin sardinel al ras de piso"
+              },
+              {
+                "en": "Tub-surround tiled walls over existing or new bathtub",
+                "es": "Muros de azulejo rodeando tina nueva o existente"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_watersense_showerheads",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "shower_pan_and_waterproofing_type",
+          "label": {
+            "en": "Shower floor pan and waterproofing",
+            "es": "Base de regadera e impermeabilización"
+          },
+          "ask": {
+            "en": "Do you want a custom tiled shower floor pan (adhered sheet-membrane or traditional mortar bed with flood test) or an acrylic/cast-iron base with tiled walls?",
+            "es": "¿Desea piso de regadera en azulejo con membrana impermeable continua y prueba de inundación, o charola prefabricada con muros de azulejo?"
+          },
+          "why_public": {
+            "en": "Remember: tile and grout are NOT waterproof — the hidden waterproofing system and 24-hour flood test underneath are what stop leaks and hidden framing mold.",
+            "es": "El azulejo y la boquilla no son impermeables; el sistema de membrana continua oculta y la prueba de inundación son lo que previene fugas y moho."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Adhered sheet-membrane waterproof system + tiled floor",
+                "es": "Sistema de membrana laminar impermeable continua + piso en azulejo"
+              },
+              {
+                "en": "Traditional mud-bed pan with liner + liquid waterproofing",
+                "es": "Base tradicional de mortero con membrana + impermeabilizante"
+              },
+              {
+                "en": "Prefab acrylic/composite base with waterproofed tiled walls",
+                "es": "Base prefabricada con muros impermeabilizados de azulejo"
+              },
+              {
+                "en": "Open to installer waterproof system recommendation",
+                "es": "Abierto a recomendación de sistema impermeable"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "tile_material_and_features",
+          "label": {
+            "en": "Tile style, niches, and bench",
+            "es": "Tipo de azulejo, nichos y banca"
+          },
+          "ask": {
+            "en": "What tile are you installing (porcelain/ceramic, large-format slabs, glass/mosaic, or natural marble/stone) - and do you want recessed shampoo niches, a built-in bench, or a linear drain?",
+            "es": "¿Qué material colocará (porcelanato/cerámica, gran formato, mosaico/vidrio o piedra/mármol natural) y desea nichos empotrados, banca fija o coladera lineal?"
+          },
+          "why_public": {
+            "en": "Large-format tiles, herringbone patterns, natural marble (requiring sealing), recessed niches, and mitered corners require extra leveling and cutting precision.",
+            "es": "El gran formato, diseños espiga, mármol natural, nichos empotrados y cortes a inglete requieren nivelación y precisión adicionales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standard ceramic or porcelain wall tile + mosaic floor",
+                "es": "Cerámica o porcelanato estándar + mosaico en piso"
+              },
+              {
+                "en": "Large-format porcelain tile + recessed niche/bench",
+                "es": "Porcelanato de gran formato + nicho o banca empotrada"
+              },
+              {
+                "en": "Natural marble, travertine, or stone tile (needs sealing)",
+                "es": "Mármol, travertino o piedra natural (requiere sellado)"
+              },
+              {
+                "en": "Custom pattern (herringbone/chevron) or linear drain",
+                "es": "Diseño especial (espiga) o coladera lineal"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "osha_silica_construction",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "tile_supply_and_glass_door_boundary",
+          "label": {
+            "en": "Tile supply and shower glass door",
+            "es": "Compra de azulejo y cancel de vidrio"
+          },
+          "ask": {
+            "en": "Are you supplying the finish tile yourself (contractor provides waterproofing, mortar, and grout), and should a frameless glass shower door be handled separately or included?",
+            "es": "¿Comprará usted el azulejo decorativo (el contratista aporta membrana, adhesivo y boquilla) y el cancel de vidrio templado se cotiza aparte o incluido?"
+          },
+          "why_public": {
+            "en": "Custom frameless shower glass is measured only after tile finishes; clarifying tile and glass ownership prevents huge surprises across bids.",
+            "es": "El vidrio templado a medida se mide al terminar el azulejo; definir quién compra azulejo y cancel evita diferencias grandes entre presupuestos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "I supply finish tile; contractor supplies waterproofing/mortar/grout",
+                "es": "Yo compro azulejo; el contratista aporta membrana, pegamento y boquilla"
+              },
+              {
+                "en": "Contractor supplies all materials (with written tile allowance)",
+                "es": "El contratista aporta todo (con asignación escrita de azulejo)"
+              },
+              {
+                "en": "Tile & waterproofing only (glass door handled separately)",
+                "es": "Solo azulejo e impermeabilización (cancel de vidrio aparte)"
+              },
+              {
+                "en": "Include frameless glass enclosure coordination in scope",
+                "es": "Incluir coordinación de cancel de vidrio en el alcance"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "hidden_subfloor_rot_and_glass_enclosure",
+          "public_text": {
+            "en": "Structural subfloor/joist rot replacement uncovered after demolition, relocating main sewer drain stacks, and custom frameless glass enclosures unless itemized",
+            "es": "Reemplazo estructural de subpiso o vigas podridas descubiertas al demoler, reubicación de bajantes sanitarios y cancelería de vidrio templado, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Which exact waterproofing membrane system do you install, and will you perform a 24-hour standing-water pan flood test before setting floor tile?",
+            "es": "¿Qué sistema exacto de membrana impermeable instalan y realizarán prueba de inundación de 24 horas en la base antes de pegar azulejo?"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "finish_tile_supply_and_stone_resealing",
+          "public_text": {
+            "en": "Purchasing finish tile/bullnose trim (when owner-supplied), plumbing fixture trim purchase, and ongoing periodic natural-stone resealing",
+            "es": "Compra del azulejo y remates (cuando los aporta el propietario), compra de grifería y resellado periódico de piedra natural"
+          },
+          "ask_bidder": {
+            "en": "Do you use 100% silicone (not rigid grout) at all inside corners and curb junctions, and what is your waterproofing leak warranty duration?",
+            "es": "¿Aplican silicón 100 % (no boquilla rígida) en todas las esquinas internas y uniones de sardinel, y cuál es la duración de su garantía contra fugas?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_showerheads",
+          "title": "US EPA WaterSense: Labeled Showerheads & Wet-Area Fixtures",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/showerheads",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
