@@ -15,8 +15,8 @@ from ohqs_schema import (
 class Forms(TestCase):
     def test_snapshot(self):
         records = list_forms()
-        self.assertEqual(len(records), 83)
-        self.assertEqual(len({r["pack_id"] for r in records}), 83)
+        self.assertEqual(len(records), 87)
+        self.assertEqual(len({r["pack_id"] for r in records}), 87)
         count = 0
         for row in records:
             self.assertIn(row["complexity_tier"], {"light", "standard", "heavy"})
@@ -38,7 +38,7 @@ class Forms(TestCase):
                 count += 1
             form["questions"].clear()
             self.assertTrue(get_form(row["pack_id"])["questions"])
-        self.assertEqual(count, 335)
+        self.assertEqual(count, 351)
         self.assertFalse(get_schema()["additionalProperties"])
         with self.assertRaises(KeyError):
             get_form("unknown")
@@ -106,8 +106,8 @@ class Forms(TestCase):
 
     def test_five_module_packs(self):
         packs = list_five_module_packs()
-        self.assertEqual(len(packs), 81)
-        self.assertEqual(len({p["pack_id"] for p in packs}), 81)
+        self.assertEqual(len(packs), 85)
+        self.assertEqual(len({p["pack_id"] for p in packs}), 85)
         for row in packs:
             self.assertGreater(row["variants_count"], 0)
             pack = get_five_module_pack(row["pack_id"])
@@ -155,5 +155,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.14.0"', cff)
+        self.assertIn('version: "1.15.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

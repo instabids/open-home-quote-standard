@@ -9503,6 +9503,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "retaining_wall.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "retaining-wall-contractor"
+    },
+    "questions": [
+      {
+        "id": "wall_height_and_slope_load",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Wall height and load behind wall",
+          "es": "Altura del muro y carga superior"
+        },
+        "ask": {
+          "en": "Roughly how tall will the retaining wall be at its highest point, and does it hold back flat lawn, a steep hillside, or a driveway, patio, or pool weight?",
+          "es": "¿Qué altura aproximada tendrá el muro de contención en su punto más alto y sostendrá jardín plano, ladera inclinada o peso de cochera, patio o piscina?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Low garden/border wall holding level lawn",
+              "es": "Muro bajo de jardín sosteniendo césped plano"
+            },
+            {
+              "en": "Mid-height wall holding gentle yard slope",
+              "es": "Muro de altura media sosteniendo pendiente moderada"
+            },
+            {
+              "en": "Tall wall or holding steep hillside",
+              "es": "Muro alto o sosteniendo ladera pronunciada"
+            },
+            {
+              "en": "Supporting driveway, parking pad, patio, or pool",
+              "es": "Sosteniendo cochera, patio o área de piscina"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wall_material_and_features",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Wall material and built-in features",
+          "es": "Material del muro y elementos integrados"
+        },
+        "ask": {
+          "en": "Which retaining wall material do you prefer (interlocking concrete block, poured concrete/stucco-faced, natural stone/boulders, or timber), and do you need integrated steps or seat walls?",
+          "es": "¿Qué material prefiere (bloque modular de concreto, concreto colado, piedra natural/rocas o madera tratada) y necesita escalones o bancas integradas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Segmental interlocking concrete blocks (SRW)",
+              "es": "Bloques modulares estructurales de concreto"
+            },
+            {
+              "en": "Poured reinforced concrete (plain or veneer-ready)",
+              "es": "Concreto colado reforzado (liso o para recubrir)"
+            },
+            {
+              "en": "Natural boulders or mortared stone wall",
+              "es": "Rocas naturales o muro de piedra"
+            },
+            {
+              "en": "Include built-in steps, tiered walls, or cap lighting",
+              "es": "Incluir escalones integrados, terrazas o iluminación"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wall_drainage_and_access",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Old wall removal and equipment access",
+          "es": "Demolición previa y acceso"
+        },
+        "ask": {
+          "en": "Is this replacing a failing old timber/block wall or building on a raw slope, and can a skid-steer/mini-excavator reach the work zone?",
+          "es": "¿Reemplaza un muro antiguo dañado (madera o bloque) o se construye en talud virgen, y puede entrar maquinaria compacta hasta la zona de obra?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "New build on slope — wide machine access",
+              "es": "Obra nueva en talud — acceso amplio para maquinaria"
+            },
+            {
+              "en": "Replace failing old timber or leaning block wall",
+              "es": "Reemplazar muro viejo de madera o bloque inclinado"
+            },
+            {
+              "en": "Tight gate or backyard requiring compact/hand work",
+              "es": "Acceso angosto que requiere equipo compacto o manual"
+            },
+            {
+              "en": "Heavy runoff or springs behind slope",
+              "es": "Escurrimiento fuerte o humedad constante detrás del talud"
+            }
+          ]
+        }
+      },
+      {
+        "id": "property_line_and_fence_tiein",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Property lines, fences, and utilities",
+          "es": "Linderos, cercas y líneas"
+        },
+        "ask": {
+          "en": "Does the planned wall sit close to a property line, existing fence, mature trees, or buried utility/sprinkler lines?",
+          "es": "¿El muro previsto se ubica cerca de un lindero de propiedad, cerca existente, árboles maduros o tuberías/riego enterrados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Well inside property with open space behind wall",
+              "es": "Dentro de mi terreno con espacio libre atrás"
+            },
+            {
+              "en": "Close to property line or neighbor fence",
+              "es": "Cerca del lindero o cerca vecina"
+            },
+            {
+              "en": "Trees, stumps, or fence need temporary removal",
+              "es": "Árboles, tocones o cerca requieren retiro temporal"
+            },
+            {
+              "en": "Unsure of exact boundary — may need survey check",
+              "es": "No estoy seguro del lindero exacto"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "roof.repair",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -10866,6 +11021,316 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "sprinkler_system.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "sprinkler-system-installer"
+    },
+    "questions": [
+      {
+        "id": "water_source_and_yard_zones",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water source and yard coverage",
+          "es": "Fuente de agua y áreas a regar"
+        },
+        "ask": {
+          "en": "Will the sprinkler system run off city domestic water, a separate irrigation meter, or a private well—and are you irrigating front yard, backyard, or the full property?",
+          "es": "¿El sistema de riego se conectará al agua municipal de la casa, a un medidor independiente de riego o a pozo privado, y cubrirá patio delantero, trasero o toda la propiedad?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "City house water — front and backyard",
+              "es": "Agua municipal — patio delantero y trasero"
+            },
+            {
+              "en": "City water — front yard or backyard only",
+              "es": "Agua municipal — solo frente o solo patio trasero"
+            },
+            {
+              "en": "Dedicated irrigation meter or reclaimed water",
+              "es": "Medidor exclusivo de riego o agua tratada"
+            },
+            {
+              "en": "Private well or lake pump (needs pump relay/filter)",
+              "es": "Pozo privado o bomba (requiere relevador y filtro)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "zone_types_and_drip_beds",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Lawn sprinklers vs drip beds",
+          "es": "Aspersores de césped y goteo"
+        },
+        "ask": {
+          "en": "Are you irrigating grass lawn only, or do you also want separate drip microirrigation zones for shrubs, trees, garden beds, or hanging planters?",
+          "es": "¿Desea regar únicamente césped o también incluir zonas separadas de riego por goteo para arbustos, árboles, jardineras o huerto?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Turf lawn sprinkler zones only",
+              "es": "Solo zonas de aspersores para césped"
+            },
+            {
+              "en": "Turf zones plus separate drip zones for flower/shrub beds",
+              "es": "Césped más zonas separadas de goteo en jardineras"
+            },
+            {
+              "en": "Mostly drip microirrigation for drought-tolerant landscape",
+              "es": "Principalmente riego por goteo para paisaje de bajo consumo"
+            },
+            {
+              "en": "Open to designer hydrozone layout",
+              "es": "Abierto al diseño de hidrozonas del instalador"
+            }
+          ]
+        }
+      },
+      {
+        "id": "controller_and_site_obstacles",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Smart controller and hardscape crossings",
+          "es": "Controlador inteligente y cruces"
+        },
+        "ask": {
+          "en": "Do you want a Wi-Fi WaterSense smart controller with rain sensor, and will pipes need to bore underneath driveways or concrete walkways?",
+          "es": "¿Desea controlador inteligente Wi-Fi WaterSense con sensor de lluvia y las líneas deberán cruzar por debajo de cocheras o banquetas de concreto?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Smart Wi-Fi controller in garage — open yard, minimal boring",
+              "es": "Controlador Wi-Fi en garaje — jardín abierto"
+            },
+            {
+              "en": "Smart Wi-Fi controller — needs driveway/walkway boring",
+              "es": "Controlador Wi-Fi — requiere cruce bajo cochera/banqueta"
+            },
+            {
+              "en": "Weatherproof outdoor controller mount",
+              "es": "Controlador exterior resistente a intemperie"
+            },
+            {
+              "en": "Standard non-Wi-Fi digital timer + rain sensor",
+              "es": "Temporizador digital estándar + sensor de lluvia"
+            }
+          ]
+        }
+      },
+      {
+        "id": "yard_condition_and_sod_timing",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Established lawn vs bare dirt",
+          "es": "Césped existente o terreno sin pasto"
+        },
+        "ask": {
+          "en": "Is your yard already established grass (needing careful vibratory-plow or sod-cut restoration), or bare soil ahead of new sod/seeding?",
+          "es": "¿Su patio ya tiene césped establecido (requiriendo corte cuidadoso y reposición) o es tierra abierta antes de colocar pasto nuevo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Established grass lawn — minimize turf disruption",
+              "es": "Césped establecido — minimizar alteración del pasto"
+            },
+            {
+              "en": "Bare soil or active landscape remodel (before sod)",
+              "es": "Tierra desnuda o remodelación previa a nuevo pasto"
+            },
+            {
+              "en": "Rocky soil, steep slopes, or heavy tree roots",
+              "es": "Suelo rocoso, pendiente pronunciada o muchas raíces"
+            },
+            {
+              "en": "Expanding or replacing an old abandoned system",
+              "es": "Ampliación o reemplazo de un sistema antiguo"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "sprinkler_system.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "light",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "sprinkler-system-installer"
+    },
+    "questions": [
+      {
+        "id": "sprinkler_symptom_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Main sprinkler problem",
+          "es": "Problema principal del riego"
+        },
+        "ask": {
+          "en": "What is happening with your sprinkler system: broken or leaking heads, a zone that will not turn on or shut off, soggy underground pipe leak, leaking backflow preventer, or seasonal startup/blowout?",
+          "es": "¿Qué falla presenta su sistema de riego: aspersores rotos, una zona que no enciende o no apaga, fuga subterránea en tubería, fuga en válvula contraflujo o servicio de arranque/purga estacional?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Broken, tilted, or geysering sprinkler heads",
+              "es": "Aspersores rotos, inclinados o con chorro descontrolado"
+            },
+            {
+              "en": "Zone will not turn on or stays stuck running",
+              "es": "Una zona no enciende o se queda abierta sin apagar"
+            },
+            {
+              "en": "Underground pipe leak or leaking backflow preventer",
+              "es": "Fuga en tubería enterrada o en válvula contraflujo"
+            },
+            {
+              "en": "Seasonal spring startup, tune-up, or fall blowout",
+              "es": "Arranque de primavera, calibración o purga de invierno"
+            }
+          ]
+        }
+      },
+      {
+        "id": "affected_zone_count_and_age",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "How many zones are affected",
+          "es": "Cuántas zonas fallan"
+        },
+        "ask": {
+          "en": "Is the issue isolated to a single spot/zone, or are multiple zones losing pressure or failing across the yard?",
+          "es": "¿La falla está en un solo punto o zona, o varias zonas perdieron presión o dejaron de funcionar?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Isolated to a single head or localized wet spot",
+              "es": "Localizado en un solo aspersor o punto húmedo"
+            },
+            {
+              "en": "Single entire zone dead or low pressure",
+              "es": "Una zona completa sin funcionar o con baja presión"
+            },
+            {
+              "en": "Multiple zones or entire system affected",
+              "es": "Varias zonas o todo el sistema afectado"
+            },
+            {
+              "en": "Controller screen blank or showing fault error",
+              "es": "Controlador apagado o marcando error"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valve_box_and_shutoff_known",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Valve boxes and water shutoff",
+          "es": "Cajas de válvulas y llave de corte"
+        },
+        "ask": {
+          "en": "Do you know where your irrigation shutoff valve and buried green valve boxes are located (and is the water currently turned off if leaking)?",
+          "es": "¿Ubica dónde están la llave de paso del riego y las cajas verdes de válvulas enterradas (y ya cerró el paso si hay fuga activa)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Valve boxes and shutoff are easy to see and access",
+              "es": "Cajas de válvulas y llave visibles y accesibles"
+            },
+            {
+              "en": "Know shutoff, but buried valve boxes are hidden",
+              "es": "Ubico la llave, pero no encuentro las cajas de válvulas"
+            },
+            {
+              "en": "Water currently shut off due to active leak",
+              "es": "Agua cerrada actualmente por fuga activa"
+            },
+            {
+              "en": "Unsure where valves or shutoff are",
+              "es": "No sé dónde están las válvulas ni la llave"
+            }
+          ]
+        }
+      },
+      {
+        "id": "upgrade_to_smart_controller_option",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Optional efficiency upgrades",
+          "es": "Mejoras opcionales de eficiencia"
+        },
+        "ask": {
+          "en": "While the tech is onsite, do you want only the repair or also an optional upgrade to a WaterSense smart Wi-Fi controller or pressure-regulated nozzles?",
+          "es": "Aprovechando la visita, ¿desea únicamente la reparación o también cotizar mejora a controlador inteligente WaterSense o boquillas de alta eficiencia?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Repair current issue only",
+              "es": "Reparar únicamente la falla actual"
+            },
+            {
+              "en": "Repair plus full system audit & head realignment",
+              "es": "Reparación más calibración completa de todas las zonas"
+            },
+            {
+              "en": "Repair plus optional smart Wi-Fi controller swap",
+              "es": "Reparación más opción de controlador Wi-Fi inteligente"
+            },
+            {
+              "en": "Open to recommendation after diagnostic",
+              "es": "Abierto a recomendación tras el diagnóstico"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "standby_generator.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -11013,6 +11478,161 @@
             {
               "en": "Unsure will upload panel photos",
               "es": "No estoy seguro subiré fotos del tablero"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "stucco.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "stucco-contractor"
+    },
+    "questions": [
+      {
+        "id": "stucco_system_and_damage_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Stucco type and visible damage",
+          "es": "Tipo de estuco y daño visible"
+        },
+        "ask": {
+          "en": "Is your exterior hard cement stucco or synthetic foam-backed EIFS, and what damage do you see (hairline cracks, spalling/chunks falling off, moisture stains under windows, or woodpecker/impact holes)?",
+          "es": "¿Su fachada es estuco rígido de cemento o EIFS sintético sobre espuma, y qué daño observa (grietas finas, desprendimiento de trozos, manchas de humedad bajo ventanas o perforaciones)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Hard cement stucco — hairline/settlement cracks",
+              "es": "Estuco rígido de cemento — grietas finas o por asentamiento"
+            },
+            {
+              "en": "Hard stucco — loose chunks, bulging, or water stains",
+              "es": "Estuco rígido — desprendimientos, abombamiento o manchas"
+            },
+            {
+              "en": "Synthetic EIFS (hollow sound) — holes, cracks, or moisture",
+              "es": "EIFS sintético — perforaciones, grietas o humedad"
+            },
+            {
+              "en": "Unsure whether hard stucco or EIFS",
+              "es": "No sé si es estuco rígido o EIFS"
+            }
+          ]
+        }
+      },
+      {
+        "id": "texture_and_color_match_scope",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Texture and color blending scope",
+          "es": "Igualación de textura y color"
+        },
+        "ask": {
+          "en": "Is your stucco painted or integral-color, and do you want localized patch-and-touchup or corner-to-corner wall painting/fog-coating so patches disappear?",
+          "es": "¿Su estuco está pintado o tiene color integral, y desea solo parche puntual o pintado/recubrimiento completo de esquina a esquina del muro para ocultar el empate?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Match texture & paint/blend full affected wall corner-to-corner",
+              "es": "Igualar textura y pintar todo el muro de esquina a esquina"
+            },
+            {
+              "en": "Localized patch & spot-paint touchup only",
+              "es": "Solo resane puntual y retoque de pintura"
+            },
+            {
+              "en": "Full exterior crack-repair + elastomeric recoat",
+              "es": "Reparación general de grietas + recubrimiento elastomérico"
+            },
+            {
+              "en": "Unpainted integral-color stucco / fog-coat match",
+              "es": "Estuco sin pintar con color integral / igualación mineral"
+            }
+          ]
+        }
+      },
+      {
+        "id": "repair_height_and_wall_access",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Wall height and scaffold access",
+          "es": "Altura del muro y acceso"
+        },
+        "ask": {
+          "en": "Are the damaged stucco areas at ground level, upper-story walls, chimneys, or over a sloped roof needing scaffolding?",
+          "es": "¿Las zonas dañadas están a nivel de planta baja, muros de pisos superiores, chimeneas o sobre un techo inclinado que requiera andamio?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Ground-level walls with clear yard access",
+              "es": "Muros de planta baja con acceso despejado"
+            },
+            {
+              "en": "Upper-story exterior wall needing ladder/scaffold",
+              "es": "Muro en piso superior que requiere andamio o escalera"
+            },
+            {
+              "en": "Chimney chase or wall above sloped roof",
+              "es": "Chimenea o muro sobre techo inclinado"
+            },
+            {
+              "en": "Multiple elevations around the home",
+              "es": "Varias fachadas alrededor de la casa"
+            }
+          ]
+        }
+      },
+      {
+        "id": "suspected_leak_or_pre1978_home",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Active moisture or older home era",
+          "es": "Humedad activa o antigüedad"
+        },
+        "ask": {
+          "en": "Have you noticed interior dampness/stains behind the damaged wall, or was the home built before federal lead-paint rules took effect?",
+          "es": "¿Ha notado humedad o manchas interiores detrás del muro dañado, o la casa es antigua (previa a 1978, sujeta a prácticas seguras contra plomo)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "No interior dampness; newer home",
+              "es": "Sin humedad interior; vivienda más reciente"
+            },
+            {
+              "en": "Interior dampness or soft wall spots noticed",
+              "es": "Manchas de humedad o zonas blandas en el interior"
+            },
+            {
+              "en": "Older painted exterior (lead-safe containment needed)",
+              "es": "Exterior pintado antiguo (requiere manejo seguro contra plomo)"
+            },
+            {
+              "en": "Unsure — want moisture check before patching",
+              "es": "No estoy seguro — deseo revisión de humedad antes"
             }
           ]
         }

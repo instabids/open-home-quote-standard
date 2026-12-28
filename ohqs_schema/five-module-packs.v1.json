@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 81,
+  "total_packs": 85,
   "packs": [
     {
       "schema_version": "1.0",
@@ -31851,6 +31851,499 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "retaining_wall.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "heavy",
+      "permit_relevance": "typical",
+      "trade": {
+        "public_slug": "retaining-wall-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "segmental_concrete_block_srw_geogrid",
+          "label": {
+            "en": "Engineered Segmental Retaining Wall (SRW) Interlocking Concrete Blocks + Geogrid",
+            "es": "Muro de contención modular de bloques de concreto (SRW) con geomalla"
+          },
+          "description": {
+            "en": "Dry-stacked interlocking architectural concrete blocks built over a deeply compacted crushed-stone leveling pad, reinforced with horizontal geogrid layers as height dictates, and accompanied by washed #57 drainage stone, perforated heel pipe, and geotextile fabric.",
+            "es": "Bloques arquitectónicos entrelazados de concreto sobre base compactada de grava triturada, reforzados con geomalla según altura y respaldados por grava lavada #57, tubo perforado de drenaje y geotextil."
+          },
+          "key_specs": [
+            "Flexible freeze-thaw durability without cracking like rigid mortared walls",
+            "Specifies block manufacturer/series, compacted base depth, embedded base course, and geogrid length",
+            "Continuous washed #57 stone + non-woven fabric + perforated drain prevents hydrostatic bulging"
+          ],
+          "best_for": {
+            "en": "Most residential slopes, curved yards, tiered terraces, and long-life engineered walls",
+            "es": "La mayoría de taludes residenciales, terrazas curvas y muros estructurales de larga duración"
+          },
+          "source_ids": [
+            "usgs_land_subsidence",
+            "epa_soak_up_rain",
+            "osha_silica_construction"
+          ]
+        },
+        {
+          "id": "poured_reinforced_concrete_stem_wall",
+          "label": {
+            "en": "Poured-in-Place Steel-Reinforced Concrete Cantilever Retaining Wall",
+            "es": "Muro de contención de concreto colado armado con acero"
+          },
+          "description": {
+            "en": "Engineered steel-rebar concrete footing and poured vertical stem wall with waterproof membrane, drainage board/gravel heel drain, weep holes, and optional stone/stucco veneer finish.",
+            "es": "Zapata y muro vertical de concreto armado con varilla de acero, membrana impermeable, drenaje con grava en el talón, lloraderos y acabado liso o revestido con piedra/estuco."
+          },
+          "key_specs": [
+            "Requires narrow excavation behind wall compared to deep geogrid tie-backs (ideal near tight property lines)",
+            "Names concrete PSI strength, rebar grid spacing, footing width/frost depth, and waterproofing",
+            "Handles heavy driveway/pool surcharges when stamped by a structural engineer"
+          ],
+          "best_for": {
+            "en": "Tight property lines, modern clean-line architecture, and heavy driveway/pool surcharges",
+            "es": "Linderos estrechos, estética moderna y cargas pesadas de cochera o piscina"
+          },
+          "source_ids": [
+            "usgs_land_subsidence",
+            "osha_trenching_excavation",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "natural_boulder_or_armor_stone_wall",
+          "label": {
+            "en": "Natural Granite/Limestone Boulder or Dry-Stacked Armor Stone Wall",
+            "es": "Muro de contención de rocas naturales o piedra de escollera"
+          },
+          "description": {
+            "en": "Heavy quarried boulders or split armor stones machine-set with negative batter into compacted aggregate over geotextile fabric and crushed-stone drainage backfill for an organic, zero-mortar landscape look.",
+            "es": "Rocas naturales de cantera acomodadas con maquinaria e inclinación hacia el talud sobre base compactada, tela geotextil y respaldo drenante de grava sin mortero."
+          },
+          "key_specs": [
+            "Requires clear machine access for heavy boulder placement",
+            "Backed with geotextile filter fabric and washed drainage stone to prevent soil piping between gaps",
+            "Discloses setback/batter footprint clearly so yard space loss is expected"
+          ],
+          "best_for": {
+            "en": "Natural wooded lots, sloped yards with wide access, and low-to-medium terraced slopes",
+            "es": "Terrenos arbolados naturales con amplio acceso y taludes bajos a medios"
+          },
+          "source_ids": [
+            "epa_soak_up_rain_gardens",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk along the base of the slope or failing wall from one end to the other, tilt up to show what sits behind and above the slope, then walk back to show your driveway/gate access and downhill drain exit.",
+          "es": "Camine de extremo a extremo por la base del talud o muro antiguo, enfoque hacia arriba lo que sostiene el terreno y muestre el acceso vehicular y el punto bajo para la salida del drenaje."
+        },
+        "why_pro_needs_these": {
+          "en": "Wall builders estimate excavation volume, geogrid tie-back room, machine access, and whether wall height triggers local engineering and permits.",
+          "es": "Los constructores calculan volumen de excavación, espacio trasero para geomalla, acceso de maquinaria y si la altura exige ingeniería y permiso local."
+        }
+      },
+      "photos": [
+        {
+          "id": "slope_and_planned_wall_run",
+          "label": {
+            "en": "Full slope or failing old wall",
+            "es": "Talud completo o muro viejo a cambiar"
+          },
+          "ask": {
+            "en": "Stand back from safe solid footing to photograph the full length and vertical height of the slope or leaning wall.",
+            "es": "Desde superficie firme y segura, retroceda para fotografiar el largo completo y la altura del talud o del muro inclinado."
+          }
+        },
+        {
+          "id": "area_above_and_behind_wall",
+          "label": {
+            "en": "Ground and structures above wall",
+            "es": "Terreno y estructuras arriba del muro"
+          },
+          "ask": {
+            "en": "Show what sits immediately uphill behind the wall (lawn, driveway, patio, fence, trees, or house foundation).",
+            "es": "Muestre lo que se encuentra cuesta arriba detrás del muro (jardín, cochera, patio, cerca, árboles o cimentación)."
+          }
+        },
+        {
+          "id": "equipment_access_and_drain_exit",
+          "label": {
+            "en": "Access gate and drain exit path",
+            "es": "Acceso de maquinaria y salida de drenaje"
+          },
+          "ask": {
+            "en": "Photograph the driveway/gate access path for block pallets and machinery, plus where the wall's drain pipe can exit downhill.",
+            "es": "Fotografíe el acceso para tarimas de bloque y maquinaria, así como el punto bajo donde podrá salir el drenaje del muro."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "wall_length_lf",
+          "label": {
+            "en": "Approximate retaining wall length",
+            "es": "Longitud aproximada del muro"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure or pace along the planned curve or straight run from end to end in linear feet.",
+            "es": "Mida de extremo a extremo siguiendo el trazo recto o curvo del muro en pies lineales."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "max_exposed_wall_height_ft",
+          "label": {
+            "en": "Tallest exposed wall height",
+            "es": "Altura expuesta máxima del muro"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate the vertical height in feet at the tallest point of the slope (note: walls over 3–4 ft often trigger local engineering and permits).",
+            "es": "Estime en pies la altura vertical en el punto más alto del talud (muros mayores a 3–4 pies suelen requerir ingeniería y permiso local)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "wall_system_footing_base_and_geogrid",
+          "public_text": {
+            "en": "Named wall system (segmental concrete retaining-wall blocks, poured reinforced concrete, or natural boulder/stone), compacted crushed-aggregate leveling pad/footing depth, embedded base course, cap adhesive, and horizontal geogrid soil-reinforcement layers where height or slope surcharge requires",
+            "es": "Sistema de muro especificado (bloque modular de concreto, concreto colado armado o piedra natural), profundidad de base compactada de grava triturada o zapata, primera hilada enterrada, adhesivo en remates y capas de geomalla estructural cuando la altura o carga del terreno lo requieran"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "wall_height_and_slope_load",
+          "source_ids": [
+            "usgs_land_subsidence",
+            "osha_silica_construction"
+          ]
+        },
+        {
+          "id": "hydrostatic_drain_stone_pipe_and_geotextile",
+          "public_text": {
+            "en": "Continuous hydrostatic pressure relief behind the wall: minimum 12-inch column of clean washed #57 angular drainage stone, perforated 4-inch heel drain pipe sloped to daylight or weep outlets, and non-woven geotextile separation fabric blocking clay/silt intrusion (EPA Soak Up the Rain)",
+            "es": "Alivio continuo de presión hidrostática detrás del muro: columna mínima de 12 pulgadas de grava angular lavada #57, tubo perforado de drenaje en el talón con pendiente hacia salida libre y tela geotextil no tejida separando tierra y arcilla (EPA)"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "wall_drainage_and_access",
+          "source_ids": [
+            "epa_soak_up_rain",
+            "epa_soak_up_rain_gardens"
+          ]
+        },
+        {
+          "id": "utility_locate_engineering_and_permits",
+          "public_text": {
+            "en": "Mandatory 811 underground utility locate prior to digging (MN DPS 811), OSHA safe excavation practices, wet/HEPA silica dust control on block cutting, and explicit responsibility for stamped structural engineering & local building permits when wall height or driveway/pool surcharge exceeds local exempt thresholds",
+            "es": "Localización subterránea obligatoria 811 antes de excavar, excavación segura OSHA, control húmedo/HEPA de polvo de sílice al cortar bloques y responsabilidad explícita sobre ingeniería estructural sellada y permisos municipales cuando la altura o sobrecarga lo exijan"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "wall_height_and_slope_load",
+          "source_ids": [
+            "mn_ops_811_dig",
+            "osha_trenching_excavation",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "spoil_haul_restoration_and_structural_warranty",
+          "public_text": {
+            "en": "Excavated clay spoil haul-away, compacted backfill behind drainage stone, specified lawn/planting/stair tie-in restoration, and written workmanship warranty defining allowable settlement/movement limits and surcharge exclusions (16 CFR Part 701)",
+            "es": "Retiro de tierra excavada sobrante, relleno compactado detrás de la grava de drenaje, restauración especificada de jardín o escalones y garantía escrita de mano de obra aclarando límites de movimiento y exclusiones por sobrecarga (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "wall_material_and_features",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "wall_height_and_slope_load",
+          "label": {
+            "en": "Wall height and load behind wall",
+            "es": "Altura del muro y carga superior"
+          },
+          "ask": {
+            "en": "Roughly how tall will the retaining wall be at its highest point, and does it hold back flat lawn, a steep hillside, or a driveway, patio, or pool weight?",
+            "es": "¿Qué altura aproximada tendrá el muro de contención en su punto más alto y sostendrá jardín plano, ladera inclinada o peso de cochera, patio o piscina?"
+          },
+          "why_public": {
+            "en": "Taller walls and walls supporting driveways, steep slopes, or structures typically require geogrid tie-backs, deeper footings, and stamped structural engineering under local codes.",
+            "es": "Los muros más altos o con sobrecarga de cocheras, taludes empinados o estructuras suelen exigir geomalla, cimentación más profunda e ingeniería estructural según código local."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Low garden/border wall holding level lawn",
+                "es": "Muro bajo de jardín sosteniendo césped plano"
+              },
+              {
+                "en": "Mid-height wall holding gentle yard slope",
+                "es": "Muro de altura media sosteniendo pendiente moderada"
+              },
+              {
+                "en": "Tall wall or holding steep hillside",
+                "es": "Muro alto o sosteniendo ladera pronunciada"
+              },
+              {
+                "en": "Supporting driveway, parking pad, patio, or pool",
+                "es": "Sosteniendo cochera, patio o área de piscina"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "usgs_land_subsidence",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "wall_material_and_features",
+          "label": {
+            "en": "Wall material and built-in features",
+            "es": "Material del muro y elementos integrados"
+          },
+          "ask": {
+            "en": "Which retaining wall material do you prefer (interlocking concrete block, poured concrete/stucco-faced, natural stone/boulders, or timber), and do you need integrated steps or seat walls?",
+            "es": "¿Qué material prefiere (bloque modular de concreto, concreto colado, piedra natural/rocas o madera tratada) y necesita escalones o bancas integradas?"
+          },
+          "why_public": {
+            "en": "Engineered segmental concrete blocks and poured concrete offer the longest structural life; integrated stairways, lighting, and curved corners add specialized layout labor.",
+            "es": "Los bloques modulares estructurales y el concreto colado ofrecen mayor vida útil; escalones, curvas o iluminación integrada añaden trabajo especializado."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Segmental interlocking concrete blocks (SRW)",
+                "es": "Bloques modulares estructurales de concreto"
+              },
+              {
+                "en": "Poured reinforced concrete (plain or veneer-ready)",
+                "es": "Concreto colado reforzado (liso o para recubrir)"
+              },
+              {
+                "en": "Natural boulders or mortared stone wall",
+                "es": "Rocas naturales o muro de piedra"
+              },
+              {
+                "en": "Include built-in steps, tiered walls, or cap lighting",
+                "es": "Incluir escalones integrados, terrazas o iluminación"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "osha_silica_construction",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "wall_drainage_and_access",
+          "label": {
+            "en": "Old wall removal and equipment access",
+            "es": "Demolición previa y acceso"
+          },
+          "ask": {
+            "en": "Is this replacing a failing old timber/block wall or building on a raw slope, and can a skid-steer/mini-excavator reach the work zone?",
+            "es": "¿Reemplaza un muro antiguo dañado (madera o bloque) o se construye en talud virgen, y puede entrar maquinaria compacta hasta la zona de obra?"
+          },
+          "why_public": {
+            "en": "Tearing out a rotting railroad-tie wall or hand-carrying tons of block and drainage stone through a narrow gate greatly impacts labor and disposal scope.",
+            "es": "Demoler un muro podrido o acarrear bloques y grava manualmente por un acceso estrecho modifica considerablemente el tiempo y costo de obra."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "New build on slope — wide machine access",
+                "es": "Obra nueva en talud — acceso amplio para maquinaria"
+              },
+              {
+                "en": "Replace failing old timber or leaning block wall",
+                "es": "Reemplazar muro viejo de madera o bloque inclinado"
+              },
+              {
+                "en": "Tight gate or backyard requiring compact/hand work",
+                "es": "Acceso angosto que requiere equipo compacto o manual"
+              },
+              {
+                "en": "Heavy runoff or springs behind slope",
+                "es": "Escurrimiento fuerte o humedad constante detrás del talud"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_soak_up_rain",
+            "osha_trenching_excavation"
+          ]
+        },
+        {
+          "id": "property_line_and_fence_tiein",
+          "label": {
+            "en": "Property lines, fences, and utilities",
+            "es": "Linderos, cercas y líneas"
+          },
+          "ask": {
+            "en": "Does the planned wall sit close to a property line, existing fence, mature trees, or buried utility/sprinkler lines?",
+            "es": "¿El muro previsto se ubica cerca de un lindero de propiedad, cerca existente, árboles maduros o tuberías/riego enterrados?"
+          },
+          "why_public": {
+            "en": "Geogrid tie-back trenches extend several feet behind the wall face and must stay inside your property boundary clear of neighbor lots and major tree roots.",
+            "es": "Las geomallas de anclaje se extienden varios pies detrás del muro y deben quedar dentro de su terreno, libres de linderos vecinos y raíces principales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Well inside property with open space behind wall",
+                "es": "Dentro de mi terreno con espacio libre atrás"
+              },
+              {
+                "en": "Close to property line or neighbor fence",
+                "es": "Cerca del lindero o cerca vecina"
+              },
+              {
+                "en": "Trees, stumps, or fence need temporary removal",
+                "es": "Árboles, tocones o cerca requieren retiro temporal"
+              },
+              {
+                "en": "Unsure of exact boundary — may need survey check",
+                "es": "No estoy seguro del lindero exacto"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "mn_ops_811_dig",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "geotechnical_soils_and_boundary_survey",
+          "public_text": {
+            "en": "Third-party geotechnical soils testing, stamped PE structural drawings (when triggered by local height/surcharge thresholds), municipal permit fees, and boundary surveys unless itemized",
+            "es": "Estudios geotécnicos de suelo, planos sellados por ingeniero estructural cuando la altura o sobrecarga lo exijan, derechos municipales y levantamientos de lindero, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does my planned wall height or slope trigger a local building permit and stamped geogrid engineering—and if so, do you coordinate the engineer?",
+            "es": "¿La altura o pendiente prevista activa permiso municipal e ingeniería con geomalla, y de ser así coordinan al ingeniero?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "usgs_land_subsidence"
+          ]
+        },
+        {
+          "id": "tree_removal_fence_reset_and_irrigation",
+          "public_text": {
+            "en": "Large tree/stump removal, rebuilding fences atop the wall, relocating private irrigation/pool lines, and decorative plantings unless separately listed",
+            "es": "Tala de árboles grandes o tocones, reinstalación de cercas sobre el muro, reubicación de líneas privadas de riego/piscina y jardinería ornamental, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Does your bid include a full 12-inch column of washed #57 drainage stone, non-woven geotextile fabric, and a daylighted heel drain pipe behind the entire wall?",
+            "es": "¿Su presupuesto incluye columna completa de grava lavada #57, tela geotextil no tejida y tubo perforado de drenaje con salida libre detrás de todo el muro?"
+          },
+          "source_ids": [
+            "epa_soak_up_rain",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "usgs_land_subsidence",
+          "title": "US Geological Survey (USGS): Land Subsidence & Soil Settlement Science",
+          "publisher": "",
+          "url": "https://www.usgs.gov/mission-areas/water-resources/science/land-subsidence",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain",
+          "title": "US EPA: Soak Up the Rain Stormwater Management Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain_gardens",
+          "title": "US EPA Soak Up the Rain: Rain Gardens & Subsurface Yard Infiltration",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-gardens",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_trenching_excavation",
+          "title": "OSHA: Trenching and Excavation Safety",
+          "publisher": "",
+          "url": "https://www.osha.gov/trenching-excavation",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "roof.repair",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -36499,6 +36992,970 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "sprinkler_system.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "sprinkler-system-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "hybrid_watersense_turf_and_drip_system",
+          "label": {
+            "en": "Hybrid WaterSense System: Pressure-Regulated Turf Heads + Separate Bed Drip + Smart Wi-Fi Controller",
+            "es": "Sistema híbrido WaterSense: aspersores regulados para césped + goteo en jardineras + controlador Wi-Fi"
+          },
+          "description": {
+            "en": "Full hydrozoned design pairing gear-driven rotors (large lawn), WaterSense pressure-regulating spray bodies (narrow strips), dedicated filtered drip zones (shrub/flower beds), backflow preventer, and a weather-based Wi-Fi smart controller.",
+            "es": "Diseño completo por hidrozonas combinando rotores en césped amplio, rociadores con regulación de presión WaterSense en franjas angostas, goteo filtrado en jardineras, válvula contraflujo y controlador Wi-Fi basado en clima."
+          },
+          "key_specs": [
+            "EPA WaterSense pressure-regulated spray bodies eliminate misting and save water",
+            "EPA WaterSense weather-based controller auto-adjusts runtimes for rain and seasons",
+            "Separate valve hydrozones keep lawn and shrub beds watered at their true precipitation rates"
+          ],
+          "best_for": {
+            "en": "Whole-property residential yards with both lawn and landscaped planting beds",
+            "es": "Residencias completas con áreas de césped y jardineras ornamentales"
+          },
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "epa_watersense_sprinkler_bodies",
+            "epa_watersense_microirrigation"
+          ]
+        },
+        {
+          "id": "turf_only_multi_zone_rotor_spray",
+          "label": {
+            "en": "Multi-Zone Turf Lawn Sprinkler System (Rotors + Pressure-Regulated Pop-Up Sprays)",
+            "es": "Sistema de aspersores multizona exclusivo para césped"
+          },
+          "description": {
+            "en": "Matched-precipitation head-to-head turf coverage using commercial pop-up rotors and pressure-regulated rotary/spray nozzles, code backflow preventer, labeled valve manifold, and rain/freeze sensor.",
+            "es": "Cobertura cabeza a cabeza de precipitación uniforme con rotores emergentes y boquillas reguladas, válvula contraflujo, colector de válvulas etiquetado y sensor de lluvia/helada."
+          },
+          "key_specs": [
+            "Names exact head brand/model, pipe class (Schedule 40 PVC or HDPE poly), and zone count",
+            "Includes code backflow preventer and shutoff/blowout winterization port",
+            "Calibrated arcs keep water off driveways, sidewalks, and house siding"
+          ],
+          "best_for": {
+            "en": "Grass-focused front/back lawns without extensive shrub beds",
+            "es": "Jardines enfocados principalmente en césped sin jardineras extensas"
+          },
+          "source_ids": [
+            "epa_watersense_sprinkler_bodies",
+            "epa_drinking_water",
+            "epa_watersense_watering_tips"
+          ]
+        },
+        {
+          "id": "dedicated_microirrigation_drip_network",
+          "label": {
+            "en": "Dedicated Pressure-Regulated Microirrigation / Subsurface Drip Network",
+            "es": "Red dedicada de microrriego / goteo con regulación de presión"
+          },
+          "description": {
+            "en": "Low-volume drip tubing, inline sediment filters, pressure regulators, and flush valves delivering water directly to shrub, tree, vegetable-garden, or drought-tolerant native-plant root zones with near-zero evaporation.",
+            "es": "Tubería de goteo de bajo caudal con filtros en línea, reguladores de presión y válvulas de purga llevando agua directo a raíces de arbustos, árboles o huertos con mínima evaporación."
+          },
+          "key_specs": [
+            "Built-in inline filter + pressure regulator on every drip valve prevents emitter blowouts",
+            "Complies cleanly with strict drought/xeriscape local watering rules (EPA WaterSense)",
+            "Includes end-of-line flush caps and pressure-compensating emitters for sloped beds"
+          ],
+          "best_for": {
+            "en": "Drought-prone regions, native/xeriscape yards, shrub beds, and raised vegetable gardens",
+            "es": "Regiones secas, paisajes de bajo consumo de agua, jardineras y huertos"
+          },
+          "source_ids": [
+            "epa_watersense_microirrigation",
+            "epa_soak_up_rain",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk the perimeter of your front, side, and back yards showing lawn dimensions, flower beds, walkways/driveways to cross, then show your main water shutoff and garage wall for the controller.",
+          "es": "Recorra el frente, laterales y patio trasero mostrando dimensiones de césped, jardineras y andadores a cruzar, y muestre después la toma principal de agua y el muro para el controlador."
+        },
+        "why_pro_needs_these": {
+          "en": "Irrigation designers map sun/shade zones, spot concrete boring needs, and confirm water tie-in and controller locations accurately.",
+          "es": "Los diseñadores de riego definen zonas de sol y sombra, cruces bajo concreto y ubicación exacta de la toma de agua y controlador."
+        }
+      },
+      "photos": [
+        {
+          "id": "front_and_back_yard_zones",
+          "label": {
+            "en": "Front, side, and backyard views",
+            "es": "Vistas de frente, laterales y patio"
+          },
+          "ask": {
+            "en": "Photograph all lawn areas and planting beds to be irrigated, showing walkways, driveways, and shade vs full-sun areas.",
+            "es": "Fotografíe todas las áreas de césped y jardineras a regar mostrando andadores, cocheras y zonas de sol o sombra."
+          }
+        },
+        {
+          "id": "water_main_or_hose_bib_tiein",
+          "label": {
+            "en": "Main water shutoff or outdoor hose bib",
+            "es": "Toma principal de agua o llave exterior"
+          },
+          "ask": {
+            "en": "From dry footing, photograph your main water line entry (basement/garage) or exterior shutoff where the backflow preventer can tie in.",
+            "es": "Desde superficie seca, fotografíe la entrada principal de agua o llave exterior donde podría instalarse la válvula contraflujo."
+          }
+        },
+        {
+          "id": "planned_controller_wall_spot",
+          "label": {
+            "en": "Garage wall for smart controller",
+            "es": "Muro para controlador inteligente"
+          },
+          "ask": {
+            "en": "Show the interior garage wall and nearest standard power outlet where you want the Wi-Fi irrigation controller mounted.",
+            "es": "Muestre el muro interior del garaje y contacto eléctrico más cercano donde desea montar el controlador Wi-Fi."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "irrigated_yard_area_sqft",
+          "label": {
+            "en": "Approximate lawn and garden area to water",
+            "es": "Área aproximada de césped y jardín a regar"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate total square footage of grass + planting beds to irrigate (excluding house footprint and driveway).",
+            "es": "Estime los pies cuadrados totales de césped y jardineras a regar (excluyendo la casa y cochera)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "backflow_preventer_and_mainline_tiein",
+          "public_text": {
+            "en": "Code-compliant cross-connection backflow preventer (PVB, RPZ, or double-check assembly matching local water-authority rules to protect household drinking water per EPA), dedicated irrigation isolation shutoff, pressure/flow (GPM & PSI) test, and Schedule 40 PVC or high-density poly mainline tie-in",
+            "es": "Válvula preventiva de contraflujo conforme a norma local de agua potable (PVB, RPZ o doble check según autoridad municipal, EPA), llave de corte dedicada, medición de presión y caudal (PSI/GPM) y conexión de línea principal"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "water_source_and_yard_zones",
+          "source_ids": [
+            "epa_drinking_water",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "hydrozoning_pressure_regulated_heads_and_drip",
+          "public_text": {
+            "en": "Head-to-head coverage design separating sun vs shade turf rotors, EPA WaterSense pressure-regulating spray bodies (eliminating wasteful misting), and dedicated pressure-regulated/filtered microirrigation drip zones for garden beds (EPA WaterSense)",
+            "es": "Diseño cabeza a cabeza separando zonas de aspersores de rotor en césped, cuerpos rociadores con regulación de presión EPA WaterSense (evitando niebla y desperdicio) y zonas dedicadas de riego por goteo filtrado en jardineras"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "zone_types_and_drip_beds",
+          "source_ids": [
+            "epa_watersense_sprinkler_bodies",
+            "epa_watersense_microirrigation",
+            "epa_watersense_watering_tips"
+          ]
+        },
+        {
+          "id": "smart_controller_rain_sensor_and_811_trenching",
+          "public_text": {
+            "en": "Mandatory 811 underground utility locate (MN DPS 811), EPA WaterSense weather-based Wi-Fi smart controller + rain/freeze shutoff sensor, labeled waterproof valve manifold boxes, vibratory-plow or clean trenching with turf restoration, and winterization blowout tap where freezing occurs",
+            "es": "Localización subterránea 811, controlador inteligente Wi-Fi EPA WaterSense basado en clima con sensor de lluvia/helada, cajas de válvulas etiquetadas, zanjeo limpio o inserción con mínimo daño al césped y puerto para purga invernal en climas fríos"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "controller_and_site_obstacles",
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "mn_ops_811_dig"
+          ]
+        },
+        {
+          "id": "zone_map_walkthrough_and_warranty",
+          "public_text": {
+            "en": "Full live zone-by-zone pressure/coverage walkthrough adjusting arcs off sidewalks and siding (EPA Soak Up the Rain), laminated as-built zone/valve map, and written parts & labor warranty separating freeze/mower damage exclusions (16 CFR Part 701)",
+            "es": "Recorrido en vivo zona por zona calibrando arcos para no mojar banquetas ni muros, mapa impreso de válvulas y zonas, y garantía escrita de partes y mano de obra aclarando exclusiones por heladas o podadoras (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "zone_types_and_drip_beds",
+          "source_ids": [
+            "epa_soak_up_rain",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "water_source_and_yard_zones",
+          "label": {
+            "en": "Water source and yard coverage",
+            "es": "Fuente de agua y áreas a regar"
+          },
+          "ask": {
+            "en": "Will the sprinkler system run off city domestic water, a separate irrigation meter, or a private well—and are you irrigating front yard, backyard, or the full property?",
+            "es": "¿El sistema de riego se conectará al agua municipal de la casa, a un medidor independiente de riego o a pozo privado, y cubrirá patio delantero, trasero o toda la propiedad?"
+          },
+          "why_public": {
+            "en": "Water pressure, flow rate, and well vs city supply determine zone count, filtration needs, and whether a municipal backflow permit/inspection is triggered.",
+            "es": "La presión, el caudal y el tipo de suministro definen la cantidad de zonas, filtros necesarios y requisitos locales de válvula contraflujo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "City house water — front and backyard",
+                "es": "Agua municipal — patio delantero y trasero"
+              },
+              {
+                "en": "City water — front yard or backyard only",
+                "es": "Agua municipal — solo frente o solo patio trasero"
+              },
+              {
+                "en": "Dedicated irrigation meter or reclaimed water",
+                "es": "Medidor exclusivo de riego o agua tratada"
+              },
+              {
+                "en": "Private well or lake pump (needs pump relay/filter)",
+                "es": "Pozo privado o bomba (requiere relevador y filtro)"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "epa_drinking_water",
+            "epa_watersense_watering_tips"
+          ]
+        },
+        {
+          "id": "zone_types_and_drip_beds",
+          "label": {
+            "en": "Lawn sprinklers vs drip beds",
+            "es": "Aspersores de césped y goteo"
+          },
+          "ask": {
+            "en": "Are you irrigating grass lawn only, or do you also want separate drip microirrigation zones for shrubs, trees, garden beds, or hanging planters?",
+            "es": "¿Desea regar únicamente césped o también incluir zonas separadas de riego por goteo para arbustos, árboles, jardineras o huerto?"
+          },
+          "why_public": {
+            "en": "Mixing high-flow turf sprinklers and low-volume shrub drip on the same valve over- or under-waters plants; separate hydrozones conserve water cleanly.",
+            "es": "Mezclar aspersores de césped y goteo en la misma válvula riega mal las plantas; separar hidrozona por tipo de vegetación ahorra agua."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Turf lawn sprinkler zones only",
+                "es": "Solo zonas de aspersores para césped"
+              },
+              {
+                "en": "Turf zones plus separate drip zones for flower/shrub beds",
+                "es": "Césped más zonas separadas de goteo en jardineras"
+              },
+              {
+                "en": "Mostly drip microirrigation for drought-tolerant landscape",
+                "es": "Principalmente riego por goteo para paisaje de bajo consumo"
+              },
+              {
+                "en": "Open to designer hydrozone layout",
+                "es": "Abierto al diseño de hidrozonas del instalador"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_watersense_microirrigation",
+            "epa_watersense_sprinkler_bodies"
+          ]
+        },
+        {
+          "id": "controller_and_site_obstacles",
+          "label": {
+            "en": "Smart controller and hardscape crossings",
+            "es": "Controlador inteligente y cruces"
+          },
+          "ask": {
+            "en": "Do you want a Wi-Fi WaterSense smart controller with rain sensor, and will pipes need to bore underneath driveways or concrete walkways?",
+            "es": "¿Desea controlador inteligente Wi-Fi WaterSense con sensor de lluvia y las líneas deberán cruzar por debajo de cocheras o banquetas de concreto?"
+          },
+          "why_public": {
+            "en": "Directional boring under driveways/walkways and running power to an outdoor vs garage controller location change installation labor.",
+            "es": "Perforar por debajo de accesos de concreto y llevar alimentación eléctrica al controlador cambian el alcance de instalación."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Smart Wi-Fi controller in garage — open yard, minimal boring",
+                "es": "Controlador Wi-Fi en garaje — jardín abierto"
+              },
+              {
+                "en": "Smart Wi-Fi controller — needs driveway/walkway boring",
+                "es": "Controlador Wi-Fi — requiere cruce bajo cochera/banqueta"
+              },
+              {
+                "en": "Weatherproof outdoor controller mount",
+                "es": "Controlador exterior resistente a intemperie"
+              },
+              {
+                "en": "Standard non-Wi-Fi digital timer + rain sensor",
+                "es": "Temporizador digital estándar + sensor de lluvia"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "mn_ops_811_dig"
+          ]
+        },
+        {
+          "id": "yard_condition_and_sod_timing",
+          "label": {
+            "en": "Established lawn vs bare dirt",
+            "es": "Césped existente o terreno sin pasto"
+          },
+          "ask": {
+            "en": "Is your yard already established grass (needing careful vibratory-plow or sod-cut restoration), or bare soil ahead of new sod/seeding?",
+            "es": "¿Su patio ya tiene césped establecido (requiriendo corte cuidadoso y reposición) o es tierra abierta antes de colocar pasto nuevo?"
+          },
+          "why_public": {
+            "en": "Installing irrigation before new sod/landscaping is fastest; mature lawns benefit from trenchless pipe-pulling or neatly cut/replaced sod strips.",
+            "es": "Instalar riego antes del pasto nuevo es más rápido; los jardines establecidos requieren inserción sin zanja abierta o reposición cuidadosa de tepes."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Established grass lawn — minimize turf disruption",
+                "es": "Césped establecido — minimizar alteración del pasto"
+              },
+              {
+                "en": "Bare soil or active landscape remodel (before sod)",
+                "es": "Tierra desnuda o remodelación previa a nuevo pasto"
+              },
+              {
+                "en": "Rocky soil, steep slopes, or heavy tree roots",
+                "es": "Suelo rocoso, pendiente pronunciada o muchas raíces"
+              },
+              {
+                "en": "Expanding or replacing an old abandoned system",
+                "es": "Ampliación o reemplazo de un sistema antiguo"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_watersense_watering_tips",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "separate_meter_rock_dig_and_permits",
+          "public_text": {
+            "en": "Municipal utility meter upsizes/second irrigation meters, heavy rock-trenching jackhammering, relocating unmarked private buried lines, and permit/backflow-certification filing fees unless itemized",
+            "es": "Ampliación o segundo medidor municipal de riego, excavación en roca sólida con martillo, líneas privadas no marcadas y derechos municipales o certificación de contraflujo, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Is a code-compliant backflow preventer and first backflow test included in your scope, and are WaterSense pressure-regulated spray bodies used?",
+            "es": "¿Su alcance incluye la válvula contraflujo requerida por norma con su prueba inicial y utiliza cuerpos rociadores regulados WaterSense?"
+          },
+          "source_ids": [
+            "epa_drinking_water",
+            "epa_watersense_sprinkler_bodies"
+          ]
+        },
+        {
+          "id": "seasonal_winterization_and_new_outlet",
+          "public_text": {
+            "en": "Annual fall winterization blowouts, spring startups, running a new electrical outlet for the controller, and post-trench re-seeding/fertilizing beyond initial sod replacement unless listed",
+            "es": "Purgas anuales de invierno, arranques de primavera, instalación de nuevo contacto eléctrico para el controlador y resiembra posterior, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "Will you install a dedicated winterization blowout port, hand over a labeled zone/valve map, and verify zero overspray onto pavement?",
+            "es": "¿Instalan puerto dedicado para purga invernal, entregan mapa etiquetado de zonas y válvulas y calibran para no desperdiciar agua en banquetas?"
+          },
+          "source_ids": [
+            "epa_watersense_watering_tips",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_watersense_irrigation_controllers",
+          "title": "US EPA WaterSense: Weather-Based Irrigation Controllers",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/irrigation-controllers",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_sprinkler_bodies",
+          "title": "US EPA WaterSense: Spray Sprinkler Bodies with Integral Pressure Regulation",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/spray-sprinkler-bodies",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_watering_tips",
+          "title": "US EPA WaterSense: Outdoor Watering Tips & Hydrozoning",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/watering-tips",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_microirrigation",
+          "title": "US EPA WaterSense: Microirrigation & Drip Watering",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/microirrigation",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_drinking_water",
+          "title": "US EPA: Ground Water and Drinking Water Cross-Connection Protection",
+          "publisher": "",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_soak_up_rain",
+          "title": "US EPA: Soak Up the Rain Stormwater Management Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/soakuptherain",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "mn_ops_811_dig",
+          "title": "Minnesota Office of Pipeline Safety (MN DPS): Call 811 Before You Dig",
+          "publisher": "",
+          "url": "https://dps.mn.gov/divisions/ops/Pages/default.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "sprinkler_system.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "complexity_tier": "light",
+      "permit_relevance": "none",
+      "trade": {
+        "public_slug": "sprinkler-system-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "head_nozzle_and_lateral_leak_repair",
+          "label": {
+            "en": "Broken Head/Riser Swaps, Underground Pipe Leak Repair & Zone Calibration",
+            "es": "Cambio de aspersores, reparación de fuga en tubería y calibración de zonas"
+          },
+          "description": {
+            "en": "Excavating and repairing cracked lateral/mainline pipes, replacing broken pop-up spray bodies or rotors with matched precipitation nozzles, flushing debris, and recalibrating spray arcs cleanly.",
+            "es": "Excavación puntual y reparación de tuberías rotas, cambio de aspersores o rotores por modelos compatibles, purga de tierra y recalibración de arcos de riego."
+          },
+          "key_specs": [
+            "Matches nozzle precipitation rates across each zone to prevent dry/wet patches",
+            "Neatly cuts and replaces sod plugs over excavated leak repairs",
+            "Verifies zero leaks at static and operating pressure (EPA WaterSense)"
+          ],
+          "best_for": {
+            "en": "Broken mower-hit heads, geysering risers, sunken heads, and soggy pipe leaks",
+            "es": "Aspersores golpeados por podadora, fugas puntuales en tubería y zonas desalineadas"
+          },
+          "source_ids": [
+            "epa_watersense_leaks",
+            "epa_watersense_sprinkler_bodies"
+          ]
+        },
+        {
+          "id": "valve_solenoid_wiring_and_backflow_service",
+          "label": {
+            "en": "Zone Valve Rebuild, Controller/Wire Diagnostics & Backflow Preventer Repair",
+            "es": "Reparación de válvulas solenoides, fallas eléctricas y válvula contraflujo"
+          },
+          "description": {
+            "en": "Tracing dead-zone wiring faults or faulty solenoids, rebuilding weeping zone diaphragms, repairing freeze-cracked PVB/RPZ backflow internals, or swapping a dead controller for a WaterSense smart timer.",
+            "es": "Rastreo de fallas en cableado o solenoides, cambio de diafragmas en válvulas que no cierran, reparación de componentes internos en válvula contraflujo o cambio a controlador inteligente WaterSense."
+          },
+          "key_specs": [
+            "Uses wire-tracking & ohm-testing diagnostics rather than blind trenching",
+            "Restores safe potable cross-connection protection on leaking backflow assemblies",
+            "Written upfront approval before manifold replacement or controller swap"
+          ],
+          "best_for": {
+            "en": "Stuck-open valves, dead zones, blank controllers, and freeze-damaged backflow preventers",
+            "es": "Válvulas que no cierran, zonas muertas, controladores dañados y fugas por helada en contraflujo"
+          },
+          "source_ids": [
+            "epa_drinking_water",
+            "epa_watersense_irrigation_controllers",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "seasonal_startup_or_winterization_blowout",
+          "label": {
+            "en": "Seasonal Spring Startup & Tune-Up or Compressed-Air Fall Winterization Blowout",
+            "es": "Arranque y ajuste de primavera o purga con aire comprimido para invierno"
+          },
+          "description": {
+            "en": "Spring pressurization, backflow check, and full-zone arc/schedule tune-up—or fall regulated-PSI compressed-air winterization blowing water out of every zone and backflow assembly before freezing temperatures.",
+            "es": "Presurización de primavera con revisión de contraflujo y ajuste de arcos, o purga de otoño con aire comprimido regulado evacuando agua de todas las zonas antes de heladas."
+          },
+          "key_specs": [
+            "Regulated air pressure protects PVC/poly piping and valves during blowout",
+            "Checks rain/freeze sensor operation and seasonal runtime settings (EPA WaterSense)",
+            "Flags any cracked heads or weeping valves in writing before extra work"
+          ],
+          "best_for": {
+            "en": "Annual freeze protection in cold climates and spring post-winter inspection",
+            "es": "Protección anual contra heladas y puesta en marcha primaveral"
+          },
+          "source_ids": [
+            "epa_watersense_watering_tips",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "helpful",
+        "video_walkthrough_prompt": {
+          "en": "From dry footing, briefly run the affected zone (unless actively flooding) to show the broken head, weak spray, or wet ground spot, then pan to your backflow preventer and controller screen.",
+          "es": "Desde superficie seca, encienda brevemente la zona afectada (salvo inundación activa) para mostrar el aspersor roto, baja presión o fuga, y luego enfoque la válvula contraflujo y el controlador."
+        },
+        "why_pro_needs_these": {
+          "en": "Seeing spray pattern, head brand, backflow type, and controller model lets irrigation techs bring exact replacement parts on visit one.",
+          "es": "Ver el chorro, marca de aspersores, tipo de contraflujo y controlador permite llevar refacciones exactas desde la primera visita."
+        }
+      },
+      "photos": [
+        {
+          "id": "leaking_head_or_soggy_spot",
+          "label": {
+            "en": "Broken head or wet lawn spot",
+            "es": "Aspersor roto o zona encharcada"
+          },
+          "ask": {
+            "en": "From dry footing, photograph the broken sprinkler head, soggy underground leak spot, or dry brown zone.",
+            "es": "Desde superficie seca, fotografíe el aspersor dañado, la zona húmeda por fuga enterrada o el área seca del césped."
+          }
+        },
+        {
+          "id": "backflow_preventer_or_valve_box",
+          "label": {
+            "en": "Backflow preventer or valve box",
+            "es": "Válvula contraflujo o caja de válvulas"
+          },
+          "ask": {
+            "en": "Photograph your exterior brass backflow preventer (if dripping/cracked) or open irrigation valve box if accessible.",
+            "es": "Fotografíe su válvula contraflujo exterior (si gotea o se fisuró) o la caja de válvulas de riego si está accesible."
+          }
+        },
+        {
+          "id": "controller_faceplate_photo",
+          "label": {
+            "en": "Irrigation controller model/screen",
+            "es": "Pantalla y modelo del controlador"
+          },
+          "ask": {
+            "en": "Snap a clear photo of the irrigation controller faceplate showing brand, zone count, and any error display.",
+            "es": "Tome una foto clara de la carátula del controlador mostrando marca, cantidad de zonas y cualquier mensaje de error."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "total_system_zones",
+          "label": {
+            "en": "Total sprinkler zones on controller",
+            "es": "Total de zonas en el controlador"
+          },
+          "unit": "count",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Check how many active zones are listed on your controller dial or app.",
+            "es": "Revise cuántas zonas activas aparecen en su controlador o aplicación."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "zone_by_zone_diagnostic_and_leak_isolation",
+          "public_text": {
+            "en": "Full zone-by-zone wet diagnostic testing static/dynamic pressure, pinpointing broken pop-up heads, cracked underground lateral/mainline PVC or poly pipes, weeping/stuck zone valves, or low-voltage controller wire faults (EPA WaterSense Fix a Leak)",
+            "es": "Diagnóstico húmedo zona por zona revisando presión, identificando aspersores rotos, tuberías enterradas con fuga, válvulas solenoides atascadas o fallas de cableado del controlador (EPA WaterSense)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "sprinkler_symptom_type",
+          "source_ids": [
+            "epa_watersense_leaks",
+            "epa_watersense_watering_tips"
+          ]
+        },
+        {
+          "id": "head_valve_pipe_and_backflow_repair",
+          "public_text": {
+            "en": "Exact repair scope specified upfront before digging: matched replacement spray/rotor heads (upgrading to WaterSense pressure-regulated bodies where mismatched), solvent-welded PVC/compression couplings, diaphragm/solenoid valve rebuilds, or backflow preventer bonnet/check repair",
+            "es": "Alcance exacto de reparación antes de excavar: reemplazo de aspersores o rotores compatibles (con opción a cuerpos regulados WaterSense), reparación de tubería, cambio de diafragma/solenoide de válvulas o reparación de válvula contraflujo"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "sprinkler_symptom_type",
+          "source_ids": [
+            "epa_watersense_sprinkler_bodies",
+            "epa_drinking_water"
+          ]
+        },
+        {
+          "id": "arc_calibration_and_turf_patch_cleanup",
+          "public_text": {
+            "en": "Post-repair flush and watertight verification, head arc/radius realignment off sidewalks and house siding, neat replacement of cut turf plugs over excavated repair holes, and seasonal controller programming check",
+            "es": "Lavado posterior y prueba sin fugas, alineación de arcos para evitar desperdicio en banquetas o muros, recolocación limpia del césped sobre excavaciones puntuales y revisión de programación del controlador"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "affected_zone_count_and_age",
+          "source_ids": [
+            "epa_watersense_watering_tips",
+            "epa_watersense_irrigation_controllers"
+          ]
+        },
+        {
+          "id": "upfront_parts_labor_and_repair_warranty",
+          "public_text": {
+            "en": "Written upfront service/diagnostic rate plus itemized parts and labor approval before extra-zone repairs, and written warranty stating covered replaced components vs freeze/mower exclusions (16 CFR Part 701)",
+            "es": "Tarifa de diagnóstico clara por escrito y autorización previa antes de ampliar reparaciones a otras zonas, más garantía escrita sobre piezas reemplazadas y mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "sprinkler_symptom_type",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "sprinkler_symptom_type",
+          "label": {
+            "en": "Main sprinkler problem",
+            "es": "Problema principal del riego"
+          },
+          "ask": {
+            "en": "What is happening with your sprinkler system: broken or leaking heads, a zone that will not turn on or shut off, soggy underground pipe leak, leaking backflow preventer, or seasonal startup/blowout?",
+            "es": "¿Qué falla presenta su sistema de riego: aspersores rotos, una zona que no enciende o no apaga, fuga subterránea en tubería, fuga en válvula contraflujo o servicio de arranque/purga estacional?"
+          },
+          "why_public": {
+            "en": "Head swaps take minutes, while tracking a buried mainline leak, rebuilding a manifold valve, or tracing a cut controller wire requires diagnostic tools.",
+            "es": "Cambiar aspersores toma minutos, mientras localizar una fuga enterrada, reparar válvulas o rastrear un cable dañado requiere equipo de diagnóstico."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Broken, tilted, or geysering sprinkler heads",
+                "es": "Aspersores rotos, inclinados o con chorro descontrolado"
+              },
+              {
+                "en": "Zone will not turn on or stays stuck running",
+                "es": "Una zona no enciende o se queda abierta sin apagar"
+              },
+              {
+                "en": "Underground pipe leak or leaking backflow preventer",
+                "es": "Fuga en tubería enterrada o en válvula contraflujo"
+              },
+              {
+                "en": "Seasonal spring startup, tune-up, or fall blowout",
+                "es": "Arranque de primavera, calibración o purga de invierno"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_watersense_leaks",
+            "epa_drinking_water"
+          ]
+        },
+        {
+          "id": "affected_zone_count_and_age",
+          "label": {
+            "en": "How many zones are affected",
+            "es": "Cuántas zonas fallan"
+          },
+          "ask": {
+            "en": "Is the issue isolated to a single spot/zone, or are multiple zones losing pressure or failing across the yard?",
+            "es": "¿La falla está en un solo punto o zona, o varias zonas perdieron presión o dejaron de funcionar?"
+          },
+          "why_public": {
+            "en": "System-wide low pressure usually points to a mainline leak, partially closed shutoff, master valve, or backflow fault rather than individual heads.",
+            "es": "La baja presión general suele indicar fuga en la línea principal, llave parcialmente cerrada o falla en válvula maestra/contraflujo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Isolated to a single head or localized wet spot",
+                "es": "Localizado en un solo aspersor o punto húmedo"
+              },
+              {
+                "en": "Single entire zone dead or low pressure",
+                "es": "Una zona completa sin funcionar o con baja presión"
+              },
+              {
+                "en": "Multiple zones or entire system affected",
+                "es": "Varias zonas o todo el sistema afectado"
+              },
+              {
+                "en": "Controller screen blank or showing fault error",
+                "es": "Controlador apagado o marcando error"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "epa_watersense_leaks",
+            "epa_watersense_irrigation_controllers"
+          ]
+        },
+        {
+          "id": "valve_box_and_shutoff_known",
+          "label": {
+            "en": "Valve boxes and water shutoff",
+            "es": "Cajas de válvulas y llave de corte"
+          },
+          "ask": {
+            "en": "Do you know where your irrigation shutoff valve and buried green valve boxes are located (and is the water currently turned off if leaking)?",
+            "es": "¿Ubica dónde están la llave de paso del riego y las cajas verdes de válvulas enterradas (y ya cerró el paso si hay fuga activa)?"
+          },
+          "why_public": {
+            "en": "Buried or overgrown valve boxes require an electronic valve locator, adding diagnostic time before repairs start.",
+            "es": "Las cajas de válvulas enterradas bajo pasto requieren localizador electrónico, lo cual suma tiempo de diagnóstico."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Valve boxes and shutoff are easy to see and access",
+                "es": "Cajas de válvulas y llave visibles y accesibles"
+              },
+              {
+                "en": "Know shutoff, but buried valve boxes are hidden",
+                "es": "Ubico la llave, pero no encuentro las cajas de válvulas"
+              },
+              {
+                "en": "Water currently shut off due to active leak",
+                "es": "Agua cerrada actualmente por fuga activa"
+              },
+              {
+                "en": "Unsure where valves or shutoff are",
+                "es": "No sé dónde están las válvulas ni la llave"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "upgrade_to_smart_controller_option",
+          "label": {
+            "en": "Optional efficiency upgrades",
+            "es": "Mejoras opcionales de eficiencia"
+          },
+          "ask": {
+            "en": "While the tech is onsite, do you want only the repair or also an optional upgrade to a WaterSense smart Wi-Fi controller or pressure-regulated nozzles?",
+            "es": "Aprovechando la visita, ¿desea únicamente la reparación o también cotizar mejora a controlador inteligente WaterSense o boquillas de alta eficiencia?"
+          },
+          "why_public": {
+            "en": "Swapping an aging dial timer for a WaterSense smart controller during a service call saves a repeat trip and lowers outdoor water waste.",
+            "es": "Cambiar un temporizador viejo por un controlador inteligente WaterSense durante la visita evita un segundo servicio y reduce desperdicio de agua."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Repair current issue only",
+                "es": "Reparar únicamente la falla actual"
+              },
+              {
+                "en": "Repair plus full system audit & head realignment",
+                "es": "Reparación más calibración completa de todas las zonas"
+              },
+              {
+                "en": "Repair plus optional smart Wi-Fi controller swap",
+                "es": "Reparación más opción de controlador Wi-Fi inteligente"
+              },
+              {
+                "en": "Open to recommendation after diagnostic",
+                "es": "Abierto a recomendación tras el diagnóstico"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "helps_compare",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_watersense_irrigation_controllers",
+            "epa_watersense_sprinkler_bodies"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "concrete_cutting_and_full_system_repipe",
+          "public_text": {
+            "en": "Cutting concrete driveways/walkways to reach pipes underneath, full multi-zone re-piping of brittle aged systems, and municipal backflow certification filing unless itemized",
+            "es": "Corte de concreto en cocheras o banquetas para alcanzar tuberías, retubado completo de sistemas muy antiguos y trámites municipales de certificación de contraflujo, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Do you run every zone to verify all hidden leaks before leaving, and how are extra heads or valve rebuilds authorized before work begins?",
+            "es": "¿Prueban todas las zonas para detectar fugas ocultas antes de terminar y cómo autorizan aspersores o válvulas adicionales antes de cambiarlas?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_watersense_leaks"
+          ]
+        },
+        {
+          "id": "tree_root_and_freeze_damage_exclusions",
+          "public_text": {
+            "en": "Future pipe breaks from invasive tree roots, lawnmower impacts, or un-winterized freezing (excluded from standard repair warranties)",
+            "es": "Roturas futuras por raíces de árboles, golpes de podadora o heladas sin purga invernal (excluidas de garantías estándar)"
+          },
+          "ask_bidder": {
+            "en": "What is your warranty on replaced valves, heads, and underground pipe repairs?",
+            "es": "¿Qué garantía ofrecen en válvulas, aspersores y reparaciones de tubería enterrada?"
+          },
+          "source_ids": [
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Inspection",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_sprinkler_bodies",
+          "title": "US EPA WaterSense: Spray Sprinkler Bodies with Integral Pressure Regulation",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/spray-sprinkler-bodies",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_irrigation_controllers",
+          "title": "US EPA WaterSense: Weather-Based Irrigation Controllers",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/irrigation-controllers",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_watering_tips",
+          "title": "US EPA WaterSense: Outdoor Watering Tips & Hydrozoning",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/watering-tips",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_drinking_water",
+          "title": "US EPA: Ground Water and Drinking Water Cross-Connection Protection",
+          "publisher": "",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "standby_generator.installation",
       "pack_version": 1,
       "blueprint_version": "5-module",
@@ -36977,6 +38434,486 @@
           "publisher": "",
           "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "stucco.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "complexity_tier": "standard",
+      "permit_relevance": "conditional",
+      "trade": {
+        "public_slug": "stucco-contractor"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "traditional_three_coat_hardcoat_stucco_repair",
+          "label": {
+            "en": "Traditional 3-Coat Hard-Coat Cement Stucco Repair (WRB + Metal Lath + Matched Finish)",
+            "es": "Reparación de estuco tradicional de cemento 3 capas (barrera WRB + malla metálica + textura)"
+          },
+          "description": {
+            "en": "Saw-cutting and removing loose/hollow stucco, inspecting sheathing, restoring lapped WRB paper, flashing, weep screed, and metal lath, applying cured scratch/brown/finish coats matched to existing texture, and fog-coating or painting corner-to-corner.",
+            "es": "Retiro de estuco suelto o hueco, revisión de sustrato, reposición de barrera impermeable, tapajuntas y malla metálica, aplicación con curado de capas base y acabado igualando textura, y pintura de esquina a esquina."
+          },
+          "key_specs": [
+            "Restores continuous drainage plane, kickout flashing, and weep screed clearance",
+            "Proper curing between scratch, brown, and finish coats prevents shrinkage map-cracking",
+            "HEPA/wet silica dust controls and pre-1978 EPA RRP lead-safe practices when applicable"
+          ],
+          "best_for": {
+            "en": "Delaminated hard-coat stucco, window-corner moisture damage, and structural patch cutouts",
+            "es": "Estuco rígido desprendido, daño por humedad en ventanas y reposiciones completas hasta malla"
+          },
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "energystar_seal_insulate",
+            "osha_silica_construction",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "eifs_synthetic_foam_mesh_repair",
+          "label": {
+            "en": "Synthetic EIFS (Foam-Backed) Repair with Fiberglass Mesh, Basecoat & Acrylic Finish",
+            "es": "Reparación de EIFS sintético con placa aislante, malla de fibra y acabado acrílico"
+          },
+          "description": {
+            "en": "Moisture-probing affected EIFS zones, replacing damaged EPS foam board and flashing where needed, feathering fiberglass reinforcing mesh in polymer-modified basecoat, and blending matched acrylic finish coat.",
+            "es": "Revisión de humedad en zonas EIFS, reemplazo de espuma EPS y tapajuntas dañados, traslape de malla de fibra de vidrio con capa base polímero-modificada y acabado acrílico igualado."
+          },
+          "key_specs": [
+            "Never patches synthetic EIFS with rigid cement stucco (causes cracking and moisture trapping)",
+            "Checks window/roof-edge kickout diverter flashing to stop hidden water intrusion (EPA Mold)",
+            "Blends acrylic color/texture across architectural breaks or full elevation"
+          ],
+          "best_for": {
+            "en": "Woodpecker/impact holes, cracked joints, and window-leak repairs on synthetic EIFS homes",
+            "es": "Perforaciones, grietas en juntas y filtraciones en casas con recubrimiento EIFS"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "energystar_seal_insulate",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "hairline_crack_routing_and_elastomeric_recoat",
+          "label": {
+            "en": "Sound-Stucco Crack Routing, Acrylic/Elastomeric Patching & Breathable Exterior Recoat",
+            "es": "Sellado de grietas en estuco firme y recubrimiento exterior transpirable"
+          },
+          "description": {
+            "en": "For structurally sound, well-adhered stucco with hairline shrinkage cracks: cleaning and routing cracks, bridging with textured acrylic/elastomeric crack filler, priming chalky surfaces, and applying a breathable high-build exterior masonry coating.",
+            "es": "Para estuco firme bien adherido con grietas finas de retracción: limpieza y apertura de fisuras, sellado flexible texturizado, primario sellador y recubrimiento transpirable de mampostería."
+          },
+          "key_specs": [
+            "Uses vapor-permeable exterior masonry coating so wall moisture can still dry outward (NPS Brief 22)",
+            "Confirms stucco is solidly adhered before coating (never paints over active water intrusion)",
+            "Written warranty states crack-bridging and peeling coverage clearly (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Aging sound stucco needing uniform weatherproofing and refreshed color across full walls",
+            "es": "Estuco firme envejecido que necesita sellado uniforme y renovación de color en fachadas"
+          },
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "From the ground only (never climb a ladder or roof), film the full affected exterior wall showing rooflines and windows, then walk closer at ground level to show crack width, peeling/bulging spots, and surface texture.",
+          "es": "Únicamente desde el suelo (nunca suba a escaleras ni techos), grabe la fachada completa mostrando techos y ventanas, y acérquese a nivel del suelo para mostrar grietas, desprendimientos y textura."
+        },
+        "why_pro_needs_these": {
+          "en": "Stucco specialists distinguish hard-coat vs EIFS, spot missing kickout flashing causing water stains, estimate scaffold setup, and judge texture/color-match boundaries.",
+          "es": "Los especialistas distinguen estuco rígido vs EIFS, detectan falta de tapajuntas causantes de humedad, evalúan andamios y definen igualación de textura."
+        }
+      },
+      "photos": [
+        {
+          "id": "wide_elevation_from_ground",
+          "label": {
+            "en": "Full affected wall (from ground)",
+            "es": "Fachada completa afectada (desde el suelo)"
+          },
+          "ask": {
+            "en": "From the ground only (never climb a ladder or roof), photograph the entire wall showing windows, rooflines, and every cracked or stained section.",
+            "es": "Únicamente desde el suelo (nunca suba a una escalera ni techo), fotografíe la fachada completa mostrando ventanas, techos y zonas dañadas."
+          }
+        },
+        {
+          "id": "stucco_damage_and_texture_detail",
+          "label": {
+            "en": "Damage and texture detail",
+            "es": "Detalle del daño y la textura"
+          },
+          "ask": {
+            "en": "If it is safe to get near it at ground level, take a close photo showing crack width, spalling depth, and existing surface texture.",
+            "es": "Si es seguro acercarse a nivel del suelo, tome una foto cercana mostrando ancho de grietas, desprendimiento y textura actual."
+          }
+        },
+        {
+          "id": "roof_wall_junction_or_window_corners",
+          "label": {
+            "en": "Roof-to-wall or window corners",
+            "es": "Uniones de techo o esquinas de ventana"
+          },
+          "ask": {
+            "en": "From ground level, capture any stained window corners, roof-to-wall intersections, or missing kickout flashing above the damaged area.",
+            "es": "Desde el suelo, muestre esquinas de ventanas manchadas, encuentros de techo con muro o falta de deflector de lluvia sobre el área dañada."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "damaged_stucco_area_sqft",
+          "label": {
+            "en": "Approximate damaged stucco area",
+            "es": "Área aproximada de estuco dañado"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate the total square footage of cracked, bulging, or missing patches (plus approximate elevation size if painting corner-to-corner).",
+            "es": "Estime los pies cuadrados totales de parches fisurados o desprendidos (y el tamaño del muro si se pintará de esquina a esquina)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "stucco_system_audit_hardcoat_vs_eifs",
+          "public_text": {
+            "en": "System identification upfront—traditional 3-coat portland/lime hard-coat stucco over metal lath vs synthetic EIFS (foam-board exterior insulation finish system)—plus moisture-intrusion and hollow-delamination sounding around cracks, window corners, and roof-to-wall intersections (NPS Preservation Brief 22 / EPA Mold)",
+            "es": "Identificación previa del sistema (estuco tradicional rígido de tres capas sobre malla metálica vs EIFS sintético sobre placa aislante) más inspección de humedad y desprendimiento alrededor de grietas, ventanas y uniones con techo (NPS / EPA)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "stucco_system_and_damage_type",
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "wrb_flashing_lath_and_weep_screed_restoration",
+          "public_text": {
+            "en": "Where stucco is opened down to sheathing: proper shingle-lapped two-layer water-resistive barrier (WRB), window/door/kickout diverter flashing integration (ENERGY STAR envelope), corrosion-resistant metal lath & galvanized weep screed clearance above grade/roofline, and silica/pre-1978 EPA RRP lead-safe dust containment",
+            "es": "Cuando se abre hasta el sustrato: barrera impermeable traslapada en dos capas, tapajuntas y deflectores de lluvia en ventanas y techos (ENERGY STAR), malla metálica galvanizada, botaguas inferior con separación del piso y contención de polvo de sílice o plomo EPA RRP en viviendas previas a 1978"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "stucco_system_and_damage_type",
+          "source_ids": [
+            "energystar_seal_insulate",
+            "osha_silica_construction",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "base_finish_coats_and_texture_color_blending",
+          "public_text": {
+            "en": "Proper cure-time staging across scratch, brown, and finish coats (or fiberglass-mesh EIFS basecoat + acrylic finish), matched existing texture (dash, sand, lace/skip-trowel, smooth Santa Barbara), and explicit painting/fog-coat blending boundaries (patch-only vs corner-to-corner wall repaint)",
+            "es": "Curado correcto entre capas base y acabado (o malla de fibra y acabado acrílico en EIFS), igualación de textura existente (rústico, arena, planchado o liso) y límites claros de pintura o igualación de color (solo parche vs muro completo de esquina a esquina)"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "texture_and_color_match_scope",
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "scaffold_safety_cleanup_and_watertight_warranty",
+          "public_text": {
+            "en": "OSHA ladder/scaffold setup for upper-story repairs, drop-cloth protection of windows/walkways/landscaping, full rubble haul-away, and written workmanship warranty stating exact watertight/delamination coverage and structural-movement exclusions (16 CFR Part 701)",
+            "es": "Andamios y escaleras seguros OSHA en niveles altos, protección de ventanas, pisos y jardines, retiro total de escombro y garantía escrita de mano de obra aclarando cobertura hermética y exclusiones por movimiento estructural (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "repair_height_and_wall_access",
+          "source_ids": [
+            "osha_ladders_3660",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "stucco_system_and_damage_type",
+          "label": {
+            "en": "Stucco type and visible damage",
+            "es": "Tipo de estuco y daño visible"
+          },
+          "ask": {
+            "en": "Is your exterior hard cement stucco or synthetic foam-backed EIFS, and what damage do you see (hairline cracks, spalling/chunks falling off, moisture stains under windows, or woodpecker/impact holes)?",
+            "es": "¿Su fachada es estuco rígido de cemento o EIFS sintético sobre espuma, y qué daño observa (grietas finas, desprendimiento de trozos, manchas de humedad bajo ventanas o perforaciones)?"
+          },
+          "why_public": {
+            "en": "Synthetic EIFS requires completely different acrylic/mesh materials than hard cement stucco, and staining or bulging under windows often signals missing flashing or damp sheathing.",
+            "es": "El EIFS sintético exige materiales acrílicos y malla distintos al estuco de cemento, y manchas o abombamientos bajo ventanas suelen indicar humedad interna o falta de tapajuntas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Hard cement stucco — hairline/settlement cracks",
+                "es": "Estuco rígido de cemento — grietas finas o por asentamiento"
+              },
+              {
+                "en": "Hard stucco — loose chunks, bulging, or water stains",
+                "es": "Estuco rígido — desprendimientos, abombamiento o manchas"
+              },
+              {
+                "en": "Synthetic EIFS (hollow sound) — holes, cracks, or moisture",
+                "es": "EIFS sintético — perforaciones, grietas o humedad"
+              },
+              {
+                "en": "Unsure whether hard stucco or EIFS",
+                "es": "No sé si es estuco rígido o EIFS"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "texture_and_color_match_scope",
+          "label": {
+            "en": "Texture and color blending scope",
+            "es": "Igualación de textura y color"
+          },
+          "ask": {
+            "en": "Is your stucco painted or integral-color, and do you want localized patch-and-touchup or corner-to-corner wall painting/fog-coating so patches disappear?",
+            "es": "¿Su estuco está pintado o tiene color integral, y desea solo parche puntual o pintado/recubrimiento completo de esquina a esquina del muro para ocultar el empate?"
+          },
+          "why_public": {
+            "en": "Sun-faded stucco rarely matches a fresh spot patch seamlessly; deciding patch-only vs full-elevation painting upfront keeps bids apples-to-apples.",
+            "es": "El estuco asoleado rara vez iguala exacto en un parche puntual; definir si se pinta solo el parche o toda la cara del muro alinea los presupuestos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Match texture & paint/blend full affected wall corner-to-corner",
+                "es": "Igualar textura y pintar todo el muro de esquina a esquina"
+              },
+              {
+                "en": "Localized patch & spot-paint touchup only",
+                "es": "Solo resane puntual y retoque de pintura"
+              },
+              {
+                "en": "Full exterior crack-repair + elastomeric recoat",
+                "es": "Reparación general de grietas + recubrimiento elastomérico"
+              },
+              {
+                "en": "Unpainted integral-color stucco / fog-coat match",
+                "es": "Estuco sin pintar con color integral / igualación mineral"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "repair_height_and_wall_access",
+          "label": {
+            "en": "Wall height and scaffold access",
+            "es": "Altura del muro y acceso"
+          },
+          "ask": {
+            "en": "Are the damaged stucco areas at ground level, upper-story walls, chimneys, or over a sloped roof needing scaffolding?",
+            "es": "¿Las zonas dañadas están a nivel de planta baja, muros de pisos superiores, chimeneas o sobre un techo inclinado que requiera andamio?"
+          },
+          "why_public": {
+            "en": "Upper-story walls, chimneys, and roof-mounted scaffolding add significant setup, fall-protection, and material-hoisting time.",
+            "es": "Los niveles superiores, chimeneas y andamios sobre techos añaden tiempo importante de montaje y seguridad."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Ground-level walls with clear yard access",
+                "es": "Muros de planta baja con acceso despejado"
+              },
+              {
+                "en": "Upper-story exterior wall needing ladder/scaffold",
+                "es": "Muro en piso superior que requiere andamio o escalera"
+              },
+              {
+                "en": "Chimney chase or wall above sloped roof",
+                "es": "Chimenea o muro sobre techo inclinado"
+              },
+              {
+                "en": "Multiple elevations around the home",
+                "es": "Varias fachadas alrededor de la casa"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "suspected_leak_or_pre1978_home",
+          "label": {
+            "en": "Active moisture or older home era",
+            "es": "Humedad activa o antigüedad"
+          },
+          "ask": {
+            "en": "Have you noticed interior dampness/stains behind the damaged wall, or was the home built before federal lead-paint rules took effect?",
+            "es": "¿Ha notado humedad o manchas interiores detrás del muro dañado, o la casa es antigua (previa a 1978, sujeta a prácticas seguras contra plomo)?"
+          },
+          "why_public": {
+            "en": "Interior dampness requires checking sheathing and kickout/window flashing before recoating, and older painted exteriors trigger lead-safe dust containment.",
+            "es": "La humedad interior exige revisar madera y tapajuntas antes de resanar, y las fachadas pintadas antiguas requieren contención segura contra plomo."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "No interior dampness; newer home",
+                "es": "Sin humedad interior; vivienda más reciente"
+              },
+              {
+                "en": "Interior dampness or soft wall spots noticed",
+                "es": "Manchas de humedad o zonas blandas en el interior"
+              },
+              {
+                "en": "Older painted exterior (lead-safe containment needed)",
+                "es": "Exterior pintado antiguo (requiere manejo seguro contra plomo)"
+              },
+              {
+                "en": "Unsure — want moisture check before patching",
+                "es": "No estoy seguro — deseo revisión de humedad antes"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "ecfr_40_745_rrp"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "hidden_framing_rot_and_window_replacement",
+          "public_text": {
+            "en": "Replacing hidden rotted plywood sheathing, structural wall studs, or leaking windows uncovered after removing loose stucco (documented via photos and written change order before proceeding)",
+            "es": "Reemplazo de madera contrachapada podrida, postes estructurales dañados o ventanas con fuga descubiertos al abrir el estuco (documentados con fotos y orden de cambio escrita)"
+          },
+          "ask_bidder": {
+            "en": "If you open a bulging stucco area and find wet sheathing or missing kickout flashing, how are carpentry/flashing repairs documented and quoted?",
+            "es": "Si al abrir un área abombada encuentran madera húmeda o falta de tapajuntas, ¿cómo documentan y cotizan la carpintería y el botaguas?"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "full_house_repaint_and_foundation_movement",
+          "public_text": {
+            "en": "Full-house exterior repainting beyond affected elevations and structural foundation underpinning if cracking is driven by active soil settlement",
+            "es": "Pintura exterior de toda la casa fuera de las fachadas afectadas y recalce estructural de cimentación si las grietas se deben a asentamiento activo"
+          },
+          "ask_bidder": {
+            "en": "How will you blend the patch texture and color into surrounding stucco, and how many cure days separate base and finish coats?",
+            "es": "¿Cómo igualarán la textura y el color del resane con el estuco existente y cuántos días de curado dejan entre capas?"
+          },
+          "source_ids": [
+            "nps_brief_22_stucco_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "nps_brief_22_stucco_pdf",
+          "title": "US National Park Service Preservation Brief 22: The Preservation and Repair of Historic Stucco",
+          "publisher": "",
+          "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "energystar_seal_insulate",
+          "title": "ENERGY STAR (US EPA): Seal and Insulate with ENERGY STAR",
+          "publisher": "",
+          "url": "https://www.energystar.gov/saveathome/seal_insulate",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745: EPA Lead Renovation, Repair, and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Safe Use of Extension Ladders in Construction",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-28"
         }
       ]
     },
