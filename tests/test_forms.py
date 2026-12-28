@@ -53,8 +53,8 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 71)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 71)
+        self.assertEqual(len(overlays), 75)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 75)
         pack_ids = {f["pack_id"] for f in list_forms()}
         allowed_states = {
             "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
@@ -118,5 +118,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.10.0"', cff)
+        self.assertIn('version: "1.11.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

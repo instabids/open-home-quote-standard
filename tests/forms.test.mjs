@@ -47,8 +47,8 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 71);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 71);
+  assert.equal(overlays.length, 75);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 75);
   const packIds = new Set(listForms().map(f => f.pack_id));
   const allowedStates = new Set([
     "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
