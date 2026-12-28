@@ -2,8 +2,470 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
-  "total_packs": 48,
+  "total_packs": 53,
   "packs": [
+    {
+      "schema_version": "1.0",
+      "pack_id": "appliance.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "appliance-repair"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "refrigeration_sealed_vs_electrical_repair",
+          "label": {
+            "en": "Refrigerator / Freezer Repair (Control/Fan/Defrost vs Sealed-System Refrigerant)",
+            "es": "Reparación de refrigerador/congelador (controles/ventilador vs sistema sellado)"
+          },
+          "description": {
+            "en": "Distinguishing non-sealed repairs (evaporator/condenser fans, defrost heater/thermistor, control boards, water inlet valves, door gaskets) from sealed-system compressor/evaporator repairs requiring EPA Section 608 refrigerant recovery, nitrogen purge, and vacuum-tested recharge.",
+            "es": "Diferenciación entre reparaciones no selladas (ventiladores, tarjetas, válvulas, empaques) y reparaciones de compresor o evaporador con recuperación de refrigerante EPA Sección 608 y prueba de vacío."
+          },
+          "key_specs": [
+            "Exact model/serial OEM part lookup before ordering sealed or electronic components",
+            "EPA Section 608 compliant refrigerant recovery and leak check on sealed-system work",
+            "Floor protection sliders when rolling heavy or built-in units out of cabinetry"
+          ],
+          "best_for": {
+            "en": "Warm fridge/freezer compartments, frost-choked coils, dead ice makers, or noisy compressors",
+            "es": "Refrigeradores que no enfrían, escarcha excesiva, fábrica de hielo dañada o compresor ruidoso"
+          },
+          "source_ids": [
+            "epa_section_608_appliances",
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "laundry_and_dishwasher_mechanical_water_repair",
+          "label": {
+            "en": "Washer, Dryer & Dishwasher Repair (Pumps, Seals, Heating & Drive Systems)",
+            "es": "Reparación de lavadora, secadora y lavavajillas (bombas, sellos y calentamiento)"
+          },
+          "description": {
+            "en": "Diagnosing and replacing drain/circulation pumps, door boots/latches, water-inlet valves, heating elements, thermal fuses, drive belts/rollers, or control modules with full leak-free wash/drain/heat test cycle.",
+            "es": "Diagnóstico y reemplazo de bombas de drenaje, empaques, válvulas, resistencias, fusibles térmicos, bandas o tarjetas con prueba completa de lavado, drenaje y hermeticidad."
+          },
+          "key_specs": [
+            "Verifies supply hoses, standpipe/disposal drain hookup, and leak-free pan/under-sink connections",
+            "Confirms OEM vs aftermarket part numbers and return-trip handling if parts are ordered",
+            "Checks dryer thermal cutoff safety and flags obstructed exhaust ducting if found"
+          ],
+          "best_for": {
+            "en": "Leaking dishwashers, non-draining washers, no-heat dryers, or loud drum bearings",
+            "es": "Lavavajillas con fugas, lavadoras que no drenan, secadoras sin calor o ruidos en tambor"
+          },
+          "source_ids": [
+            "epa_watersense_leaks",
+            "osha_3075_electrical_hazards",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "cooking_range_oven_and_cooktop_repair",
+          "label": {
+            "en": "Gas & Electric Range, Wall Oven & Cooktop Repair",
+            "es": "Reparación de estufa, horno empotrado y parrilla de gas o eléctrica"
+          },
+          "description": {
+            "en": "Replacing oven igniters, spark modules, gas safety valves, bake/broil elements, temperature sensors, induction power boards, or door hinges with circuit de-energizing (OSHA 3075) and gas-connection leak check.",
+            "es": "Reemplazo de encendedores, módulos de chispa, válvulas de gas, resistencias, sensores de temperatura o tarjetas con seguridad eléctrica (OSHA 3075) y prueba de fugas de gas."
+          },
+          "key_specs": [
+            "De-energizes dedicated 240V circuits / shuts off gas valve before accessing internal wiring",
+            "Verifies calibrated bake temperature and clean burner ignition after reassembly",
+            "Specifies two-person handling if wall oven must be pulled from high cabinet enclosure"
+          ],
+          "best_for": {
+            "en": "Ovens failing to preheat, clicking gas burners, dead induction zones, or F-series error codes",
+            "es": "Hornos que no precalientan, quemadores con falla de chispa o códigos de error"
+          },
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Film the model/serial sticker clearly, then record a short clip of the symptom (error code blinking, sound, or water drip) and the space around the unit.",
+          "es": "Grabe claramente la placa de modelo/serie y un clip breve del síntoma (código, ruido o goteo) y el espacio alrededor del equipo."
+        },
+        "why_pro_needs_these": {
+          "en": "The exact model and serial number lets repair pros confirm part availability, wiring diagrams, and whether specialized sealed-system or built-in pull-out gear is needed.",
+          "es": "El modelo y serie exactos permiten verificar disponibilidad de refacciones, diagramas y maniobra necesaria antes de acudir."
+        }
+      },
+      "photos": [
+        {
+          "id": "model_serial_nameplate",
+          "label": {
+            "en": "Model and serial tag",
+            "es": "Placa de modelo y serie"
+          },
+          "ask": {
+            "en": "Take a sharp close-up of the brand, model number, and serial sticker (usually inside the door frame or rim).",
+            "es": "Tome un acercamiento nítido de la etiqueta con marca, modelo y serie (generalmente en el marco interior de la puerta)."
+          }
+        },
+        {
+          "id": "appliance_full_front_and_clearance",
+          "label": {
+            "en": "Full unit and surrounding space",
+            "es": "Equipo completo y espacio"
+          },
+          "ask": {
+            "en": "Photograph the full front of the appliance showing surrounding cabinets, flooring, and pull-out clearance.",
+            "es": "Fotografíe el frente completo del equipo mostrando gabinetes cercanos, piso y espacio para moverlo."
+          }
+        },
+        {
+          "id": "error_code_or_visible_issue",
+          "label": {
+            "en": "Error display or leak spot",
+            "es": "Código de error o fuga"
+          },
+          "ask": {
+            "en": "If visible, snap the blinking error code, frost buildup, torn gasket, or where water is pooling.",
+            "es": "Si es visible, fotografíe el código de error, escarcha acumulada, empaque roto o el punto donde se acumula agua."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "appliance_count",
+          "label": {
+            "en": "Number of appliances needing service",
+            "es": "Cantidad de electrodomésticos a revisar"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count how many separate appliances need diagnosis or repair during the visit.",
+            "es": "Indique cuántos electrodomésticos distintos requieren diagnóstico o reparación en la visita."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "model_serial_diagnostic_and_written_scope",
+          "public_text": {
+            "en": "On-site fault diagnosis matched to the exact appliance model/serial nameplate, confirming root-cause component failure and whether diagnostic visit applies toward authorized repair (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ)",
+            "es": "Diagnóstico en sitio acorde a la placa exacta de modelo y serie del electrodoméstico, confirmando la falla raíz y las condiciones escritas antes de reparar"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "appliance_type",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "oem_vs_aftermarket_parts_specification",
+          "public_text": {
+            "en": "Itemized parts list explicitly specifying exact part numbers and whether each replacement component (control board, compressor, igniter, pump, heating element, or seal) is brand-new OEM or aftermarket",
+            "es": "Lista desglosada de refacciones indicando números de parte exactos y si cada componente nuevo es original (OEM) o genérico"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "appliance_symptom",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "epa_608_refrigerant_electrical_and_leak_safety",
+          "public_text": {
+            "en": "Safe circuit isolation and grounding verification (OSHA 3075), leak-free water/drain reconnection testing on washers/dishwashers/ice-makers, and EPA Clean Air Act Section 608 compliant refrigerant recovery/safe disposal (40 CFR Part 82 Subpart F) on sealed-system refrigerators or freezers",
+            "es": "Desenergización y verificación eléctrica segura (OSHA 3075), prueba hermética de tomas de agua y drenaje, y recuperación segura de refrigerante conforme a la Sección 608 de la EPA en sistemas sellados"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "appliance_type",
+          "source_ids": [
+            "epa_section_608_appliances",
+            "epa_watersense_leaks",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "operational_cycle_test_and_parts_labor_warranty",
+          "public_text": {
+            "en": "Post-repair live cycle/temperature/leak verification test, removal of old failed parts, and written parts-and-labor warranty duration and exclusions (16 CFR Part 701)",
+            "es": "Prueba funcional completa de ciclo, temperatura o hermeticidad tras la reparación, retiro de piezas dañadas y garantía escrita separando partes y mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "appliance_access_builtin",
+          "source_ids": [
+            "ecfr_16_701_warranty",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "appliance_type",
+          "label": {
+            "en": "Appliance needing repair",
+            "es": "Electrodoméstico a reparar"
+          },
+          "ask": {
+            "en": "Which household appliance is having a problem?",
+            "es": "¿Qué electrodoméstico del hogar presenta la falla?"
+          },
+          "why_public": {
+            "en": "Sealed refrigeration units, gas ovens, and water-connected laundry or dishwashers require different specialized tools and parts.",
+            "es": "Los refrigeradores sellados, hornos de gas y lavadoras o lavavajillas requieren herramientas y refacciones distintas."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Refrigerator freezer or ice maker",
+                "es": "Refrigerador, congelador o fábrica de hielo"
+              },
+              {
+                "en": "Washing machine or clothes dryer",
+                "es": "Lavadora o secadora de ropa"
+              },
+              {
+                "en": "Dishwasher or garbage disposal",
+                "es": "Lavavajillas o triturador"
+              },
+              {
+                "en": "Oven range cooktop or built-in microwave",
+                "es": "Horno, estufa, parrilla o microondas empotrado"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_section_608_appliances",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "appliance_symptom",
+          "label": {
+            "en": "Main symptom or error code",
+            "es": "Síntoma principal o código"
+          },
+          "ask": {
+            "en": "What is the appliance doing (or failing to do), and is any error code showing?",
+            "es": "¿Qué falla presenta el equipo y muestra algún código de error en pantalla?"
+          },
+          "why_public": {
+            "en": "Symptoms and error codes help technicians identify likely parts and check availability before the visit.",
+            "es": "Los síntomas y códigos ayudan a identificar piezas probables y su disponibilidad antes de la visita."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Not cooling or not heating properly",
+                "es": "No enfría o no calienta bien"
+              },
+              {
+                "en": "Leaking water or failing to drain",
+                "es": "Tiene fuga de agua o no desagua"
+              },
+              {
+                "en": "Will not start power or error code",
+                "es": "No enciende o marca código de error"
+              },
+              {
+                "en": "Loud noise vibration or door seal issue",
+                "es": "Ruido fuerte, vibración o sello de puerta"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_watersense_leaks",
+            "osha_3075_electrical_hazards"
+          ]
+        },
+        {
+          "id": "appliance_access_builtin",
+          "label": {
+            "en": "Freestanding or built-in access",
+            "es": "Instalación libre o empotrada"
+          },
+          "ask": {
+            "en": "Is the unit freestanding and easy to slide out, or built-in/stacked in tight cabinetry?",
+            "es": "¿El equipo es independiente y fácil de mover, o está empotrado o apilado en muebles?"
+          },
+          "why_public": {
+            "en": "Heavy built-in refrigerators, wall ovens, and stacked laundry units often require extra labor or cabinet protection to pull safely.",
+            "es": "Los equipos empotrados pesados o lavadoras apiladas suelen requerir mayor maniobra y protección de pisos o gabinetes."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Freestanding with clear floor access",
+                "es": "Independiente con acceso despejado"
+              },
+              {
+                "en": "Under-counter or built-in cabinet unit",
+                "es": "Bajo cubierta o empotrado en gabinete"
+              },
+              {
+                "en": "Stacked washer-dryer or tight closet",
+                "es": "Lavadora y secadora apiladas o clóset angosto"
+              },
+              {
+                "en": "Panel-ready luxury built-in unit",
+                "es": "Equipo empotrado de lujo con panel"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "fuel_or_power_type",
+          "label": {
+            "en": "Electric or gas hookup",
+            "es": "Conexión eléctrica o gas"
+          },
+          "ask": {
+            "en": "If this is a dryer, oven, or cooktop, does it run on electricity or natural/propane gas?",
+            "es": "Si se trata de secadora, horno o estufa, ¿funciona con electricidad o con gas?"
+          },
+          "why_public": {
+            "en": "Gas valves, igniters, and leak checks require gas-rated service parts and safety verification.",
+            "es": "Las válvulas de gas, encendedores y pruebas de fugas requieren componentes específicos y revisión de seguridad."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Electric appliance",
+                "es": "Electrodoméstico eléctrico"
+              },
+              {
+                "en": "Natural gas or propane appliance",
+                "es": "Equipo de gas natural o propano"
+              },
+              {
+                "en": "Dual-fuel gas cooktop electric oven",
+                "es": "Mixto parrilla de gas y horno eléctrico"
+              },
+              {
+                "en": "Not applicable or unsure",
+                "es": "No aplica o no estoy seguro"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "osha_3075_electrical_hazards"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "home_wiring_gas_piping_and_vent_duct_repair",
+          "public_text": {
+            "en": "Repairs to household breaker panels, wall outlets, main plumbing shutoff valves, gas supply piping behind the wall, or clogged exterior dryer-vent runs unless itemized separately",
+            "es": "Reparaciones al tablero eléctrico, contactos de muro, llaves principales de agua, tubería de gas en pared o ductos obstruidos de secadora, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "If the fault turns out to be a wall outlet, water shutoff valve, or clogged vent rather than the appliance itself, how is the diagnostic visit handled?",
+            "es": "Si la falla resulta estar en el contacto, válvula de agua o ducto externo y no en el aparato, ¿cómo se maneja la visita de diagnóstico?"
+          },
+          "source_ids": [
+            "osha_3075_electrical_hazards",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "cabinet_modification_and_old_unit_haulaway",
+          "public_text": {
+            "en": "Trimming granite/cabinet cutouts for a replacement unit, appliance haul-away/recycling, or EPA 608 safe disposal of a condemned refrigerator unless explicitly scoped",
+            "es": "Modificación de gabinetes o cubiertas, retiro de equipo obsoleto o disposición final con recuperación de refrigerante EPA 608, salvo inclusión expresa"
+          },
+          "ask_bidder": {
+            "en": "Are replacement parts brand-new OEM, and is a written parts-and-labor warranty provided on the completed repair?",
+            "es": "¿Las refacciones son nuevas originales (OEM) y se entrega garantía escrita de piezas y mano de obra?"
+          },
+          "source_ids": [
+            "epa_section_608_appliances",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_section_608_appliances",
+          "title": "US EPA: Stationary Refrigeration Safe Disposal Requirements (Clean Air Act Section 608 / 40 CFR Part 82 Subpart F)",
+          "publisher": "",
+          "url": "https://www.epa.gov/section608/stationary-refrigeration-safe-disposal-requirements",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Leak Prevention",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "osha_3075_electrical_hazards",
+          "title": "OSHA Publication 3075: Controlling Electrical Hazards",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3075.pdf",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
     {
       "schema_version": "1.0",
       "pack_id": "artificial_turf.installation",
@@ -4435,6 +4897,491 @@
           "title": "US EPA Soak Up the Rain: Roof Runoff and Downspout Redirection",
           "publisher": "",
           "url": "https://www.epa.gov/soakuptherain/soak-rain-rain-barrels",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "countertop.installation",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "installation",
+      "trade": {
+        "public_slug": "countertop-installer"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "engineered_quartz_slab_install",
+          "label": {
+            "en": "Engineered Quartz Slab Fabrication & Installation (2cm or 3cm)",
+            "es": "Fabricación e instalación de cubierta en placa de cuarzo (2cm o 3cm)"
+          },
+          "description": {
+            "en": "Digital laser templating, slab layout/vein-match approval, wet-cut shop fabrication per OSHA-NIOSH crystalline silica controls (OSHA 3768), color-matched epoxy seam bonding, and undermount sink clipping.",
+            "es": "Plantillado láser digital, aprobación de veta y uniones, corte húmedo en taller bajo controles OSHA de polvo de sílice (OSHA 3768), unión con epóxico igualado y fijación de tarja bajo cubierta."
+          },
+          "key_specs": [
+            "Names exact quartz brand, color series, thickness (2cm laminated vs 3cm solid), and edge profile",
+            "Strict wet-cut/HEPA silica dust controls (OSHA 3768)—zero dry grinding inside home",
+            "Hidden steel support brackets specified whenever seating overhang exceeds manufacturer limit"
+          ],
+          "best_for": {
+            "en": "Low-maintenance, non-porous kitchen counters and high-use family islands",
+            "es": "Cocinas de bajo mantenimiento, no porosas e islas familiares de uso intenso"
+          },
+          "source_ids": [
+            "osha_countertop_silica_alert",
+            "osha_silica_construction",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "natural_granite_quartzite_or_marble",
+          "label": {
+            "en": "Natural Stone Slab (Granite, Quartzite, Soapstone or Marble)",
+            "es": "Placa de piedra natural (granito, cuarcita, piedra jabón o mármol)"
+          },
+          "description": {
+            "en": "Hand-selected natural stone slab tagging at the yard, digital vein-flow layout sign-off, wet shop cutting/polishing (OSHA 3768), fiberglass/steel rod reinforcement around narrow sink rails, and initial penetrating sealer coat.",
+            "es": "Selección directa de placa natural en bodega, aprobación digital de vetas, corte húmedo en taller (OSHA 3768), refuerzo en puentes angostos de tarja y sellado penetrante inicial."
+          },
+          "key_specs": [
+            "Homeowner views and approves the exact tagged slab lot and seam map before cutting",
+            "Specifies penetrating stone sealer brand/initial application and care instructions",
+            "Reinforced sink/cooktop rails plus written fabrication and installation warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Heat-resistant natural stone kitchens, unique one-of-a-kind veining, and custom islands",
+            "es": "Cocinas con resistencia térmica natural, vetas únicas e islas personalizadas"
+          },
+          "source_ids": [
+            "osha_countertop_silica_alert",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "butcher_block_solid_surface_or_laminate",
+          "label": {
+            "en": "Butcher Block Wood, Solid Surface (Acrylic) or Post-Form Laminate",
+            "es": "Cubierta de madera butcher block, superficie sólida acrílica o laminado"
+          },
+          "description": {
+            "en": "Precision scribing to out-of-square walls, miter-bolt/moisture-sealed joints (or thermo-bonded inconspicuous acrylic seams), low-VOC food-safe oil/polyurethane finish on wood, and drop-in/undermount sink sealing.",
+            "es": "Ajuste exacto a muros descuadrados, uniones selladas contra humedad o termo-fusionadas en acrílico, acabados de bajo VOC en madera y sellado hermético de tarja."
+          },
+          "key_specs": [
+            "Specifies wood species/stave type and underside moisture-sealing on butcher block",
+            "Uses moisture barrier tape/sealant around dishwasher steam zones and sink cutouts",
+            "Low-VOC adhesive/finish ventilation (EPA IAQ) and written workmanship warranty"
+          ],
+          "best_for": {
+            "en": "Warm wood islands, seamless acrylic vanities, laundry rooms, and budget-conscious kitchen refreshes",
+            "es": "Islas cálidas de madera, baños acrílicos sin unión visible, lavanderías y renovaciones prácticas"
+          },
+          "source_ids": [
+            "epa_iaq_vocs",
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Pan across all counter runs, islands, and wall backsplashes, briefly open the under-sink cabinet, and show the doorway/stairs from the driveway to the kitchen.",
+          "es": "Recorra todas las cubiertas, islas y salpicaderos, abra brevemente el gabinete de tarja y muestre el acceso desde la entrada hasta la cocina."
+        },
+        "why_pro_needs_these": {
+          "en": "Fabricators verify slab yield, island overhang framing, existing tile-backsplash risk during demo, and heavy-slab carry access before quoting.",
+          "es": "Los fabricantes verifican rendimiento de placas, soporte de volados, riesgo en salpicaderos y ruta de carga antes de cotizar."
+        }
+      },
+      "photos": [
+        {
+          "id": "full_kitchen_or_vanity_wide",
+          "label": {
+            "en": "Full counter layout view",
+            "es": "Vista completa de cubiertas"
+          },
+          "ask": {
+            "en": "Photograph the full kitchen or vanity counter runs, including any island, peninsula, or corner walls.",
+            "es": "Fotografíe todas las secciones de cubierta en cocina o baño, incluyendo isla, península o esquinas."
+          }
+        },
+        {
+          "id": "sink_cooktop_and_backsplash",
+          "label": {
+            "en": "Sink, cooktop and wall splash",
+            "es": "Tarja, parrilla y salpicadero"
+          },
+          "ask": {
+            "en": "Take a close-up of the sink/faucet area, cooktop cutout, and how the existing counter meets the wall backsplash.",
+            "es": "Tome un acercamiento de la tarja, parrilla y unión actual entre la cubierta y el muro o salpicadero."
+          }
+        },
+        {
+          "id": "under_sink_and_carry_path",
+          "label": {
+            "en": "Under-sink cabinet and entry path",
+            "es": "Bajo tarja y ruta de acceso"
+          },
+          "ask": {
+            "en": "Snap inside the sink base cabinet plus any tight hallways or stairs the installers must carry heavy slabs through.",
+            "es": "Fotografíe el interior del gabinete de tarja y pasillos o escaleras por donde entrarán las placas."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "countertop_area_sqft",
+          "label": {
+            "en": "Approximate countertop surface area",
+            "es": "Superficie aproximada de cubiertas"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Measure total counter length in feet times depth (usually ~2 ft for perimeter counters, plus island length x width).",
+            "es": "Mida el largo total en pies por la profundidad (usualmente ~2 pies en perímetro, más largo por ancho de la isla)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "cutout_count",
+          "label": {
+            "en": "Number of sink and cooktop cutouts",
+            "es": "Cantidad de cortes de tarja y parrilla"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count total sinks and drop-in cooktops requiring slab cutouts.",
+            "es": "Cuente el total de tarjas y parrillas empotradas que requieren corte en la cubierta."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "slab_material_thickness_edge_and_templating",
+          "public_text": {
+            "en": "Exact slab material/brand/color (engineered quartz, natural granite/marble/quartzite, solid surface, butcher block, or laminate), slab thickness (e.g., 2cm vs 3cm), edge profile, digital laser templating, and written seam-location sign-off before fabrication",
+            "es": "Material, marca y color exacto de placa (cuarzo, granito, mármol, cuarcita, superficie sólida, madera o laminado), espesor, perfil de canto, plantillado láser digital y aprobación escrita de uniones antes de fabricar"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "countertop_material_type",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "cutouts_overhang_support_and_backsplash_scope",
+          "public_text": {
+            "en": "Itemized cutouts (undermount/drop-in sink, faucet/soap/air-gap holes, cooktop, pop-up outlet), hidden steel overhang support brackets on islands/peninsulas, cabinet-level shimming, and explicit 4-inch vs full-height backsplash scope",
+            "es": "Cortes desglosados (tarja bajo cubierta o empotrada, llaves, parrilla), soportes ocultos de acero para volados en islas/barras, nivelación sobre gabinetes y definición exacta de zoclo o salpicadero completo"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "cutouts_and_backsplash_scope",
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "osha_silica_wet_cut_and_low_voc_adhesives",
+          "public_text": {
+            "en": "Shop fabrication with wet-cutting/polishing and strict OSHA-NIOSH crystalline silica dust controls (OSHA 3768 / 29 CFR 1926.1153)—zero dry stone grinding indoors—plus HEPA dust extraction for any on-site adjustment and ventilated low-VOC seam epoxy/silicone sealants",
+            "es": "Fabricación en taller con corte húmedo y control estricto de polvo de sílice cristalina OSHA-NIOSH (OSHA 3768 / 29 CFR 1926.1153), cero esmerilado en seco en interiores, extracción HEPA en ajustes y selladores de bajo VOC"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "countertop_material_type",
+          "source_ids": [
+            "osha_countertop_silica_alert",
+            "osha_silica_construction",
+            "epa_iaq_vocs"
+          ]
+        },
+        {
+          "id": "demo_plumbing_boundary_and_warranty",
+          "public_text": {
+            "en": "Clear written boundary for old-countertop demolition/haul-away and sink/faucet/disposal/cooktop plumbing or gas disconnect-reconnect (leak-tested per EPA WaterSense), written change orders (for example, Maine 10 M.R.S. § 1487 covers written home construction contract elements above its threshold; other states differ), and written stone/fabrication/install warranty (16 CFR Part 701)",
+            "es": "Límite escrito para demolición y retiro de cubierta anterior, desconexión y reconexión hermética de tarja/plomería/parrilla, órdenes de cambio escritas y garantía de fabricación e instalación (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "demo_and_plumbing_need",
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "countertop_material_type",
+          "label": {
+            "en": "Countertop material",
+            "es": "Material de la cubierta"
+          },
+          "ask": {
+            "en": "Which countertop surface material are you planning to install?",
+            "es": "¿Qué material de cubierta planea instalar?"
+          },
+          "why_public": {
+            "en": "Engineered quartz, natural granite or quartzite, butcher block, and laminate have very different fabrication, sealing, and overhang-support requirements.",
+            "es": "El cuarzo, granito o cuarcita natural, madera y laminado requieren procesos distintos de fabricación, sellado y soporte."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Engineered quartz slab",
+                "es": "Placa de cuarzo ingenierizado"
+              },
+              {
+                "en": "Natural granite quartzite or marble",
+                "es": "Granito, cuarcita o mármol natural"
+              },
+              {
+                "en": "Solid surface or laminate",
+                "es": "Superficie sólida o laminado"
+              },
+              {
+                "en": "Butcher block wood or porcelain slab",
+                "es": "Madera butcher block o porcelánico"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 10,
+          "source_ids": [
+            "osha_countertop_silica_alert",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "countertop_room_layout",
+          "label": {
+            "en": "Room and cabinet layout",
+            "es": "Espacio y distribución"
+          },
+          "ask": {
+            "en": "Which room is getting new countertops, and does it include a large island or seating overhang?",
+            "es": "¿En qué espacio se instalarán las cubiertas e incluye isla o barra con volado?"
+          },
+          "why_public": {
+            "en": "Islands, L-shapes, and bar overhangs determine slab count, seam placement, and whether hidden steel brackets are required.",
+            "es": "Las islas, diseños en L y volados definen el número de placas, uniones y soportes ocultos necesarios."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Kitchen perimeter counters only",
+                "es": "Solo perímetro de cocina"
+              },
+              {
+                "en": "Kitchen perimeter plus island or peninsula",
+                "es": "Perímetro de cocina más isla o península"
+              },
+              {
+                "en": "Bathroom vanity top or double vanity",
+                "es": "Cubierta de baño sencilla o doble"
+              },
+              {
+                "en": "Laundry room wet bar or outdoor kitchen",
+                "es": "Lavandería, bar o cocina exterior"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "cutouts_and_backsplash_scope",
+          "label": {
+            "en": "Sink cutouts and backsplash",
+            "es": "Cortes de tarja y salpicadero"
+          },
+          "ask": {
+            "en": "Are you keeping your existing backsplash or adding matching slab backsplash along with sink and cooktop cutouts?",
+            "es": "¿Conservará su salpicadero actual o agregará salpicadero de la misma placa junto con cortes de tarja y parrilla?"
+          },
+          "why_public": {
+            "en": "Full-height slab backsplashes, undermount sink polishing, and cooktop cutouts add fabrication labor and slab area.",
+            "es": "El salpicadero completo, pulido de tarja bajo cubierta y corte de parrilla cambian el metraje de placa y fabricación."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Counters and cutouts keep existing tile backsplash",
+                "es": "Cubiertas y cortes conservando azulejo actual"
+              },
+              {
+                "en": "Counters plus matching short curb splash",
+                "es": "Cubiertas más zoclo corto del mismo material"
+              },
+              {
+                "en": "Counters plus full height matching slab splash",
+                "es": "Cubiertas más salpicadero completo de placa"
+              },
+              {
+                "en": "Counters only tile backsplash done separately",
+                "es": "Solo cubiertas el azulejo se instalará aparte"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "demo_and_plumbing_need",
+          "label": {
+            "en": "Old counter removal and plumbing",
+            "es": "Retiro de cubierta y plomería"
+          },
+          "ask": {
+            "en": "Do you need the installer to tear out the old countertops and handle sink/faucet disconnect and reconnect?",
+            "es": "¿Necesita que el instalador retire las cubiertas viejas y realice la desconexión y reconexión de tarja y llave?"
+          },
+          "why_public": {
+            "en": "Many stone fabricators exclude plumbing, gas cooktop reconnection, or old-tile demo unless explicitly scoped.",
+            "es": "Muchos fabricantes excluyen plomería, gas de parrilla o demolición de azulejo antiguo salvo acuerdo explícito."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "New empty cabinets ready for templating",
+                "es": "Gabinetes nuevos vacíos listos para plantillar"
+              },
+              {
+                "en": "Remove old counters homeowner handles plumbing",
+                "es": "Retirar cubiertas viejas plomería por mi cuenta"
+              },
+              {
+                "en": "Full removal plus sink plumbing reconnect",
+                "es": "Retiro completo más reconexión de tarja"
+              },
+              {
+                "en": "Unsure please itemize options",
+                "es": "No estoy seguro desglosar opciones"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "plumbing_gas_electrical_and_backsplash_tile",
+          "public_text": {
+            "en": "Sink/faucet/garbage-disposal/dishwasher plumbing reconnect, gas cooktop hookup, under-cabinet electrical outlets, and tile backsplash demolition/repair unless explicitly itemized",
+            "es": "Reconexión de plomería de tarja/triturador/lavavajillas, gas de parrilla, contactos eléctricos y reparación de azulejo de muro, salvo desglose expreso"
+          },
+          "ask_bidder": {
+            "en": "Are sink/faucet plumbing disconnect and reconnect, old-top haul-away, and hidden island overhang brackets included or excluded?",
+            "es": "¿Están incluidos o excluidos la desconexión/reconexión de tarja, retiro de cubierta vieja y soportes ocultos del volado?"
+          },
+          "source_ids": [
+            "epa_watersense_leaks",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "cabinet_leveling_and_drywall_patch_after_demo",
+          "public_text": {
+            "en": "Major cabinet rebuilding/re-leveling beyond minor shimming, drywall/plaster repair damaged when prying off glued old splash, and natural stone re-sealing after initial coat unless itemized",
+            "es": "Reconstrucción o renivelación mayor de gabinetes, resane de tablaroca dañada al despegar zoclo anterior y resellados futuros de piedra natural, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Will we review and sign off on digital slab-layout photos showing exact seam locations and vein direction before cutting?",
+            "es": "¿Revisaremos y aprobaremos fotos digitales del trazo en placa mostrando ubicación exacta de uniones y vetas antes de cortar?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "osha_countertop_silica_alert",
+          "title": "OSHA-NIOSH Hazard Alert (OSHA 3768): Worker Exposure to Silica during Countertop Manufacturing, Finishing and Installation",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3768.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "osha_silica_construction",
+          "title": "OSHA: Respirable Crystalline Silica Standard for Construction (29 CFR 1926.1153)",
+          "publisher": "",
+          "url": "https://www.osha.gov/silica-crystalline/construction",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_watersense_leaks",
+          "title": "US EPA WaterSense: Fix a Leak Week & Household Plumbing Leak Prevention",
+          "publisher": "",
+          "url": "https://www.epa.gov/watersense/fix-leak-week",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "epa_iaq_vocs",
+          "title": "US EPA: Volatile Organic Compounds' Impact on Indoor Air Quality",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
           "checked_on": "2026-12-28"
         },
         {
@@ -12960,6 +13907,448 @@
     },
     {
       "schema_version": "1.0",
+      "pack_id": "handyman.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "handyman"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "interior_carpentry_doors_and_hardware",
+          "label": {
+            "en": "Interior Carpentry, Door Alignment, Trim & Hardware Repairs",
+            "es": "Carpintería interior, ajuste de puertas, molduras y herrajes"
+          },
+          "description": {
+            "en": "Planing or re-hanging sticking interior/exterior doors, replacing hinges, strike plates, weatherstripping, baseboards, cabinet hinges/slides, and stair handrail anchoring.",
+            "es": "Ajuste y cepillado de puertas que rozan, cambio de bisagras, chapas, burletes, zoclos, correderas de gabinetes y fijación segura de pasamanos."
+          },
+          "key_specs": [
+            "Specifies exact door/hardware count and whether homeowner or pro supplies replacement locks/trim",
+            "Confirms caulking, nail-hole filling, and paint touch-up boundary",
+            "Applies EPA RRP lead-safe practices when planing or sanding pre-1978 painted doors/trim"
+          ],
+          "best_for": {
+            "en": "Sticking doors, loose railings, broken cabinet hinges, drafty weatherstripping, and damaged baseboards",
+            "es": "Puertas desajustadas, pasamanos flojos, bisagras rotas, burletes gastados y zoclos dañados"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "drywall_patching_caulking_and_mounting",
+          "label": {
+            "en": "Drywall Patching, Tub/Tile Caulking & Heavy Wall Mounting",
+            "es": "Resane de tablaroca, sellado con silicón y montaje seguro en muro"
+          },
+          "description": {
+            "en": "Patching small-to-medium drywall holes with backing, feathering joint compound/texture, priming spots, stripping/re-caulking showers and sinks, and stud-anchored TV, mirror, curtain-rod, or shelving mounting.",
+            "es": "Reparación de huecos en tablaroca con respaldo, pasta y textura, sellador, reemplazo de silicón en regaderas y montaje anclado a postes de televisores, espejos o repisas."
+          },
+          "key_specs": [
+            "Verifies structural stud or masonry anchoring for heavy TVs, grab bars, and shelving",
+            "States whether patch scope ends at prime-ready or includes corner-to-corner wall painting",
+            "Uses dust sheets and HEPA/shop-vac cleanup across lived-in rooms"
+          ],
+          "best_for": {
+            "en": "Plumbing access cutouts, drywall dents, moldy shower caulk, TVs, blinds, and closet shelving",
+            "es": "Cortes en tablaroca, golpes en muros, silicón dañado, montaje de pantallas, persianas y repisas"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "exterior_minor_maintenance_and_rot_patch",
+          "label": {
+            "en": "Exterior Minor Maintenance (Rot Trim Patch, Gate Latch, Caulking & Weatherproofing)",
+            "es": "Mantenimiento exterior menor (molduras, herrajes de reja, sellado e impermeabilización)"
+          },
+          "description": {
+            "en": "Replacing localized rotted fascia/window trim boards (PVC or primed cedar), tightening fence/gate latches, exterior window/siding caulking, dryer-vent hood replacement, and minor deck-board swaps.",
+            "es": "Reemplazo puntual de molduras exteriores dañadas por humedad, ajuste de portones, sellado de ventanas, cambio de campanas de ventilación y tablas sueltas de deck."
+          },
+          "key_specs": [
+            "Specifies exterior-grade PVC/primed wood, stainless/coated fasteners, and elastomeric sealant",
+            "Follows OSHA 3660 ladder safety on second-story trim and exterior fixtures",
+            "Requires written change order if removing exterior trim exposes structural framing decay"
+          ],
+          "best_for": {
+            "en": "Localized exterior trim rot, sagging garden gates, peeling window caulk, and pre-sale punch-lists",
+            "es": "Molduras exteriores puntuales, portones desnivelados, sellado de ventanas y listas preventa"
+          },
+          "source_ids": [
+            "osha_ladders_3660",
+            "epa_rrp_lead",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk from task to task naming each item aloud (1, 2, 3...) while showing both a close-up of the problem and the full wall/door/access space.",
+          "es": "Recorra cada tarea numerándola en voz alta mientras muestra un acercamiento del problema y la vista completa del espacio."
+        },
+        "why_pro_needs_these": {
+          "en": "Seeing every punch-list item upfront prevents under-scoped visits and lets handymen bring the exact anchors, trim profiles, caulk, and ladders on trip one.",
+          "es": "Ver cada tarea por adelantado evita visitas incompletas y permite llevar anclajes, molduras, selladores y escaleras exactas desde el primer día."
+        }
+      },
+      "photos": [
+        {
+          "id": "each_punchlist_item_closeup",
+          "label": {
+            "en": "Close-up of each repair item",
+            "es": "Acercamiento a cada tarea"
+          },
+          "ask": {
+            "en": "Take a clear close-up photo of each damaged door, wall hole, loose railing, trim piece, or mounting area.",
+            "es": "Tome un acercamiento claro de cada puerta dañada, hueco en pared, barandal flojo, moldura o zona de montaje."
+          }
+        },
+        {
+          "id": "surrounding_wall_and_access",
+          "label": {
+            "en": "Wider room or exterior access view",
+            "es": "Vista amplia y acceso"
+          },
+          "ask": {
+            "en": "Add a wider shot showing ceiling height, floor surface, or exterior ground slope where ladders will sit.",
+            "es": "Agregue una toma más amplia mostrando altura de techo, piso o terreno exterior donde irá la escalera."
+          }
+        },
+        {
+          "id": "purchased_hardware_or_fixtures",
+          "label": {
+            "en": "Items already purchased (optional)",
+            "es": "Artículos ya comprados (opcional)"
+          },
+          "ask": {
+            "en": "If you already bought locks, shelves, fans, or TV mounts, photograph the box labels.",
+            "es": "Si ya compró chapas, repisas, soportes o accesorios, fotografíe las etiquetas de las cajas."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "punchlist_item_count",
+          "label": {
+            "en": "Number of distinct tasks on your list",
+            "es": "Cantidad de tareas distintas en su lista"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count each separate repair or mounting item you want quoted in one list.",
+            "es": "Cuente cada reparación o montaje independiente que desea incluir en la cotización."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "itemized_punchlist_and_permit_boundary",
+          "public_text": {
+            "en": "Written task-by-task punch-list describing each repair, exact finish level (e.g., patch-and-prime vs full wall paint), and clear exclusion of permit-triggering structural, main electrical-panel, or concealed plumbing work (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ)",
+            "es": "Lista escrita tarea por tarea describiendo cada reparación, nivel de acabado esperado y exclusión clara de trabajos estructurales o de instalaciones que requieran permiso municipal"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "punchlist_task_mix",
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "materials_hardware_and_finish_matching",
+          "public_text": {
+            "en": "Explicit materials and hardware supply split (homeowner-supplied fixtures/paint vs contractor-supplied fasteners, caulk, trim lumber, and anchors with itemized receipts) plus finish-matching expectations",
+            "es": "Definición explícita de suministro de materiales y herrajes (provistos por el propietario vs provistos por el técnico con comprobante) y alcance de igualación de pintura o molduras"
+          },
+          "kind": "material",
+          "importance": "core",
+          "filled_by_question": "materials_supply_plan",
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "lead_safe_dust_and_ladder_work_protection",
+          "public_text": {
+            "en": "Interior drop-cloth and floor protection, safe ladder setup for high-reach tasks (OSHA 3660), and EPA RRP lead-safe containment/cleanup whenever sanding or disturbing painted surfaces in pre-1978 homes",
+            "es": "Protección de pisos con lonas, uso seguro de escaleras en altura (OSHA 3660) y contención EPA RRP libre de plomo al lijar o intervenir pintura en viviendas anteriores a 1978"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "work_height_and_home_age",
+          "source_ids": [
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp",
+            "osha_ladders_3660"
+          ]
+        },
+        {
+          "id": "cleanup_change_orders_and_workmanship_warranty",
+          "public_text": {
+            "en": "Broom/vacuum cleanup and old-hardware/debris haul-away, written approval before adding extra punch-list items on site, and written workmanship warranty terms (16 CFR Part 701)",
+            "es": "Limpieza y retiro de desechos o herrajes viejos, aprobación escrita antes de añadir tareas extra en sitio y garantía escrita de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "punchlist_size_bucket",
+          "source_ids": [
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "punchlist_task_mix",
+          "label": {
+            "en": "Types of tasks on your list",
+            "es": "Tipos de tareas en su lista"
+          },
+          "ask": {
+            "en": "Which kinds of home repairs or mounting tasks are on your list?",
+            "es": "¿Qué tipos de reparaciones domésticas o instalaciones tiene en su lista?"
+          },
+          "why_public": {
+            "en": "Carpentry, drywall patching, exterior rot repair, and fixture mounting require different tools, anchors, and specialty skills.",
+            "es": "La carpintería, resane de tablaroca, arreglos exteriores y montaje requieren herramientas y materiales distintos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Doors trim cabinets or hardware fixes",
+                "es": "Puertas, molduras, gabinetes o chapas"
+              },
+              {
+                "en": "Drywall patches caulking or paint touch-ups",
+                "es": "Resanes de tablaroca, sellado o retoques"
+              },
+              {
+                "en": "Wall mounting shelves blinds or TVs",
+                "es": "Montaje de repisas, persianas o televisores"
+              },
+              {
+                "en": "Mixed interior and exterior punch-list",
+                "es": "Lista variada interior y exterior"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "punchlist_size_bucket",
+          "label": {
+            "en": "Size of the project list",
+            "es": "Tamaño de la lista"
+          },
+          "ask": {
+            "en": "How large is the list of repairs you want tackled in this visit?",
+            "es": "¿Qué tan extensa es la lista de reparaciones que desea atender?"
+          },
+          "why_public": {
+            "en": "Grouping small fixes into a single well-defined list lets pros plan crew time and material runs efficiently.",
+            "es": "Agrupar tareas pequeñas en una lista clara permite planificar mejor el tiempo y los materiales."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Small targeted repair task",
+                "es": "Reparación puntual pequeña"
+              },
+              {
+                "en": "Short list of related tasks",
+                "es": "Lista corta de tareas relacionadas"
+              },
+              {
+                "en": "Full day multi-room punch-list",
+                "es": "Lista completa en varias habitaciones"
+              },
+              {
+                "en": "Multi-day home refresh list",
+                "es": "Lista extensa de varios días"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 20,
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "materials_supply_plan",
+          "label": {
+            "en": "Who supplies fixtures and parts",
+            "es": "Quién provee materiales"
+          },
+          "ask": {
+            "en": "Do you already have the replacement hardware, fixtures, or matching paint on site?",
+            "es": "¿Ya cuenta en casa con los herrajes, accesorios o pintura igualada necesarios?"
+          },
+          "why_public": {
+            "en": "Clarifying who buys fixtures versus consumable fasteners avoids supply-run delays and billing surprises.",
+            "es": "Definir quién compra accesorios y consumibles evita retrasos y sorpresas en el alcance."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Homeowner has main items ready",
+                "es": "El propietario ya tiene lo principal"
+              },
+              {
+                "en": "Pro should pick up standard supplies",
+                "es": "El técnico compra materiales estándar"
+              },
+              {
+                "en": "Pro supplies all lumber and parts",
+                "es": "El técnico suministra todo el material"
+              },
+              {
+                "en": "Need material shopping list first",
+                "es": "Necesito lista de materiales primero"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "work_height_and_home_age",
+          "label": {
+            "en": "High ladder access or older home",
+            "es": "Altura o vivienda antigua"
+          },
+          "ask": {
+            "en": "Do any tasks require tall extension ladders, steep exterior access, or sanding older painted wood?",
+            "es": "¿Alguna tarea requiere escalera alta, acceso exterior elevado o lijado de pintura antigua?"
+          },
+          "why_public": {
+            "en": "High-reach safety gear and lead-safe dust controls must be planned before arrival.",
+            "es": "El equipo de seguridad en altura y el control de polvo con plomo deben planificarse antes de llegar."
+          },
+          "answer": {
+            "type": "yes_no",
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 40,
+          "source_ids": [
+            "epa_rrp_lead",
+            "osha_ladders_3660"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "permit_required_trade_and_structural_work",
+          "public_text": {
+            "en": "Load-bearing framing changes, new electrical circuits/panel work, gas-line piping, main sewer/water repiping, and HVAC refrigerant work that require dedicated trade permits",
+            "es": "Modificaciones estructurales de carga, nuevos circuitos o tableros eléctricos, líneas de gas, replomería mayor o refrigeración HVAC sujetos a permisos especializados"
+          },
+          "ask_bidder": {
+            "en": "Do any tasks on my punch-list cross local permit thresholds or require a dedicated specialty trade instead of general maintenance?",
+            "es": "¿Alguna tarea de mi lista supera los límites de mantenimiento menor o requiere permiso o especialista dedicado?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "hidden_rot_and_full_wall_repainting",
+          "public_text": {
+            "en": "Hidden framing rot behind exterior trim, full room repainting beyond patched spots, and dumping oversized furniture or construction debris unless itemized",
+            "es": "Madera estructural podrida oculta detrás de molduras, pintura completa de muros fuera del resane y retiro de muebles o escombro voluminoso, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are hardware-store supply runs, drywall texture/prime, and debris haul-away included in your written scope?",
+            "es": "¿Están incluidos en su alcance escrito la compra de insumos, textura/sellador de tablaroca y el retiro de desechos?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "epa_rrp_lead"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_rrp_lead",
+          "title": "US EPA: Lead Renovation, Repair and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745 Subpart E: Residential Property Renovation (Lead-Safe Practices)",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "osha_ladders_3660",
+          "title": "OSHA Publication 3660: Falling Off Ladders Can Kill — Safe Ladder Practices",
+          "publisher": "",
+          "url": "https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "pack_id": "hvac.repair",
       "pack_version": 2,
       "blueprint_version": "5-module",
@@ -18370,6 +19759,482 @@
           "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
           "publisher": "",
           "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "pest_control.maintenance",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "maintenance",
+      "trade": {
+        "public_slug": "pest-control"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "general_ipm_perimeter_and_crack_crevice",
+          "label": {
+            "en": "General Insect IPM (Exterior Perimeter, Eaves & Interior Crack-and-Crevice)",
+            "es": "Manejo Integrado (IPM) de insectos generales en perímetro, aleros e interiores"
+          },
+          "description": {
+            "en": "Inspection-led Integrated Pest Management combining de-webbing of eaves, exterior foundation barrier, granular/bait placement, and targeted low-odor interior crack-and-crevice gels around kitchens, baths, and utility entries per EPA label rules.",
+            "es": "Manejo Integrado de Plagas con limpieza de telarañas en aleros, barrera perimetral exterior, cebos y geles puntuales de bajo olor en grietas de cocina, baños y entradas de tubería conforme a etiquetas EPA."
+          },
+          "key_specs": [
+            "Named EPA-registered active ingredients, registration numbers, and safety re-entry times",
+            "Explicit covered-pest list and free between-visit re-treatment policy",
+            "Transparent one-time vs seasonal visit schedule and cancellation terms"
+          ],
+          "best_for": {
+            "en": "Ants, American/oriental roaches, spiders, silverfish, earwigs, and recurring seasonal insect prevention",
+            "es": "Hormigas, cucarachas, arañas y prevención estacional de insectos domésticos"
+          },
+          "source_ids": [
+            "epa_ipm_intro",
+            "epa_citizens_guide_pesticides_pdf",
+            "epa_indoor_air_paint"
+          ]
+        },
+        {
+          "id": "rodent_trapping_and_entry_exclusion",
+          "label": {
+            "en": "Rodent Knockdown Trapping, Tamper-Resistant Baiting & Entry-Point Exclusion",
+            "es": "Control de roedores con trampeo, estaciones con seguro y sellado de accesos"
+          },
+          "description": {
+            "en": "Inspecting attic, garage, crawlspace, and exterior foundation to identify runways, setting mechanical snap traps/tamper-resistant stations, and physically sealing entry gaps (>1/4 inch) with steel mesh, hardware cloth, flashing, and door sweeps.",
+            "es": "Inspección de ático, cochera y cimentación para ubicar rutas, colocación de trampas mecánicas o estaciones con seguro y sellado físico de accesos con malla de acero, lámina y guardapolvos."
+          },
+          "key_specs": [
+            "Separates temporary trapping/baiting from permanent metal-mesh exclusion sealing",
+            "Specifies follow-up trap-check/carcass-removal visits included",
+            "Pet/child-safe tamper-resistant stations and written exclusion warranty (16 CFR Part 701)"
+          ],
+          "best_for": {
+            "en": "Mice or roof/Norway rats in attics, garages, crawlspaces, and kitchens",
+            "es": "Ratones o ratas en áticos, cocheras, espacios bajo piso y cocinas"
+          },
+          "source_ids": [
+            "epa_ipm_intro",
+            "epa_citizens_guide_pesticides_pdf",
+            "ecfr_16_701_warranty"
+          ]
+        },
+        {
+          "id": "termite_bait_station_or_liquid_barrier",
+          "label": {
+            "en": "Subterranean/Drywood Termite Liquid Trench Barrier or Monitoring Bait System",
+            "es": "Barrera líquida perimetral o sistema de estaciones de cebo contra termitas"
+          },
+          "description": {
+            "en": "Diagrammed wood-destroying insect inspection, trench-and-rod non-repellent EPA-registered liquid termiticide barrier around foundation/slab penetrations OR in-ground perimeter bait/monitoring stations, with written warranty terms.",
+            "es": "Inspección con diagrama de insectos xilófagos, barrera líquida perimetral registrada ante la EPA alrededor de cimentación o estaciones enterradas de monitoreo y cebo con garantía escrita."
+          },
+          "key_specs": [
+            "Scaled foundation treatment diagram naming exact linear feet, drill/trench areas, and EPA product",
+            "Explicit warranty distinction: re-treatment-only vs re-treatment + structural damage coverage (16 CFR Part 701)",
+            "Clear annual inspection/renewal terms upfront (e.g., A.R.S. § 32-1158 written contract principles)"
+          ],
+          "best_for": {
+            "en": "Active subterranean termite mud tubes, swarmers, or proactive foundation termite protection",
+            "es": "Túneles de termita subterránea, enjambres o protección preventiva de la cimentación"
+          },
+          "source_ids": [
+            "epa_ipm_intro",
+            "cslb_contracts",
+            "az_ars_32_1158",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "helpful",
+        "video_walkthrough_prompt": {
+          "en": "Film close-ups of any insect/rodent evidence or mud tubes, then briefly show the exterior foundation perimeter, utility line gaps, and garage door bottom seal.",
+          "es": "Grabe acercamientos a cualquier indicio de insectos, roedores o túneles de lodo, y muestre brevemente el perímetro exterior de la cimentación y sellos de puertas."
+        },
+        "why_pro_needs_these": {
+          "en": "Pest technicians identify exact species (e.g., carpenter ants vs subterranean termites, German vs American roaches) and count structural exclusion gaps before quoting.",
+          "es": "Los técnicos identifican la especie exacta y los puntos físicos de entrada antes de preparar la cotización."
+        }
+      },
+      "photos": [
+        {
+          "id": "pest_or_damage_closeup",
+          "label": {
+            "en": "Pest or evidence closeup",
+            "es": "Acercamiento a plaga o indicios"
+          },
+          "ask": {
+            "en": "Take a clear photo of any insects, mud tubes, droppings, nests, or chewed wood you spotted.",
+            "es": "Tome una foto clara de insectos, túneles de lodo, excretas, nidos o madera roída que haya encontrado."
+          }
+        },
+        {
+          "id": "entry_points_or_foundation",
+          "label": {
+            "en": "Foundation or entry gaps",
+            "es": "Cimentación o huecos de entrada"
+          },
+          "ask": {
+            "en": "Photograph foundation walls, utility pipe penetrations, garage door seals, or roofline gaps where pests may enter.",
+            "es": "Fotografíe muros de cimentación, pasos de tuberías, sellos de cochera o huecos en aleros por donde puedan entrar plagas."
+          }
+        },
+        {
+          "id": "affected_room_or_yard_perimeter",
+          "label": {
+            "en": "Room or yard perimeter view",
+            "es": "Vista de habitación o perímetro"
+          },
+          "ask": {
+            "en": "Add a wider photo of the affected room, attic/crawlspace entry, or exterior foundation perimeter.",
+            "es": "Agregue una foto más amplia de la habitación afectada, acceso al ático o perímetro exterior de la casa."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "home_footprint_sqft",
+          "label": {
+            "en": "Approximate home square footage",
+            "es": "Superficie aproximada de la vivienda"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Provide your home's approximate living area square footage (standard sizing basis for general pest & bed-bug quotes).",
+            "es": "Indique los pies cuadrados aproximados de la vivienda (base estándar para cotizaciones de control de plagas)."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "foundation_perimeter_lf",
+          "label": {
+            "en": "Approximate exterior foundation perimeter (for termites)",
+            "es": "Perímetro exterior aproximado de cimentación (para termitas)"
+          },
+          "unit": "linear_ft",
+          "required_to_bid": false,
+          "how_to_measure": {
+            "en": "Pace around the outside walls of the house and attached garage (termite liquid/bait bids scale by linear feet).",
+            "es": "Mida caminando alrededor de los muros exteriores de la casa y cochera adosada (base de cotización contra termitas)."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "ipm_inspection_target_pests_and_zones",
+          "public_text": {
+            "en": "Full interior/exterior Integrated Pest Management (IPM) inspection explicitly listing every covered pest (ants, roaches, spiders, rodents, termites, bed bugs, or mosquitoes) and exact treatment zones (foundation perimeter, eaves, crawlspace, attic, or interior crack-and-crevice)",
+            "es": "Inspección completa de Manejo Integrado de Plagas (IPM) listando con exactitud cada plaga cubierta (hormigas, cucarachas, arañas, roedores, termitas, chinches o mosquitos) y zonas tratadas (perímetro, aleros, ático, sótano o interiores)"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "target_pest_category",
+          "source_ids": [
+            "epa_ipm_intro",
+            "epa_citizens_guide_pesticides_pdf"
+          ]
+        },
+        {
+          "id": "epa_registered_products_exclusion_and_reentry",
+          "public_text": {
+            "en": "Written list of EPA-registered products/active ingredients or non-chemical traps/baits, exact application method (perimeter liquid barrier, bait stations, crack-and-crevice gel, or heat), physical entry-point exclusion sealing where scoped, and household/pet re-entry wait times",
+            "es": "Lista escrita de productos registrados ante la EPA o trampas/cebos no químicos, método exacto de aplicación, sellado físico de puntos de entrada cuando se incluya y tiempos seguros de reingreso para familia y mascotas"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "pets_children_or_preferences",
+          "source_ids": [
+            "epa_ipm_intro",
+            "epa_citizens_guide_pesticides_pdf",
+            "epa_indoor_air_paint"
+          ]
+        },
+        {
+          "id": "service_schedule_retreatment_and_cancellation",
+          "public_text": {
+            "en": "Written service frequency (one-time vs recurring seasonal visits), clear between-visit re-treatment triggers for covered pests, and transparent cancellation/renewal notice terms (for example, Arizona A.R.S. § 32-1158 covers written residential contract terms above its threshold; other states differ)",
+            "es": "Frecuencia escrita de visitas (única o plan estacional recurrente), condiciones claras de retratamiento entre visitas para plagas cubiertas y términos transparentes de cancelación o renovación"
+          },
+          "kind": "document",
+          "importance": "core",
+          "filled_by_question": "service_plan_preference",
+          "source_ids": [
+            "epa_citizens_guide_pesticides_pdf",
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        },
+        {
+          "id": "treatment_log_sds_and_warranty_scope",
+          "public_text": {
+            "en": "Written treatment log listing EPA registration numbers and Safety Data Sheets upon request, plus written warranty terms clearly stating whether termite/pest coverage is re-treatment only or includes structural damage repair (16 CFR Part 701)",
+            "es": "Registro escrito de tratamiento con números de registro EPA y hojas de seguridad bajo solicitud, más garantía escrita aclarando si la cobertura de termitas/plagas es solo retratamiento o incluye reparación estructural (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "source_ids": [
+            "epa_citizens_guide_pesticides_pdf",
+            "cslb_contracts",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "target_pest_category",
+          "label": {
+            "en": "Pests you are seeing",
+            "es": "Plagas observadas"
+          },
+          "ask": {
+            "en": "Which pests or insects are you dealing with right now?",
+            "es": "¿Qué plagas o insectos está viendo actualmente?"
+          },
+          "why_public": {
+            "en": "General perimeter insects, rodents, termites, and bed bugs require totally different EPA-registered treatments and follow-up visits.",
+            "es": "Los insectos generales, roedores, termitas y chinches requieren tratamientos registrados ante la EPA y seguimientos totalmente distintos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Ants roaches spiders or general insects",
+                "es": "Hormigas, cucarachas, arañas o insectos generales"
+              },
+              {
+                "en": "Mice rats or attic rodents",
+                "es": "Ratones, ratas o roedores en ático"
+              },
+              {
+                "en": "Termites carpenter ants or wood borers",
+                "es": "Termitas, hormigas carpinteras o xilófagos"
+              },
+              {
+                "en": "Bed bugs fleas ticks or yard mosquitoes",
+                "es": "Chinches, pulgas, garrapatas o mosquitos"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "epa_ipm_intro"
+          ]
+        },
+        {
+          "id": "infestation_locations",
+          "label": {
+            "en": "Where activity appears",
+            "es": "Dónde aparece la actividad"
+          },
+          "ask": {
+            "en": "Where inside or outside the home are you seeing pest activity?",
+            "es": "¿En qué áreas dentro o fuera de la vivienda observa actividad de plagas?"
+          },
+          "why_public": {
+            "en": "Kitchen interiors, attics or crawlspaces, and exterior foundations call for targeted baits and exclusion rather than broad spraying.",
+            "es": "Las cocinas, áticos o espacios bajo piso y cimientos exteriores requieren cebos puntuales y sellado en vez de fumigación genérica."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Kitchen bathrooms or living rooms",
+                "es": "Cocina, baños o salas"
+              },
+              {
+                "en": "Attic basement garage or crawlspace",
+                "es": "Ático, sótano, cochera o espacio bajo piso"
+              },
+              {
+                "en": "Exterior foundation eaves or yard",
+                "es": "Cimentación exterior, aleros o patio"
+              },
+              {
+                "en": "Both inside and outside the home",
+                "es": "Tanto adentro como afuera de la casa"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_ipm_intro",
+            "epa_indoor_air_paint"
+          ]
+        },
+        {
+          "id": "service_plan_preference",
+          "label": {
+            "en": "Visit schedule preference",
+            "es": "Preferencia de calendario"
+          },
+          "ask": {
+            "en": "Are you looking for an isolated treatment visit or ongoing seasonal prevention?",
+            "es": "¿Busca un servicio puntual único o un plan preventivo estacional recurrente?"
+          },
+          "why_public": {
+            "en": "Clarifying visit frequency upfront ensures every bidder proposes the same service structure and cancellation terms.",
+            "es": "Definir la frecuencia desde el inicio asegura que todos coticen la misma estructura de servicio y términos de cancelación."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Standalone targeted treatment",
+                "es": "Tratamiento puntual único"
+              },
+              {
+                "en": "Ongoing seasonal prevention plan",
+                "es": "Plan preventivo estacional recurrente"
+              },
+              {
+                "en": "Inspection for termites or home sale",
+                "es": "Inspección de termitas o compraventa"
+              },
+              {
+                "en": "Open to advice",
+                "es": "Abierto a recomendación"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 30,
+          "source_ids": [
+            "epa_citizens_guide_pesticides_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "pets_children_or_preferences",
+          "label": {
+            "en": "Household safety preferences",
+            "es": "Preferencias de seguridad del hogar"
+          },
+          "ask": {
+            "en": "Do you have indoor pets, young children, gardens, or a preference for low-odor bait options?",
+            "es": "¿Tiene mascotas en casa, niños pequeños, huertos o preferencia por cebos sin olor?"
+          },
+          "why_public": {
+            "en": "Knowing household sensitivities guides tamper-resistant bait stations, targeted crack-and-crevice gels, and clear re-entry timing.",
+            "es": "Conocer estas necesidades define estaciones de cebo con seguro, geles puntuales y tiempos claros de reingreso."
+          },
+          "answer": {
+            "type": "yes_no",
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "epa_citizens_guide_pesticides_pdf",
+            "epa_indoor_air_paint"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "nuisance_wildlife_and_structural_timber_repair",
+          "public_text": {
+            "en": "Large wildlife trapping/relocation (raccoons, squirrels, bats), structural termite-damaged framing carpentry, and soiled attic insulation replacement unless itemized",
+            "es": "Captura de fauna mayor (mapaches, ardillas, murciélagos), carpintería estructural por daño de termitas y cambio de aislamiento contaminado en ático, salvo desglose"
+          },
+          "ask_bidder": {
+            "en": "Are physical rodent entry-point sealing and free between-visit re-treatments included, and is structural wood repair excluded?",
+            "es": "¿El sellado físico de entradas de roedores y los retratamientos entre visitas están incluidos, y queda excluida la reparación estructural de madera?"
+          },
+          "source_ids": [
+            "epa_ipm_intro",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "bed_bug_prep_and_specialized_termite_add_ons",
+          "public_text": {
+            "en": "Separate specialty scopes such as bed-bug heat treatment, tent fumigation, mosquito yard misting, or whole-house laundry prep unless explicitly listed in the covered pest schedule",
+            "es": "Servicios especiales como tratamiento térmico de chinches, fumigación con carpa o nebulización contra mosquitos, salvo inclusión expresa en la lista de plagas cubiertas"
+          },
+          "ask_bidder": {
+            "en": "Which exact pests are excluded from a standard quarterly plan (such as termites, bed bugs, rodents, or German roaches)?",
+            "es": "¿Qué plagas exactas quedan excluidas del plan estándar (como termitas, chinches, roedores o cucaracha alemana)?"
+          },
+          "source_ids": [
+            "epa_citizens_guide_pesticides_pdf",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "auto_renewal_and_early_cancellation_traps",
+          "public_text": {
+            "en": "Minimum contract durations, early-cancellation terms, or annual termite bond renewal fees must be stated plainly upfront rather than hidden in fine print",
+            "es": "Cualquier plazo mínimo de contrato, penalización por cancelación anticipada o renovación anual debe declararse con claridad antes de firmar"
+          },
+          "ask_bidder": {
+            "en": "Is there a minimum contract term or cancellation notice window on recurring service plans?",
+            "es": "¿Existe un plazo mínimo de permanencia o aviso previo de cancelación en los planes recurrentes?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "az_ars_32_1158"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "epa_ipm_intro",
+          "title": "US EPA: Introduction to Integrated Pest Management (IPM)",
+          "publisher": "",
+          "url": "https://www.epa.gov/ipm/introduction-integrated-pest-management",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_citizens_guide_pesticides_pdf",
+          "title": "US EPA: Citizen's Guide to Pest Control and Pesticide Safety (EPA 735-K-15-001 PDF)",
+          "publisher": "",
+          "url": "https://www.epa.gov/sites/default/files/2017-08/documents/citizens_guide_to_pest_control_and_pesticide_safety.pdf",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_indoor_air_paint",
+          "title": "US EPA: Protect Indoor Air Quality in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/protect-indoor-air-quality-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "az_ars_32_1158",
+          "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
+          "publisher": "",
+          "url": "https://www.azleg.gov/ars/32/01158.htm",
           "checked_on": "2026-12-27"
         },
         {
@@ -24686,6 +26551,515 @@
           "title": "Arizona Revised Statutes Section 32-1158: Residential Contract Elements (Arizona Example)",
           "publisher": "",
           "url": "https://www.azleg.gov/ars/32/01158.htm",
+          "checked_on": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "pack_id": "water_damage_restoration.repair",
+      "pack_version": 1,
+      "blueprint_version": "5-module",
+      "job_mode": "repair",
+      "trade": {
+        "public_slug": "water-damage-restoration"
+      },
+      "reviewed_on": "2026-12-28",
+      "license": "CC-BY-4.0",
+      "material_system_variants": [
+        {
+          "id": "clean_water_extraction_and_inplace_drying",
+          "label": {
+            "en": "Clean Supply Water Extraction & Structural In-Place Drying (Category 1)",
+            "es": "Extracción de agua limpia y secado estructural en sitio (Categoría 1)"
+          },
+          "description": {
+            "en": "Truck-mount or portable water extraction, lifting wet carpet/removing saturated pad as needed, targeted baseboard/wall-cavity airflow, commercial LGR dehumidification, and daily pin/pinless moisture logs within 24-48 hours.",
+            "es": "Extracción de agua, retiro de bajalfombra saturada, secado dirigido de muros y pisos con sopladores y deshumidificadores comerciales y registro diario de humedad dentro de 24 a 48 horas."
+          },
+          "key_specs": [
+            "Baseline & daily moisture-meter readings comparing wet zones against unaffected dry-standard wood/drywall",
+            "Itemized air-mover and LGR dehumidifier count plus electrical circuit load check",
+            "Documented photo log suitable for homeowner records"
+          ],
+          "best_for": {
+            "en": "Recent clean supply-line, toilet-tank, or water-heater leaks caught quickly",
+            "es": "Fugas recientes de tubería limpia o calentador atendidas a tiempo"
+          },
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "gray_water_controlled_floodcut_and_dryout",
+          "label": {
+            "en": "Appliance/Roof Water Controlled Tear-Out & Structural Drying (Category 2)",
+            "es": "Retiro controlado y secado estructural por agua gris de techo o electrodomésticos"
+          },
+          "description": {
+            "en": "Containment setup, controlled removal of saturated porous drywall/insulation/pad, antimicrobial cleaning of exposed framing/subfloor, and monitored structural drying before rebuild.",
+            "es": "Instalación de contención, retiro controlado de tablaroca, aislamiento o bajalfombra saturados, limpieza antimicrobiana de estructura expuesta y secado monitoreado."
+          },
+          "key_specs": [
+            "Specifies exact drywall flood-cut height and bagged debris haul-away",
+            "Applies EPA RRP lead-safe dust controls on pre-1978 painted drywall/plaster",
+            "Clear separation between mitigation completion and permanent rebuild contract"
+          ],
+          "best_for": {
+            "en": "Dishwasher/washing-machine discharge leaks, roof intrusions, or multi-day damp walls",
+            "es": "Fugas de lavavajillas, lavadora, goteras de techo o humedad de varios días"
+          },
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "black_water_sewage_or_flood_sanitization",
+          "label": {
+            "en": "Sewage Backup or Outdoor Floodwater Tear-Out & Sanitization (Category 3)",
+            "es": "Retiro y sanitización por aguas negras o inundación exterior (Categoría 3)"
+          },
+          "description": {
+            "en": "Full isolation containment, removal and lawful disposal of all porous materials contacted by contaminated water (carpet, pad, drywall, insulation), HEPA scrubbing, thorough sanitization of structural framing/concrete, and confirmed structural drying.",
+            "es": "Contención total, retiro y disposición adecuada de materiales porosos contaminados, filtración HEPA, sanitización de estructura y concreto, y secado verificado."
+          },
+          "key_specs": [
+            "Follows FEMA/EPA flood safety protocols: discards unsalvageable porous materials rather than drying in place",
+            "Includes HEPA air scrubbing, negative-air containment, and documented dry-standard sign-off",
+            "Written change-order approval before expanding tear-out into adjacent rooms"
+          ],
+          "best_for": {
+            "en": "Sewer backups, groundwater intrusion, or stormwater flooding",
+            "es": "Retornos de drenaje sanitario o inundaciones por lluvia"
+          },
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_mold_cleanup_home",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "media_guidance": {
+        "media_mode": "essential",
+        "video_walkthrough_prompt": {
+          "en": "Walk slowly from the leak origin through every wet room, panning along baseboards, ceilings below upper-floor leaks, and the nearest electrical panel.",
+          "es": "Recorra lentamente desde el origen de la fuga por cada habitación mojada enfocando zoclos, techos inferiores y acceso a tableros."
+        },
+        "why_pro_needs_these": {
+          "en": "Restoration estimators count wet rooms, affected finishes, and containment boundaries to size dehumidifiers, air movers, and tear-out crew hours accurately.",
+          "es": "Los especialistas cuentan habitaciones mojadas, acabados y zonas de contención para dimensionar equipos de secado y retiro."
+        }
+      },
+      "photos": [
+        {
+          "id": "leak_source_and_shutoff",
+          "label": {
+            "en": "Water origin area",
+            "es": "Zona de origen del agua"
+          },
+          "ask": {
+            "en": "Photograph where the water entered (under sink, water heater closet, ceiling stain, or basement wall).",
+            "es": "Fotografíe el punto de origen del agua (bajo fregadero, calentador, mancha en techo o muro de sótano)."
+          }
+        },
+        {
+          "id": "wide_affected_rooms",
+          "label": {
+            "en": "Wide view of wet rooms",
+            "es": "Vista amplia de áreas mojadas"
+          },
+          "ask": {
+            "en": "Take a wide photo of each affected room showing flooring, baseboards, lower walls, and nearby furniture.",
+            "es": "Tome una foto amplia de cada habitación afectada mostrando pisos, zoclos, muros bajos y muebles cercanos."
+          }
+        },
+        {
+          "id": "material_damage_closeup",
+          "label": {
+            "en": "Close-up of wet finishes",
+            "es": "Acercamiento a acabados mojados"
+          },
+          "ask": {
+            "en": "Add a close-up of cupped wood, swollen baseboards, sagging drywall, or standing water depth.",
+            "es": "Agregue un acercamiento de madera arqueada, zoclos hinchados, tablaroca vencida o nivel del agua."
+          }
+        }
+      ],
+      "site_measurements": [
+        {
+          "id": "affected_floor_area_sqft",
+          "label": {
+            "en": "Approximate wet floor area",
+            "es": "Superficie aproximada de piso mojado"
+          },
+          "unit": "sq_ft",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Estimate the combined length times width of all wet rooms or basement areas.",
+            "es": "Estime el largo por ancho combinado de todas las habitaciones o áreas mojadas."
+          },
+          "dream_studio_unknown_ok": true
+        },
+        {
+          "id": "affected_room_count",
+          "label": {
+            "en": "Number of rooms or levels affected",
+            "es": "Cantidad de habitaciones o niveles afectados"
+          },
+          "unit": "count",
+          "required_to_bid": true,
+          "how_to_measure": {
+            "en": "Count every room, hallway, closet, or lower-level ceiling showing moisture.",
+            "es": "Cuente cada habitación, pasillo, clóset o techo inferior con señales de humedad."
+          },
+          "dream_studio_unknown_ok": true
+        }
+      ],
+      "scope_items": [
+        {
+          "id": "water_category_extraction_and_moisture_map",
+          "public_text": {
+            "en": "On-site moisture mapping (thermal camera plus pin/pinless meter readings across walls, subfloor, and framing), water-source category classification (clean supply vs gray appliance/roof vs black sewage/flood), and standing-water extraction",
+            "es": "Mapeo de humedad en sitio (cámara térmica y medidores en muros, subpisos y estructura), clasificación del tipo de agua (limpia, gris o contaminada) y extracción del agua acumulada"
+          },
+          "kind": "testing",
+          "importance": "core",
+          "filled_by_question": "water_source_type",
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "controlled_tearout_and_lead_dust_control",
+          "public_text": {
+            "en": "Controlled removal and bagged haul-away of unsalvageable wet carpet pad, baseboards, insulation, or flood-cut drywall, with plastic containment and EPA RRP lead-safe dust controls when disturbing painted surfaces in pre-1978 homes",
+            "es": "Retiro controlado y embolsado de bajalfombra, zoclos, aislamiento o tablaroca saturada irrecuperable, con contención plástica y prácticas EPA RRP libres de plomo en viviendas anteriores a 1978"
+          },
+          "kind": "protection",
+          "importance": "core",
+          "filled_by_question": "affected_materials_scope",
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_rrp_lead",
+            "ecfr_40_745_rrp"
+          ]
+        },
+        {
+          "id": "structural_drying_equipment_and_daily_logs",
+          "public_text": {
+            "en": "Itemized structural drying plan naming commercial air-mover and LGR dehumidifier count, expected drying window, daily moisture-meter psychrometric logs, and dry-standard completion sign-off",
+            "es": "Plan desglosado de secado estructural especificando cantidad de sopladores y deshumidificadores industriales, plazo estimado, bitácora diaria de humedad y comprobación final de secado"
+          },
+          "kind": "work",
+          "importance": "core",
+          "filled_by_question": "water_age_and_standing",
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_mold_brief_guide",
+            "epa_mold_cleanup_home"
+          ]
+        },
+        {
+          "id": "mitigation_vs_rebuild_boundary_and_warranty",
+          "public_text": {
+            "en": "Written boundary separating emergency mitigation/drying from permanent rebuild (plumbing repair, drywall hang/finish, flooring, cabinets, and painting), written change orders before extra tear-out (for example, Maine 10 M.R.S. § 1487 covers written home construction contract elements above its threshold; other states differ), and written workmanship warranty (16 CFR Part 701)",
+            "es": "Límite escrito que separa la mitigación y secado de la reconstrucción permanente (plomería, tablaroca, pisos, gabinetes y pintura), órdenes de cambio por escrito y garantía de mano de obra (16 CFR Parte 701)"
+          },
+          "kind": "warranty",
+          "importance": "core",
+          "filled_by_question": "mitigation_or_rebuild_goal",
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487",
+            "ecfr_16_701_warranty"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "water_source_type",
+          "label": {
+            "en": "Source of the water",
+            "es": "Origen del agua"
+          },
+          "ask": {
+            "en": "Where did the water come from, and has the active leak been shut off?",
+            "es": "¿De dónde provino el agua y ya se cerró la fuga activa?"
+          },
+          "why_public": {
+            "en": "Clean supply leaks, appliance or roof water, and sewage or outdoor floodwater require completely different sanitizing and tear-out protocols.",
+            "es": "Las fugas limpias, el agua de electrodomésticos o techos y las aguas negras o inundaciones requieren protocolos muy distintos."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Clean supply pipe or water heater leak",
+                "es": "Tubería de agua limpia o calentador"
+              },
+              {
+                "en": "Appliance overflow roof leak or AC drain",
+                "es": "Electrodoméstico, techo o drenaje de AC"
+              },
+              {
+                "en": "Sewage backup or outdoor stormwater flood",
+                "es": "Drenaje sanitario o inundación exterior"
+              },
+              {
+                "en": "Unknown source or still actively leaking",
+                "es": "Origen desconocido o fuga aún activa"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 10,
+          "source_ids": [
+            "ready_gov_floods",
+            "epa_mold_brief_guide"
+          ]
+        },
+        {
+          "id": "water_age_and_standing",
+          "label": {
+            "en": "How long materials stayed wet",
+            "es": "Tiempo con humedad"
+          },
+          "ask": {
+            "en": "Is there standing water right now, and roughly how long have the surfaces been wet?",
+            "es": "¿Hay agua estancada ahora y aproximadamente cuánto tiempo lleva mojada el área?"
+          },
+          "why_public": {
+            "en": "Rapid drying helps save structural framing, while prolonged saturation changes tear-out and antimicrobial needs.",
+            "es": "El secado rápido ayuda a rescatar la estructura, mientras la humedad prolongada cambia el alcance de retiro y limpieza."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Happened today with standing water",
+                "es": "Ocurrió hoy con agua estancada"
+              },
+              {
+                "en": "Happened today damp surfaces only",
+                "es": "Ocurrió hoy solo superficies húmedas"
+              },
+              {
+                "en": "Wet for several days or musty odor",
+                "es": "Mojado por varios días u olor a humedad"
+              },
+              {
+                "en": "Older hidden leak just discovered",
+                "es": "Fuga oculta antigua recién detectada"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 20,
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "epa_mold_cleanup_home"
+          ]
+        },
+        {
+          "id": "affected_materials_scope",
+          "label": {
+            "en": "Wet rooms and finishes",
+            "es": "Áreas y acabados mojados"
+          },
+          "ask": {
+            "en": "Which finishes got wet across the affected rooms?",
+            "es": "¿Qué acabados se mojaron en las habitaciones afectadas?"
+          },
+          "why_public": {
+            "en": "Carpet pad, laminate, wet drywall, and soaked cabinets dry very differently from concrete slabs or tile.",
+            "es": "Las alfombras, laminados, tablaroca y gabinetes requieren manejo distinto al concreto o loseta."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Carpet pad and baseboards",
+                "es": "Alfombra, bajalfombra y zoclos"
+              },
+              {
+                "en": "Hardwood laminate or vinyl flooring",
+                "es": "Madera, laminado o vinilo"
+              },
+              {
+                "en": "Drywall ceilings cabinets or insulation",
+                "es": "Tablaroca, techos, gabinetes o aislamiento"
+              },
+              {
+                "en": "Basement slab crawlspace or garage",
+                "es": "Losa de sótano, espacio bajo piso o cochera"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": true,
+          "order": 30,
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_rrp_lead"
+          ]
+        },
+        {
+          "id": "mitigation_or_rebuild_goal",
+          "label": {
+            "en": "Mitigation only or full rebuild",
+            "es": "Solo secado o reconstrucción"
+          },
+          "ask": {
+            "en": "Do you need emergency drying and tear-out only, or full put-back repairs afterward too?",
+            "es": "¿Necesita solo secado y retiro de emergencia o también la reconstrucción posterior?"
+          },
+          "why_public": {
+            "en": "Separating dry-out from finish reconstruction keeps every bid apples-to-apples.",
+            "es": "Separar el secado de la reconstrucción permite comparar cotizaciones en igualdad de condiciones."
+          },
+          "answer": {
+            "type": "choice",
+            "options": [
+              {
+                "en": "Water extraction and structural drying only",
+                "es": "Solo extracción y secado estructural"
+              },
+              {
+                "en": "Drying plus controlled wet material tear-out",
+                "es": "Secado más retiro controlado de material mojado"
+              },
+              {
+                "en": "Full drying plus drywall flooring rebuild",
+                "es": "Secado completo más reconstrucción de acabados"
+              },
+              {
+                "en": "Moisture inspection and scope report first",
+                "es": "Inspección de humedad e informe inicial"
+              }
+            ],
+            "unsure_ok": true
+          },
+          "priority": "changes_scope",
+          "photo_can_answer": false,
+          "order": 40,
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "id": "plumbing_roof_source_repair_and_rebuild",
+          "public_text": {
+            "en": "Fixing the underlying pipe/roof leak, permanent drywall hanging/texturing/painting, new flooring/cabinetry installation, and furniture pack-out storage unless itemized separately",
+            "es": "Reparación de la fuga de plomería o techo, instalación nueva de tablaroca, pintura, pisos o gabinetes y almacenaje de muebles, salvo desglose separado"
+          },
+          "ask_bidder": {
+            "en": "Does this bid cover extraction, tear-out, and drying logs only, or is finish reconstruction priced in a separate itemized section?",
+            "es": "¿Esta cotización cubre solo extracción, retiro y bitácoras de secado, o la reconstrucción de acabados viene desglosada aparte?"
+          },
+          "source_ids": [
+            "cslb_contracts",
+            "me_stat_10_1487"
+          ]
+        },
+        {
+          "id": "mold_remediation_and_asbestos_lead_testing",
+          "public_text": {
+            "en": "Formal mold remediation under negative-air containment or third-party lab testing for asbestos/lead if discovered during demolition",
+            "es": "Remediación formal de moho con presión negativa o pruebas de laboratorio de asbesto/plomo si aparecen al abrir muros"
+          },
+          "ask_bidder": {
+            "en": "How will hidden wet cavities or suspected mold discovered behind cabinets be documented and authorized in writing before extra work starts?",
+            "es": "¿Cómo se documentarán y aprobarán por escrito cavidades húmedas ocultas o moho encontrado detrás de gabinetes antes de ampliar el trabajo?"
+          },
+          "source_ids": [
+            "epa_mold_cleanup_home",
+            "epa_rrp_lead",
+            "cslb_contracts"
+          ]
+        },
+        {
+          "id": "open_ended_equipment_rental_days",
+          "public_text": {
+            "en": "Unspecified equipment duration or unverified extra drying days without daily moisture-meter logs proving materials have not yet reached dry standard",
+            "es": "Días adicionales de equipo sin especificar ni respaldo de lecturas diarias con medidor de humedad que demuestren falta de secado"
+          },
+          "ask_bidder": {
+            "en": "Will you share daily moisture-meter logs and confirm the exact equipment count and target dry standard upfront?",
+            "es": "¿Compartirá registros diarios de humedad y confirmará desde el inicio la cantidad de equipos y el estándar objetivo de secado?"
+          },
+          "source_ids": [
+            "epa_mold_brief_guide",
+            "cslb_contracts"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "ready_gov_floods",
+          "title": "FEMA Ready.gov: Floods — Safety, Cleanup & Post-Flood Drying",
+          "publisher": "",
+          "url": "https://www.ready.gov/floods",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_brief_guide",
+          "title": "US EPA: A Brief Guide to Mold, Moisture, and Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_mold_cleanup_home",
+          "title": "US EPA: Mold Cleanup in Your Home",
+          "publisher": "",
+          "url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+          "checked_on": "2026-12-28"
+        },
+        {
+          "id": "epa_rrp_lead",
+          "title": "US EPA: Lead Renovation, Repair and Painting (RRP) Program",
+          "publisher": "",
+          "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_40_745_rrp",
+          "title": "40 CFR Part 745 Subpart E: Residential Property Renovation (Lead-Safe Practices)",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-R/part-745",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "cslb_contracts",
+          "title": "California Contractors State License Board (CSLB): Contracts and Binding Agreements Guide",
+          "publisher": "",
+          "url": "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Contracts_And_Binding_Agreements.aspx",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "me_stat_10_1487",
+          "title": "Maine Revised Statutes Title 10 Section 1487: Home Construction Contracts (Maine Example)",
+          "publisher": "",
+          "url": "https://legislature.maine.gov/statutes/10/title10sec1487.html",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "id": "ecfr_16_701_warranty",
+          "title": "16 CFR Part 701: Disclosure of Written Consumer Product Warranty Terms and Conditions",
+          "publisher": "",
+          "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-701",
           "checked_on": "2026-12-27"
         }
       ]

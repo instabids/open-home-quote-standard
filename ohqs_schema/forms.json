@@ -1,6 +1,159 @@
 [
   {
     "schema_version": "1.0",
+    "pack_id": "appliance.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "appliance-repair"
+    },
+    "questions": [
+      {
+        "id": "appliance_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Appliance needing repair",
+          "es": "Electrodoméstico a reparar"
+        },
+        "ask": {
+          "en": "Which household appliance is having a problem?",
+          "es": "¿Qué electrodoméstico del hogar presenta la falla?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Refrigerator freezer or ice maker",
+              "es": "Refrigerador, congelador o fábrica de hielo"
+            },
+            {
+              "en": "Washing machine or clothes dryer",
+              "es": "Lavadora o secadora de ropa"
+            },
+            {
+              "en": "Dishwasher or garbage disposal",
+              "es": "Lavavajillas o triturador"
+            },
+            {
+              "en": "Oven range cooktop or built-in microwave",
+              "es": "Horno, estufa, parrilla o microondas empotrado"
+            }
+          ]
+        }
+      },
+      {
+        "id": "appliance_symptom",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Main symptom or error code",
+          "es": "Síntoma principal o código"
+        },
+        "ask": {
+          "en": "What is the appliance doing (or failing to do), and is any error code showing?",
+          "es": "¿Qué falla presenta el equipo y muestra algún código de error en pantalla?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Not cooling or not heating properly",
+              "es": "No enfría o no calienta bien"
+            },
+            {
+              "en": "Leaking water or failing to drain",
+              "es": "Tiene fuga de agua o no desagua"
+            },
+            {
+              "en": "Will not start power or error code",
+              "es": "No enciende o marca código de error"
+            },
+            {
+              "en": "Loud noise vibration or door seal issue",
+              "es": "Ruido fuerte, vibración o sello de puerta"
+            }
+          ]
+        }
+      },
+      {
+        "id": "appliance_access_builtin",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Freestanding or built-in access",
+          "es": "Instalación libre o empotrada"
+        },
+        "ask": {
+          "en": "Is the unit freestanding and easy to slide out, or built-in/stacked in tight cabinetry?",
+          "es": "¿El equipo es independiente y fácil de mover, o está empotrado o apilado en muebles?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Freestanding with clear floor access",
+              "es": "Independiente con acceso despejado"
+            },
+            {
+              "en": "Under-counter or built-in cabinet unit",
+              "es": "Bajo cubierta o empotrado en gabinete"
+            },
+            {
+              "en": "Stacked washer-dryer or tight closet",
+              "es": "Lavadora y secadora apiladas o clóset angosto"
+            },
+            {
+              "en": "Panel-ready luxury built-in unit",
+              "es": "Equipo empotrado de lujo con panel"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fuel_or_power_type",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Electric or gas hookup",
+          "es": "Conexión eléctrica o gas"
+        },
+        "ask": {
+          "en": "If this is a dryer, oven, or cooktop, does it run on electricity or natural/propane gas?",
+          "es": "Si se trata de secadora, horno o estufa, ¿funciona con electricidad o con gas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Electric appliance",
+              "es": "Electrodoméstico eléctrico"
+            },
+            {
+              "en": "Natural gas or propane appliance",
+              "es": "Equipo de gas natural o propano"
+            },
+            {
+              "en": "Dual-fuel gas cooktop electric oven",
+              "es": "Mixto parrilla de gas y horno eléctrico"
+            },
+            {
+              "en": "Not applicable or unsure",
+              "es": "No aplica o no estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "artificial_turf.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -1227,6 +1380,159 @@
             {
               "en": "Open to contractor recommendation",
               "es": "Abierto a recomendación del contratista"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "countertop.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "countertop-installer"
+    },
+    "questions": [
+      {
+        "id": "countertop_material_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Countertop material",
+          "es": "Material de la cubierta"
+        },
+        "ask": {
+          "en": "Which countertop surface material are you planning to install?",
+          "es": "¿Qué material de cubierta planea instalar?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Engineered quartz slab",
+              "es": "Placa de cuarzo ingenierizado"
+            },
+            {
+              "en": "Natural granite quartzite or marble",
+              "es": "Granito, cuarcita o mármol natural"
+            },
+            {
+              "en": "Solid surface or laminate",
+              "es": "Superficie sólida o laminado"
+            },
+            {
+              "en": "Butcher block wood or porcelain slab",
+              "es": "Madera butcher block o porcelánico"
+            }
+          ]
+        }
+      },
+      {
+        "id": "countertop_room_layout",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Room and cabinet layout",
+          "es": "Espacio y distribución"
+        },
+        "ask": {
+          "en": "Which room is getting new countertops, and does it include a large island or seating overhang?",
+          "es": "¿En qué espacio se instalarán las cubiertas e incluye isla o barra con volado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Kitchen perimeter counters only",
+              "es": "Solo perímetro de cocina"
+            },
+            {
+              "en": "Kitchen perimeter plus island or peninsula",
+              "es": "Perímetro de cocina más isla o península"
+            },
+            {
+              "en": "Bathroom vanity top or double vanity",
+              "es": "Cubierta de baño sencilla o doble"
+            },
+            {
+              "en": "Laundry room wet bar or outdoor kitchen",
+              "es": "Lavandería, bar o cocina exterior"
+            }
+          ]
+        }
+      },
+      {
+        "id": "cutouts_and_backsplash_scope",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Sink cutouts and backsplash",
+          "es": "Cortes de tarja y salpicadero"
+        },
+        "ask": {
+          "en": "Are you keeping your existing backsplash or adding matching slab backsplash along with sink and cooktop cutouts?",
+          "es": "¿Conservará su salpicadero actual o agregará salpicadero de la misma placa junto con cortes de tarja y parrilla?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Counters and cutouts keep existing tile backsplash",
+              "es": "Cubiertas y cortes conservando azulejo actual"
+            },
+            {
+              "en": "Counters plus matching short curb splash",
+              "es": "Cubiertas más zoclo corto del mismo material"
+            },
+            {
+              "en": "Counters plus full height matching slab splash",
+              "es": "Cubiertas más salpicadero completo de placa"
+            },
+            {
+              "en": "Counters only tile backsplash done separately",
+              "es": "Solo cubiertas el azulejo se instalará aparte"
+            }
+          ]
+        }
+      },
+      {
+        "id": "demo_and_plumbing_need",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Old counter removal and plumbing",
+          "es": "Retiro de cubierta y plomería"
+        },
+        "ask": {
+          "en": "Do you need the installer to tear out the old countertops and handle sink/faucet disconnect and reconnect?",
+          "es": "¿Necesita que el instalador retire las cubiertas viejas y realice la desconexión y reconexión de tarja y llave?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "New empty cabinets ready for templating",
+              "es": "Gabinetes nuevos vacíos listos para plantillar"
+            },
+            {
+              "en": "Remove old counters homeowner handles plumbing",
+              "es": "Retirar cubiertas viejas plomería por mi cuenta"
+            },
+            {
+              "en": "Full removal plus sink plumbing reconnect",
+              "es": "Retiro completo más reconexión de tarja"
+            },
+            {
+              "en": "Unsure please itemize options",
+              "es": "No estoy seguro desglosar opciones"
             }
           ]
         }
@@ -3661,6 +3967,141 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "handyman.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "handyman"
+    },
+    "questions": [
+      {
+        "id": "punchlist_task_mix",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Types of tasks on your list",
+          "es": "Tipos de tareas en su lista"
+        },
+        "ask": {
+          "en": "Which kinds of home repairs or mounting tasks are on your list?",
+          "es": "¿Qué tipos de reparaciones domésticas o instalaciones tiene en su lista?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Doors trim cabinets or hardware fixes",
+              "es": "Puertas, molduras, gabinetes o chapas"
+            },
+            {
+              "en": "Drywall patches caulking or paint touch-ups",
+              "es": "Resanes de tablaroca, sellado o retoques"
+            },
+            {
+              "en": "Wall mounting shelves blinds or TVs",
+              "es": "Montaje de repisas, persianas o televisores"
+            },
+            {
+              "en": "Mixed interior and exterior punch-list",
+              "es": "Lista variada interior y exterior"
+            }
+          ]
+        }
+      },
+      {
+        "id": "punchlist_size_bucket",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Size of the project list",
+          "es": "Tamaño de la lista"
+        },
+        "ask": {
+          "en": "How large is the list of repairs you want tackled in this visit?",
+          "es": "¿Qué tan extensa es la lista de reparaciones que desea atender?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Small targeted repair task",
+              "es": "Reparación puntual pequeña"
+            },
+            {
+              "en": "Short list of related tasks",
+              "es": "Lista corta de tareas relacionadas"
+            },
+            {
+              "en": "Full day multi-room punch-list",
+              "es": "Lista completa en varias habitaciones"
+            },
+            {
+              "en": "Multi-day home refresh list",
+              "es": "Lista extensa de varios días"
+            }
+          ]
+        }
+      },
+      {
+        "id": "materials_supply_plan",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Who supplies fixtures and parts",
+          "es": "Quién provee materiales"
+        },
+        "ask": {
+          "en": "Do you already have the replacement hardware, fixtures, or matching paint on site?",
+          "es": "¿Ya cuenta en casa con los herrajes, accesorios o pintura igualada necesarios?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Homeowner has main items ready",
+              "es": "El propietario ya tiene lo principal"
+            },
+            {
+              "en": "Pro should pick up standard supplies",
+              "es": "El técnico compra materiales estándar"
+            },
+            {
+              "en": "Pro supplies all lumber and parts",
+              "es": "El técnico suministra todo el material"
+            },
+            {
+              "en": "Need material shopping list first",
+              "es": "Necesito lista de materiales primero"
+            }
+          ]
+        }
+      },
+      {
+        "id": "work_height_and_home_age",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "High ladder access or older home",
+          "es": "Altura o vivienda antigua"
+        },
+        "ask": {
+          "en": "Do any tasks require tall extension ladders, steep exterior access, or sanding older painted wood?",
+          "es": "¿Alguna tarea requiere escalera alta, acceso exterior elevado o lijado de pintura antigua?"
+        },
+        "answer": {
+          "type": "yes_no",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "hvac.repair",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -5195,6 +5636,141 @@
               "es": "No estoy seguro"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "pest_control.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "pest-control"
+    },
+    "questions": [
+      {
+        "id": "target_pest_category",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Pests you are seeing",
+          "es": "Plagas observadas"
+        },
+        "ask": {
+          "en": "Which pests or insects are you dealing with right now?",
+          "es": "¿Qué plagas o insectos está viendo actualmente?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Ants roaches spiders or general insects",
+              "es": "Hormigas, cucarachas, arañas o insectos generales"
+            },
+            {
+              "en": "Mice rats or attic rodents",
+              "es": "Ratones, ratas o roedores en ático"
+            },
+            {
+              "en": "Termites carpenter ants or wood borers",
+              "es": "Termitas, hormigas carpinteras o xilófagos"
+            },
+            {
+              "en": "Bed bugs fleas ticks or yard mosquitoes",
+              "es": "Chinches, pulgas, garrapatas o mosquitos"
+            }
+          ]
+        }
+      },
+      {
+        "id": "infestation_locations",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where activity appears",
+          "es": "Dónde aparece la actividad"
+        },
+        "ask": {
+          "en": "Where inside or outside the home are you seeing pest activity?",
+          "es": "¿En qué áreas dentro o fuera de la vivienda observa actividad de plagas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Kitchen bathrooms or living rooms",
+              "es": "Cocina, baños o salas"
+            },
+            {
+              "en": "Attic basement garage or crawlspace",
+              "es": "Ático, sótano, cochera o espacio bajo piso"
+            },
+            {
+              "en": "Exterior foundation eaves or yard",
+              "es": "Cimentación exterior, aleros o patio"
+            },
+            {
+              "en": "Both inside and outside the home",
+              "es": "Tanto adentro como afuera de la casa"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service_plan_preference",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Visit schedule preference",
+          "es": "Preferencia de calendario"
+        },
+        "ask": {
+          "en": "Are you looking for an isolated treatment visit or ongoing seasonal prevention?",
+          "es": "¿Busca un servicio puntual único o un plan preventivo estacional recurrente?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standalone targeted treatment",
+              "es": "Tratamiento puntual único"
+            },
+            {
+              "en": "Ongoing seasonal prevention plan",
+              "es": "Plan preventivo estacional recurrente"
+            },
+            {
+              "en": "Inspection for termites or home sale",
+              "es": "Inspección de termitas o compraventa"
+            },
+            {
+              "en": "Open to advice",
+              "es": "Abierto a recomendación"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pets_children_or_preferences",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Household safety preferences",
+          "es": "Preferencias de seguridad del hogar"
+        },
+        "ask": {
+          "en": "Do you have indoor pets, young children, gardens, or a preference for low-odor bait options?",
+          "es": "¿Tiene mascotas en casa, niños pequeños, huertos o preferencia por cebos sin olor?"
+        },
+        "answer": {
+          "type": "yes_no",
+          "unsure_ok": true
         }
       }
     ]
@@ -6940,6 +7516,159 @@
             {
               "en": "Not sure",
               "es": "No estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "water_damage_restoration.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "reviewed_on": "2026-12-28",
+    "trade": {
+      "public_slug": "water-damage-restoration"
+    },
+    "questions": [
+      {
+        "id": "water_source_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Source of the water",
+          "es": "Origen del agua"
+        },
+        "ask": {
+          "en": "Where did the water come from, and has the active leak been shut off?",
+          "es": "¿De dónde provino el agua y ya se cerró la fuga activa?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Clean supply pipe or water heater leak",
+              "es": "Tubería de agua limpia o calentador"
+            },
+            {
+              "en": "Appliance overflow roof leak or AC drain",
+              "es": "Electrodoméstico, techo o drenaje de AC"
+            },
+            {
+              "en": "Sewage backup or outdoor stormwater flood",
+              "es": "Drenaje sanitario o inundación exterior"
+            },
+            {
+              "en": "Unknown source or still actively leaking",
+              "es": "Origen desconocido o fuga aún activa"
+            }
+          ]
+        }
+      },
+      {
+        "id": "water_age_and_standing",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "How long materials stayed wet",
+          "es": "Tiempo con humedad"
+        },
+        "ask": {
+          "en": "Is there standing water right now, and roughly how long have the surfaces been wet?",
+          "es": "¿Hay agua estancada ahora y aproximadamente cuánto tiempo lleva mojada el área?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Happened today with standing water",
+              "es": "Ocurrió hoy con agua estancada"
+            },
+            {
+              "en": "Happened today damp surfaces only",
+              "es": "Ocurrió hoy solo superficies húmedas"
+            },
+            {
+              "en": "Wet for several days or musty odor",
+              "es": "Mojado por varios días u olor a humedad"
+            },
+            {
+              "en": "Older hidden leak just discovered",
+              "es": "Fuga oculta antigua recién detectada"
+            }
+          ]
+        }
+      },
+      {
+        "id": "affected_materials_scope",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Wet rooms and finishes",
+          "es": "Áreas y acabados mojados"
+        },
+        "ask": {
+          "en": "Which finishes got wet across the affected rooms?",
+          "es": "¿Qué acabados se mojaron en las habitaciones afectadas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Carpet pad and baseboards",
+              "es": "Alfombra, bajalfombra y zoclos"
+            },
+            {
+              "en": "Hardwood laminate or vinyl flooring",
+              "es": "Madera, laminado o vinilo"
+            },
+            {
+              "en": "Drywall ceilings cabinets or insulation",
+              "es": "Tablaroca, techos, gabinetes o aislamiento"
+            },
+            {
+              "en": "Basement slab crawlspace or garage",
+              "es": "Losa de sótano, espacio bajo piso o cochera"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mitigation_or_rebuild_goal",
+        "order": 40,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Mitigation only or full rebuild",
+          "es": "Solo secado o reconstrucción"
+        },
+        "ask": {
+          "en": "Do you need emergency drying and tear-out only, or full put-back repairs afterward too?",
+          "es": "¿Necesita solo secado y retiro de emergencia o también la reconstrucción posterior?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Water extraction and structural drying only",
+              "es": "Solo extracción y secado estructural"
+            },
+            {
+              "en": "Drying plus controlled wet material tear-out",
+              "es": "Secado más retiro controlado de material mojado"
+            },
+            {
+              "en": "Full drying plus drywall flooring rebuild",
+              "es": "Secado completo más reconstrucción de acabados"
+            },
+            {
+              "en": "Moisture inspection and scope report first",
+              "es": "Inspección de humedad e informe inicial"
             }
           ]
         }

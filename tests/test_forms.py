@@ -15,8 +15,8 @@ from ohqs_schema import (
 class Forms(TestCase):
     def test_snapshot(self):
         records = list_forms()
-        self.assertEqual(len(records), 50)
-        self.assertEqual(len({r["pack_id"] for r in records}), 50)
+        self.assertEqual(len(records), 55)
+        self.assertEqual(len({r["pack_id"] for r in records}), 55)
         count = 0
         for row in records:
             form = get_form(row["pack_id"])
@@ -34,7 +34,7 @@ class Forms(TestCase):
                 count += 1
             form["questions"].clear()
             self.assertTrue(get_form(row["pack_id"])["questions"])
-        self.assertEqual(count, 203)
+        self.assertEqual(count, 223)
         self.assertFalse(get_schema()["additionalProperties"])
         with self.assertRaises(KeyError):
             get_form("unknown")
@@ -53,16 +53,17 @@ class Forms(TestCase):
 
     def test_city_overlays(self):
         overlays = list_city_overlays()
-        self.assertEqual(len(overlays), 57)
-        self.assertEqual(len({o["overlay_id"] for o in overlays}), 57)
+        self.assertEqual(len(overlays), 67)
+        self.assertEqual(len({o["overlay_id"] for o in overlays}), 67)
         pack_ids = {f["pack_id"] for f in list_forms()}
         allowed_states = {
-            "AL", "AR", "AZ", "CA", "CO", "DC", "FL", "GA", "HI", "IL",
-            "IN", "KS", "KY", "LA", "MA", "MD", "MI", "MN", "MO", "MS",
-            "MT", "NC", "ND", "NM", "NV", "NY", "OH", "OK", "OR", "PA",
-            "SC", "TX", "VA", "VT", "WA", "WI",
+            "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
+            "HI", "IA", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME",
+            "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NM",
+            "NV", "NY", "OH", "OK", "OR", "PA", "SC", "SD", "TN", "TX",
+            "VA", "VT", "WA", "WI", "WV", "WY",
         }
-        self.assertEqual(len({o["state"] for o in overlays}), 36)
+        self.assertEqual(len({o["state"] for o in overlays}), 46)
         lhp_count = sum(1 for o in overlays if o["city"] == "Lighthouse Point" and o["state"] == "FL")
         austin_count = sum(1 for o in overlays if o["city"] == "Austin" and o["state"] == "TX")
         seattle_count = sum(1 for o in overlays if o["city"] == "Seattle" and o["state"] == "WA")
@@ -83,7 +84,7 @@ class Forms(TestCase):
             self.assertGreaterEqual(len(overlay["source_urls"]), 1)
             for u in overlay["source_urls"]:
                 host = urlparse(u).hostname or ""
-                self.assertTrue(host.endswith(".gov") or host.endswith(".fl.us") or host == "flrules.org")
+                self.assertTrue(host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com"})
             for pid in overlay["pack_ids"]:
                 self.assertIn(pid, pack_ids)
             self.assertIn("not legal advice", overlay["public_disclaimer"])
@@ -99,8 +100,8 @@ class Forms(TestCase):
 
     def test_five_module_packs(self):
         packs = list_five_module_packs()
-        self.assertEqual(len(packs), 48)
-        self.assertEqual(len({p["pack_id"] for p in packs}), 48)
+        self.assertEqual(len(packs), 53)
+        self.assertEqual(len({p["pack_id"] for p in packs}), 53)
         for row in packs:
             self.assertGreater(row["variants_count"], 0)
             pack = get_five_module_pack(row["pack_id"])
@@ -117,5 +118,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.8.0"', cff)
+        self.assertIn('version: "1.9.0"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

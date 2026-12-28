@@ -13,8 +13,8 @@ import {
 
 test("catalog integrity, unique order, parent links, translations and copies", () => {
   const forms = listForms();
-  assert.equal(forms.length, 50);
-  assert.equal(new Set(forms.map(f => f.pack_id)).size, 50);
+  assert.equal(forms.length, 55);
+  assert.equal(new Set(forms.map(f => f.pack_id)).size, 55);
   let count = 0;
   for (const {pack_id} of forms) {
     const form = getForm(pack_id);
@@ -33,7 +33,7 @@ test("catalog integrity, unique order, parent links, translations and copies", (
     form.questions.length = 0;
     assert.ok(getForm(pack_id).questions.length);
   }
-  assert.equal(count, 203);
+  assert.equal(count, 223);
   assert.equal(getSchema().additionalProperties, false);
   assert.throws(() => getForm("no.pack"), RangeError);
   assert.throws(() => getSchema("other"), RangeError);
@@ -47,16 +47,17 @@ test("a changed answer hides the conditional field again", () => {
 
 test("flagship city overlays integrity, disclaimers, primary sources, and defensive copies", () => {
   const overlays = listCityOverlays();
-  assert.equal(overlays.length, 57);
-  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 57);
+  assert.equal(overlays.length, 67);
+  assert.equal(new Set(overlays.map(o => o.overlay_id)).size, 67);
   const packIds = new Set(listForms().map(f => f.pack_id));
   const allowedStates = new Set([
-    "AL", "AR", "AZ", "CA", "CO", "DC", "FL", "GA", "HI", "IL",
-    "IN", "KS", "KY", "LA", "MA", "MD", "MI", "MN", "MO", "MS",
-    "MT", "NC", "ND", "NM", "NV", "NY", "OH", "OK", "OR", "PA",
-    "SC", "TX", "VA", "VT", "WA", "WI",
+    "AK", "AL", "AR", "AZ", "CA", "CO", "DC", "DE", "FL", "GA",
+    "HI", "IA", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME",
+    "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NM",
+    "NV", "NY", "OH", "OK", "OR", "PA", "SC", "SD", "TN", "TX",
+    "VA", "VT", "WA", "WI", "WV", "WY",
   ]);
-  assert.equal(new Set(overlays.map(o => o.state)).size, 36);
+  assert.equal(new Set(overlays.map(o => o.state)).size, 46);
   const lhpCount = overlays.filter(o => o.city === "Lighthouse Point" && o.state === "FL").length;
   const austinCount = overlays.filter(o => o.city === "Austin" && o.state === "TX").length;
   const seattleCount = overlays.filter(o => o.city === "Seattle" && o.state === "WA").length;
@@ -77,7 +78,7 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
     assert.ok(overlay.source_urls.length >= 1);
     for (const u of overlay.source_urls) {
       const host = new URL(u).hostname;
-      assert.ok(host.endsWith(".gov") || host.endsWith(".fl.us") || host === "flrules.org", `Unexpected host ${host}`);
+      assert.ok(host.endsWith(".gov") || host.endsWith(".fl.us") || (host === "flrules.org" || host === "www.davenportiowa.com"), `Unexpected host ${host}`);
     }
     for (const pid of overlay.pack_ids) assert.ok(packIds.has(pid), `Unknown pack_id ${pid}`);
     assert.ok(overlay.public_disclaimer.includes("not legal advice"));
@@ -90,8 +91,8 @@ test("flagship city overlays integrity, disclaimers, primary sources, and defens
 
 test("published 5-module trade packs integrity and defensive copies", () => {
   const packs = listFiveModulePacks();
-  assert.equal(packs.length, 48);
-  assert.equal(new Set(packs.map(p => p.pack_id)).size, 48);
+  assert.equal(packs.length, 53);
+  assert.equal(new Set(packs.map(p => p.pack_id)).size, 53);
   for (const summary of packs) {
     assert.ok(summary.variants_count > 0);
     const pack = getFiveModulePack(summary.pack_id);
