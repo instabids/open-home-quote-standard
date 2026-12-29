@@ -1299,6 +1299,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "backflow_preventer_testing.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "backflow-preventer-testing-contractor"
+    },
+    "questions": [
+      {
+        "id": "bpt_system_protected_by_valve",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "System connected to backflow",
+          "es": "Sistema conectado a la válvula"
+        },
+        "ask": {
+          "en": "Which system is your backflow preventer protecting, such as an outdoor lawn sprinkler system, main domestic water line, boiler, or pool fill line?",
+          "es": "¿Qué sistema protege su válvula contra reflujo: riego de jardín, toma principal de agua potable, caldera o llenado de alberca?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Lawn irrigation sprinkler system",
+              "es": "Sistema de riego de jardín"
+            },
+            {
+              "en": "Main domestic water supply",
+              "es": "Toma principal de agua potable"
+            },
+            {
+              "en": "Boiler or pool autofill line",
+              "es": "Caldera o llenado automático de alberca"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "bpt_valve_location_and_access",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where backflow valve sits",
+          "es": "Ubicación de la válvula contra reflujo"
+        },
+        "ask": {
+          "en": "Is the backflow preventer mounted above ground outdoors, inside a yard valve box, or indoors in a basement or mechanical room?",
+          "es": "¿La válvula contra reflujo está montada sobre el suelo en exterior, dentro de una caja enterrada en el patio o en interior de sótano o cuarto de máquinas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Above ground on exterior wall",
+              "es": "Sobre el suelo en muro exterior"
+            },
+            {
+              "en": "Inground yard irrigation box",
+              "es": "Caja enterrada de riego en el patio"
+            },
+            {
+              "en": "Indoors in basement or utility room",
+              "es": "Interior en sótano o cuarto de servicio"
+            },
+            {
+              "en": "Not sure where valve sits",
+              "es": "No sé dónde se ubica la válvula"
+            }
+          ]
+        }
+      },
+      {
+        "id": "bpt_routine_test_or_leaking_valve",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Routine test or leaking valve",
+          "es": "Prueba de rutina o válvula con fuga"
+        },
+        "ask": {
+          "en": "Is this a routine annual compliance test, or is the backflow assembly already dripping, spraying water, or recovering from a hard freeze?",
+          "es": "¿Se trata de una prueba anual de rutina o la válvula ya está goteando, tirando agua o dañada por una helada reciente?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Routine annual compliance test",
+              "es": "Prueba anual de cumplimiento de rutina"
+            },
+            {
+              "en": "Valve is dripping or leaking",
+              "es": "La válvula está goteando o fugando"
+            },
+            {
+              "en": "Failed prior test and needs fix",
+              "es": "Falló prueba previa y requiere reparación"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "bpt_utility_notice_and_deadline",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Water utility notice details",
+          "es": "Datos del aviso de agua municipal"
+        },
+        "ask": {
+          "en": "Did your local water district send a compliance reminder with a utility portal name, serial number, or submission due date?",
+          "es": "¿Su organismo local de agua envió un aviso de cumplimiento con nombre del portal, número de serie o fecha límite de entrega?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "backwater_valve.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -6313,6 +6450,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "duct_repair_sealing.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "duct-repair-sealing"
+    },
+    "questions": [
+      {
+        "id": "duct_problem_type_and_rooms",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Duct damage or airflow symptom",
+          "es": "Daño en ductos o síntoma de flujo"
+        },
+        "ask": {
+          "en": "What duct problem are you trying to solve, such as a torn or loose duct, weak airflow in specific rooms, sweating ducts, or dusty indoor air?",
+          "es": "¿Qué problema de ductos busca resolver: un ducto suelto o rasgado, flujo débil en ciertas habitaciones, ductos sudando condensación o exceso de polvo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Torn, crushed, or loose duct run",
+              "es": "Ducto rasgado, aplastado o desconectado"
+            },
+            {
+              "en": "Weak airflow in specific rooms",
+              "es": "Flujo débil en habitaciones específicas"
+            },
+            {
+              "en": "Sweating ducts or dusty air",
+              "es": "Ductos sudando o entrada de polvo"
+            },
+            {
+              "en": "Whole-system sealing for comfort",
+              "es": "Sellado integral para confort y eficiencia"
+            }
+          ]
+        }
+      },
+      {
+        "id": "duct_location_and_access",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where the ductwork runs",
+          "es": "Dónde corren los ductos"
+        },
+        "ask": {
+          "en": "Where is the ductwork you need repaired or sealed located, such as an attic, crawlspace, open basement ceiling, or hidden inside walls?",
+          "es": "¿Dónde se ubican los ductos a reparar o sellar: en el ático, espacio bajo piso, techo abierto de sótano o dentro de muros cerrados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open attic space",
+              "es": "Ático accesible"
+            },
+            {
+              "en": "Crawlspace under home",
+              "es": "Espacio bajo piso"
+            },
+            {
+              "en": "Open basement ceiling",
+              "es": "Techo abierto de sótano"
+            },
+            {
+              "en": "Hidden inside walls or soffits",
+              "es": "Ocultos en muros o cajillos"
+            }
+          ]
+        }
+      },
+      {
+        "id": "duct_material_observed",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Ductwork material type",
+          "es": "Material de los ductos"
+        },
+        "ask": {
+          "en": "Are your ducts mostly insulated flexible tubing, rigid sheet metal, or insulated fiberglass duct board?",
+          "es": "¿Sus ductos son principalmente flexibles aislados, lámina metálica rígida o tablero rígido de fibra de vidrio?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Flexible insulated ducts",
+              "es": "Ductos flexibles con aislamiento"
+            },
+            {
+              "en": "Rigid sheet metal ducts",
+              "es": "Ductos rígidos de lámina metálica"
+            },
+            {
+              "en": "Fiberglass duct board",
+              "es": "Tablero aislado de fibra de vidrio"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "duct_sealing_method_preference",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Manual vs interior aerosol sealing",
+          "es": "Sellado manual o interior en aerosol"
+        },
+        "ask": {
+          "en": "Are you looking for manual repair and mastic sealing of accessible ducts, or an interior aerosol sealing process for hidden ducts?",
+          "es": "¿Busca reparación manual y sellado con masilla en ductos accesibles o un sellado interior presurizado en aerosol para ductos ocultos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Manual repair and mastic sealing",
+              "es": "Reparación manual y sellado con masilla"
+            },
+            {
+              "en": "Interior aerosol duct sealing",
+              "es": "Sellado interior en aerosol"
+            },
+            {
+              "en": "Want contractor recommendation",
+              "es": "Necesito recomendación del técnico"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "egress_window.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -9424,6 +9716,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "four_point_inspection.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "4-point-inspection"
+    },
+    "questions": [
+      {
+        "id": "fpi_carrier_reason_and_binding",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Reason for insurance systems check",
+          "es": "Motivo de la inspección de sistemas"
+        },
+        "ask": {
+          "en": "Did your property-insurance carrier request this core home systems inspection for policy renewal, new coverage binding, or after completing a repair?",
+          "es": "¿Su aseguradora de vivienda solicitó esta inspección de sistemas principales para renovación de póliza, emisión de póliza nueva o tras completar una reparación?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "New homeowner insurance binding",
+              "es": "Emisión de seguro de vivienda nuevo"
+            },
+            {
+              "en": "Policy renewal carrier request",
+              "es": "Solicitud por renovación de póliza"
+            },
+            {
+              "en": "Follow-up after completing repairs",
+              "es": "Seguimiento tras completar reparaciones"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fpi_major_systems_age_status",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Age of roof, panel, and plumbing",
+          "es": "Edad de techo, tablero y plomería"
+        },
+        "ask": {
+          "en": "Are any of your major home systems older or original, such as an aging roof, older breaker box, water heater, or supply piping?",
+          "es": "¿Alguno de los sistemas principales es antiguo u original, como el techo, el tablero eléctrico, el calentador de agua o la tubería?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "All major systems updated recently",
+              "es": "Todos los sistemas actualizados recientemente"
+            },
+            {
+              "en": "Older roof or water heater",
+              "es": "Techo o calentador de agua antiguo"
+            },
+            {
+              "en": "Older electrical panel or piping",
+              "es": "Tablero eléctrico o tubería antigua"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fpi_home_layout_and_bundle",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Report bundle and home layout",
+          "es": "Tipo de vivienda y paquete de reporte"
+        },
+        "ask": {
+          "en": "Is this inspection for a detached home, townhome, or condo, and do you also want a wind mitigation report on the same visit?",
+          "es": "¿Esta inspección es para casa independiente, casa adosada o condominio, y desea incluir también un reporte de mitigación de viento en la misma visita?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Detached home systems check only",
+              "es": "Casa independiente solo sistemas"
+            },
+            {
+              "en": "Detached home plus wind mitigation",
+              "es": "Casa independiente más mitigación de viento"
+            },
+            {
+              "en": "Townhome or condo unit",
+              "es": "Casa adosada o departamento en condominio"
+            },
+            {
+              "en": "Larger multi-unit residence",
+              "es": "Residencia grande o multifamiliar"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fpi_carrier_form_and_deadline_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Carrier form or due date",
+          "es": "Formato de aseguradora o fecha límite"
+        },
+        "ask": {
+          "en": "Did your insurance agent mention a specific submission due date, carrier form version, or past roof/electrical/plumbing update dates to document?",
+          "es": "¿Su agente de seguros indicó fecha límite de entrega, versión específica del formulario o fechas de actualizaciones previas de techo, electricidad o plomería?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "french_drain.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -10438,6 +10867,143 @@
               "es": "No estoy seguro - requiero visita técnica completa"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "gfci_afci_outlet.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "gfci-and-afci-outlet-installer"
+    },
+    "questions": [
+      {
+        "id": "gao_rooms_and_protection_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Rooms and protection type",
+          "es": "Áreas y tipo de protección eléctrica"
+        },
+        "ask": {
+          "en": "Which areas need GFCI or AFCI protection, such as kitchen counters, bathrooms, garage or outdoor outlets, or main-panel breakers?",
+          "es": "¿Qué áreas requieren protección GFCI o AFCI: cocina, baños, garaje o exteriores, o interruptores de protección en el tablero principal?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Kitchen, bath, or laundry outlets",
+              "es": "Contactos de cocina, baño o lavandería"
+            },
+            {
+              "en": "Garage, basement, or outdoor outlets",
+              "es": "Contactos de garaje, sótano o exterior"
+            },
+            {
+              "en": "AFCI or dual breakers in main panel",
+              "es": "Interruptores AFCI o dobles en tablero"
+            },
+            {
+              "en": "Full home inspection safety punch list",
+              "es": "Lista completa de seguridad de inspección"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gao_existing_outlets_and_grounding",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Existing outlets and grounding",
+          "es": "Contactos existentes y tierra física"
+        },
+        "ask": {
+          "en": "Are the existing wall outlets modern grounded receptacles, older ungrounded wall plugs, or tight metal boxes set inside tile backsplash?",
+          "es": "¿Los contactos actuales son modernos aterrizados, enchufes antiguos sin tierra física o cajas metálicas angostas dentro de azulejo de cocina?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Modern grounded wall outlets",
+              "es": "Contactos modernos con tierra física"
+            },
+            {
+              "en": "Older ungrounded wall plugs",
+              "es": "Contactos antiguos sin tierra física"
+            },
+            {
+              "en": "Tight boxes inside kitchen tile",
+              "es": "Cajas estrechas dentro de azulejo"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gao_upgrade_reason_or_tripping",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Reason for electrical upgrade",
+          "es": "Motivo de la actualización eléctrica"
+        },
+        "ask": {
+          "en": "Are you replacing a tripping or dead GFCI outlet, clearing a home-inspection report item, or adding new protected outdoor or garage outlets?",
+          "es": "¿Va a reemplazar un GFCI que se bota o no enciende, resolver hallazgos de inspección de vivienda o agregar contactos protegidos en exterior o garaje?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Home inspection or safety upgrade",
+              "es": "Inspección de vivienda o mejora de seguridad"
+            },
+            {
+              "en": "Outlet keeps tripping or wont reset",
+              "es": "Contacto se bota o no restablece"
+            },
+            {
+              "en": "Adding new outdoor or garage circuit",
+              "es": "Agregar circuito nuevo en exterior o garaje"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gao_panel_brand_and_list_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Panel brand or inspection list",
+          "es": "Marca de tablero o lista de inspección"
+        },
+        "ask": {
+          "en": "Do you know your electrical panel brand from paperwork or past reports, or have a home-inspection list naming which outlets need protection?",
+          "es": "¿Conoce la marca de su tablero eléctrico por reportes previos o tiene lista de inspección indicando qué contactos requieren protección?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
         }
       }
     ]
@@ -11783,6 +12349,572 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "home_inspection.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "home-inspector"
+    },
+    "questions": [
+      {
+        "id": "hmi_purpose_and_transaction_stage",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Inspection purpose and stage",
+          "es": "Propósito y etapa de la inspección"
+        },
+        "ask": {
+          "en": "Is this home inspection for a buyer purchase contingency, pre-listing seller check, new construction phase, or annual maintenance review?",
+          "es": "¿Esta inspección es para contingencia de compra, revisión previa a venta, etapa de obra nueva o mantenimiento anual de su hogar?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Buyer pre purchase contingency",
+              "es": "Contingencia previa a compra"
+            },
+            {
+              "en": "New construction phase or final",
+              "es": "Etapa de obra nueva o entrega final"
+            },
+            {
+              "en": "Pre listing seller walkthrough",
+              "es": "Revisión previa antes de poner en venta"
+            },
+            {
+              "en": "Annual home maintenance check",
+              "es": "Revisión preventiva anual del hogar"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hmi_property_features_and_layout",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Property features and layout",
+          "es": "Características y distribución"
+        },
+        "ask": {
+          "en": "Does the property have a basement or crawlspace, detached guest structure, swimming pool, or older mechanical systems needing extra inspection time?",
+          "es": "¿La propiedad cuenta con sótano o espacio bajo piso, construcción adicional separada, alberca o sistemas mecánicos antiguos que requieran tiempo extra?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard home with slab or attic",
+              "es": "Casa estándar sobre losa con ático"
+            },
+            {
+              "en": "Older home with crawlspace or basement",
+              "es": "Casa antigua con sótano o espacio bajo piso"
+            },
+            {
+              "en": "Home plus detached garage or pool",
+              "es": "Casa con garaje separado o alberca"
+            },
+            {
+              "en": "Condo or townhome interior",
+              "es": "Departamento o casa adosada"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hmi_specialty_addon_tests_wanted",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Extra specialty tests wanted",
+          "es": "Pruebas adicionales deseadas"
+        },
+        "ask": {
+          "en": "Do you want specialty add-on tests bundled into the same appointment, such as a sewer scope, radon monitor, thermal camera scan, or termite check?",
+          "es": "¿Desea agregar pruebas especializadas en la misma cita, como cámara en drenaje, medidor de radón, cámara térmica o revisión de termitas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard general home inspection only",
+              "es": "Solo inspección general estándar"
+            },
+            {
+              "en": "Add sewer scope or radon test",
+              "es": "Agregar cámara en drenaje o prueba de radón"
+            },
+            {
+              "en": "Add termite or thermal camera scan",
+              "es": "Agregar termitas o escaneo térmico"
+            },
+            {
+              "en": "Not sure what add ons fit",
+              "es": "Aún no sé qué pruebas adicionales convienen"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hmi_utilities_and_walkthrough_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Utilities and contingency window",
+          "es": "Servicios activos y fecha límite"
+        },
+        "ask": {
+          "en": "Are electricity, water, and gas utilities currently turned on, and will you or your agent attend the final walkthrough summary?",
+          "es": "¿Los servicios de luz, agua y gas están activos actualmente y usted o su asesor asistirán al recorrido final de conclusiones?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "hot_water_recirculation_pump.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "hot-water-recirculation-pump-plumber"
+    },
+    "questions": [
+      {
+        "id": "recirc_water_heater_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water heater style",
+          "es": "Tipo de calentador actual"
+        },
+        "ask": {
+          "en": "Is your home served by a standard storage tank water heater, a heat pump water heater, or a tankless water heater?",
+          "es": "¿Su vivienda cuenta con calentador convencional de tanque, calentador con bomba de calor o calentador instantáneo sin tanque?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Gas or electric storage tank",
+              "es": "Tanque convencional de gas o eléctrico"
+            },
+            {
+              "en": "Heat pump water heater",
+              "es": "Calentador con bomba de calor"
+            },
+            {
+              "en": "Tankless water heater",
+              "es": "Calentador instantáneo sin tanque"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "recirc_return_line_architecture",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Dedicated return line status",
+          "es": "Línea de retorno dedicada"
+        },
+        "ask": {
+          "en": "Does your home already have a dedicated hot-water return pipe stubbed near the water heater, or will you use an under-sink crossover valve retrofit?",
+          "es": "¿Su vivienda ya cuenta con tubería dedicada de retorno junto al calentador o requiere válvula de cruce bajo el lavabo más alejado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Dedicated return line already exists",
+              "es": "Ya existe línea dedicada de retorno"
+            },
+            {
+              "en": "No return line - use under-sink valve",
+              "es": "Sin retorno - usar válvula bajo lavabo"
+            },
+            {
+              "en": "Want new dedicated return pipe run",
+              "es": "Deseo tender nueva tubería de retorno"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "recirc_control_mode_preference",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Pump activation control style",
+          "es": "Modo de activación de la bomba"
+        },
+        "ask": {
+          "en": "Would you prefer on-demand activation with a bathroom button or motion sensor, a scheduled daily timer, or smart temperature sensing?",
+          "es": "¿Prefiere activación bajo demanda con botón o sensor en baño, temporizador programado diario o sensor inteligente de temperatura?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "On-demand button or motion sensor",
+              "es": "Botón bajo demanda o sensor de movimiento"
+            },
+            {
+              "en": "Scheduled daily timer",
+              "es": "Temporizador diario programable"
+            },
+            {
+              "en": "Smart temperature sensor control",
+              "es": "Control inteligente por sensor de temperatura"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "recirc_outlet_power_nearby",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Electrical outlet access",
+          "es": "Contacto eléctrico cercano"
+        },
+        "ask": {
+          "en": "Is there already a grounded wall outlet within reach of the water heater or under the farthest bathroom sink?",
+          "es": "¿Ya existe un contacto eléctrico con tierra cerca del calentador o debajo del lavabo del baño más alejado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Outlet right near water heater",
+              "es": "Contacto justo junto al calentador"
+            },
+            {
+              "en": "Outlet under farthest sink",
+              "es": "Contacto debajo del lavabo más lejano"
+            },
+            {
+              "en": "No outlet nearby yet",
+              "es": "Aún no hay contacto cercano"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "hrv_erv_ventilation.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "hrv-and-erv-fresh-air-ventilation-installer"
+    },
+    "questions": [
+      {
+        "id": "hev_fresh_air_goal_and_climate",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Fresh air goal and home climate",
+          "es": "Objetivo de aire fresco y clima"
+        },
+        "ask": {
+          "en": "What is driving this fresh-air ventilation upgrade: stuffy rooms and stale air, winter window condensation, humid summers, or a tight remodel?",
+          "es": "¿Qué motiva esta mejora de ventilación de aire fresco: habitaciones cargadas, condensación invernal en ventanas, veranos húmedos o casa muy hermética?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Stuffy rooms or tight home envelope",
+              "es": "Cuartos cargados o casa muy hermética"
+            },
+            {
+              "en": "High indoor humidity or window moisture",
+              "es": "Humedad interior alta o ventanas empañadas"
+            },
+            {
+              "en": "New remodel or energy code upgrade",
+              "es": "Remodelación o actualización energética"
+            },
+            {
+              "en": "Not sure whether HRV or ERV fits",
+              "es": "No sé si conviene HRV o ERV"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hev_equipment_spot_and_duct_plan",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Equipment spot and duct plan",
+          "es": "Ubicación del equipo y plan de ductos"
+        },
+        "ask": {
+          "en": "Where can the ventilation unit hang (basement, mechanical room, or conditioned attic), and will it tie into central HVAC ducts or use dedicated vents?",
+          "es": "¿Dónde puede montarse el equipo (sótano, cuarto de máquinas o ático acondicionado) y se conectará a ductos HVAC centrales o usará ductos independientes?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Basement mechanical room tied to HVAC",
+              "es": "Sótano o cuarto de máquinas unido a HVAC"
+            },
+            {
+              "en": "Dedicated standalone fresh air ducts",
+              "es": "Ductos independientes dedicados de aire fresco"
+            },
+            {
+              "en": "Attic or utility closet installation",
+              "es": "Instalación en ático o clóset de servicios"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hev_exterior_wall_and_controls",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Exterior wall and wall controls",
+          "es": "Muro exterior y controles de pared"
+        },
+        "ask": {
+          "en": "What exterior siding will the fresh-air intake and exhaust hoods pass through, and do you want smart wall timers or humidity-boost switches?",
+          "es": "¿Qué acabado exterior atravesarán las tomas de aire fresco y extracción, y desea controles inteligentes o temporizadores de impulso en baños?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Vinyl wood or fiber cement siding",
+              "es": "Revestimiento de vinil, madera o fibrocemento"
+            },
+            {
+              "en": "Brick stone or stucco exterior wall",
+              "es": "Muro exterior de ladrillo, piedra o estuco"
+            },
+            {
+              "en": "Want bathroom boost or smart control",
+              "es": "Deseo control inteligente o impulso en baño"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hev_gas_appliance_and_layout_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Home layout or gas appliance notes",
+          "es": "Distribución o equipos de combustión"
+        },
+        "ask": {
+          "en": "Do you have atmospheric gas furnaces, water heaters, fireplaces, or tight room layouts contractors should plan around for safe balanced airflow?",
+          "es": "¿Tiene calefactor o calentador de gas atmosférico, chimenea o distribución compleja que deba considerarse para un balance de aire seguro?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "hurricane_shutter.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "hurricane-shutter-installer"
+    },
+    "questions": [
+      {
+        "id": "hsi_shutter_style_preference",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Hurricane shutter style",
+          "es": "Estilo de persiana contra huracanes"
+        },
+        "ask": {
+          "en": "Which hurricane shutter style do you want installed, such as permanent accordion shutters, motorized roll-down shutters, decorative Bahama/colonial shutters, or removable storm panels?",
+          "es": "¿Qué estilo de persiana contra huracanes desea instalar: acordeón permanente, enrollable manual o motorizada, Bahama/colonial decorativa o paneles removibles?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Permanent accordion shutters",
+              "es": "Persianas permanentes tipo acordeón"
+            },
+            {
+              "en": "Manual or motorized roll-down",
+              "es": "Enrollables manuales o motorizadas"
+            },
+            {
+              "en": "Removable metal or clear panels",
+              "es": "Paneles removibles metálicos o claros"
+            },
+            {
+              "en": "Bahama or colonial style",
+              "es": "Estilo Bahama o colonial"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hsi_opening_coverage_scope",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Openings you want protected",
+          "es": "Vanos que desea proteger"
+        },
+        "ask": {
+          "en": "Are you protecting every window and sliding door around the whole home, or covering only selected patio sliders and exposed windows?",
+          "es": "¿Desea proteger todas las ventanas y puertas corredizas de toda la casa o únicamente terrazas y ventanas más expuestas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Whole home every glass opening",
+              "es": "Toda la casa en todos los vanos"
+            },
+            {
+              "en": "Patio sliders and main windows",
+              "es": "Puertas de patio y ventanas principales"
+            },
+            {
+              "en": "Upper level or lanai enclosure",
+              "es": "Nivel superior o terraza cubierta"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hsi_wall_material_and_stories",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Exterior wall and height",
+          "es": "Muro exterior y altura de instalación"
+        },
+        "ask": {
+          "en": "Are your exterior walls concrete block stucco or wood frame siding, and are any openings above ground-level reach?",
+          "es": "¿Sus muros exteriores son de block con estuco o estructura de madera con revestimiento, y hay vanos en pisos superiores?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Ground-level concrete block stucco",
+              "es": "Planta baja en block con estuco"
+            },
+            {
+              "en": "Multi-level concrete block stucco",
+              "es": "Varios niveles en block con estuco"
+            },
+            {
+              "en": "Wood frame siding or brick",
+              "es": "Estructura de madera o ladrillo"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hsi_hoa_color_and_motor_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "HOA color or electric notes",
+          "es": "Color de HOA o energía para motor"
+        },
+        "ask": {
+          "en": "Does an HOA require a specific shutter color or architectural review, or will motorized roll-down shutters need new electrical hookups?",
+          "es": "¿Su asociación vecinal HOA exige un color específico o revisión arquitectónica, o las persianas motorizadas requerirán nuevas conexiones eléctricas?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "hvac.repair",
     "pack_version": 2,
     "license": "CC-BY-4.0",
@@ -12206,6 +13338,143 @@
               "es": "No estoy seguro - verificar destino con cámara"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "induction_range_circuit.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "induction-range-240v-circuit-electrician"
+    },
+    "questions": [
+      {
+        "id": "irc_appliance_style_and_panel_room",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Appliance style and panel room",
+          "es": "Tipo de equipo y espacio en tablero"
+        },
+        "ask": {
+          "en": "Are you wiring for a slide-in induction range or a built-in cooktop, and does your main electrical panel appear to have spare capacity?",
+          "es": "¿Instalará circuito para estufa de inducción completa o parrilla empotrada, y su tablero eléctrico principal cuenta con capacidad disponible?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Slide in induction range with open slots",
+              "es": "Estufa de inducción con espacios libres"
+            },
+            {
+              "en": "Built in cooktop or separate wall oven",
+              "es": "Parrilla empotrada u horno de muro"
+            },
+            {
+              "en": "Panel looks full or older service",
+              "es": "Tablero lleno o servicio antiguo"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "irc_current_stove_hookup_fuel",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current stove hookup",
+          "es": "Conexión actual de la estufa"
+        },
+        "ask": {
+          "en": "What powers your kitchen stove right now: natural gas, propane, an older electric plug, or a brand-new kitchen layout?",
+          "es": "¿Qué alimenta su estufa actualmente: gas natural, gas propano, enchufe eléctrico antiguo o una cocina en remodelación nueva?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Gas or propane stove switching over",
+              "es": "Cambio desde estufa de gas o propano"
+            },
+            {
+              "en": "Older electric range outlet upgrade",
+              "es": "Actualización de contacto eléctrico antiguo"
+            },
+            {
+              "en": "New kitchen remodel or island move",
+              "es": "Remodelación nueva o cambio a isla"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "irc_wiring_path_panel_to_kitchen",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Path from panel to kitchen",
+          "es": "Ruta del tablero hacia la cocina"
+        },
+        "ask": {
+          "en": "How accessible is the wiring path between your electrical panel and kitchen (unfinished basement or attic, or finished walls and slab)?",
+          "es": "¿Qué tan accesible es la ruta entre su tablero eléctrico y la cocina (sótano o ático abierto, o muros terminados sobre losa)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open basement crawlspace or attic run",
+              "es": "Sótano abierto, espacio bajo piso o ático"
+            },
+            {
+              "en": "Finished walls or slab floor run",
+              "es": "Muros terminados o piso de losa"
+            },
+            {
+              "en": "Panel is on opposite side of home",
+              "es": "Tablero en el lado opuesto de la casa"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "irc_appliance_model_and_timing",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Appliance model or delivery date",
+          "es": "Modelo del equipo o fecha de entrega"
+        },
+        "ask": {
+          "en": "Do you already have the induction stove model manual or a scheduled appliance delivery window to share with electricians?",
+          "es": "¿Cuenta ya con el manual del modelo de inducción o una fecha programada de entrega del electrodoméstico para compartir?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
         }
       }
     ]
@@ -16234,6 +17503,161 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "pressure_reducing_valve.replacement",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "replacement",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "pressure-reducing-valve-and-main-shutoff-plumber"
+    },
+    "questions": [
+      {
+        "id": "prv_main_shutoff_condition",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Main shutoff valve condition",
+          "es": "Estado de la llave de paso principal"
+        },
+        "ask": {
+          "en": "Does your main water shutoff valve close cleanly with a lever handle, or is it an older round wheel valve that sticks or drips?",
+          "es": "¿Su llave de paso principal cierra completamente con palanca de cuarto de vuelta o es una llave antigua de rueda que se atora o gotea?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Lever valve closes cleanly",
+              "es": "Válvula de palanca cierra bien"
+            },
+            {
+              "en": "Old wheel valve sticks or leaks",
+              "es": "Llave antigua de rueda atascada o goteando"
+            },
+            {
+              "en": "No accessible indoor shutoff",
+              "es": "Sin llave interior accesible"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "prv_pipe_material_and_access",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Valve location and pipe access",
+          "es": "Ubicación de válvula y acceso"
+        },
+        "ask": {
+          "en": "Where does the main water line enter the home, such as an open basement, garage wall, crawlspace, or outdoor buried valve box?",
+          "es": "¿Por dónde entra la línea principal de agua a la casa: sótano abierto, muro de garaje, espacio bajo piso o caja enterrada en el patio?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open basement or mechanical room",
+              "es": "Sótano abierto o cuarto de máquinas"
+            },
+            {
+              "en": "Garage wall or utility closet",
+              "es": "Muro de garaje o clóset de servicios"
+            },
+            {
+              "en": "Crawlspace or outdoor buried box",
+              "es": "Espacio bajo piso o caja exterior enterrada"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "prv_symptoms_and_expansion_tank",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water pressure symptoms",
+          "es": "Síntomas de presión de agua"
+        },
+        "ask": {
+          "en": "What prompted the replacement, such as overly forceful faucet flow, banging pipes, a dripping water-heater relief valve, or a home inspection warning?",
+          "es": "¿Qué motivó el cambio: presión excesiva en llaves, golpes en tuberías, goteo en la válvula de alivio del calentador o advertencia de inspección?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "High pressure or banging pipes",
+              "es": "Presión muy alta o golpes en tuberías"
+            },
+            {
+              "en": "Weak pressure or surging flow",
+              "es": "Presión baja o flujo irregular"
+            },
+            {
+              "en": "Water heater relief valve dripping",
+              "es": "Goteo en válvula de alivio del calentador"
+            },
+            {
+              "en": "Home inspection or age replacement",
+              "es": "Reporte de inspección o reemplazo preventivo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "prv_expansion_tank_present",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Water heater expansion tank",
+          "es": "Tanque de expansión en calentador"
+        },
+        "ask": {
+          "en": "Do you already have a small thermal expansion tank mounted above your water heater, or should bidders confirm whether a new tank is needed?",
+          "es": "¿Ya cuenta con un pequeño tanque de expansión térmica sobre su calentador de agua o los plomeros deben confirmar si hace falta instalar uno?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Expansion tank already installed",
+              "es": "Ya tiene tanque de expansión instalado"
+            },
+            {
+              "en": "No expansion tank visible",
+              "es": "No se ve tanque de expansión"
+            },
+            {
+              "en": "Have tankless water heater",
+              "es": "Tengo calentador sin tanque"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "radon_mitigation.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -17140,6 +18564,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "seismic_retrofitting.renovation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "renovation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "seismic-retrofitting"
+    },
+    "questions": [
+      {
+        "id": "srf_foundation_and_crawlspace_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Foundation style and crawlspace",
+          "es": "Tipo de cimentación y acceso"
+        },
+        "ask": {
+          "en": "Does your home have a raised wood floor over an accessible crawlspace, a sloped hillside foundation, or living space built above a garage?",
+          "es": "¿Su casa tiene piso elevado de madera sobre espacio accesible bajo piso, cimentación en ladera inclinada o habitaciones construidas arriba del garaje?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Raised floor with open crawlspace",
+              "es": "Piso elevado con espacio accesible bajo piso"
+            },
+            {
+              "en": "Hillside or sloped lot foundation",
+              "es": "Cimentación en terreno inclinado o ladera"
+            },
+            {
+              "en": "Living space built over garage",
+              "es": "Habitaciones construidas sobre garaje"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "srf_perimeter_concrete_condition",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Perimeter concrete condition",
+          "es": "Condición del concreto perimetral"
+        },
+        "ask": {
+          "en": "Is the perimeter concrete foundation solid and intact, or are there crumbling sections, brick piers, or very tight crawlspace clearance?",
+          "es": "¿El muro perimetral de concreto está sólido e íntegro o existen zonas desmoronadas, apoyos de ladrillo o muy poca altura libre?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Solid concrete perimeter walls",
+              "es": "Muros perimetrales de concreto sólido"
+            },
+            {
+              "en": "Older concrete with visible cracks",
+              "es": "Concreto antiguo con grietas visibles"
+            },
+            {
+              "en": "Brick or stone foundation piers",
+              "es": "Apoyos de ladrillo o piedra"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "srf_plans_strapping_and_grant_goal",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Plans, strapping, and packet",
+          "es": "Planos, cinchos y paquete de cierre"
+        },
+        "ask": {
+          "en": "Do you already have structural engineering drawings or a retrofit grant packet, and do you also want water-heater seismic strapping checked?",
+          "es": "¿Cuenta ya con planos de ingeniería estructural o requisitos de programa de apoyo sísmico, y desea revisar también los cinchos del calentador?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Need contractor to handle plans",
+              "es": "Necesito que el contratista gestione planos"
+            },
+            {
+              "en": "Already have stamped engineering plans",
+              "es": "Ya cuento con planos sellados de ingeniería"
+            },
+            {
+              "en": "Part of retrofit grant or insurer packet",
+              "es": "Para programa de subsidio o aseguradora"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "srf_crawlspace_utility_obstacles",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Pipes, ducts, or tight access",
+          "es": "Tuberías, ductos o acceso reducido"
+        },
+        "ask": {
+          "en": "Are HVAC ducts, plumbing lines, electrical conduits, or stored items running tight against the perimeter crawlspace walls?",
+          "es": "¿Existen ductos de clima, tuberías, conductos eléctricos u objetos almacenados pegados a los muros perimetrales bajo el piso?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "septic_drain_field.replacement",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -17295,6 +18856,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "septic_inspection.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "septic-inspection-contractor"
+    },
+    "questions": [
+      {
+        "id": "sin_purpose_and_pumping_bundle",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Reason for septic check",
+          "es": "Motivo de la inspección séptica"
+        },
+        "ask": {
+          "en": "Is this septic inspection for a home purchase or real-estate closing, routine checkup, or troubleshooting slow drains and yard odors?",
+          "es": "¿Esta inspección séptica es para compraventa o cierre inmobiliario, revisión preventiva de rutina o diagnóstico de drenajes lentos y olores?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Home purchase or closing escrow",
+              "es": "Compraventa o cierre inmobiliario"
+            },
+            {
+              "en": "Routine maintenance checkup",
+              "es": "Revisión preventiva de rutina"
+            },
+            {
+              "en": "Slow drains or wet yard odors",
+              "es": "Drenajes lentos o humedad con olor"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sin_lid_visibility_and_system_type",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Tank lid visibility and type",
+          "es": "Visibilidad de tapas y tipo de sistema"
+        },
+        "ask": {
+          "en": "Are your septic tank access risers visible at ground level, or will the inspector need to locate and dig down to buried lids?",
+          "es": "¿Los registros del tanque séptico son visibles a nivel de pasto o el inspector deberá localizar y excavar tapas enterradas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Risers visible at ground surface",
+              "es": "Registros visibles al ras del suelo"
+            },
+            {
+              "en": "Lids are buried under lawn",
+              "es": "Tapas enterradas bajo el césped"
+            },
+            {
+              "en": "Aerobic or mound pump system",
+              "es": "Sistema aeróbico o de montículo con bomba"
+            },
+            {
+              "en": "Not sure where tank sits",
+              "es": "No sé dónde está ubicado el tanque"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sin_pump_bundle_preference",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Bundle pumping with check",
+          "es": "Incluir vaciado con la inspección"
+        },
+        "ask": {
+          "en": "Do you want tank pumping bundled with the inspection so empty tank walls and baffles can be seen clearly, or inspection only?",
+          "es": "¿Desea incluir el vaciado del tanque junto con la inspección para revisar paredes internas y mamparas vacías, o solo inspección?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Bundle pumping and full inspection",
+              "es": "Incluir vaciado e inspección completa"
+            },
+            {
+              "en": "Inspection without pumping now",
+              "es": "Inspección sin vaciado por ahora"
+            },
+            {
+              "en": "Include camera line check too",
+              "es": "Incluir también inspección con cámara"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sin_closing_deadline_or_county_form",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Closing timeline or county form",
+          "es": "Fecha de cierre o formato del condado"
+        },
+        "ask": {
+          "en": "Do you have a real-estate contingency deadline, county health form, or existing as-built septic permit map to share?",
+          "es": "¿Tiene fecha límite de contingencia inmobiliaria, formato sanitario del condado o plano original del sistema séptico para compartir?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "septic_system.repair",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -17440,6 +19138,143 @@
               "es": "No estoy seguro"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "sewage_ejector_pump.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "sewage-ejector-pump-installer"
+    },
+    "questions": [
+      {
+        "id": "sep_new_pit_vs_pump_swap",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "New pit or pump swap",
+          "es": "Cárcamo nuevo o cambio de bomba"
+        },
+        "ask": {
+          "en": "Are you replacing a failed sewage ejector pump inside an existing sealed pit, or saw-cutting basement concrete to install a brand-new basin?",
+          "es": "¿Va a reemplazar una bomba eyectora dañada dentro de un cárcamo sellado existente o requiere cortar concreto de sótano para instalar uno nuevo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Swap pump in existing sealed pit",
+              "es": "Cambiar bomba en cárcamo sellado existente"
+            },
+            {
+              "en": "Replace both pit basin and pump",
+              "es": "Cambiar tanto el cárcamo como la bomba"
+            },
+            {
+              "en": "Cut slab for brand-new sewage pit",
+              "es": "Cortar losa para cárcamo sanitario nuevo"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sep_fixtures_draining_to_pit",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Fixtures draining into basin",
+          "es": "Muebles que descargan al cárcamo"
+        },
+        "ask": {
+          "en": "Which below-grade fixtures drain into this basin, such as a basement toilet, shower, laundry sink, or full bathroom group?",
+          "es": "¿Qué muebles en nivel inferior descargan a este cárcamo: sanitario de sótano, regadera, tarja de lavandería o baño completo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Full basement bathroom with toilet",
+              "es": "Baño completo en sótano con sanitario"
+            },
+            {
+              "en": "Basement toilet and hand sink",
+              "es": "Sanitario y lavabo de sótano"
+            },
+            {
+              "en": "Laundry or utility sink only",
+              "es": "Solo lavandería o tarja de servicio"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sep_dedicated_outlet_status",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Power outlet near basin",
+          "es": "Contacto eléctrico junto al cárcamo"
+        },
+        "ask": {
+          "en": "Is there already a dedicated electrical outlet next to the sewage pit, or will an electrician need to run power and an alarm receptacle?",
+          "es": "¿Ya existe un contacto eléctrico dedicado junto al cárcamo o se necesitará que un electricista tienda un circuito nuevo y contacto para alarma?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Dedicated outlet already nearby",
+              "es": "Ya hay contacto dedicado cercano"
+            },
+            {
+              "en": "Shared outlet nearby only",
+              "es": "Solo hay contacto compartido cercano"
+            },
+            {
+              "en": "Need new circuit run to pit",
+              "es": "Se necesita tender circuito nuevo"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sep_odor_alarm_and_backup_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Odors, alarms, or pipe noise",
+          "es": "Olores, alarma o ruido en tubería"
+        },
+        "ask": {
+          "en": "Are you noticing sewer odor, loud banging pipes when the pump stops, or a full pit, and do you want a high-water alarm added?",
+          "es": "¿Nota olor a drenaje, golpes fuertes en la tubería al apagarse la bomba o nivel alto, y desea agregar una alarma de nivel alto?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
         }
       }
     ]
@@ -19280,6 +21115,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "stairlift.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "stairlift-installer"
+    },
+    "questions": [
+      {
+        "id": "stl_staircase_shape_and_location",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Staircase shape and location",
+          "es": "Forma y ubicación de la escalera"
+        },
+        "ask": {
+          "en": "Are your stairs completely straight from bottom to top, or do they have a turn, intermediate landing, or outdoor weather exposure?",
+          "es": "¿Su escalera es completamente recta de abajo hacia arriba, o tiene curva, descanso intermedio o exposición a la intemperie?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Straight indoor staircase",
+              "es": "Escalera interior completamente recta"
+            },
+            {
+              "en": "Curved or turn with landing",
+              "es": "Escalera curva o con descanso"
+            },
+            {
+              "en": "Outdoor front or porch stairs",
+              "es": "Escalera exterior en entrada o porche"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stl_step_material_and_doorways",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Step material and doorway clearance",
+          "es": "Material de peldaños y puertas cercanas"
+        },
+        "ask": {
+          "en": "What are the steps made of, and is there a door, hallway corner, or radiator right beside the bottom or top step?",
+          "es": "¿De qué material son los peldaños y existe alguna puerta, esquina de pasillo o radiador pegado al primer o último escalón?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Wood or carpeted steps open landing",
+              "es": "Madera o alfombra con descanso libre"
+            },
+            {
+              "en": "Tight doorway near bottom or top",
+              "es": "Puerta estrecha arriba o abajo"
+            },
+            {
+              "en": "Concrete brick or metal steps",
+              "es": "Peldaños de concreto, ladrillo o metal"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stl_nearby_outlet_and_seat_options",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Nearby outlet and seat features",
+          "es": "Contacto cercano y funciones del asiento"
+        },
+        "ask": {
+          "en": "Is there a standard wall outlet near the top or bottom of the stairs, and do you need a powered swivel seat or folding hinge rail?",
+          "es": "¿Existe un contacto eléctrico estándar cerca de la parte superior o inferior de la escalera, y desea asiento giratorio eléctrico o riel abatible?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Outlet nearby standard chair setup",
+              "es": "Contacto cercano con silla estándar"
+            },
+            {
+              "en": "Need power swivel or folding rail",
+              "es": "Requiero giro eléctrico o riel abatible"
+            },
+            {
+              "en": "No outlet close to staircase",
+              "es": "Sin contacto eléctrico cerca de escalera"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stl_mobility_and_handrail_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Mobility needs or handrail notes",
+          "es": "Necesidades de movilidad o pasamanos"
+        },
+        "ask": {
+          "en": "Are there existing wall handrails to keep or relocate, or specific rider comfort needs such as heavy-duty capacity or narrow stair width?",
+          "es": "¿Hay pasamanos existentes que deban conservarse o reubicarse, o necesidades específicas como capacidad reforzada o escalera angosta?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "standby_generator.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -19429,6 +21401,143 @@
               "es": "No estoy seguro subiré fotos del tablero"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "storm_shelter.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "heavy",
+    "permit_relevance": "typical",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "storm-shelter-installer"
+    },
+    "questions": [
+      {
+        "id": "sts_shelter_style_and_placement",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Shelter style and spot",
+          "es": "Estilo y ubicación del refugio"
+        },
+        "ask": {
+          "en": "Do you want an above-ground steel safe room in the garage, an underground in-garage pit shelter, or a backyard buried concrete storm cellar?",
+          "es": "¿Prefiere un refugio de acero sobre el piso en el garaje, un refugio subterráneo dentro del piso del garaje o un sótano enterrado de concreto en el patio?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Above ground steel garage safe room",
+              "es": "Refugio de acero sobre piso en garaje"
+            },
+            {
+              "en": "In floor underground garage shelter",
+              "es": "Refugio subterráneo en piso de garaje"
+            },
+            {
+              "en": "Backyard buried concrete storm cellar",
+              "es": "Refugio de concreto enterrado en patio"
+            },
+            {
+              "en": "Not sure which style fits",
+              "es": "Aún no sé qué estilo conviene más"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sts_slab_type_and_crane_access",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Garage slab and crane access",
+          "es": "Losa de garaje y acceso de grúa"
+        },
+        "ask": {
+          "en": "Is your garage slab standard concrete or a post-tension cable slab, and can a delivery truck or compact excavator reach the spot cleanly?",
+          "es": "¿Su losa de garaje es de concreto convencional o postensada con cables, y puede entrar un camión de entrega o miniexcavadora sin obstáculos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Standard garage slab with wide drive",
+              "es": "Losa estándar con acceso vehicular amplio"
+            },
+            {
+              "en": "Post tension slab or unknown cables",
+              "es": "Losa postensada o cables sin confirmar"
+            },
+            {
+              "en": "Backyard access with gate or fence",
+              "es": "Acceso a patio con portón o cerca"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sts_capacity_and_paperwork_goal",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Household size and paperwork",
+          "es": "Capacidad familiar y documentación"
+        },
+        "ask": {
+          "en": "Roughly what shelter capacity do you need, and do you need HOA architectural paperwork or state hazard-mitigation program documentation?",
+          "es": "¿Qué tamaño de capacidad requiere para su hogar y necesita documentación para revisión HOA o programa estatal de mitigación?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Small household standard footprint",
+              "es": "Tamaño estándar para familia pequeña"
+            },
+            {
+              "en": "Large family or wheelchair accessible",
+              "es": "Familia grande o acceso para silla de ruedas"
+            },
+            {
+              "en": "Need HOA or grant documentation packet",
+              "es": "Necesito paquete para HOA o programa de apoyo"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sts_water_table_and_yard_obstacles",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Water table or yard obstacles",
+          "es": "Nivel freático u obstáculos en sitio"
+        },
+        "ask": {
+          "en": "Are there buried sprinkler lines, septic pipes, rocky soil, high groundwater, or garage cabinets near the planned shelter spot?",
+          "es": "¿Hay líneas de riego, tubería séptica, suelo rocoso, agua freática alta o gabinetes de garaje cerca del sitio planeado?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
         }
       }
     ]
@@ -20765,6 +22874,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "termite_treatment.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "termite-treatment"
+    },
+    "questions": [
+      {
+        "id": "ttm_activity_signs_and_species",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Signs of termite activity",
+          "es": "Señales de actividad de termitas"
+        },
+        "ask": {
+          "en": "What signs prompted this termite visit, such as mud tubes on foundation walls, winged swarmers, wood pellets, or a preventive check?",
+          "es": "¿Qué señales motivaron esta visita: túneles de lodo en la cimentación, insectos alados, pequeños gránulos de madera o revisión preventiva?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Mud tubes or damaged wood",
+              "es": "Túneles de lodo o madera dañada"
+            },
+            {
+              "en": "Swarmers or wood pellets indoors",
+              "es": "Enjambres o gránulos de madera adentro"
+            },
+            {
+              "en": "Preventive check or escrow report",
+              "es": "Revisión preventiva o reporte de cierre"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ttm_foundation_and_method_pref",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Foundation style and access",
+          "es": "Tipo de cimentación y método"
+        },
+        "ask": {
+          "en": "Does your home sit on a concrete slab, raised crawlspace, or basement, and do you prefer liquid soil barrier, bait stations, or tenting if needed?",
+          "es": "¿Su casa descansa sobre losa de concreto, espacio bajo piso o sótano, y prefiere barrera líquida, estaciones de cebo o fumigación con carpa si aplica?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Concrete slab with exterior patios",
+              "es": "Losa de concreto con patios exteriores"
+            },
+            {
+              "en": "Crawlspace or basement access",
+              "es": "Acceso a sótano o espacio bajo piso"
+            },
+            {
+              "en": "Whole home tenting if needed",
+              "es": "Fumigación total con carpa si aplica"
+            },
+            {
+              "en": "Open to pro recommendation",
+              "es": "Abierto a recomendación del especialista"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ttm_clearance_report_or_coverage",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Clearance report and coverage",
+          "es": "Reporte de cierre y cobertura"
+        },
+        "ask": {
+          "en": "Do you need an official real-estate clearance report for closing, or active treatment with ongoing monitoring and retreatment coverage?",
+          "es": "¿Necesita un reporte oficial de liberación para cierre inmobiliario o tratamiento activo con monitoreo continuo y cobertura de retratamiento?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Real estate closing clearance letter",
+              "es": "Carta de liberación para cierre inmobiliario"
+            },
+            {
+              "en": "Active treatment plus monitoring",
+              "es": "Tratamiento activo más monitoreo"
+            },
+            {
+              "en": "Preventive barrier and renewal plan",
+              "es": "Barrera preventiva y plan de renovación"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ttm_prior_report_and_layout_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Prior report or home layout",
+          "es": "Reporte previo o detalles de la casa"
+        },
+        "ask": {
+          "en": "Is there an attached garage, wood deck, stucco siding touching soil, or a prior WDO pest report the specialist should review?",
+          "es": "¿Tiene garaje adjunto, terraza de madera, estuco en contacto con tierra o un reporte previo de plagas para revisar?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "transfer_switch.installation",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -21850,6 +24096,143 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "water_filtration.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "water-filtration-installer"
+    },
+    "questions": [
+      {
+        "id": "wfi_water_supply_and_main_concern",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Water supply and main concern",
+          "es": "Fuente de agua y preocupación principal"
+        },
+        "ask": {
+          "en": "Is your home on city municipal water or a private well, and what water issue are you solving (taste/chlorine, PFAS, iron stains, sediment, or hard minerals)?",
+          "es": "¿Su casa recibe agua municipal o de pozo privado, y qué problema desea resolver (cloro/sabor, PFAS, manchas de hierro, sedimentos o sarro)?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "City water chlorine or PFAS concern",
+              "es": "Agua municipal con cloro o PFAS"
+            },
+            {
+              "en": "Private well sediment, iron, or odor",
+              "es": "Pozo privado con sedimentos, hierro u olor"
+            },
+            {
+              "en": "Drinking water only at kitchen sink",
+              "es": "Solo agua potable en tarja de cocina"
+            },
+            {
+              "en": "Not sure until water is tested",
+              "es": "Aún no sé hasta analizar el agua"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wfi_whole_home_or_under_sink_scope",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Whole home or under sink",
+          "es": "Toda la casa o bajo tarja"
+        },
+        "ask": {
+          "en": "Do you want a whole-house point-of-entry system on your main water line, an under-sink reverse osmosis drinking filter, or both paired together?",
+          "es": "¿Desea un sistema general para toda la casa en la toma principal, un filtro de ósmosis inversa bajo tarja para beber o ambos combinados?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Whole house main line filtration",
+              "es": "Filtración general en línea principal"
+            },
+            {
+              "en": "Under sink reverse osmosis drinking",
+              "es": "Ósmosis inversa bajo tarja para beber"
+            },
+            {
+              "en": "Both whole house plus kitchen RO",
+              "es": "Ambos: toda la casa más ósmosis en cocina"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wfi_loop_drain_and_outlet_access",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Main shutoff, drain, and outlet",
+          "es": "Toma principal, desagüe y contacto"
+        },
+        "ask": {
+          "en": "Is there already a pre-plumbed filtration loop near your water heater or garage, along with a nearby drain line and grounded electrical outlet?",
+          "es": "¿Cuenta ya con preparación de tubería cerca del calentador o garaje, además de un desagüe cercano y contacto eléctrico aterrizado?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Pre plumbed loop with drain nearby",
+              "es": "Preparación lista con desagüe cercano"
+            },
+            {
+              "en": "Exposed main line in garage or basement",
+              "es": "Línea principal visible en garaje o sótano"
+            },
+            {
+              "en": "Tight utility closet or outdoor main",
+              "es": "Clóset estrecho o toma exterior"
+            },
+            {
+              "en": "Not sure where main line enters",
+              "es": "No sé por dónde entra la línea principal"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wfi_countertop_hole_and_lab_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Countertop hole or water test",
+          "es": "Perforación en cubierta o análisis"
+        },
+        "ask": {
+          "en": "If adding an under-sink drinking faucet, is your countertop granite or quartz needing a drilled hole, and do you have a recent water test report?",
+          "es": "Si instalará llave potable bajo tarja, ¿su cubierta es de granito o cuarzo que requiera perforación, y cuenta con análisis reciente del agua?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "water_heater.repair",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -22077,6 +24460,143 @@
         },
         "answer": {
           "type": "yes_no",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "water_leak_detection.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "water-leak-detection-contractor"
+    },
+    "questions": [
+      {
+        "id": "wld_suspected_zone_and_symptom",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Where leak signs appear",
+          "es": "Dónde aparecen señales de fuga"
+        },
+        "ask": {
+          "en": "What signs made you suspect a hidden water leak, such as warm floor spots, damp drywall, a soggy yard patch, or a spinning water meter with taps shut?",
+          "es": "¿Qué señales le hacen sospechar una fuga oculta: piso tibio, mancha en muro o techo, zona encharcada en el patio o medidor girando con llaves cerradas?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Warm or damp floor over slab",
+              "es": "Piso tibio o húmedo sobre losa"
+            },
+            {
+              "en": "Wet wall or ceiling stain",
+              "es": "Mancha húmeda en muro o techo"
+            },
+            {
+              "en": "Soggy yard or driveway spot",
+              "es": "Zona encharcada en patio o entrada"
+            },
+            {
+              "en": "Spinning meter with taps shut",
+              "es": "Medidor girando con llaves cerradas"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wld_foundation_and_access_style",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Home foundation style",
+          "es": "Tipo de cimentación de la casa"
+        },
+        "ask": {
+          "en": "Does your home sit on a concrete slab, a raised crawlspace, or a basement where water supply lines are exposed?",
+          "es": "¿Su casa está sobre losa de concreto, espacio elevado bajo piso o sótano con tuberías de agua visibles?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Concrete slab foundation",
+              "es": "Losa de concreto"
+            },
+            {
+              "en": "Crawlspace with accessible pipes",
+              "es": "Espacio bajo piso con acceso"
+            },
+            {
+              "en": "Basement with exposed piping",
+              "es": "Sótano con tuberías visibles"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wld_detection_only_or_full_fix",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Detection only or full fix",
+          "es": "Solo detección o reparación completa"
+        },
+        "ask": {
+          "en": "Do you need non-invasive leak pinpointing only, or do you want the contractor to handle both locating and repairing or rerouting the pipe?",
+          "es": "¿Necesita solo la localización diagnóstica de la fuga o prefiere que el contratista también realice la reparación o desvío de la tubería?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Pinpoint detection and pipe repair",
+              "es": "Localización y reparación de tubería"
+            },
+            {
+              "en": "Pinpoint detection report only",
+              "es": "Solo reporte de localización exacta"
+            },
+            {
+              "en": "Compare spot fix versus reroute",
+              "es": "Comparar reparación puntual contra desvío"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wld_shutoff_and_pipe_material_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Main shutoff and pipe type",
+          "es": "Llave principal y tipo de tubería"
+        },
+        "ask": {
+          "en": "Can you turn off your main water shutoff valve safely right now, and do you know if the home has copper, PEX, or older galvanized pipes?",
+          "es": "¿Puede cerrar su llave de paso principal de forma segura y sabe si su casa tiene tubería de cobre, PEX o galvanizada antigua?"
+        },
+        "answer": {
+          "type": "text",
           "unsure_ok": true
         }
       }
@@ -22394,6 +24914,280 @@
   },
   {
     "schema_version": "1.0",
+    "pack_id": "well_pump.repair",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "repair",
+    "complexity_tier": "heavy",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "well-pump-repair"
+    },
+    "questions": [
+      {
+        "id": "wpr_symptom_and_water_loss",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Current well water problem",
+          "es": "Problema actual del agua de pozo"
+        },
+        "ask": {
+          "en": "What is happening with your well water right now, such as complete loss of water, pulsing pressure, rapid switch clicking, or a tripping breaker?",
+          "es": "¿Qué está ocurriendo con el agua de su pozo: falta total de agua, presión pulsante, clic rápido del interruptor o disparo del breaker?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "No water at all",
+              "es": "Sin agua en absoluto"
+            },
+            {
+              "en": "Low or pulsing water pressure",
+              "es": "Presión baja o pulsante"
+            },
+            {
+              "en": "Switch clicks on and off rapidly",
+              "es": "Interruptor hace clic muy seguido"
+            },
+            {
+              "en": "Breaker trips or sand in water",
+              "es": "Se bota el breaker o sale arena"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wpr_pump_style_and_tank_location",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Pump type and tank location",
+          "es": "Tipo de bomba y ubicación del tanque"
+        },
+        "ask": {
+          "en": "Do you have an underground submersible well pump or an above-ground jet pump, and where is your pressure tank located?",
+          "es": "¿Tiene bomba sumergible dentro del pozo o bomba de superficie tipo jet, y dónde se encuentra su tanque de presión?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Submersible pump with indoor tank",
+              "es": "Bomba sumergible con tanque interior"
+            },
+            {
+              "en": "Submersible pump with pump house",
+              "es": "Bomba sumergible con caseta exterior"
+            },
+            {
+              "en": "Above-ground jet pump setup",
+              "es": "Bomba de superficie tipo jet"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wpr_wellhead_access_for_rig",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Outdoor wellhead truck access",
+          "es": "Acceso al cabezal del pozo"
+        },
+        "ask": {
+          "en": "Is the outdoor wellhead cap visible above ground with clear driveway or yard access for a service truck, or is it buried or blocked by fences or trees?",
+          "es": "¿La tapa exterior del pozo es visible sobre el suelo con acceso libre para camioneta de servicio o está enterrada o rodeada de cercas y árboles?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Visible cap with open truck access",
+              "es": "Tapa visible con acceso libre para camión"
+            },
+            {
+              "en": "Visible cap behind fence or trees",
+              "es": "Tapa visible detrás de cerca o árboles"
+            },
+            {
+              "en": "Buried wellhead or pitless cover",
+              "es": "Cabezal enterrado o tapa bajo nivel"
+            },
+            {
+              "en": "Not sure where wellhead sits",
+              "es": "No sé dónde está el cabezal del pozo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wpr_well_records_and_age_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Well records or equipment age",
+          "es": "Registros del pozo o edad del equipo"
+        },
+        "ask": {
+          "en": "Do you have a well completion log showing approximate depth, or know roughly how old your current pump and pressure tank are?",
+          "es": "¿Cuenta con registro de perforación que indique profundidad aproximada o sabe cuántos años tienen la bomba y el tanque actuales?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "whole_house_air_purifier.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "whole-house-air-purifier-installer"
+    },
+    "questions": [
+      {
+        "id": "wap_air_quality_goal_and_style",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Air quality goal and filter style",
+          "es": "Objetivo de calidad de aire y filtro"
+        },
+        "ask": {
+          "en": "What indoor air-quality concern matters most: wildfire smoke and fine dust, seasonal allergies, pet odors, or upgrading from thin furnace filters?",
+          "es": "¿Qué tema de calidad del aire le importa más: humo de incendios y polvo fino, alergias estacionales, olores/mascotas o mejorar filtros delgados actuales?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Wildfire smoke and fine dust",
+              "es": "Humo de incendios y polvo fino"
+            },
+            {
+              "en": "Allergies asthma or pet dander",
+              "es": "Alergias, asma o caspa de mascotas"
+            },
+            {
+              "en": "Odors VOCs or carbon stage",
+              "es": "Olores, VOCs o etapa de carbón"
+            },
+            {
+              "en": "Upgrade thin furnace filter slot",
+              "es": "Mejorar ranura delgada de filtro actual"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wap_hvac_location_and_clearance",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Furnace or air handler location",
+          "es": "Ubicación de la manejadora o calefacción"
+        },
+        "ask": {
+          "en": "Where is your main furnace or air handler located (basement, garage, utility closet, or attic), and is there room beside the return duct?",
+          "es": "¿Dónde se ubica su calefactor o manejadora de aire (sótano, garaje, clóset de pasillo o ático) y hay espacio junto al ducto de retorno?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open basement or garage mechanical",
+              "es": "Sótano abierto o área mecánica en garaje"
+            },
+            {
+              "en": "Tight hallway utility closet",
+              "es": "Clóset estrecho de pasillo"
+            },
+            {
+              "en": "Attic or crawlspace air handler",
+              "es": "Manejadora en ático o espacio bajo piso"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wap_ducted_hvac_system_count",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Ducted HVAC setup",
+          "es": "Configuración de ductos HVAC"
+        },
+        "ask": {
+          "en": "Does your home use central forced-air ductwork, multiple separate air handlers, or ductless mini-splits?",
+          "es": "¿Su casa cuenta con sistema central con ductos, varias manejadoras independientes o equipos minisplit sin ductos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Central forced air ducted system",
+              "es": "Sistema central con ductos de aire"
+            },
+            {
+              "en": "Multiple furnaces or air handlers",
+              "es": "Múltiples manejadoras o calefactores"
+            },
+            {
+              "en": "Ductless mini splits or boiler",
+              "es": "Minisplits sin ductos o caldera"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wap_non_ionizing_and_closet_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Filter preferences or ozone limits",
+          "es": "Preferencia de filtros o cero ozono"
+        },
+        "ask": {
+          "en": "Do you have a preferred filter brand, strict non-ionizing mechanical preference, or tight closet measurements contractors should know?",
+          "es": "¿Tiene preferencia por filtración mecánica sin ionizadores ni ozono, alguna marca específica o medidas estrechas de clóset que deban considerar?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
     "pack_id": "whole_house_repipe.replacement",
     "pack_version": 1,
     "license": "CC-BY-4.0",
@@ -22698,6 +25492,435 @@
               "es": "Losa de concreto con ático limitado o sin ático"
             }
           ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "whole_house_surge_protector.installation",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "installation",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "whole-house-surge-protector-installer"
+    },
+    "questions": [
+      {
+        "id": "spd_panel_count_and_mount_type",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Panels needing surge protection",
+          "es": "Tableros que desea proteger"
+        },
+        "ask": {
+          "en": "Do you want surge protection on your main electrical panel only, or do you also have an interior subpanel, detached building, or exterior HVAC disconnect to protect?",
+          "es": "¿Desea supresión de picos únicamente en su tablero eléctrico principal o también en un subtablero interior, edificio separado o desconectador exterior de clima?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Main electrical panel only",
+              "es": "Únicamente el tablero principal"
+            },
+            {
+              "en": "Main panel plus interior subpanel",
+              "es": "Tablero principal más subtablero interior"
+            },
+            {
+              "en": "Main panel plus detached building or HVAC",
+              "es": "Tablero principal más edificio separado o clima"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "spd_breaker_space_status",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Main panel breaker space",
+          "es": "Espacio disponible en el tablero"
+        },
+        "ask": {
+          "en": "Do you know whether your main panel has open breaker spaces near the top switch, or does the panel appear completely full?",
+          "es": "¿Sabe si su tablero principal cuenta con espacios libres cerca del interruptor general o aparenta estar completamente lleno?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Open breaker slots available",
+              "es": "Hay espacios libres disponibles"
+            },
+            {
+              "en": "Panel looks completely full",
+              "es": "El tablero parece lleno"
+            },
+            {
+              "en": "Outdoor meter-panel combo box",
+              "es": "Gabinete exterior combinado con medidor"
+            },
+            {
+              "en": "Not sure - electrician to check on site",
+              "es": "No estoy seguro - revisar en sitio"
+            }
+          ]
+        }
+      },
+      {
+        "id": "spd_panel_wall_finish",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Wall mounting style around panel",
+          "es": "Tipo de montaje del tablero"
+        },
+        "ask": {
+          "en": "Is your electrical panel surface-mounted on an open garage or basement wall, recessed flush inside finished drywall, or mounted outdoors?",
+          "es": "¿Su tablero eléctrico está montado sobre muro abierto de garaje o sótano, empotrado al ras en tablaroca terminada o montado en el exterior?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Surface-mounted on open wall",
+              "es": "Montado superficialmente en muro abierto"
+            },
+            {
+              "en": "Flush-mounted inside finished drywall",
+              "es": "Empotrado al ras en tablaroca terminada"
+            },
+            {
+              "en": "Exterior weatherproof enclosure",
+              "es": "Gabinete exterior a prueba de intemperie"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "spd_sensitive_equipment_priority",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Sensitive gear you want protected",
+          "es": "Equipos sensibles por proteger"
+        },
+        "ask": {
+          "en": "Are you protecting variable-speed HVAC systems, solar or battery inverters, smart appliances, or home-office electronics after storms or utility switching?",
+          "es": "¿Busca proteger equipos de clima inverter, inversores solares, electrodomésticos digitales o electrónica tras tormentas o cortes eléctricos?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Variable-speed HVAC or heat pump",
+              "es": "Aire acondicionado inverter o bomba de calor"
+            },
+            {
+              "en": "Solar, battery, or standby generator",
+              "es": "Paneles solares, baterías o generador"
+            },
+            {
+              "en": "General appliances and electronics",
+              "es": "Electrodomésticos y electrónica del hogar"
+            },
+            {
+              "en": "Recent lightning or utility surge event",
+              "es": "Tormenta eléctrica o pico reciente en la red"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "wildfire_defensible_space.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "conditional",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "wildfire-defensible-space"
+    },
+    "questions": [
+      {
+        "id": "wds_lot_slope_and_brush_density",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Lot slope and brush density",
+          "es": "Pendiente del terreno y maleza"
+        },
+        "ask": {
+          "en": "What type of vegetation surrounds your home, such as dense chaparral brush, tall dry grass, pine needles, or low tree limbs near the roof?",
+          "es": "¿Qué tipo de vegetación rodea su casa: matorral denso, pasto alto seco, hojas de pino o ramas bajas cerca del techo?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Dry grass and light perimeter shrubs",
+              "es": "Pasto seco y arbustos ligeros en perímetro"
+            },
+            {
+              "en": "Heavy brush and overgrown tree limbs",
+              "es": "Maleza espesa y ramas altas crecidas"
+            },
+            {
+              "en": "Steep hillside or wooded acreage",
+              "es": "Ladera empinada o terreno arbolado amplio"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wds_debris_haul_and_vent_mesh",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Debris haul and roof gutters",
+          "es": "Retiro de maleza y canaletas"
+        },
+        "ask": {
+          "en": "Do you need all cut brush hauled off the property, and do you also want gutter needle clearing or ember-resistant vent mesh included?",
+          "es": "¿Requiere que toda la maleza cortada sea retirada fuera de la propiedad y desea incluir limpieza de canaletas o malla contra brasas en ventilaciones?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Brush clearing with full haul away",
+              "es": "Limpieza de maleza con retiro total"
+            },
+            {
+              "en": "Clearing plus ember mesh and gutters",
+              "es": "Limpieza más malla contra brasas y canaletas"
+            },
+            {
+              "en": "Chip and spread away from house",
+              "es": "Triturar y esparcir lejos de la vivienda"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wds_fire_notice_or_insurer_goal",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Fire notice or insurer packet",
+          "es": "Aviso de bomberos o aseguradora"
+        },
+        "ask": {
+          "en": "Is this clearing for a local fire-district inspection notice, a homeowner insurance renewal checklist, or proactive seasonal wildfire safety?",
+          "es": "¿Esta limpieza es para atender un aviso del distrito de bomberos, un requisito de renovación de seguro o prevención estacional?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Local fire district abatement notice",
+              "es": "Aviso de cumplimiento del distrito de bomberos"
+            },
+            {
+              "en": "Insurance renewal clearance checklist",
+              "es": "Lista de despeje para renovación de seguro"
+            },
+            {
+              "en": "Proactive seasonal defensible space",
+              "es": "Espacio defendible preventivo de temporada"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wds_truck_access_and_lot_lines",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Driveway access and lot lines",
+          "es": "Acceso para camión y linderos"
+        },
+        "ask": {
+          "en": "Can a chipper truck reach the work area, and are property lines, septic fields, or shallow irrigation lines clearly marked?",
+          "es": "¿Puede llegar un camión triturador al área de trabajo y están claros los linderos del terreno, campo séptico o líneas de riego?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "pack_id": "wind_mitigation_inspection.maintenance",
+    "pack_version": 1,
+    "license": "CC-BY-4.0",
+    "job_mode": "maintenance",
+    "complexity_tier": "standard",
+    "permit_relevance": "none",
+    "reviewed_on": "2026-12-29",
+    "trade": {
+      "public_slug": "wind-mitigation-inspection"
+    },
+    "questions": [
+      {
+        "id": "wmi_roof_updates_and_attic_entry",
+        "order": 10,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Roof updates and attic entry",
+          "es": "Actualizaciones de techo y acceso a ático"
+        },
+        "ask": {
+          "en": "Was your roof recently replaced with municipal permits, and is there an interior attic hatch or pull-down stair the inspector can access?",
+          "es": "¿Su techo fue reemplazado recientemente con permisos municipales y existe escotilla interior o escalera desplegable para que el inspector acceda al ático?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Newer roof with easy attic hatch",
+              "es": "Techo reciente con escotilla accesible"
+            },
+            {
+              "en": "Older roof with accessible attic",
+              "es": "Techo antiguo con ático accesible"
+            },
+            {
+              "en": "Cathedral ceiling or tight attic",
+              "es": "Techo tipo catedral o ático muy reducido"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wmi_window_and_door_storm_gear",
+        "order": 20,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Window and door storm gear",
+          "es": "Protección en ventanas y puertas"
+        },
+        "ask": {
+          "en": "Does your home have impact windows, hurricane shutters, and a wind-rated garage door covering every exterior glass opening?",
+          "es": "¿Su vivienda cuenta con ventanas de impacto, persianas contra huracanes y portón de garaje resistente al viento cubriendo todos los vanos exteriores?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Impact glass or shutters on all openings",
+              "es": "Vidrio de impacto o persianas en todo"
+            },
+            {
+              "en": "Partial shutters on some windows",
+              "es": "Persianas parciales en algunas ventanas"
+            },
+            {
+              "en": "Standard windows without shutters",
+              "es": "Ventanas estándar sin persianas"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wmi_standalone_or_bundled_report",
+        "order": 30,
+        "priority": "changes_scope",
+        "label": {
+          "en": "Standalone or bundled report",
+          "es": "Reporte individual o en paquete"
+        },
+        "ask": {
+          "en": "Do you need a wind mitigation report by itself, or bundled alongside a core home systems insurance inspection on the same visit?",
+          "es": "¿Necesita únicamente el reporte de mitigación de viento o desea combinarlo en la misma visita con la inspección de sistemas principales para seguro?"
+        },
+        "answer": {
+          "type": "choice",
+          "unsure_ok": true,
+          "options": [
+            {
+              "en": "Wind mitigation report only",
+              "es": "Solo reporte de mitigación de viento"
+            },
+            {
+              "en": "Bundle with systems insurance check",
+              "es": "Paquete con inspección de sistemas"
+            },
+            {
+              "en": "Urgent carrier renewal turnaround",
+              "es": "Entrega rápida por renovación de póliza"
+            },
+            {
+              "en": "Not sure yet",
+              "es": "Aún no estoy seguro"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wmi_permit_and_carrier_deadline_notes",
+        "order": 40,
+        "priority": "helps_compare",
+        "label": {
+          "en": "Roof permits or carrier deadline",
+          "es": "Permisos de techo o fecha de aseguradora"
+        },
+        "ask": {
+          "en": "Do you have your closed roof permit packet, shutter product-rating labels, or property-insurance renewal deadline ready to share?",
+          "es": "¿Tiene a la mano su permiso cerrado de techo, etiquetas de clasificación de persianas o fecha límite de renovación de su seguro?"
+        },
+        "answer": {
+          "type": "text",
+          "unsure_ok": true
         }
       }
     ]
