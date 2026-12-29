@@ -11,6 +11,7 @@ Use the same bilingual questions in a web form, a local planning tool, an AI cod
 - **Live Reference Implementations:** [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) · [Contractor Written Scope & Change-Order Builder](https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder)
 - **Interactive GitHub Pages Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
 - **Specification:** [RFC 0001 — OHQS v1 Form Exchange](docs/RFC-0001.md)
+- **CRM & Estimating Interop (`MIT`):** [Adopt OHQS in 5 Minutes](docs/ADOPT-OHQS-IN-5-MINUTES.md) · [CRM Adapters (`@ohqs/schema/adapters` & `ohqs_schema.adapters`)](adapters/README.md)
 - **Citation Metadata (CFF 1.2.0):** [`CITATION.cff`](CITATION.cff)
 - **Example Pack:** [`examples/roof.replacement.json`](examples/roof.replacement.json)
 - **Hosted Public Feed & Atom Updates:** [`data.json`](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json) · [`feed.xml`](https://instabids.ai/us/feed.xml) *(hosted feeds have their own release cycle; match `pack_id` and `pack_version` before linking a specific hosted form)*

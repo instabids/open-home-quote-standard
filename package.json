@@ -33,6 +33,11 @@
       "import": "./index.mjs",
       "require": "./index.cjs"
     },
+    "./adapters": {
+      "types": "./adapters/index.d.ts",
+      "import": "./adapters/index.mjs",
+      "require": "./adapters/index.cjs"
+    },
     "./form.schema.json": "./ohqs_schema/form.v1.schema.json",
     "./pack.schema.json": "./ohqs_schema/pack.v1.schema.json",
     "./forms.json": "./ohqs_schema/forms.json",
@@ -43,14 +48,16 @@
     "index.cjs",
     "index.mjs",
     "index.d.ts",
+    "adapters/*",
     "ohqs_schema/*.json",
     "LICENSE",
     "DATA-LICENSE.md",
     "docs/RFC-0001.md",
+    "docs/ADOPT-OHQS-IN-5-MINUTES.md",
     "examples/roof.replacement.json"
   ],
   "scripts": {
-    "test": "node --test tests/forms.test.mjs"
+    "test": "node --test tests/forms.test.mjs tests/adapters.test.mjs"
   },
   "publishConfig": {
     "access": "public",
