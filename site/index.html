@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Open Home Quote Standard (OHQS v1.21.0) — Specification, City Overlays &amp; JSON Schema Explorer</title>
-    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.21.0): RFC 0001, Draft 2020-12 JSON Schemas with v1.1 adaptive complexity &amp; permit relevance fields, 175 bilingual residential scope forms, 173 live 5-module trade packs, and 77 flagship municipal .gov permit overlays across 45 U.S. states + DC by InstaBids Labs, Inc." />
+    <title>Open Home Quote Standard (OHQS v1.21.1) — Specification, City Overlays &amp; JSON Schema Explorer</title>
+    <meta name="description" content="Interactive offline explorer for the Open Home Quote Standard (OHQS v1.21.1): RFC 0001, Draft 2020-12 JSON Schemas with v1.1 adaptive complexity &amp; permit relevance fields, 175 bilingual residential scope forms, 173 live 5-module trade packs, and 77 flagship municipal .gov permit overlays across 45 U.S. states + DC by InstaBids Labs, Inc." />
     <style>
       :root { --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; --ink: #0f172a; --muted: #475569; --accent: #0f172a; --notice-bg: #fffbeb; --notice-border: #f59e0b; --notice-ink: #78350f; }
       * { box-sizing: border-box; }
@@ -51,7 +51,7 @@
   <body>
     <header>
       <div class="wrap">
-        <h1>Open Home Quote Standard (OHQS v1.21.0)</h1>
+        <h1>Open Home Quote Standard (OHQS v1.21.1)</h1>
         <p>
           An open, offline-first specification for bilingual (English &amp; Spanish) residential home-project scope forms with v1.1 adaptive <code>complexity_tier</code> &amp; <code>permit_relevance</code> metadata, 5-module trade packs, and dated municipal <code>.gov</code> permit overlays.
           Founded and maintained by <strong>InstaBids Labs, Inc.</strong>
@@ -61,7 +61,7 @@
           <a href="https://instabids.ai/us/scope-checklists/coverage" rel="nofollow noopener noreferrer">Live Coverage Matrix</a>
           <a href="https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder" rel="nofollow noopener noreferrer">Written Scope &amp; Change-Order Builder</a>
           <a href="https://github.com/instabids/open-home-quote-standard" rel="noopener noreferrer">GitHub Repository</a>
-          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.21.0" rel="noopener noreferrer">Release v1.21.0 (npm / Python)</a>
+          <a href="https://github.com/instabids/open-home-quote-standard/releases/tag/v1.21.1" rel="noopener noreferrer">Release v1.21.1 (npm / Python)</a>
           <a href="https://github.com/instabids/open-home-quote-standard/blob/main/docs/RFC-0001.md" rel="noopener noreferrer">Read RFC 0001</a>
           <a href="https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json" rel="nofollow noopener noreferrer">Hosted data.json Feed</a>
         </div>
@@ -296,7 +296,7 @@
         const lines = [
           `# Written Home Project Scope (${form.pack_id})`,
           "",
-          `- Standard: Open Home Quote Standard (OHQS v1.21.0)`,
+          `- Standard: Open Home Quote Standard (OHQS v1.21.1)`,
           `- Pack: \`${form.pack_id}\` v${form.pack_version} (\`${form.job_mode}\`)`,
           `- Complexity Tier: \`${form.complexity_tier || "standard"}\` · Permit Relevance: \`${form.permit_relevance || "conditional"}\``,
           `- Language: \`${state.lang}\``,

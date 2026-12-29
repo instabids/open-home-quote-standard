@@ -111,19 +111,28 @@ test("webhook payload is US-scoped, PII-free, carries mandatory overlay disclaim
     payload.summary.included + payload.summary.excluded + payload.summary.optional
   );
 
-  // Formula-injection safety on custom pack object
+  // Formula-injection safety on custom pack object (=, +, -, @ triggers)
   const syntheticPack = {
     pack_id: "custom.repair",
     pack_version: 1,
     job_mode: "repair",
     trade: { public_slug: "custom" },
     scope_items: [
-      { id: "formula_test", importance: "core", kind: "work", public_text: { en: "=SUM(A1:A2), \"quoted\"", es: "+cmd" } },
+      { id: "eq_test", importance: "core", kind: "work", public_text: { en: '=SUM(A1:A2), "quoted"', es: "+cmd" } },
+      { id: "plus_test", importance: "core", kind: "work", public_text: { en: "+1+1", es: "+1+1" } },
+      { id: "minus_test", importance: "core", kind: "work", public_text: { en: "-2+3", es: "-2+3" } },
+      { id: "at_test", importance: "core", kind: "work", public_text: { en: "@SUM(B1:B2)", es: "@SUM(B1:B2)" } },
     ],
     exclusions: [],
   };
   const csv = exportToCrmCsv(syntheticPack, "jobber", { locale: "en" });
-  assert.ok(csv.includes("\"'=SUM(A1:A2), \"\"quoted\"\"\""));
+  assert.ok(csv.includes('"\'=SUM(A1:A2), ""quoted"""'));
+  assert.ok(csv.includes("'+1+1"));
+  assert.ok(csv.includes("'-2+3"));
+  assert.ok(csv.includes("'@SUM(B1:B2)"));
   const parsed = importFromCrmCsv("jobber", csv);
   assert.equal(parsed.line_items[0].description, '=SUM(A1:A2), "quoted"');
+  assert.equal(parsed.line_items[1].description, "+1+1");
+  assert.equal(parsed.line_items[2].description, "-2+3");
+  assert.equal(parsed.line_items[3].description, "@SUM(B1:B2)");
 });

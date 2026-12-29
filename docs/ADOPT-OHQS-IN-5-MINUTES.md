@@ -100,7 +100,7 @@ Any U.S. contractor CRM, estimating tool, or AI assistant may self-declare **"OH
 2. **Scope Status Preservation:** Preserves `included`, `excluded`, and `optional` status on scope items and exclusions during import/export so exclusions are never silently dropped.
 3. **Contractor-Owned Pricing:** Never invents or fabricates price estimates inside OHQS schema exports; blank price fields stay empty until supplied by the contractor or user.
 4. **Pre-Pick Scope Neutrality:** Keeps scope definitions separate from contractor identity for apples-to-apples bid comparison.
-5. **Mandatory Informational Disclaimer:** Displays the verbatim `public_disclaimer` text whenever rendering a municipal permit overlay, clarifying that local permit summaries are general informational context and not legal advice.
+5. **Honest Source Labeling & Mandatory Informational Disclaimer:** Label captured public-record citations honestly (for example, `Source Captured • SHA-256` with date and agency URL — never implying official verification or endorsement) and display the verbatim `public_disclaimer` text whenever rendering a municipal permit overlay, clarifying that local permit summaries are general informational context and not legal advice.
 6. **Open Attribution:** Retains `CC BY 4.0` attribution for OHQS data definitions and `MIT` license notices for adapter code.
 
 ---
