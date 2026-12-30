@@ -141,7 +141,7 @@ class CrmAdaptersTest(TestCase):
         schema = get_schema("crm_webhook")
         self.assertFalse(schema["additionalProperties"])
         packs = list_five_module_packs()
-        self.assertEqual(len(packs), 173)
+        self.assertEqual(len(packs), 250)
         matrix_count = 0
         for row in packs:
             pid = row["pack_id"]
@@ -157,7 +157,7 @@ class CrmAdaptersTest(TestCase):
                     self.assertEqual(imp["line_items"][0]["pack_id"], pid)
                     self.assertIsNone(imp["line_items"][0]["unit_price"])
                     matrix_count += 1
-        self.assertEqual(matrix_count, 173 * 7 * 2)
+        self.assertEqual(matrix_count, 250 * 7 * 2)
 
         list_out = json.loads(
             subprocess.check_output([sys.executable, "-m", "ohqs_schema.adapters", "list-adapters"], text=True)

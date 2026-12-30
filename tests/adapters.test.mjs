@@ -144,11 +144,11 @@ test("webhook payload is US-scoped, PII-free, carries mandatory overlay disclaim
   assert.equal(parsed.line_items[3].description, "@SUM(B1:B2)");
 });
 
-test("full-catalog matrix: all 173 five-module packs x 7 CRMs x 2 locales round-trip cleanly with zero prices and valid crm_webhook schema", () => {
+test("full-catalog matrix: all 250 five-module packs x 7 CRMs x 2 locales round-trip cleanly with zero prices and valid crm_webhook schema", () => {
   const whSchema = getSchema("crm_webhook");
   assert.equal(whSchema.additionalProperties, false);
   const packs = listFiveModulePacks();
-  assert.equal(packs.length, 173);
+  assert.equal(packs.length, 250);
   let matrixCount = 0;
   for (const { pack_id } of packs) {
     const wh = buildWebhookPayload(pack_id, { locale: "en", projectRef: "REF-MATRIX" });
@@ -169,7 +169,7 @@ test("full-catalog matrix: all 173 five-module packs x 7 CRMs x 2 locales round-
       }
     }
   }
-  assert.equal(matrixCount, 173 * 7 * 2);
+  assert.equal(matrixCount, 250 * 7 * 2);
 });
 
 test("ohqs-crm Node CLI list-adapters, export, webhook, and import end-to-end", () => {
