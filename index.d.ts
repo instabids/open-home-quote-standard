@@ -87,7 +87,7 @@ export interface FiveModulePack {
 }
 export function getForm(packId: string): Form;
 export function listForms(): FormSummary[];
-export function getSchema(kind?: "form" | "pack"): Record<string, unknown>;
+export function getSchema(kind?: "form" | "pack" | "crm_webhook"): Record<string, unknown>;
 export function visibleQuestions(packId: string, answers?: Record<string, string | null>): Question[];
 export function listCityOverlays(): CityOverlaySummary[];
 export function getCityOverlay(overlayId: string): CityOverlay;

@@ -4,6 +4,7 @@
 const forms = structuredClone(require("./ohqs_schema/forms.json"));
 const formSchema = structuredClone(require("./ohqs_schema/form.v1.schema.json"));
 const packSchema = structuredClone(require("./ohqs_schema/pack.v1.schema.json"));
+const crmWebhookSchema = structuredClone(require("./ohqs_schema/crm-webhook.v1.schema.json"));
 const cityOverlaysDoc = structuredClone(require("./ohqs_schema/city-overlays.v1.json"));
 const fiveModulePacksDoc = structuredClone(require("./ohqs_schema/five-module-packs.v1.json"));
 const catalog = new Map(forms.map(form => [form.pack_id, form]));
@@ -11,8 +12,10 @@ const overlayCatalog = new Map(cityOverlaysDoc.overlays.map(item => [item.overla
 const fiveModuleCatalog = new Map(fiveModulePacksDoc.packs.map(item => [item.pack_id, item]));
 
 function getSchema(kind = "form") {
-  if (kind !== "form" && kind !== "pack") throw new RangeError("Expected form or pack");
-  return structuredClone(kind === "form" ? formSchema : packSchema);
+  if (kind === "form") return structuredClone(formSchema);
+  if (kind === "pack") return structuredClone(packSchema);
+  if (kind === "crm_webhook") return structuredClone(crmWebhookSchema);
+  throw new RangeError("Expected form, pack, or crm_webhook");
 }
 
 function listForms() {

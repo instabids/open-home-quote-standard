@@ -82,7 +82,14 @@ Every webhook payload includes:
 
 ## Step 4 — Validate in CI (1 minute)
 
-Validate OHQS JSON exports against Draft 2020-12 schemas locally or in GitHub Actions with [`instabids/ohqs-validate-action@v1`](https://github.com/instabids/ohqs-validate-action):
+Validate OHQS JSON exports against Draft 2020-12 schemas (`form.v1.schema.json`, `pack.v1.schema.json`, and `crm-webhook.v1.schema.json`) locally, via `ohqs-crm` CLI, or in GitHub Actions with [`instabids/ohqs-validate-action@v1`](https://github.com/instabids/ohqs-validate-action):
+
+```bash
+# Export, round-trip import, or generate a schema-checked webhook payload in 1 command
+node bin/ohqs-crm.mjs export --pack roof.replacement --target jobber --locale en > roof-jobber.csv
+node bin/ohqs-crm.mjs webhook --pack roof.replacement --project-ref EST-1042 > webhook.json
+python3 -m ohqs_schema.adapters import --target jobber --file roof-jobber.csv
+```
 
 ```yaml
 - uses: instabids/ohqs-validate-action@v1
@@ -107,4 +114,4 @@ Any U.S. contractor CRM, estimating tool, or AI assistant may self-declare **"OH
 
 ## Interoperability Notice
 
-Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks) are trademarks of their respective owners and are referenced solely to document open CSV/JSON column mappings for U.S. residential project scope interoperability. InstaBids Labs, Inc. is not affiliated with, endorsed by, or sponsored by any listed vendor.
+Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks, Zapier, Make, n8n) are trademarks of their respective owners and are referenced solely to document open CSV/JSON column mappings for U.S. residential project scope interoperability. InstaBids Labs, Inc. is not affiliated with, endorsed by, or sponsored by any listed vendor.

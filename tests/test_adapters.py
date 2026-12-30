@@ -131,3 +131,56 @@ class CrmAdaptersTest(TestCase):
         self.assertEqual(parsed["line_items"][1]["description"], "+1+1")
         self.assertEqual(parsed["line_items"][2]["description"], "-2+3")
         self.assertEqual(parsed["line_items"][3]["description"], "@SUM(B1:B2)")
+
+    def test_full_catalog_matrix_and_cli(self):
+        import json
+        import subprocess
+        import sys
+        from ohqs_schema import get_schema, list_five_module_packs
+
+        schema = get_schema("crm_webhook")
+        self.assertFalse(schema["additionalProperties"])
+        packs = list_five_module_packs()
+        self.assertEqual(len(packs), 173)
+        matrix_count = 0
+        for row in packs:
+            pid = row["pack_id"]
+            wh = build_webhook_payload(pid, locale="en", project_ref="REF-MATRIX")
+            self.assertEqual(wh["market_scope"], "US")
+            self.assertFalse(wh["pii_included"])
+            for target in ALL_TARGETS:
+                for locale in ("en", "es"):
+                    csv_text = export_to_crm_csv(pid, target, locale=locale)
+                    self.assertIsNone(re.search(r"\$\d", csv_text))
+                    imp = import_from_crm_csv(target, csv_text)
+                    self.assertEqual(len(imp["line_items"]), len(wh["line_items"]))
+                    self.assertEqual(imp["line_items"][0]["pack_id"], pid)
+                    self.assertIsNone(imp["line_items"][0]["unit_price"])
+                    matrix_count += 1
+        self.assertEqual(matrix_count, 173 * 7 * 2)
+
+        list_out = json.loads(
+            subprocess.check_output([sys.executable, "-m", "ohqs_schema.adapters", "list-adapters"], text=True)
+        )
+        self.assertEqual(len(list_out), 7)
+        csv_cli = subprocess.check_output(
+            [sys.executable, "-m", "ohqs_schema.adapters", "export", "--pack", "roof.replacement", "--target", "jobber"],
+            text=True,
+        )
+        imp_cli = json.loads(
+            subprocess.check_output(
+                [sys.executable, "-m", "ohqs_schema.adapters", "import", "--target", "jobber"],
+                input=csv_cli,
+                text=True,
+            )
+        )
+        self.assertEqual(imp_cli["source_adapter"], "jobber")
+        self.assertGreater(len(imp_cli["line_items"]), 5)
+        wh_cli = json.loads(
+            subprocess.check_output(
+                [sys.executable, "-m", "ohqs_schema.adapters", "webhook", "--pack", "roof.replacement", "--project-ref", "CLI-1"],
+                text=True,
+            )
+        )
+        self.assertEqual(wh_cli["project_ref"], "CLI-1")
+        self.assertEqual(wh_cli["market_scope"], "US")

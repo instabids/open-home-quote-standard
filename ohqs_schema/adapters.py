@@ -29,7 +29,7 @@ VALID_STATUSES = frozenset({"included", "excluded", "optional"})
 VALID_LOCALES = frozenset({"en", "es"})
 
 INTEROP_NOTICE = (
-    "Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks) "
+    "Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks, Zapier, Make, n8n) "
     "are trademarks of their respective owners and are referenced solely to document open CSV/JSON column mappings for U.S. "
     "residential project scope interoperability. InstaBids Labs, Inc. is not affiliated with, endorsed by, or sponsored by any listed vendor."
 )
@@ -673,3 +673,100 @@ def import_from_crm_csv(target, csv_text):
         "pii_included": False,
         "line_items": line_items,
     }
+
+
+def main(argv=None):
+    """CLI entrypoint for `ohqs-crm` / `python3 -m ohqs_schema.adapters`."""
+    import argparse
+    import json
+    import sys
+
+    parser = argparse.ArgumentParser(prog="ohqs-crm", description="OHQS v1 zero-dependency CRM import/export CLI")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    sub.add_parser("list-adapters", help="List supported U.S. contractor CRM/estimating adapters")
+
+    p_exp = sub.add_parser("export", help="Export an OHQS 5-module pack to CRM CSV or JSON")
+    p_exp.add_argument("--pack", required=True, help="OHQS pack_id (e.g. roof.replacement)")
+    p_exp.add_argument("--target", required=True, help="CRM adapter id (e.g. jobber)")
+    p_exp.add_argument("--format", choices=("csv", "json"), default="csv")
+    p_exp.add_argument("--locale", choices=("en", "es"), default="en")
+    p_exp.add_argument("--no-exclusions", action="store_true")
+    p_exp.add_argument("--override", action="append", default=[], help="item_id=included|excluded|optional")
+
+    p_wh = sub.add_parser("webhook", help="Build a PII-free Zapier/Make/n8n webhook JSON payload")
+    p_wh.add_argument("--pack", required=True)
+    p_wh.add_argument("--locale", choices=("en", "es"), default="en")
+    p_wh.add_argument("--variant", dest="variant_id", default=None)
+    p_wh.add_argument("--overlay", dest="overlay_id", default=None)
+    p_wh.add_argument("--project-ref", dest="project_ref", default=None)
+    p_wh.add_argument("--no-exclusions", action="store_true")
+    p_wh.add_argument("--override", action="append", default=[])
+
+    p_imp = sub.add_parser("import", help="Import a CRM CSV into normalized OHQS scope line items")
+    p_imp.add_argument("--target", required=True)
+    p_imp.add_argument("--file", default=None, help="CSV file path (reads stdin when omitted)")
+
+    args = parser.parse_args(argv)
+
+    def parse_overrides(raw_list):
+        out = {}
+        for pair in raw_list:
+            if "=" not in pair or pair.startswith("="):
+                raise ValueError(f"Expected --override item_id=status, got: {pair!r}")
+            k, v = pair.split("=", 1)
+            out[k] = v
+        return out
+
+    if args.command == "list-adapters":
+        sys.stdout.write(json.dumps(list_crm_adapters(), indent=2, ensure_ascii=False) + "\n")
+        return 0
+    if args.command == "export":
+        overrides = parse_overrides(args.override)
+        if args.format == "csv":
+            sys.stdout.write(
+                export_to_crm_csv(
+                    args.pack,
+                    args.target,
+                    locale=args.locale,
+                    include_exclusions=not args.no_exclusions,
+                    status_overrides=overrides,
+                )
+            )
+        else:
+            doc = export_to_crm_json(
+                args.pack,
+                args.target,
+                locale=args.locale,
+                include_exclusions=not args.no_exclusions,
+                status_overrides=overrides,
+            )
+            sys.stdout.write(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+        return 0
+    if args.command == "webhook":
+        overrides = parse_overrides(args.override)
+        doc = build_webhook_payload(
+            args.pack,
+            locale=args.locale,
+            include_exclusions=not args.no_exclusions,
+            status_overrides=overrides,
+            variant_id=args.variant_id,
+            overlay_id=args.overlay_id,
+            project_ref=args.project_ref,
+        )
+        sys.stdout.write(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+        return 0
+    if args.command == "import":
+        if args.file:
+            with open(args.file, encoding="utf-8") as fh:
+                csv_text = fh.read()
+        else:
+            csv_text = sys.stdin.read()
+        doc = import_from_crm_csv(args.target, csv_text)
+        sys.stdout.write(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+        return 0
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

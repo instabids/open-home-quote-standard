@@ -15,7 +15,7 @@ __all__ = [
     "list_five_module_packs",
     "get_five_module_pack",
 ]
-__version__ = "1.21.1"
+__version__ = "1.21.2"
 
 
 def _read(name):
@@ -28,9 +28,11 @@ _FIVE_MODULE_PACKS = {record["pack_id"]: record for record in _read("five-module
 
 
 def get_schema(kind="form"):
-    """Return a fresh JSON Schema for a public form or a compatible source pack."""
+    """Return a fresh JSON Schema for a public form, compatible source pack, or CRM webhook payload."""
+    if kind == "crm_webhook":
+        return _read("crm-webhook.v1.schema.json")
     if kind not in ("pack", "form"):
-        raise ValueError("Expected form or pack")
+        raise ValueError("Expected form, pack, or crm_webhook")
     return _read(kind + ".v1.schema.json")
 
 

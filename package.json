@@ -1,6 +1,6 @@
 {
   "name": "@ohqs/schema",
-  "version": "1.21.1",
+  "version": "1.21.2",
   "description": "Local English and Spanish home project form definitions and JSON Schemas for the Open Home Quote Standard v1.",
   "author": "InstaBids Labs, Inc.",
   "license": "MIT AND CC-BY-4.0",
@@ -24,6 +24,9 @@
   "main": "./index.cjs",
   "module": "./index.mjs",
   "types": "./index.d.ts",
+  "bin": {
+    "ohqs-crm": "./bin/ohqs-crm.mjs"
+  },
   "engines": {
     "node": ">=18"
   },
@@ -40,6 +43,7 @@
     },
     "./form.schema.json": "./ohqs_schema/form.v1.schema.json",
     "./pack.schema.json": "./ohqs_schema/pack.v1.schema.json",
+    "./crm-webhook.schema.json": "./ohqs_schema/crm-webhook.v1.schema.json",
     "./forms.json": "./ohqs_schema/forms.json",
     "./city-overlays.v1.json": "./ohqs_schema/city-overlays.v1.json",
     "./five-module-packs.v1.json": "./ohqs_schema/five-module-packs.v1.json"
@@ -48,13 +52,15 @@
     "index.cjs",
     "index.mjs",
     "index.d.ts",
+    "bin/ohqs-crm.mjs",
     "adapters/*",
     "ohqs_schema/*.json",
     "LICENSE",
     "DATA-LICENSE.md",
     "docs/RFC-0001.md",
     "docs/ADOPT-OHQS-IN-5-MINUTES.md",
-    "examples/roof.replacement.json"
+    "examples/roof.replacement.json",
+    "examples/crm/*"
   ],
   "scripts": {
     "test": "node --test tests/forms.test.mjs tests/adapters.test.mjs"

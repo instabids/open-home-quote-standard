@@ -1,5 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+import { getSchema, listFiveModulePacks } from "../index.mjs";
 import {
   INTEROP_NOTICE,
   listCrmAdapters,
@@ -10,6 +14,9 @@ import {
   buildWebhookPayload,
   importFromCrmCsv,
 } from "../adapters/index.mjs";
+
+const REPO_ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
+const CLI_PATH = join(REPO_ROOT, "bin", "ohqs-crm.mjs");
 
 const ALL_TARGETS = [
   "jobber",
@@ -135,4 +142,44 @@ test("webhook payload is US-scoped, PII-free, carries mandatory overlay disclaim
   assert.equal(parsed.line_items[1].description, "+1+1");
   assert.equal(parsed.line_items[2].description, "-2+3");
   assert.equal(parsed.line_items[3].description, "@SUM(B1:B2)");
+});
+
+test("full-catalog matrix: all 173 five-module packs x 7 CRMs x 2 locales round-trip cleanly with zero prices and valid crm_webhook schema", () => {
+  const whSchema = getSchema("crm_webhook");
+  assert.equal(whSchema.additionalProperties, false);
+  const packs = listFiveModulePacks();
+  assert.equal(packs.length, 173);
+  let matrixCount = 0;
+  for (const { pack_id } of packs) {
+    const wh = buildWebhookPayload(pack_id, { locale: "en", projectRef: "REF-MATRIX" });
+    assert.equal(wh.event, "ohqs.scope.exported");
+    assert.equal(wh.market_scope, "US");
+    assert.equal(wh.pii_included, false);
+    assert.equal(wh.pricing_policy, "contractor_supplied_only_zero_invented_prices");
+    assert.ok(wh.line_items.length > 0);
+    for (const target of ALL_TARGETS) {
+      for (const locale of ["en", "es"]) {
+        const csvText = exportToCrmCsv(pack_id, target, { locale });
+        assert.ok(!/\$\d/.test(csvText), `Dollar leaked in ${pack_id}/${target}/${locale}`);
+        const imp = importFromCrmCsv(target, csvText);
+        assert.equal(imp.line_items.length, wh.line_items.length);
+        assert.equal(imp.line_items[0].pack_id, pack_id);
+        assert.equal(imp.line_items[0].unit_price, null);
+        matrixCount += 1;
+      }
+    }
+  }
+  assert.equal(matrixCount, 173 * 7 * 2);
+});
+
+test("ohqs-crm Node CLI list-adapters, export, webhook, and import end-to-end", () => {
+  const listJson = JSON.parse(execFileSync(process.execPath, [CLI_PATH, "list-adapters"], { encoding: "utf8" }));
+  assert.equal(listJson.length, 7);
+  const csvOut = execFileSync(process.execPath, [CLI_PATH, "export", "--pack", "roof.replacement", "--target", "jobber", "--locale", "en"], { encoding: "utf8" });
+  const impOut = JSON.parse(execFileSync(process.execPath, [CLI_PATH, "import", "--target", "jobber"], { input: csvOut, encoding: "utf8" }));
+  assert.equal(impOut.source_adapter, "jobber");
+  assert.ok(impOut.line_items.length > 5);
+  const whOut = JSON.parse(execFileSync(process.execPath, [CLI_PATH, "webhook", "--pack", "roof.replacement", "--project-ref", "CLI-1"], { encoding: "utf8" }));
+  assert.equal(whOut.project_ref, "CLI-1");
+  assert.equal(whOut.market_scope, "US");
 });

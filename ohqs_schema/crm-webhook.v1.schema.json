@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://instabids.github.io/open-home-quote-standard/schemas/crm-webhook.v1.schema.json",
+  "title": "OHQS v1 CRM & Webhook Scope Exchange Payload",
+  "description": "Strict Draft 2020-12 schema for Open Home Quote Standard (OHQS) v1 U.S. residential scope exports to contractor CRMs, estimating software, and generic HTTP webhook workflows. Enforces zero invented prices, zero customer PII, and mandatory informational disclaimers on municipal overlays.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event",
+    "schema_version",
+    "standard",
+    "market_scope",
+    "project_ref",
+    "pack_id",
+    "pack_version",
+    "trade_slug",
+    "job_mode",
+    "complexity_tier",
+    "permit_relevance",
+    "locale",
+    "selected_variant",
+    "city_overlay",
+    "pricing_policy",
+    "pii_included",
+    "summary",
+    "line_items",
+    "attribution"
+  ],
+  "properties": {
+    "event": {
+      "const": "ohqs.scope.exported"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "standard": {
+      "const": "OHQS"
+    },
+    "market_scope": {
+      "const": "US"
+    },
+    "project_ref": {
+      "type": ["string", "null"],
+      "maxLength": 128
+    },
+    "pack_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+\\.(repair|replacement|installation|renovation|maintenance)$"
+    },
+    "pack_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "trade_slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "job_mode": {
+      "enum": ["repair", "replacement", "installation", "renovation", "maintenance"]
+    },
+    "complexity_tier": {
+      "enum": ["light", "standard", "heavy", null]
+    },
+    "permit_relevance": {
+      "enum": ["none", "conditional", "typical", null]
+    },
+    "locale": {
+      "enum": ["en", "es"]
+    },
+    "selected_variant": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 }
+      }
+    },
+    "city_overlay": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": [
+        "overlay_id",
+        "city",
+        "state",
+        "local_building_department",
+        "checked_on",
+        "permit_required_summary",
+        "source_urls",
+        "public_disclaimer"
+      ],
+      "properties": {
+        "overlay_id": { "type": "string", "minLength": 1 },
+        "city": { "type": "string", "minLength": 1 },
+        "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "local_building_department": { "type": "string", "minLength": 1 },
+        "checked_on": { "type": "string", "format": "date" },
+        "permit_required_summary": { "type": "string", "minLength": 1 },
+        "source_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "format": "uri" }
+        },
+        "public_disclaimer": {
+          "type": "string",
+          "minLength": 40
+        }
+      }
+    },
+    "pricing_policy": {
+      "const": "contractor_supplied_only_zero_invented_prices"
+    },
+    "pii_included": {
+      "const": false
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_line_items", "included", "excluded", "optional"],
+      "properties": {
+        "total_line_items": { "type": "integer", "minimum": 1 },
+        "included": { "type": "integer", "minimum": 0 },
+        "excluded": { "type": "integer", "minimum": 0 },
+        "optional": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "line_items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pack_id",
+          "item_id",
+          "code",
+          "name",
+          "description",
+          "category",
+          "kind",
+          "scope_status",
+          "unit",
+          "quantity",
+          "unit_cost",
+          "unit_price",
+          "taxable"
+        ],
+        "properties": {
+          "pack_id": { "type": "string", "minLength": 1 },
+          "item_id": { "type": "string", "minLength": 1 },
+          "code": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "category": { "type": "string", "minLength": 1 },
+          "kind": { "type": "string", "minLength": 1 },
+          "scope_status": { "enum": ["included", "excluded", "optional"] },
+          "unit": { "type": "string" },
+          "quantity": { "const": null },
+          "unit_cost": { "const": null },
+          "unit_price": { "const": null },
+          "taxable": { "const": null }
+        }
+      }
+    },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["license", "code_license", "standard_url"],
+      "properties": {
+        "license": { "const": "CC-BY-4.0" },
+        "code_license": { "const": "MIT" },
+        "standard_url": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

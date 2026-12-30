@@ -155,5 +155,5 @@ class Forms(TestCase):
         from pathlib import Path
         cff = (Path(__file__).resolve().parent.parent / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn("cff-version: 1.2.0", cff)
-        self.assertIn('version: "1.21.1"', cff)
+        self.assertIn('version: "1.21.2"', cff)
         self.assertIn("InstaBids Labs, Inc.", cff)

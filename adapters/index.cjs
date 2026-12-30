@@ -6,7 +6,7 @@ const VALID_STATUSES = new Set(["included", "excluded", "optional"]);
 const VALID_LOCALES = new Set(["en", "es"]);
 
 const INTEROP_NOTICE =
-  "Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks) " +
+  "Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks, Zapier, Make, n8n) " +
   "are trademarks of their respective owners and are referenced solely to document open CSV/JSON column mappings for U.S. " +
   "residential project scope interoperability. InstaBids Labs, Inc. is not affiliated with, endorsed by, or sponsored by any listed vendor.";
 

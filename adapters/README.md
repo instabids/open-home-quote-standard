@@ -61,6 +61,23 @@ webhook = build_webhook_payload("roof.replacement", locale="en", project_ref="JO
 round_trip = import_from_crm_csv("servicetitan", csv_text)
 ```
 
+### CLI (`ohqs-crm` — Node & Python, Zero Dependencies)
+
+```bash
+# Node CLI (exports CSV, JSON, or Zapier/Make/n8n webhook payloads)
+node bin/ohqs-crm.mjs list-adapters
+node bin/ohqs-crm.mjs export --pack roof.replacement --target jobber --locale en
+node bin/ohqs-crm.mjs webhook --pack roof.replacement --variant architectural_asphalt_shingles --project-ref EST-1042
+node bin/ohqs-crm.mjs export --pack roof.replacement --target jobber | node bin/ohqs-crm.mjs import --target jobber
+
+# Python CLI (1:1 parity)
+python3 -m ohqs_schema.adapters export --pack roof.replacement --target servicetitan --locale en
+python3 -m ohqs_schema.adapters webhook --pack roof.replacement --project-ref EST-1042
+```
+
+- **Draft 2020-12 Webhook JSON Schema:** [`ohqs_schema/crm-webhook.v1.schema.json`](../ohqs_schema/crm-webhook.v1.schema.json) (`getSchema("crm_webhook")` / `get_schema("crm_webhook")`)
+- **Sample CRM Exports:** [`examples/crm/`](../examples/crm/)
+
 ## Interoperability Notice
 
-Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks) are trademarks of their respective owners and are referenced solely to document open CSV/JSON column mappings for U.S. residential project scope interoperability. InstaBids Labs, Inc. is not affiliated with, endorsed by, or sponsored by any listed vendor.
+Third-party product names (Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr, QuickBooks, Zapier, Make, n8n) are trademarks of their respective owners and are referenced solely to document open CSV/JSON column mappings for U.S. residential project scope interoperability. InstaBids Labs, Inc. is not affiliated with, endorsed by, or sponsored by any listed vendor.
